@@ -1,0 +1,163 @@
+"""Find a PTQ claim or topic in Markdown. Python 3.10+, no third-party packages."""
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from dataclasses import dataclass
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+PAPER = re.compile(r"^- \[([^\]]+)\]\((https://[^)]+)\) · (\d{4})(?: · (.*?))? — (.+)$")
+CLAIM = re.compile(r"^- \[([^\]]+)\]\((https://[^)]+)\) — (.+)$")
+ARXIV = re.compile(r"(?:(?:https?://)?arxiv\.org/(?:abs|pdf|html)/|arxiv:)?"
+                   r"(\d{4}\.\d{4,5})(v\d+)?(?:\.pdf)?(?:[#?].*)?", re.I)
+# For cross-listed methods, prefer the defining idea over a secondary use.
+PRIMARY = {"2004.10568": "weights", "2210.17323": "weights", "2206.01861": "activations",
+           "2410.09426": "rotations", "2406.01721": "rotations", "2412.14363": "mixed-precision",
+           "2308.13137": "reconstruction", "2505.07004": "reconstruction"}
+
+
+def work_id(url):
+    match = ARXIV.fullmatch(url)
+    if match:
+        return match[1]
+    forum = re.search(r"openreview\.net/.*[?&]id=([^&#]+)", url)
+    return forum[1] if forum else url
+
+
+def normalize(s):
+    # Keep the hashes in QuIP# and MC# distinct from the unadorned names.
+    s = unicodedata.normalize("NFKC", s).casefold()
+    return " ".join(re.findall(r"[\w#]+", s))
+
+
+@dataclass(frozen=True)
+class Entry:
+    name: str
+    aliases: tuple[str, ...]
+    url: str
+    topic: str
+    section: str
+    cue: str
+    line: int
+    facts: tuple[tuple[int, str, str, str], ...]
+
+
+def load(root=ROOT):
+    for path in sorted((root / "papers").glob("*.md")):
+        slug = path.stem
+        facts = defaultdict(list)
+        core = (root / "core" / path.name).read_text(encoding="utf-8")
+        for number, row in enumerate(core.splitlines(), 1):
+            match = CLAIM.fullmatch(row)
+            if match:
+                label, url, text = match.groups()
+                facts[work_id(url)].append((number, label, url, text))
+        heading = ""
+        for number, row in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+            if row.startswith("## "):
+                heading = row[3:]
+            match = PAPER.fullmatch(row)
+            if match:
+                name, url, _, aliases, cue = match.groups()
+                yield Entry(name, tuple(aliases.split(" / ")) if aliases else (),
+                            url, slug, heading, cue, number, tuple(facts[work_id(url)]))
+
+
+def rank(query, entry):
+    ident = work_id(query.strip())
+    if ident == work_id(entry.url) or query == entry.url:
+        return 0
+    needle = normalize(query)
+    names = [normalize(n) for n in (entry.name, *entry.aliases)]
+    if needle in names:
+        return 0
+    if needle.replace(" ", "") in [n.replace(" ", "") for n in names]:
+        return 1
+    if any(n.startswith(needle + " ") for n in names):
+        return 2
+    if any(needle in n for n in names):
+        return 3
+    tags = normalize(" ".join([entry.topic, entry.cue, entry.section]))
+    if needle in tags:
+        return 4
+    body = tags + " " + " ".join(names) + " " + normalize(" ".join(f[3] for f in entry.facts))
+    if set(needle.split()) <= set(body.split()):
+        return 5
+    return 99
+
+
+def search(entries, query, topic=None):
+    if not normalize(query):
+        return []
+    found = []
+    for entry in entries:
+        if topic and entry.topic != topic:
+            continue
+        score = rank(query, entry)
+        if score < 99:
+            found.append((score, entry))
+    if not found:
+        return []
+    # Resolve aliases across topics, but do not mix similarly named papers
+    # into an exact lookup.
+    exact = {work_id(e.url) for s, e in found if s == 0}
+    if exact:
+        found = [(0, e) for e in entries if work_id(e.url) in exact and (not topic or topic == e.topic)]
+    def priority(pair):
+        score, e = pair
+        home = PRIMARY.get(work_id(e.url), e.topic)
+        return score, not e.facts, e.section != "Core papers", e.topic != home, e.topic, e.line
+    found.sort(key=priority)
+    results = {}
+    for _, e in found:
+        results.setdefault(work_id(e.url), []).append(e)
+    return list(results.values())
+
+
+def format_hit(group, query):
+    entry = group[0]
+    requested = ARXIV.fullmatch(query)
+    lines = [entry.name + "  |  core/" + entry.topic + ".md"]
+    if entry.facts:
+        n, label, link, text = entry.facts[0]
+        lines.extend([f"  {text}", f"  {label}  {link}  (core/{entry.topic}.md:{n})"])
+    else:
+        link = entry.url
+        lines.append(f"  Index cue: {entry.cue}  {link}")
+    if requested and requested[2] and ARXIV.fullmatch(link) and requested[2] != ARXIV.fullmatch(link)[2]:
+        lines.append("  Version differs or is unpinned. Check the requested revision.")
+    lines.append("  " + "  |  ".join(f"papers/{e.topic}.md:{e.line}" for e in group))
+    return "\n".join(lines)
+
+
+def main():
+    entries = list(load())
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("query", nargs="+", help="method, identifier, URL, or short phrase")
+    parser.add_argument("--topic", choices=sorted({e.topic for e in entries}))
+    parser.add_argument("--limit", type=int, default=3, help="maximum distinct works (default 3)")
+    args = parser.parse_args()
+    if args.limit < 1:
+        parser.error("--limit must be positive")
+    query = " ".join(args.query).strip()
+    if query in {e.topic for e in entries} and args.topic in (None, query):
+        print("core/" + query + ".md")
+        return 0
+    results = search(entries, query, args.topic)
+    if not results:
+        print("No match. Try a shorter term, or use the topic routes in AGENTS.md.")
+        return 1
+    for group in results[:args.limit]:
+        print(format_hit(group, query))
+    if len(results) > args.limit:
+        print(f"{len(results) - args.limit} more. Narrow with --topic or raise --limit.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    raise SystemExit(main())
