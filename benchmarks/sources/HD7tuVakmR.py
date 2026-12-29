@@ -1,0 +1,40 @@
+# HD7tuVakmR  Published as a conference paper at ICLR 2026
+
+table(8, "Table 1", [
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher","shots":"5"},
+    {"benchmark":"Wino.","metric":"Accuracy","unit":"%","direction":"higher","shots":"5"},
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"Hella.","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"BBH","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"Seven tasks","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"LLaDA-8B-Base","method":"FP"}, "65.76 74.59 74.70 44.11 74.20 54.27 42.60 61.46"),
+    ({"model":"LLaDA-8B-Base","method":"GPTQ","weight_bits":"2"}, "34.75 57.85 57.45 22.44 37.04 33.77 4.06 35.34"),
+    ({"model":"LLaDA-8B-Base","method":"GPTAQ","weight_bits":"2"}, "34.73 59.04 56.42 22.27 38.17 35.13 5.34 35.87"),
+    ({"model":"LLaDA-8B-Base","method":"Slim-LLM","weight_bits":"2"}, "47.98 60.85 62.46 26.11 53.41 39.25 6.64 42.39"),
+    ({"model":"LLaDA-8B-Base","method":"Quant-dLLM","weight_bits":"2"}, "56.87 68.19 69.75 36.26 68.69 46.45 32.18 54.06"),
+    ({"model":"LLaDA-8B-Instruct","method":"FP"}, "63.91 72.30 74.43 53.24 79.34 53.95 47.89 63.58"),
+    ({"model":"LLaDA-8B-Instruct","method":"GPTQ","weight_bits":"2"}, "42.15 58.88 61.21 27.22 51.18 37.46 3.93 40.29"),
+    ({"model":"LLaDA-8B-Instruct","method":"GPTAQ","weight_bits":"2"}, "44.94 60.22 61.04 29.01 52.44 37.18 4.55 41.34"),
+    ({"model":"LLaDA-8B-Instruct","method":"Slim-LLM","weight_bits":"2"}, "50.35 60.69 65.72 34.73 65.57 41.34 27.48 49.41"),
+    ({"model":"LLaDA-8B-Instruct","method":"Quant-dLLM","weight_bits":"2"}, "54.07 65.67 70.73 43.86 71.97 47.39 35.02 55.53"),
+    ({"model":"LLaDA-1.5","method":"FP"}, "64.21 54.38 74.54 54.27 79.80 54.38 56.27 62.55"),
+    ({"model":"LLaDA-1.5","method":"GPTQ","weight_bits":"2"}, "48.48 37.47 61.48 30.20 52.90 37.47 6.91 39.27"),
+    ({"model":"LLaDA-1.5","method":"GPTAQ","weight_bits":"2"}, "47.26 35.89 58.81 28.41 51.39 35.89 5.38 37.58"),
+    ({"model":"LLaDA-1.5","method":"Slim-LLM","weight_bits":"2"}, "44.99 41.86 65.89 33.70 64.86 41.86 24.90 45.44"),
+    ({"model":"LLaDA-1.5","method":"Quant-dLLM","weight_bits":"2"}, "54.32 47.82 71.16 47.18 73.06 47.82 38.09 54.21"),
+    ({"model":"Dream-7B-Base","method":"FP"}, "69.43 73.56 74.59 55.38 82.58 54.42 50.12 65.73"),
+    ({"model":"Dream-7B-Base","method":"GPTQ","weight_bits":"2"}, "23.84 50.51 53.86 19.88 28.70 29.69 3.08 29.94"),
+    ({"model":"Dream-7B-Base","method":"GPTAQ","weight_bits":"2"}, "23.90 52.49 55.88 20.82 30.43 30.98 4.00 31.21"),
+    ({"model":"Dream-7B-Base","method":"Slim-LLM","weight_bits":"2"}, "25.54 51.62 54.24 20.05 31.14 30.83 4.18 31.09"),
+    ({"model":"Dream-7B-Base","method":"Quant-dLLM","weight_bits":"2"}, "40.22 59.19 63.71 29.35 54.29 40.87 25.59 44.75"),
+    ({"model":"Dream-7B-Instruct","method":"FP"}, "69.71 72.93 75.14 57.25 83.80 54.43 57.92 67.31"),
+    ({"model":"Dream-7B-Instruct","method":"GPTQ","weight_bits":"2"}, "23.96 50.59 54.90 18.52 30.77 30.11 5.32 30.60"),
+    ({"model":"Dream-7B-Instruct","method":"GPTAQ","weight_bits":"2"}, "24.32 49.72 56.42 20.73 31.82 30.97 5.11 31.30"),
+    ({"model":"Dream-7B-Instruct","method":"Slim-LLM","weight_bits":"2"}, "25.29 51.93 56.09 20.56 36.99 31.55 7.61 32.86"),
+    ({"model":"Dream-7B-Instruct","method":"Quant-dLLM","weight_bits":"2"}, "43.14 57.93 66.59 33.62 62.96 41.36 30.35 47.99"),
+])
+
+coverage("Table 1 covers every LLaDA and Dream variant and all seven tasks. The separate math and code figure and ablation and model-size panels are omitted.")

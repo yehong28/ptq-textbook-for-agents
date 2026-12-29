@@ -90,9 +90,10 @@ def scan():
                 import pymupdf
                 t=arxiv/(key+'.txt')
                 pdfhash=digest(f.read_bytes())
-                if not t.is_file() or t.stat().st_mtime < f.stat().st_mtime:
+                if not t.is_file() or t.stat().st_mtime < max(f.stat().st_mtime,Path(__file__).stat().st_mtime):
                     with pymupdf.open(f) as doc:
-                        s='\f'.join(page.get_text() for page in doc)
+                        # Embedded fonts can encode a glyph as a literal form feed.
+                        s='\f'.join(page.get_text().replace('\f',' ') for page in doc)
                     t.write_text(s,encoding='utf8',newline='\n')
                 s=t.read_text('utf8')
                 stamp=re.search(r'arXiv:\s*('+re.escape(key)+r'v\d+)',s)

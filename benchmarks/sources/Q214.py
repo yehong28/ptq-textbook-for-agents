@@ -31,7 +31,7 @@ table(7, "Table 3", [
     calibration="Data-free",
     evaluator="LM Eval")
 
-table(7, "Table 4(b)", [
+table(7, "Table 4", [
     {"benchmark":"C4","metric":"Perplexity","direction":"lower"},
     {"benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
     {"benchmark":"LM Eval","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},

@@ -51,16 +51,15 @@ table(10,"Figure 8(b)",[q(method,"3",benchmark=dataset) for method in ("GPTQ","A
     model="OPT-6.7B",metric="perplexity",direction="lower",protocol="1k evaluation samples, disjoint calibration and evaluation sets")
 tiny=q("TinyChat AWQ",activation_bits="16")
 throughput=dict(benchmark="generation",metric="throughput",direction="higher",unit="tokens/s",protocol="batch 1, prompt 4 tokens, 200 generated tokens, median latency per §5.4")
-for gpu,scores in [("RTX 4090",["52 62 194","OOM OOM 110","59 63 158","OOM OOM 49","33 53 124"]),
-                   ("Jetson Orin",["11 12 39","OOM OOM 21","11 12 38","OOM OOM 9","7 9 22"]),
-                   ("RTX 4070 laptop 8GB",["OOM OOM 61","OOM OOM 33","OOM OOM 60",None,"OOM OOM 52"])]:
+for gpu,scores in [("RTX 4090",["52 62 194","OOM 110","59 63 158","OOM 49","33 53 124"]),
+                   ("Jetson Orin",["11 12 39","OOM 21","11 12 38","OOM 9","7 9 22"]),
+                   ("RTX 4070 laptop 8GB",["OOM 61","OOM 33","OOM 60",None,"OOM 52"])]:
     names=models("Llama-2-7B Llama-2-13B MPT-7B MPT-30B Falcon-7B")
     # A single FP16 OOM annotation spans the two baselines. Preserve it once.
     for name,vals in zip(names,scores):
         if vals is None:continue
         if "OOM" in vals:
             cols=[dict(fp,notes="One shared FP16 OOM label"),tiny]
-            vals=vals.split()[1:]
         else:cols=[dict(fp,method="Huggingface FP16"),dict(fp,method="TinyChat FP16"),tiny]
         table(10,"Figure 9",cols,[(name,vals)],hardware=gpu,**throughput)
 table(10,"Table 10",[dict(hardware=h) for h in ("A100","4090","Orin")],[

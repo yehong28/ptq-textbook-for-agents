@@ -1,0 +1,42 @@
+# 44cMlQSreK  Published as a conference paper at ICLR 2025
+
+table(9, "Table 1", [
+    {"model":"NeRV 3.1M"},
+    {"model":"NeRV 6.2M"},
+    {"model":"HNeRV 3.0M"},
+    {"model":"HNeRV 6.2M"},
+    {"model":"HiNeRV 3.1M"},
+    {"model":"Five-model average"},
+], [
+    ({"method":"Full Prec.","weight_bits":"32"}, "31.39 32.30 32.49 33.80 35.09 33.01"),
+    ({"method":"HNeRV (Chen et al., 2023)","weight_bits":"6"}, "30.68 31.56 32.05 33.29 32.10 31.94"),
+    ({"method":"FFNeRV (Lee et al., 2023)†","weight_bits":"6"}, "31.10 32.02 32.15 33.34 34.03 32.53"),
+    ({"method":"HiNeRV (Kwan et al., 2024a)†","weight_bits":"6"}, "31.20 32.09 32.25 33.48 34.54 32.71"),
+    ({"method":"AdaRound (Nagel et al., 2020)","weight_bits":"6"}, "31.03 31.96 32.10 33.26 33.92 32.45"),
+    ({"method":"BRECQ (Li et al., 2021b)","weight_bits":"6"}, "31.11 32.05 32.18 33.42 34.10 32.57"),
+    ({"method":"QDrop (Wei et al., 2022)","weight_bits":"6"}, "31.15 32.10 32.20 33.44 34.27 32.63"),
+    ({"method":"RDOPTQ (Shi et al., 2023)","weight_bits":"6"}, "31.15 32.06 32.16 33.39 34.23 32.60"),
+    ({"method":"NeuroQuant (Ours)","weight_bits":"6"}, "31.31 32.22 32.38 33.61 34.67 32.84"),
+    ({"method":"HNeRV (Chen et al., 2023)","weight_bits":"4"}, "27.02 27.86 28.14 28.60 24.30 27.18"),
+    ({"method":"FFNeRV (Lee et al., 2023)†","weight_bits":"4"}, "30.14 30.90 31.11 32.13 32.37 31.33"),
+    ({"method":"HiNeRV (Kwan et al., 2024a)†","weight_bits":"4"}, "30.37 31.32 31.46 32.67 32.95 31.75"),
+    ({"method":"AdaRound (Nagel et al., 2020)","weight_bits":"4"}, "30.12 30.65 31.02 31.98 32.10 31.17"),
+    ({"method":"BRECQ (Li et al., 2021b)","weight_bits":"4"}, "30.22 30.93 31.26 32.24 32.56 31.44"),
+    ({"method":"QDrop (Wei et al., 2022)","weight_bits":"4"}, "30.28 31.05 31.33 32.45 32.68 31.56"),
+    ({"method":"RDOPTQ (Shi et al., 2023)","weight_bits":"4"}, "30.25 30.96 31.24 32.25 32.60 31.46"),
+    ({"method":"NeuroQuant (Ours)","weight_bits":"4"}, "30.85 31.77 31.64 32.81 33.33 32.08"),
+    ({"method":"HNeRV (Chen et al., 2023)","weight_bits":"2"}, "14.81 15.50 13.32 13.06 13.30 14.00"),
+    ({"method":"FFNeRV (Lee et al., 2023)†","weight_bits":"2"}, "22.52 22.89 23.84 24.14 21.25 22.93"),
+    ({"method":"HiNeRV (Kwan et al., 2024a)†","weight_bits":"2"}, "24.08 25.30 25.11 26.51 23.89 24.98"),
+    ({"method":"AdaRound (Nagel et al., 2020)","weight_bits":"2"}, "22.51 23.44 23.70 24.56 22.10 23.26"),
+    ({"method":"BRECQ (Li et al., 2021b)*","weight_bits":"2","mixed_precision":"Yes"}, "24.05 25.17 25.40 26.32 25.87 25.36"),
+    ({"method":"QDrop (Wei et al., 2022)*","weight_bits":"2","mixed_precision":"Yes"}, "25.32 26.14 25.94 26.85 26.60 26.17"),
+    ({"method":"RDOPTQ (Shi et al., 2023)*","weight_bits":"2","mixed_precision":"Yes"}, "24.33 25.75 25.57 26.50 26.14 25.66"),
+    ({"method":"NeuroQuant (Ours)*","weight_bits":"2","mixed_precision":"Yes"}, "27.39 28.48 28.02 29.05 28.92 28.37"),
+],
+    benchmark="UVG",
+    metric="PSNR",
+    direction="higher",
+    unit="dB")
+
+coverage("Table 1 includes all model sizes and precision panels. Daggers mark QAT, and asterisks mark mixed precision. Table 2 timing results and compression curves are omitted.")

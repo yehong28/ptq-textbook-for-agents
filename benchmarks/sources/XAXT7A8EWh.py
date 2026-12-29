@@ -1,0 +1,52 @@
+# ICLR | XAXT7A8EWh
+
+table(
+    8, "Table 1",
+    [
+        {"metric": "FLOPs (G)","direction": "lower"},
+        {"metric": "Parameters (MB)","direction": "lower"},
+        {"metric": "Alpha MAD","direction": "lower"},
+        {"metric": "Alpha MSE","direction": "lower"},
+        {"metric": "Alpha Grad","direction": "lower"},
+        {"metric": "Alpha Conn","direction": "lower"},
+        {"metric": "Alpha DTSSD","direction": "lower"},
+        {"metric": "FG MSE","direction": "lower"},
+    ],
+    [
+        ({"method": "DeepLabV3","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "DeepLabV3","benchmark": "VM","protocol": "512x288"}, "136.06 223.66 14.47 9.67 8.55 1.69 5.18 -"),
+        ({"method": "BGMv2","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "BGMv2","benchmark": "VM","protocol": "512x288"}, "8.46 19.4 25.19 19.63 2.28 3.26 2.74 -"),
+        ({"method": "MODNet","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "MODNet","benchmark": "VM","protocol": "512x288"}, "8.80 25.0 9.41 4.30 1.89 0.81 2.23 -"),
+        ({"method": "RVM","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "RVM","benchmark": "VM","protocol": "512x288"}, "4.57 14.5 6.08 1.47 0.88 0.41 1.36 -"),
+        ({"method": "RVM-MSE","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "1.14 3.63 6.36 1.43 1.13 0.45 1.63 -"),
+        ({"method": "RVM-BRECQ","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "1.14 3.63 6.17 1.27 1.05 0.42 1.76 -"),
+        ({"method": "RVM-QDrop","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "1.14 3.63 6.24 1.54 0.96 0.44 1.49 -"),
+        ({"method": "Our PTQ RVM","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "1.14 3.63 6.03 1.29 0.95 0.41 1.46 -"),
+        ({"method": "RVM-MSE","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.76 2.42 168.22 158.09 14.25 24.34 4.53 -"),
+        ({"method": "RVM-BRECQ","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.76 2.42 28.67 19.94 7.47 3.84 3.35 -"),
+        ({"method": "RVM-QDrop","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.76 2.42 11.72 5.28 3.75 1.30 2.55 -"),
+        ({"method": "Our PTQ RVM","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.76 2.42 10.61 4.28 3.31 1.08 2.34 -"),
+        ({"method": "RVM-MSE","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.57 1.81 189.21 184.38 15.08 27.40 3.81 -"),
+        ({"method": "RVM-BRECQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.57 1.81 168.34 161.61 15.27 24.36 5.10 -"),
+        ({"method": "RVM-QDrop","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.57 1.81 24.36 18.02 8.92 3.16 4.70 -"),
+        ({"method": "Our PTQ RVM","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "VM","protocol": "512x288"}, "0.57 1.81 20.81 11.17 7.47 2.62 3.77 -"),
+        ({"method": "DeepLabV3","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "DeepLabV3","benchmark": "D646","protocol": "512x512"}, "241.89 223.66 24.50 20.1 20.30 6.41 4.51 -"),
+        ({"method": "BGMv2","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "BGMv2","benchmark": "D646","protocol": "512x512"}, "16.48 19.4 43.62 38.84 5.41 11.32 3.08 2.60"),
+        ({"method": "MODNet","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "MODNet","benchmark": "D646","protocol": "512x512"}, "15.64 25.0 10.62 5.71 3.35 2.45 1.57 6.31"),
+        ({"method": "RVM","format": "W32A32","weight_bits": "32","activation_bits": "32","model": "RVM","benchmark": "D646","protocol": "512x512"}, "8.12 14.5 7.28 3.01 2.81 1.83 1.01 2.93"),
+        ({"method": "RVM-MSE","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "2.03 3.63 8.03 2.56 3.22 1.97 1.10 2.77"),
+        ({"method": "RVM-BRECQ","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "2.03 3.63 7.25 2.33 2.89 1.77 1.07 2.53"),
+        ({"method": "RVM-QDrop","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "2.03 3.63 7.19 2.20 2.85 1.77 0.98 2.58"),
+        ({"method": "Our PTQ RVM","format": "W8A8","weight_bits": "8","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "2.03 3.63 7.14 2.23 2.92 1.76 0.92 2.58"),
+        ({"method": "RVM-MSE","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.35 2.42 234.09 228.48 29.43 61.19 1.38 26.61"),
+        ({"method": "RVM-BRECQ","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.35 2.42 60.67 50.88 18.22 15.98 1.94 16.56"),
+        ({"method": "RVM-QDrop","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.35 2.42 19.93 11.89 10.35 5.28 1.62 4.69"),
+        ({"method": "Our PTQ RVM","format": "W4A8","weight_bits": "4","activation_bits": "8","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.35 2.42 18.77 11.14 9.94 4.97 1.61 4.97"),
+        ({"method": "RVM-MSE","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.02 1.81 234.11 228.50 29.48 61.19 1.49 11.98"),
+        ({"method": "RVM-BRECQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.02 1.81 216.46 208.53 30.24 56.64 3.77 90.92"),
+        ({"method": "RVM-QDrop","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.02 1.81 47.91 40.15 20.85 12.60 2.36 9.13"),
+        ({"method": "Our PTQ RVM","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "RVM","benchmark": "D646","protocol": "512x512"}, "1.02 1.81 45.69 38.60 17.91 12.26 1.31 8.54"),
+    ],
+
+)
+
+coverage("Extracted Table 1 (p. 8). The full precision rows and all reported bit-width blocks are included. GAC and OFA ablations are omitted. Other tables, figures and appendix results remain outside this extraction.")

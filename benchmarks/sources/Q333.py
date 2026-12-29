@@ -10,13 +10,13 @@ table(
         {"benchmark": "WMT14 en-de","model": "Transformer","metric": "SacreBleu"},
     ],
     [
-        ({"method": "32-bit AdamW"}, "88.9 81.2 67.7 94.6 26.61"),
-        ({"method": "32-bit Adafactor"}, "89.1 80.0 67.2 94.6 26.52"),
-        ({"method": "32-bit Adafactor‡"}, "89.3 79.5 67.2 94.7 26.45"),
-        ({"method": "32-bit SM3"}, "87.5 79.0 66.9 91.7 22.72"),
-        ({"method": "8-bit AdamW†"}, "89.1 81.0 67.5 94.5 26.66"),
-        ({"method": "4-bit AdamW (ours)"}, "89.1 80.8 67.8 94.5 26.28"),
-        ({"method": "4-bit Factor (ours)"}, "88.9 80.9 67.6 94.6 26.45"),
+        ({"method": "32-bit AdamW"}, "88.9±0.01 81.2±0.05 67.7±0.67 94.6±0.13 26.61±0.08"),
+        ({"method": "32-bit Adafactor"}, "89.1±0.00 80.0±0.03 67.2±0.81 94.6±0.14 26.52±0.02"),
+        ({"method": "32-bit Adafactor‡"}, "89.3±0.00 79.5±0.05 67.2±0.63 94.7±0.10 26.45±0.16"),
+        ({"method": "32-bit SM3"}, "87.5±0.00 79.0±0.03 66.9±0.58 91.7±0.29 22.72±0.09"),
+        ({"method": "8-bit AdamW†"}, "89.1±0.00 81.0±0.01 67.5±0.87 94.5±0.04 26.66±0.10"),
+        ({"method": "4-bit AdamW (ours)"}, "89.1±0.01 80.8±0.02 67.8±0.51 94.5±0.10 26.28±0.05"),
+        ({"method": "4-bit Factor (ours)"}, "88.9±0.00 80.9±0.06 67.6±0.33 94.6±0.20 26.45±0.05"),
     ],
     direction="higher",
 )
@@ -44,4 +44,4 @@ table(
 
 )
 
-coverage("Extracted Table 2 (p. 7), Table 3 (p. 8). Table 2 central scores exclude reported uncertainties. Widths refer to the optimizer. Component ablations are omitted. Other tables, figures and appendix results remain outside this extraction.")
+coverage("Extracted Table 2 (p. 7), Table 3 (p. 8). Table 2 includes reported uncertainties. Widths refer to the optimizer. Component ablations are omitted. Other tables, figures and appendix results remain outside this extraction.")

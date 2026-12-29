@@ -1,6 +1,8 @@
 """Regression checks through the public streaming interfaces."""
 from collections import Counter
 from decimal import Decimal
+import gzip
+import hashlib
 import json
 import sys
 import unittest
@@ -48,6 +50,29 @@ class Dataset(unittest.TestCase):
         self.assertEqual([decimal_score(r) for r in cells],[Decimal('8.37')]*2)
         self.assertEqual(len({r['id'] for r in cells}),2)
         self.assertEqual(next(load('2210.17323',locator='Table 3',model='OPT-350M',method='full'))['score'],'22.00')
+
+    def test_discrepant_values(self):
+        rows=load('2402.10631',method='BitDistiller',model='WizardCoder-7B',benchmark='HumanEval',weight_bits='2')
+        self.assertEqual([(r['page'],r['locator'],r['score']) for r in rows],
+                         [(7,'Table 2','36.59'),(8,'Table 4','36.58')])
+
+    def test_progress(self):
+        report=json.loads((BASE/'progress.json').read_text('utf8'))
+        manifest=list(records(BASE/'coverage.jsonl'))
+        self.assertEqual(report['catalog_entries'],len(manifest))
+        self.assertEqual(report['states'],Counter(r['state'] for r in manifest))
+        self.assertEqual(report['cells'],sum(r['cells'] for r in manifest))
+        self.assertEqual(report['core_method_states'],{'partial':69})
+        digest=hashlib.sha256()
+        with gzip.open(BASE/'combined.jsonl.gz','rb') as f:
+            for chunk in iter(lambda:f.read(1048576),b''):
+                digest.update(chunk)
+        self.assertEqual(report['combined_jsonl_sha256'],digest.hexdigest())
+
+    def test_visual_transcription(self):
+        rows=load('Q285',locator='Table 3',benchmark='PTB')
+        self.assertEqual([r['reported'] for r in rows],['83.3','85.3','83.8'])
+        self.assertEqual(next(load('Q285',locator='Figure 6(c)',reported='7.3'))['model'],None)
 
     def test_figure_and_hardware(self):
         vicuna=list(load('2306.00978',locator='Figure 5',method='AWQ',model='Vicuna-7B'))

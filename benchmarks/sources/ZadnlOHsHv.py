@@ -1,0 +1,73 @@
+# ICLR | ZadnlOHsHv
+
+table(
+    8, "Table 3",
+    [
+        {"benchmark": "PIQA norm"},
+        {"benchmark": "ARC-e norm"},
+        {"benchmark": "ARC-c norm"},
+        {"benchmark": "BoolQ"},
+        {"benchmark": "HellaSwag norm"},
+        {"benchmark": "Winogrande"},
+        {"benchmark": "Avg."},
+    ],
+    [
+        ({"model": "LLAMA-1-7B","method": "FP16"}, "77.37 52.48 41.38 73.12 72.99 66.93 64.05"),
+        ({"method": "SmoothQuant","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B"}, "49.80 30.40 25.80 49.10 27.40 48.00 38.41"),
+        ({"method": "LLM-QAT","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B"}, "51.50 27.90 23.90 61.30 31.10 51.90 41.27"),
+        ({"method": "LLM-QAT+SQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B"}, "55.90 35.50 26.40 62.40 47.80 50.60 46.43"),
+        ({"method": "OS+","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B"}, "62.73 39.98 30.29 60.21 44.39 52.96 48.43"),
+        ({"method": "OmniQuant†","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B"}, "63.22 40.99 29.86 62.23 50.77 52.49 49.93"),
+        ({"method": "SpikeLLM T=2","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-1-7B","protocol": "Saliency 0.10"}, "65.45 41.67 32.51 64.37 56.59 54.3 52.48"),
+        ({"model": "LLAMA-2-7B","method": "FP16"}, "76.99 53.58 40.61 71.07 72.96 67.25 63.74"),
+        ({"method": "OmniQuant","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B"}, "61.75 40.32 29.86 60.89 48.86 52.17 48.98"),
+        ({"method": "SpikeLLM T=2","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B","protocol": "Saliency 0.10"}, "62.35 41.41 29.95 58.87 54.27 50.20 49.51"),
+        ({"method": "OmniQuant","format": "W2A8","weight_bits": "2","activation_bits": "8","model": "LLAMA-2-7B"}, "50.71 27.74 25.17 38.26 26.16 50.36 36.40"),
+        ({"method": "SpikeLLM T=4","format": "W2A8","weight_bits": "2","activation_bits": "8","model": "LLAMA-2-7B","protocol": "Saliency 0.05"}, "53.37 31.27 23.63 53.79 33.94 51.46 41.24"),
+        ({"method": "OmniQuant","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-7B"}, "57.02 32.83 25.34 53.46 31.50 50.36 41.75"),
+        ({"method": "SpikeLLM T=2","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-7B","protocol": "Saliency 0.10"}, "65.67 41.88 28.41 60.46 49.87 52.80 49.85"),
+        ({"model": "LLAMA-2-13B","method": "FP16"}, "79.05 57.95 44.28 69.02 76.63 69.61 66.09"),
+        ({"method": "OmniQuant","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B"}, "68.01 46.09 32.51 62.87 57.71 53.91 53.52"),
+        ({"method": "SpikeLLM T=2","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B","protocol": "Saliency 0.10"}, "66.0 45.71 33.19 64.07 61.38 54.54 54.15"),
+        ({"method": "OmniQuant","format": "W2A8","weight_bits": "2","activation_bits": "8","model": "LLAMA-2-13B"}, "56.96 33.0 23.55 61.31 32.0 49.41 42.71"),
+        ({"method": "SpikeLLM T=4","format": "W2A8","weight_bits": "2","activation_bits": "8","model": "LLAMA-2-13B","protocol": "Saliency 0.05"}, "64.69 41.46 28.16 62.29 50.5 52.49 49.93"),
+        ({"method": "OmniQuant","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-13B"}, "62.24 40.15 29.52 62.45 49.76 53.12 49.54"),
+        ({"method": "SpikeLLM T=2","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-13B","protocol": "Saliency 0.10"}, "67.68 44.53 30.38 63.64 58.02 57.22 53.58"),
+        ({"model": "LLAMA-2-70B","method": "FP16"}, "80.85 59.72 47.95 76.7 80.85 77.03 70.52"),
+        ({"method": "OmniQuant","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-70B"}, "68.44 45.16 32.59 63.12 58.32 52.25 53.31"),
+        ({"method": "SpikeLLM T=2","format": "W2A16","weight_bits": "2","activation_bits": "16","model": "LLAMA-2-70B","protocol": "Saliency 0.10"}, "75.84 51.68 39.42 66.67 68.44 60.22 60.38"),
+    ],
+    metric="Accuracy",
+    direction="higher",
+    evaluator="lm-eval (old version)",
+)
+
+table(
+    8, "Table 4",
+    [
+        {"benchmark": "PIQA norm"},
+        {"benchmark": "ARC-e norm"},
+        {"benchmark": "ARC-c norm"},
+        {"benchmark": "BoolQ"},
+        {"benchmark": "HellaSwag norm"},
+        {"benchmark": "Winogrande"},
+        {"benchmark": "Avg."},
+    ],
+    [
+        ({"model": "LLAMA-2-7B","method": "FP16"}, "78.84 74.54 46.33 77.74 75.97 69.22 70.44"),
+        ({"method": "QuaRot-RTN","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B"}, "71.82 59.89 36.18 67.37 63.88 59.12 59.71"),
+        ({"method": "SpikeLLM-RTN","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B"}, "72.47 62.29 36.01 69.48 64.74 59.43 60.74"),
+        ({"method": "QuaRot-GPTQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B"}, "75.95 68.43 39.76 72.54 72.23 64.72 65.61"),
+        ({"method": "SpikeLLM-GPTQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-7B"}, "77.37 70.88 41.81 73.00 72.42 65.11 66.76"),
+        ({"model": "LLAMA-2-13B","method": "FP16"}, "80.63 77.48 49.23 80.73 79.37 71.74 80.69"),
+        ({"method": "QuaRot-RTN","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B"}, "74.86 69.19 41.98 72.54 70.35 64.72 65.61"),
+        ({"method": "SpikeLLM-RTN","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B"}, "75.79 69.53 41.21 74.31 71.51 65.51 66.31"),
+        ({"method": "QuaRot-GPTQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B"}, "77.91 72.18 46.16 78.41 75.55 68.82 69.84"),
+        ({"method": "SpikeLLM-GPTQ","format": "W4A4","weight_bits": "4","activation_bits": "4","model": "LLAMA-2-13B"}, "78.45 73.74 46.84 78.75 76.40 68.03 70.37"),
+    ],
+    metric="Accuracy",
+    direction="higher",
+    evaluator="lm-eval-v0.4.2",
+)
+
+coverage("Extracted Table 3 (p. 8), Table 4 (p. 8). Table 4 uses T′=2 for salient channels. Arithmetic costs and additional binary comparisons are omitted. Other tables, figures and appendix results remain outside this extraction.")

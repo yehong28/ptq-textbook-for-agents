@@ -1,0 +1,60 @@
+# 2203.06390  Published as a conference paper at ICLR 2022
+
+table(9, "Table 2", [
+    {"benchmark":"MNLI-m","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"MNLI-mm","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"QQP","metric":"Reported score","direction":"higher"},
+    {"benchmark":"QNLI","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"SST-2","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"CoLA","metric":"Reported score","direction":"higher"},
+    {"benchmark":"STS-B","metric":"Reported score","direction":"higher"},
+    {"benchmark":"MRPC","metric":"Reported score","direction":"higher"},
+    {"benchmark":"RTE","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"GLUE","metric":"Average score","direction":"higher"},
+], [
+    ({"method":"Full Precision","model":"BERT-base","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "84.9 85.5 91.4 92.1 93.2 59.7 90.1 86.3 72.2 83.9"),
+    ({"method":"Q-BERT","model":"BERT-base","format":"W-E-A 2-8-8","weight_bits":"2","activation_bits":"8"}, "76.6 77.0 – – 84.6 – – 68.3 52.7 –"),
+    ({"method":"Q2BERT","model":"BERT-base","format":"W-E-A 2-8-8","weight_bits":"2","activation_bits":"8"}, "47.2 47.3 67.0 61.3 80.6 0 4.4 68.4 52.7 47.7"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-8","weight_bits":"2","activation_bits":"8"}, "83.3 83.3 90.1 – – 50.7 – 87.5 68.2 –"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-4","weight_bits":"1","activation_bits":"4"}, "83.9 84.2 91.2 90.9 92.3 44.4 87.2 83.3 65.3 79.9"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-2","weight_bits":"2","activation_bits":"2"}, "40.3 40.0 63.1 50.0 80.7 0 12.4 68.3 54.5 45.5"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-2","weight_bits":"1","activation_bits":"2"}, "62.7 63.9 79.9 52.6 82.5 14.6 6.5 68.3 52.7 53.7"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-1","weight_bits":"2","activation_bits":"1"}, "32.7 33.0 74.1 59.3 53.1 0 7.1 68.3 53.4 42.3"),
+    ({"method":"Baseline","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "45.8 47.0 73.2 66.4 77.6 11.7 7.6 70.2 54.1 50.4"),
+    ({"method":"Baseline50%","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "47.7 49.1 74.1 67.9 80.0 14.0 11.5 69.8 54.5 52.1"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "35.6 35.3 66.2 51.5 53.2 0 6.1 68.3 52.7 41.0"),
+    ({"method":"BinaryBERT50%","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "39.2 40.0 66.7 59.5 54.1 4.3 6.8 68.3 53.4 43.5"),
+    ({"method":"BiBERT (ours)","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "66.1 67.5 84.8 72.6 88.7 25.4 33.6 72.5 57.4 63.2"),
+    ({"method":"Full Precision 6L","model":"BERT 6L","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "84.6 83.2 71.6 90.4 93.1 51.1 83.7 87.3 70.0 79.4"),
+    ({"method":"BiBERT6L (ours)","model":"BERT 6L","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "63.6 63.7 83.3 73.6 87.9 24.8 33.7 72.2 55.9 62.1"),
+    ({"method":"Full Precision 4L","model":"BERT 4L","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "82.5 81.8 71.3 87.7 92.6 44.1 80.4 86.4 66.6 77.0"),
+    ({"method":"BiBERT4L (ours)","model":"BERT 4L","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "55.3 56.1 78.2 71.2 85.4 14.9 31.5 72.2 54.2 57.7"),
+],
+    training="Without data augmentation")
+
+table(9, "Table 3", [
+    {"benchmark":"QNLI","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"SST-2","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"CoLA","metric":"Reported score","direction":"higher"},
+    {"benchmark":"STS-B","metric":"Reported score","direction":"higher"},
+    {"benchmark":"MRPC","metric":"Reported score","direction":"higher"},
+    {"benchmark":"RTE","metric":"Accuracy","direction":"higher"},
+    {"benchmark":"GLUE","metric":"Average score","direction":"higher"},
+], [
+    ({"method":"Full Precision","model":"BERT-base","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "92.1 93.2 59.7 90.1 86.3 72.2 82.3"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-8","weight_bits":"2","activation_bits":"8"}, "90.0 92.9 47.8 84.3 82.6 68.4 77.8"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-4","weight_bits":"1","activation_bits":"4"}, "91.4 93.7 53.3 88.6 86.0 71.5 80.8"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-2","weight_bits":"2","activation_bits":"2"}, "50.0 87.5 20.6 72.5 72.0 47.2 58.3"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-2","weight_bits":"1","activation_bits":"2"}, "51.0 89.6 33.0 11.4 71.0 55.9 52.0"),
+    ({"method":"TernaryBERT","model":"BERT-base","format":"W-E-A 2-2-1","weight_bits":"2","activation_bits":"1"}, "50.9 80.3 6.5 10.3 71.5 53.4 45.5"),
+    ({"method":"Baseline","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "69.2 84.0 23.3 14.4 71.4 50.9 52.2"),
+    ({"method":"BinaryBERT","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "66.1 78.3 7.3 22.1 69.3 57.7 50.1"),
+    ({"method":"BiBERT (ours)","model":"BERT-base","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "76.0 90.9 37.8 56.7 78.8 61.0 67.0"),
+    ({"method":"Full Precision 6L","model":"BERT 6L","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "90.4 93.1 51.1 83.7 87.3 70.0 79.2"),
+    ({"method":"BiBERT6L (ours)","model":"BERT 6L","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "76.0 90.7 35.6 62.7 77.9 57.4 66.7"),
+    ({"method":"Full Precision 4L","model":"BERT 4L","format":"W-E-A 32-32-32","weight_bits":"32","activation_bits":"32"}, "87.7 92.6 44.1 80.4 86.4 66.6 76.2"),
+    ({"method":"BiBERT4L (ours)","model":"BERT 4L","format":"W-E-A 1-1-1","weight_bits":"1","activation_bits":"1"}, "73.2 88.3 20.0 42.5 74.0 56.7 59.1"),
+],
+    training="With data augmentation")
+
+coverage("Tables 2–3 include all reported GLUE tasks, averages, reduced-depth rows and augmentation settings. Model costs and ablations are excluded.")

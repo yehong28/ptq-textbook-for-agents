@@ -1,0 +1,40 @@
+# AhG6FcJBHt  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 1", [
+    {"benchmark":"LIBERO Spatial"},
+    {"benchmark":"LIBERO Object"},
+    {"benchmark":"LIBERO Goal"},
+    {"benchmark":"LIBERO Long"},
+    {"benchmark":"LIBERO Avg."},
+], [
+    ({"model":"π0.5","notes":"Resident weights 4.17 GiB","method":"BF16"}, "98.0 99.0 96.5 95.0 97.1"),
+    ({"model":"π0.5","notes":"Resident weights 1.23 GiB","method":"OPTQ","weight_bits":"4","activation_bits":"16"}, "86.5 87.0 74.0 75.0 80.6"),
+    ({"model":"π0.5","notes":"Resident weights 1.23 GiB","method":"AWQ","weight_bits":"4","activation_bits":"16"}, "86.5 87.5 71.5 83.5 82.3"),
+    ({"model":"π0.5","notes":"Resident weights 1.23 GiB","method":"OmniQuant","weight_bits":"4","activation_bits":"16"}, "86.5 88.0 73.0 79.0 81.6"),
+    ({"model":"π0.5","notes":"Resident weights 1.27 GiB","method":"SqueezeLLM","weight_bits":"4","activation_bits":"16"}, "93.5 94.5 82.0 80.0 87.5"),
+    ({"model":"π0.5","notes":"Resident weights 1.74 GiB","method":"ActQuant","weight_bits":"2.5","activation_bits":"16"}, "95.0 98.5 76.0 75.0 86.1"),
+    ({"model":"π0.5","notes":"Resident weights 1.74 GiB","method":"QVLA","weight_bits":"2.5","activation_bits":"16"}, "94.0 98.5 72.0 56.0 80.1"),
+    ({"model":"π0.5","notes":"Resident weights 1.07 GiB","method":"SmoothQuant","weight_bits":"4","activation_bits":"8"}, "89.0 93.0 96.0 90.0 92.0"),
+    ({"model":"π0.5","notes":"Resident weights 1.17 GiB","method":"DuQuant","weight_bits":"4","activation_bits":"8"}, "97.0 98.5 94.0 89.0 94.6"),
+    ({"model":"π0.5","notes":"Resident weights 1.17 GiB","method":"QuantVLA","weight_bits":"4","activation_bits":"8"}, "84.0 98.5 80.0 67.0 82.4"),
+    ({"model":"π0.5","notes":"Resident weights 1.28 GiB","method":"ZSQ","weight_bits":"4","activation_bits":"8"}, "94.0 98.5 95.0 91.5 94.8"),
+    ({"model":"π0.5","notes":"Resident weights 1.17 GiB","method":"LoopQuant","weight_bits":"4","activation_bits":"8"}, "99.0 99.5 97.5 93.0 97.3"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 2.02 GiB","method":"FP16"}, "88.0 98.0 82.0 80.0 87.0"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.74 GiB","method":"OPTQ","weight_bits":"4","activation_bits":"16"}, "79.5 82.0 78.0 70.0 77.4"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.74 GiB","method":"AWQ","weight_bits":"4","activation_bits":"16"}, "80.0 88.5 50.5 74.5 73.4"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.74 GiB","method":"OmniQuant","weight_bits":"4","activation_bits":"16"}, "80.0 68.0 85.5 72.0 76.4"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.76 GiB","method":"SqueezeLLM","weight_bits":"4","activation_bits":"16"}, "77.5 85.0 84.0 74.0 80.1"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.76 GiB","method":"ActQuant","weight_bits":"2.5","activation_bits":"16"}, "79.5 88.0 64.0 57.0 72.1"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.76 GiB","method":"QVLA","weight_bits":"2.5","activation_bits":"16"}, "76.0 84.5 61.5 43.0 66.3"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.68 GiB","method":"SmoothQuant","weight_bits":"4","activation_bits":"8"}, "41.5 76.0 50.0 67.0 58.6"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.73 GiB","method":"DuQuant","weight_bits":"4","activation_bits":"8"}, "76.0 84.5 84.0 76.5 80.3"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.74 GiB","method":"QuantVLA","weight_bits":"4","activation_bits":"8"}, "62.5 78.0 74.0 76.5 72.8"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.91 GiB","method":"ZSQ","weight_bits":"4","activation_bits":"8"}, "81.0 86.0 77.0 67.0 77.8"),
+    ({"model":"GR00T-N1.5","notes":"Resident weights 0.61 GiB","method":"LoopQuant","weight_bits":"4","activation_bits":"8"}, "82.0 90.0 88.0 77.0 84.3"),
+],
+    metric="Success rate",
+    direction="higher",
+    unit="%",
+    protocol="Single seed")
+
+coverage("Table 1 covers both models with resident weight memory in notes. The GR00T W4A8 Object column was separated from the other columns in the text. Component, calibration and latency panels are excluded.")

@@ -1,0 +1,40 @@
+# Hyo9CqELcu  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 1", [
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARC-e","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARC-c","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"HellaS.","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Wino.","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MathQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Eight-task average","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+], [
+    ({"method":"Full precision","effective_bits":"16"}, "80.58 79.04 56.74 88.81 77.77 70.80 58.83 77.77 73.79"),
+    ({"method":"Uniform","effective_bits":"3","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −5.56"}, "78.94 73.06 48.55 84.74 67.85 68.75 50.35 73.57 68.23"),
+    ({"method":"Uniform","effective_bits":"2","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −27.71"}, "62.89 44.28 31.14 60.55 58.69 55.49 22.35 33.21 46.08"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.75","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −5.62"}, "78.61 73.92 49.47 85.53 73.08 68.29 43.84 72.58 68.17"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.625","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −5.90"}, "78.02 74.26 49.05 86.02 72.39 68.81 43.57 70.96 67.89"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.50","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −6.22"}, "77.48 74.41 48.92 86.16 71.83 69.09 43.51 69.18 67.57"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.375","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −6.99"}, "77.19 72.76 47.87 85.76 71.05 68.81 41.92 69.03 66.80"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.25","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −7.85"}, "76.71 70.72 47.06 85.24 70.51 68.21 40.29 68.76 65.94"),
+    ({"method":"Owen-MoE (ours)","effective_bits":"2.125","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −9.02"}, "76.29 67.90 45.58 84.71 69.44 67.58 38.13 68.52 64.77"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.75","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −9.19"}, "76.16 71.14 47.86 82.24 68.47 66.16 39.44 65.35 64.60"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.625","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −10.39"}, "75.34 70.16 47.05 80.96 67.53 65.46 37.87 62.85 63.40"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.50","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −11.68"}, "74.86 68.84 46.26 79.44 66.87 64.63 35.73 60.26 62.11"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.375","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −13.56"}, "73.65 66.87 44.83 77.36 65.63 63.55 33.17 56.75 60.23"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.25","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −14.81"}, "72.66 65.04 44.16 75.64 65.07 63.06 31.83 54.36 58.98"),
+    ({"method":"Router-norm +MaxVar","effective_bits":"2.125","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −16.04"}, "71.84 63.56 43.03 74.27 64.24 62.34 30.16 52.53 57.75"),
+    ({"method":"PMQ","effective_bits":"2.75","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −10.48"}, "75.24 70.16 47.16 83.13 70.57 65.73 38.83 55.67 63.31"),
+    ({"method":"PMQ","effective_bits":"2.625","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −12.04"}, "74.56 68.14 45.83 81.68 69.53 65.06 36.17 53.04 61.75"),
+    ({"method":"PMQ","effective_bits":"2.50","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −13.59"}, "73.53 66.47 44.66 80.03 68.76 64.13 33.14 50.87 60.20"),
+    ({"method":"PMQ","effective_bits":"2.375","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −16.38"}, "71.37 62.83 42.24 77.16 66.44 62.97 29.73 46.53 57.41"),
+    ({"method":"PMQ","effective_bits":"2.25","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −18.06"}, "69.73 60.47 40.94 75.16 65.16 61.94 28.06 44.37 55.73"),
+    ({"method":"PMQ","effective_bits":"2.125","notes":"Bits average expert projections. Routers remain BF16 and attention is 4-bit. Drop from full precision −19.58"}, "68.46 58.14 39.87 73.44 63.96 61.24 26.43 42.16 54.21"),
+],
+    shots="0",
+    model="Qwen3-30B-A3B",
+    protocol="acc norm where defined, acc otherwise")
+
+coverage("Table 1 includes both uniform baselines, the full model and all matched average expert budgets. The figure-only fractional uniform reference and pairwise intervention statistics in Table 2 are omitted.")

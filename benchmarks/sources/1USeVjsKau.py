@@ -1,0 +1,83 @@
+# 1USeVjsKau  Published as a conference paper at ICLR 2026
+
+table(8, "Table 1", [
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"LLaMA-3 8B","protocol":"Context length 8192"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"LLaMA-3 70B","protocol":"Context length 8192"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"LLaMA-2 7B","protocol":"Context length 4096"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"Qwen3 1.7B","protocol":"Context length 8192"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"Qwen3 4B","protocol":"Context length 8192"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"Qwen3 8B","protocol":"Context length 8192"},
+    {"benchmark":"WikiText2","metric":"Perplexity","direction":"lower","model":"Qwen3 14B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"LLaMA-3 8B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"LLaMA-3 70B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"LLaMA-2 7B","protocol":"Context length 4096"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"Qwen3 1.7B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"Qwen3 4B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"Qwen3 8B","protocol":"Context length 8192"},
+    {"benchmark":"C4","metric":"Perplexity","direction":"lower","model":"Qwen3 14B","protocol":"Context length 8192"},
+], [
+    ({"method":"FP16"}, "5.54 2.56 5.12 8.32 7.01 6.24 5.70 7.10 5.78 6.63 8.62 7.61 6.97 6.54"),
+    ({"method":"QuIP#","weight_bits":"4","format":"vector"}, "5.81 2.99 5.19 – – – – 7.32 5.96 6.75 – – – –"),
+    ({"method":"QTIP","weight_bits":"4","format":"vector"}, "5.69 2.75 5.17 8.46 7.09 6.28 5.75 7.22 5.83 6.69 8.73 7.68 7.02 6.57"),
+    ({"method":"AWQ","weight_bits":"4","format":"linear"}, "5.92 2.96 5.23 8.80 7.36 6.45 5.85 7.42 5.91 6.80 9.01 7.89 7.14 6.65"),
+    ({"method":"OmniQ","weight_bits":"4","format":"linear"}, "– – 5.23 – – – – – – 6.80 – – – –"),
+    ({"method":"SpinQ","weight_bits":"4","format":"linear"}, "5.83 – 5.21 – – – – 7.41 – 6.86 – – – –"),
+    ({"method":"E-QAT","weight_bits":"4","format":"linear"}, "5.87 3.33 5.22 8.60 7.19 6.37 5.82 7.36 6.72 6.76 8.84 7.77 7.08 6.63"),
+    ({"method":"ParoQ","weight_bits":"4","format":"linear"}, "5.73 2.82 5.17 8.44 7.10 6.29 5.75 7.27 5.86 6.73 8.74 7.70 7.04 6.59"),
+])
+
+table(8, "Table 2", [
+    {"model":"R1-Distill-Llama-8B","benchmark":"MMLU-Pro","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"R1-Distill-Llama-8B","benchmark":"GPQA Diamond","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"R1-Distill-Llama-8B","benchmark":"AIME-24","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"R1-Distill-Llama-8B","benchmark":"AIME-25","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"MMLU-Pro","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"GPQA Diamond","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"AIME-24","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"AIME-25","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"MMLU-Pro","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"GPQA Diamond","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"AIME-24","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"AIME-25","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"MMLU-Pro","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"GPQA Diamond","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"AIME-24","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"AIME-25","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Four-model task average","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Four-model average"},
+], [
+    ({"method":"FP16"}, "58.8 46.6 42.2 32.2 71.0 50.0 75.6 62.2 74.6 60.3 75.6 72.2 78.1 62.5 73.3 68.9 62.8"),
+    ({"method":"QTIP"}, "57.4 43.4 37.8 30.1 69.7 55.2 67.8 58.9 74.0 59.3 72.2 63.3 77.9 64.0 76.7 69.0 61.0"),
+    ({"method":"AWQ"}, "56.0 44.1 34.4 26.7 68.2 52.2 62.2 53.3 73.5 60.2 72.2 61.1 77.2 62.0 80.0 68.9 59.5"),
+    ({"method":"E-QAT"}, "55.6 44.6 32.2 21.1 67.7 51.0 53.3 46.7 73.4 56.1 68.9 51.1 76.5 58.4 71.1 61.1 55.6"),
+    ({"method":"ParoQ"}, "57.1 47.5 36.6 31.1 70.1 53.7 73.3 63.3 74.1 57.7 75.6 63.3 77.5 63.5 77.8 67.8 61.9"),
+],
+    shots="0")
+
+table(9, "Table 3", [
+    {"model":"LLaMA-3.1-8B-Instruct","benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"LLaMA-3.1-8B-Instruct","benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"LLaMA-3.1-8B-Instruct","benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"LLaMA-3.1-8B-Instruct","benchmark":"HSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-4B","benchmark":"HSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-8B","benchmark":"HSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"model":"Qwen3-14B","benchmark":"HSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Four-model task average","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Four-model average"},
+], [
+    ({"method":"FP16"}, "84.1 51.7 81.8 59.1 85.1 50.8 80.5 52.3 86.6 55.8 83.5 57.1 89.4 58.6 84.2 60.9 70.1"),
+    ({"method":"QTIP"}, "84.3 51.8 81.6 58.9 85.0 50.0 79.8 51.8 86.9 54.9 82.8 57.0 89.2 57.6 83.5 60.8 69.7"),
+    ({"method":"AWQ"}, "83.5 51.7 80.6 58.4 85.0 47.4 77.9 51.3 86.2 53.8 82.2 56.2 89.1 57.9 83.2 60.3 69.0"),
+    ({"method":"E-QAT"}, "83.5 51.9 80.9 58.4 84.5 48.3 79.7 51.1 86.1 53.6 81.7 56.1 89.0 58.5 84.0 60.4 69.2"),
+    ({"method":"ParoQ"}, "83.9 52.1 82.2 58.7 85.3 49.7 80.7 51.8 87.0 55.3 83.3 56.8 89.1 57.2 84.3 60.7 69.9"),
+],
+    shots="0")
+
+coverage("Tables 1–3 cover perplexity, reasoning and non-reasoning scores. The last column of each accuracy table averages across models. Throughput, speedups, ablations and appendices are omitted.")

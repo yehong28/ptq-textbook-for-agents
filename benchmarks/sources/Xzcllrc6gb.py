@@ -1,0 +1,48 @@
+# ICLR | Xzcllrc6gb
+
+table(
+    8, "Table 1",
+    [
+        {"metric": "AUC@30","direction": "higher","protocol": "frames=10"},
+        {"metric": "AUC@15","direction": "higher","protocol": "frames=10"},
+        {"metric": "AUC@5","direction": "higher","protocol": "frames=10"},
+        {"metric": "AUC@3","direction": "higher","protocol": "frames=10"},
+        {"metric": "AUC@30","direction": "higher","protocol": "frames=20"},
+        {"metric": "AUC@15","direction": "higher","protocol": "frames=20"},
+        {"metric": "AUC@5","direction": "higher","protocol": "frames=20"},
+        {"metric": "AUC@3","direction": "higher","protocol": "frames=20"},
+    ],
+    [
+        ({"method": "Full Prec.","format": "16/16","weight_bits": "16","activation_bits": "16"}, "89.5 83.2 66.1 54.9 90.0 83.9 67.8 56.9"),
+        ({"method": "RTN","format": "8/8","weight_bits": "8","activation_bits": "8"}, "88.1 80.7 60.3 46.7 88.1 80.6 60.2 46.5"),
+        ({"method": "BRECQ","format": "8/8","weight_bits": "8","activation_bits": "8"}, "88.3 81.2 61.2 48.7 88.2 81.2 61.0 48.8"),
+        ({"method": "QDrop","format": "8/8","weight_bits": "8","activation_bits": "8"}, "88.8 81.8 61.9 49.1 88.5 81.8 61.8 49.1"),
+        ({"method": "DopQ-ViT","format": "8/8","weight_bits": "8","activation_bits": "8"}, "88.9 81.8 63.2 51.5 88.8 81.8 63.1 51.4"),
+        ({"method": "GPTQ","format": "8/8","weight_bits": "8","activation_bits": "8"}, "89.1 82.6 64.0 52.1 89.1 82.6 63.2 51.5"),
+        ({"method": "SmoothQuant","format": "8/8","weight_bits": "8","activation_bits": "8"}, "89.1 82.5 64.8 53.2 89.1 82.5 64.6 53.1"),
+        ({"method": "QuaRot","format": "8/8","weight_bits": "8","activation_bits": "8"}, "89.4 83.0 65.9 54.6 89.4 83.0 66.0 54.7"),
+        ({"method": "QuantVGGT","format": "8/8","weight_bits": "8","activation_bits": "8"}, "89.4 83.1 66.1 54.8 89.6 83.2 66.0 54.9"),
+        ({"method": "RTN","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.1 80.1 58.1 43.7 88.1 80.2 57.6 43.1"),
+        ({"method": "BRECQ","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.3 80.4 58.7 43.9 88.3 80.4 58.6 43.8"),
+        ({"method": "QDrop","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.5 80.8 58.9 44.1 88.4 80.6 58.8 43.9"),
+        ({"method": "DopQ-ViT","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.5 80.7 59.4 44.8 88.5 80.7 59.4 44.7"),
+        ({"method": "GPTQ","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.7 81.0 61.3 46.3 88.7 81.0 61.2 46.2"),
+        ({"method": "SmoothQuant","format": "6/6","weight_bits": "6","activation_bits": "6"}, "88.8 81.3 61.4 47.4 88.9 81.5 61.5 47.5"),
+        ({"method": "QuaRot","format": "6/6","weight_bits": "6","activation_bits": "6"}, "89.0 81.8 62.5 49.4 89.1 81.9 62.6 49.5"),
+        ({"method": "QuantVGGT","format": "6/6","weight_bits": "6","activation_bits": "6"}, "89.2 82.7 65.2 53.8 89.3 82.8 65.6 54.1"),
+        ({"method": "RTN","format": "4/4","weight_bits": "4","activation_bits": "4"}, "77.7 63.9 31.4 16.6 75.8 60.7 26.5 12.8"),
+        ({"method": "BRECQ","format": "4/4","weight_bits": "4","activation_bits": "4"}, "78.8 65.2 34.3 20.1 78.8 65.3 34.1 20.0"),
+        ({"method": "QDrop","format": "4/4","weight_bits": "4","activation_bits": "4"}, "79.1 66.7 35.7 22.0 79.2 66.7 35.6 21.9"),
+        ({"method": "DopQ-ViT","format": "4/4","weight_bits": "4","activation_bits": "4"}, "80.3 68.3 38.3 23.3 80.4 68.4 35.5 22.0"),
+        ({"method": "RepQ-ViT","format": "4/4","weight_bits": "4","activation_bits": "4"}, "82.4 69.9 37.1 20.2 81.4 68.1 34.8 18.4"),
+        ({"method": "GPTQ","format": "4/4","weight_bits": "4","activation_bits": "4"}, "80.5 68.6 38.7 23.2 80.6 68.7 35.6 22.1"),
+        ({"method": "AWQ","format": "4/4","weight_bits": "4","activation_bits": "4"}, "81.2 69.9 40.8 26.5 80.2 68.7 38.9 24.8"),
+        ({"method": "SmoothQuant","format": "4/4","weight_bits": "4","activation_bits": "4"}, "75.4 60.1 25.8 12.3 75.4 60.1 25.5 12.1"),
+        ({"method": "QuaRot","format": "4/4","weight_bits": "4","activation_bits": "4"}, "81.8 70.3 40.1 23.5 81.6 69.8 39.4 22.6"),
+        ({"method": "QuantVGGT","format": "4/4","weight_bits": "4","activation_bits": "4"}, "86.9 78.7 57.3 43.6 88.2 80.2 58.9 45.1"),
+    ],
+    model="VGGT-1B",
+    benchmark="CO3Dv2",
+)
+
+coverage("Extracted Table 1 (p. 8). The pose estimation comparison keeps both frame counts. Reconstruction experiments are omitted. Other tables, figures and appendix results remain outside this extraction.")

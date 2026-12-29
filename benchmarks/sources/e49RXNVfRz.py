@@ -1,0 +1,50 @@
+# ICLR | e49RXNVfRz
+
+table(
+    7, "Table 2",
+    [
+        {"metric": "FID","direction": "lower","benchmark": "MJHQ"},
+        {"metric": "IR","direction": "higher","benchmark": "MJHQ"},
+        {"metric": "LPIPS","direction": "lower","benchmark": "MJHQ"},
+        {"metric": "PSNR","direction": "higher","benchmark": "MJHQ"},
+        {"metric": "FID","direction": "lower","benchmark": "sDCI"},
+        {"metric": "IR","direction": "higher","benchmark": "sDCI"},
+        {"metric": "LPIPS","direction": "lower","benchmark": "sDCI"},
+        {"metric": "PSNR","direction": "higher","benchmark": "sDCI"},
+    ],
+    [
+        ({"method": "BF16","model": "FLUX.1-dev"}, "59.1 0.92 - - 63.6 1.00 - -"),
+        ({"model": "FLUX.1-dev","method": "NF4"}, "59.1 0.91 0.22 21.3 64.7 0.97 0.24 19.7"),
+        ({"model": "FLUX.1-dev","method": "OrbitQuant"}, "59.1 0.87 0.25 20.2 65.1 0.95 0.27 19.0"),
+        ({"model": "FLUX.1-dev","method": "SketchTune"}, "60.0 0.89 0.24 20.9 66.2 0.94 0.26 19.5"),
+        ({"model": "FLUX.1-dev","method": "GSS"}, "59.8 0.91 0.22 21.2 65.6 0.97 0.24 19.8"),
+        ({"method": "BF16","model": "FLUX.1-Kontext"}, "68.7 0.69 - - 68.1 0.83 - -"),
+        ({"model": "FLUX.1-Kontext","method": "NF4"}, "68.8 0.65 0.22 19.8 68.9 0.79 0.23 18.9"),
+        ({"model": "FLUX.1-Kontext","method": "OrbitQuant"}, "68.5 0.64 0.24 19.4 68.5 0.79 0.25 18.2"),
+        ({"model": "FLUX.1-Kontext","method": "SketchTune"}, "69.5 0.64 0.23 19.6 70.0 0.79 0.24 18.3"),
+        ({"model": "FLUX.1-Kontext","method": "GSS"}, "69.5 0.64 0.21 20.2 69.1 0.80 0.22 19.0"),
+        ({"method": "BF16","model": "Qwen-Image"}, "58.8 0.85 - - 60.5 0.71 - -"),
+        ({"model": "Qwen-Image","method": "NF4"}, "141.0 -0.86 0.60 18.6 156.0 -1.09 0.62 17.9"),
+        ({"model": "Qwen-Image","method": "OrbitQuant"}, "282.0 -2.14 0.73 14.7 329.0 -2.18 0.72 13.3"),
+        ({"model": "Qwen-Image","method": "SketchTune"}, "71.8 0.56 0.31 21.0 70.9 0.41 0.33 20.1"),
+        ({"model": "Qwen-Image","method": "GSS"}, "64.7 0.69 0.27 21.5 66.9 0.51 0.31 20.6"),
+        ({"method": "BF16","model": "SD3.5-large"}, "59.4 0.99 - - 62.4 1.04 - -"),
+        ({"model": "SD3.5-large","method": "NF4"}, "59.1 0.98 0.45 13.7 62.4 1.01 0.43 13.7"),
+        ({"model": "SD3.5-large","method": "OrbitQuant"}, "65.9 0.87 0.61 11.9 67.7 0.92 0.59 12.3"),
+        ({"model": "SD3.5-large","method": "SketchTune"}, "60.0 1.02 0.45 14.0 62.8 1.05 0.43 14.0"),
+        ({"model": "SD3.5-large","method": "GSS"}, "60.1 0.99 0.42 14.5 64.1 1.00 0.40 14.4"),
+        ({"method": "BF16","model": "SD3-medium"}, "62.5 0.90 - - 63.1 1.00 - -"),
+        ({"model": "SD3-medium","method": "NF4"}, "69.6 0.70 0.53 12.9 69.3 0.84 0.52 13.5"),
+        ({"model": "SD3-medium","method": "OrbitQuant"}, "129.0 -0.18 0.68 10.6 125.0 -0.14 0.69 10.9"),
+        ({"model": "SD3-medium","method": "SketchTune"}, "67.0 0.80 0.49 13.4 67.7 0.89 0.48 13.8"),
+        ({"model": "SD3-medium","method": "GSS"}, "65.6 0.80 0.47 13.7 67.0 0.90 0.46 14.1"),
+        ({"method": "BF16","model": "Lumina-Image-2.0"}, "59.3 1.04 - - 62.5 1.06 - -"),
+        ({"model": "Lumina-Image-2.0","method": "NF4"}, "59.1 1.03 0.14 22.8 62.1 1.05 0.17 20.8"),
+        ({"model": "Lumina-Image-2.0","method": "OrbitQuant"}, "59.0 1.01 0.21 21.4 61.6 1.05 0.23 19.7"),
+        ({"model": "Lumina-Image-2.0","method": "SketchTune"}, "58.8 1.02 0.15 23.1 62.8 1.04 0.17 21.2"),
+        ({"model": "Lumina-Image-2.0","method": "GSS"}, "59.7 1.02 0.13 23.8 63.5 1.04 0.15 21.9"),
+    ],
+
+)
+
+coverage("Extracted Table 2 (p. 7). BF16 is the similarity reference, leaving LPIPS and PSNR absent. Compressed adaptation results are omitted. Other tables, figures and appendix results remain outside this extraction.")

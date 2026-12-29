@@ -1,0 +1,42 @@
+# WUSH: Near-Optimal Adaptive Transforms for LLM Quantization
+table(8, "Table 1", [dict(metric="RTN loss / " + m) for m in "Q K V O G U D".split()], [
+    (dict(method="I", format="MXFP4", group_size="32"), "11.1 12.0 10.7 4.35 7.10 6.56 5.47"),
+    (dict(method="R", format="MXFP4", group_size="32", notes="Random rotation averaged over 10 runs"), "7.61 7.73 9.14 3.84 5.56 5.68 4.07"),
+    (dict(method="H", format="MXFP4", group_size="32"), "7.24 7.20 8.60 3.79 5.45 5.61 3.90"),
+    (dict(method="WUS", format="MXFP4", group_size="32"), "6.27 7.22 4.05 3.57 5.76 4.75 4.46"),
+    (dict(method="WUSH", format="MXFP4", group_size="32"), "3.34 3.34 3.30 2.76 4.49 4.39 3.39"),
+    (dict(method="I", format="NVFP4", group_size="16"), "4.23 4.35 4.37 2.34 3.49 3.41 2.41"),
+    (dict(method="R", format="NVFP4", group_size="16", notes="Random rotation averaged over 10 runs"), "4.98 5.01 5.86 2.54 3.63 3.68 2.66"),
+    (dict(method="H", format="NVFP4", group_size="16"), "5.60 5.62 6.70 2.58 3.71 3.79 2.78"),
+    (dict(method="WUS", format="NVFP4", group_size="16"), "2.26 2.36 2.30 2.00 3.04 3.01 2.23"),
+    (dict(method="WUSH", format="NVFP4", group_size="16"), "2.40 2.44 2.28 1.92 3.09 3.02 2.33"),
+    (dict(method="I", format="INT4", group_size="32"), "170. 123. 13.2 4.55 55.9 9.83 19.3"),
+    (dict(method="R", format="INT4", group_size="32", notes="Random rotation averaged over 10 runs"), "5.79 5.84 6.96 2.94 4.22 4.29 3.10"),
+    (dict(method="H", format="INT4", group_size="32"), "5.57 5.55 6.80 2.86 4.09 4.25 3.03"),
+    (dict(method="WUS", format="INT4", group_size="32"), "213. 142. 10.7 4.54 50.2 7.42 13.1"),
+    (dict(method="WUSH", format="INT4", group_size="32"), "2.39 2.43 2.54 2.10 3.43 3.43 2.55"),
+], benchmark="FineWeb-Edu", model="Qwen3-8B", protocol="18th transformer block, L2 loss normalized by element count",
+   unit="10⁻³", calibration="32 sequences of 2048 tokens", direction="lower")
+cols = [dict(benchmark=b, metric="accuracy") for b in ["MMLU-CoT", "GSM8K", "HellaSwag", "WinoGrande", "Average"]]
+table(9, "Table 2", cols + [dict(benchmark="LM Evaluation Harness", metric="Recovery")], [
+    (dict(method="BF16", format="BF16"), "72.76 85.06 80.01 77.90 78.93 100.0"),
+    (dict(method="RTN-I", format="NVFP4", weight_bits="4", activation_bits="4"), "68.26 78.39 78.15 74.11 74.73 94.67"),
+    (dict(method="RTN-H", format="NVFP4", weight_bits="4", activation_bits="4"), "67.41 78.01 77.31 73.48 74.05 93.82"),
+    (dict(method="SmoothQuant", format="NVFP4", weight_bits="4", activation_bits="4"), "68.90 79.50 79.50 74.70 75.70 95.90"),
+    (dict(method="QuaRot", format="NVFP4", weight_bits="4", activation_bits="4"), "66.50 77.40 77.25 75.14 74.10 93.80"),
+    (dict(method="SpinQuant", format="NVFP4", weight_bits="4", activation_bits="4"), "66.50 76.10 76.96 75.32 73.70 93.40"),
+    (dict(method="GPTQ-I", format="NVFP4", weight_bits="4", activation_bits="4"), "68.85 81.25 78.26 74.51 75.72 95.92"),
+    (dict(method="GPTQ-H (MR-GPTQ)", format="NVFP4", weight_bits="4", activation_bits="4"), "69.12 80.80 78.17 75.24 75.84 96.08"),
+    (dict(method="RTN-WUSH", format="NVFP4", weight_bits="4", activation_bits="4"), "68.83 78.57 78.22 75.47 75.28 95.37"),
+    (dict(method="GPTQ-WUSH", format="NVFP4", weight_bits="4", activation_bits="4"), "69.69 80.11 78.52 76.09 76.10 96.40"),
+    (dict(method="RTN-I", format="MXFP4", weight_bits="4", activation_bits="4"), "62.21 67.85 73.99 73.24 69.32 87.83"),
+    (dict(method="RTN-H", format="MXFP4", weight_bits="4", activation_bits="4"), "62.38 72.48 75.29 71.67 70.45 89.26"),
+    (dict(method="SmoothQuant", format="MXFP4", weight_bits="4", activation_bits="4"), "63.93 68.54 75.10 73.56 70.30 89.06"),
+    (dict(method="QuaRot", format="MXFP4", weight_bits="4", activation_bits="4"), "49.86 56.94 73.50 71.43 62.90 79.70"),
+    (dict(method="SpinQuant", format="MXFP4", weight_bits="4", activation_bits="4"), "61.80 68.16 74.87 72.93 69.40 88.00"),
+    (dict(method="GPTQ-I", format="MXFP4", weight_bits="4", activation_bits="4"), "63.49 68.46 76.01 74.51 70.62 89.47"),
+    (dict(method="GPTQ-H (MR-GPTQ)", format="MXFP4", weight_bits="4", activation_bits="4"), "67.19 75.70 76.91 74.80 73.65 93.31"),
+    (dict(method="RTN-WUSH", format="MXFP4", weight_bits="4", activation_bits="4"), "66.85 75.16 77.28 73.56 73.21 92.75"),
+    (dict(method="GPTQ-WUSH", format="MXFP4", weight_bits="4", activation_bits="4"), "67.79 77.41 77.44 74.78 74.35 94.20"),
+], model="Llama-3.1-8B-Instruct", evaluator="LM Evaluation Harness", direction="higher")
+coverage("Main-body Tables 1–2. Preserves reported recovery and the printed 10⁻³ scale for layer loss. Excludes figures and appendices.")

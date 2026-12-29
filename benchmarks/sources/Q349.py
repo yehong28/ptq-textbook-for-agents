@@ -1,0 +1,50 @@
+# Q349 | QuantSR: Accurate Low-bit Quantization for Efficient Image Super-Resolution
+
+table(
+    8, "Table 2",
+    [
+        {"metric": "PSNR","direction": "higher","benchmark": "Set5"},
+        {"metric": "SSIM","direction": "higher","benchmark": "Set5"},
+        {"metric": "PSNR","direction": "higher","benchmark": "Set14"},
+        {"metric": "SSIM","direction": "higher","benchmark": "Set14"},
+        {"metric": "PSNR","direction": "higher","benchmark": "B100"},
+        {"metric": "SSIM","direction": "higher","benchmark": "B100"},
+        {"metric": "PSNR","direction": "higher","benchmark": "Urban100"},
+        {"metric": "SSIM","direction": "higher","benchmark": "Urban100"},
+        {"metric": "PSNR","direction": "higher","benchmark": "Manga109"},
+        {"metric": "SSIM","direction": "higher","benchmark": "Manga109"},
+    ],
+    [
+        ({"method": "Bicubic","format": "-/-","model": "Bicubic","protocol": "×2"}, "33.66 0.9299 30.24 0.8688 29.56 0.8431 26.88 0.8403 30.80 0.9339"),
+        ({"method": "SRResNet [20]","format": "32/32","weight_bits": "32","activation_bits": "32","model": "SRResNet","protocol": "×2"}, "38.00 0.9605 33.59 0.9171 32.19 0.8997 32.11 0.9282 38.56 0.9770"),
+        ({"method": "SwinIR_S [25]","format": "32/32","weight_bits": "32","activation_bits": "32","model": "SwinIR_S","protocol": "×2"}, "38.14 0.9611 33.86 0.9206 32.31 0.9012 32.76 0.9340 39.12 0.9783"),
+        ({"method": "DoReFa [44]","format": "8/8","weight_bits": "8","activation_bits": "8","model": "SRResNet","protocol": "×2"}, "37.32 0.9520 32.90 0.8680 31.69 0.8504 30.32 0.8800 37.01 0.9450"),
+        ({"method": "CADyQ [10]","format": "8/8","weight_bits": "8","activation_bits": "8","model": "SRResNet","protocol": "×2"}, "37.79 0.9590 33.37 0.9150 32.02 0.8980 31.53 0.9230 38.06 0.9760"),
+        ({"method": "DoReFa [44]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×2"}, "37.31 0.9510 32.48 0.9091 31.64 0.8901 30.18 0.8780 36.95 0.9440"),
+        ({"method": "PAMS [22]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×2"}, "37.67 0.9588 33.19 0.9146 31.90 0.8966 31.10 0.9194 37.62 0.9400"),
+        ({"method": "CADyQ [10]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×2"}, "37.58 0.9580 33.14 0.9140 31.87 0.8960 30.94 0.9170 37.31 0.9740"),
+        ({"method": "QuantSR-C (ours)","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×2"}, "37.80 0.9597 33.35 0.9158 32.04 0.8979 31.46 0.9221 38.25 0.9762"),
+        ({"method": "QuantSR-T (ours)","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SwinIR_S","protocol": "×2"}, "38.10 0.9604 33.65 0.9186 32.21 0.8998 32.20 0.9295 38.85 0.9774"),
+        ({"method": "DoReFa [44]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×2"}, "36.91 0.9470 32.55 0.9071 31.41 0.8868 29.60 0.8740 36.132 0.9410"),
+        ({"method": "PAMS [22]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×2"}, "34.04 0.8270 30.91 0.8751 30.11 0.8592 27.57 0.8400 31.79 0.9110"),
+        ({"method": "CADyQ [10]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×2"}, "19.44 0.5610 18.51 0.4810 19.70 0.4760 17.97 0.4550 17.346 0.5830"),
+        ({"method": "QuantSR-C (ours)","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×2"}, "37.57 0.9589 33.09 0.9136 31.84 0.8954 30.77 0.9149 37.60 0.9745"),
+        ({"method": "QuantSR-T (ours)","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SwinIR_S","protocol": "×2"}, "37.55 0.9587 33.12 0.9143 31.89 0.8958 30.96 0.9172 37.61 0.9745"),
+        ({"method": "Bicubic","format": "-/-","model": "Bicubic","protocol": "×4"}, "28.42 0.8104 26.00 0.7027 25.96 0.6675 23.14 0.6577 24.89 0.7866"),
+        ({"method": "SRResNet [20]","format": "32/32","weight_bits": "32","activation_bits": "32","model": "SRResNet","protocol": "×4"}, "32.16 0.8951 28.60 0.7822 27.58 0.7364 26.11 0.7870 30.46 0.9089"),
+        ({"method": "SwinIR_S [25]","format": "32/32","weight_bits": "32","activation_bits": "32","model": "SwinIR_S","protocol": "×4"}, "32.44 0.8976 28.77 0.7858 27.69 0.7406 26.47 0.7980 30.92 0.9151"),
+        ({"method": "DoReFa [44]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×4"}, "29.57 0.8369 26.82 0.7352 26.47 0.6971 23.75 0.6898 27.89 0.8634"),
+        ({"method": "PAMS [22]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×4"}, "31.59 0.8851 28.20 0.7725 27.32 0.7220 25.32 0.7624 28.86 0.8805"),
+        ({"method": "CADyQ [10]","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×4"}, "31.48 0.8830 28.05 0.7690 27.21 0.7240 25.09 0.7520 28.82 0.8840"),
+        ({"method": "QuantSR-C (ours)","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SRResNet","protocol": "×4"}, "32.00 0.8924 28.50 0.7799 27.52 0.7342 25.88 0.7807 30.15 0.9040"),
+        ({"method": "QuantSR-T (ours)","format": "4/4","weight_bits": "4","activation_bits": "4","model": "SwinIR_S","protocol": "×4"}, "32.18 0.8941 28.63 0.7822 27.59 0.7367 26.11 0.7871 30.49 0.9087"),
+        ({"method": "DoReFa [44]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×4"}, "30.54 0.8610 27.50 0.7538 26.90 0.7098 24.44 0.7242 27.31 0.8502"),
+        ({"method": "PAMS [22]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×4"}, "29.20 0.8239 26.61 0.7273 26.36 0.6934 23.58 0.6812 25.59 0.8012"),
+        ({"method": "CADyQ [10]","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×4"}, "19.67 0.5380 19.30 0.4740 19.80 0.4620 17.97 0.4360 17.30 0.5640"),
+        ({"method": "QuantSR-C (ours)","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SRResNet","protocol": "×4"}, "31.30 0.8819 28.08 0.7694 27.23 0.7246 25.13 0.7537 28.81 0.8844"),
+        ({"method": "QuantSR-T (ours)","format": "2/2","weight_bits": "2","activation_bits": "2","model": "SwinIR_S","protocol": "×4"}, "31.53 0.8845 28.16 0.7715 27.28 0.7274 25.26 0.7609 29.06 0.8898"),
+    ],
+
+)
+
+coverage("Extracted Table 2 (p. 8). QuantSR-C and QuantSR-T follow the CNN and Transformer assignments in §4.3. Model compression costs and component ablations are omitted. Other tables, figures and appendix results remain outside this extraction.")

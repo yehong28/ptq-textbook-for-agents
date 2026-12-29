@@ -1,0 +1,47 @@
+# Q350 | Probabilistic Weight Fixing: Large-scale training of neural network weight uncertainties for quantisation.
+
+table(
+    8, "Table 1",
+    [
+        {"metric": "Top-1","direction": "higher"},
+        {"metric": "Top-1 (Ensemble)","direction": "higher"},
+        {"metric": "Entropy","direction": "lower"},
+        {"metric": "Unique parameters","direction": "lower"},
+    ],
+    [
+        ({"model": "ResNet-18","method": "Baseline"}, "68.9 - 23.3 10756029"),
+        ({"model": "ResNet-18","method": "LSQ"}, "68.2 - - -"),
+        ({"model": "ResNet-18","method": "APoT"}, "69.9 - 5.7 1430"),
+        ({"model": "ResNet-18","method": "WFN"}, "69.7 - 3.0 164"),
+        ({"model": "ResNet-18","method": "PWFN (no prior)"}, "69.3 69.6 1.7 143"),
+        ({"model": "ResNet-18","method": "PWFN"}, "70.0 70.1 2.5 155"),
+        ({"model": "ResNet-34","method": "Baseline"}, "73.3 - 24.1 19014310"),
+        ({"model": "ResNet-34","method": "LSQ"}, "71.9 - - -"),
+        ({"model": "ResNet-34","method": "APoT"}, "73.4 - 6.8 16748"),
+        ({"model": "ResNet-34","method": "WFN"}, "73.0 - 3.8 233"),
+        ({"model": "ResNet-34","method": "PWFN (no prior)"}, "73.5 74.4 1.2 147"),
+        ({"model": "ResNet-34","method": "PWFN"}, "74.3 74.6 1.8 154"),
+        ({"model": "ResNet-50","method": "Baseline"}, "76.1 - 24.2 19915744"),
+        ({"model": "ResNet-50","method": "LSQ"}, "75.8 - - -"),
+        ({"model": "ResNet-50","method": "WFN"}, "76.0 - 4.1 261"),
+        ({"model": "ResNet-50","method": "PWFN (no prior)"}, "77.2 78.1 3.5 334"),
+        ({"model": "ResNet-50","method": "PWFN"}, "77.5 78.3 3.4 325"),
+        ({"model": "DeiT-Small","method": "Baseline"}, "79.9 - 16.7 19174713"),
+        ({"model": "DeiT-Small","method": "LSQ+"}, "77.8 - - -"),
+        ({"model": "DeiT-Small","method": "Q-ViT"}, "78.1 - 11.3 3066917"),
+        ({"model": "DeiT-Small","method": "Q-ViT (w/o FL-Bias)"}, "78.1 - 10.4 257149"),
+        ({"model": "DeiT-Small","method": "PWFN (no prior)"}, "78.0 78.3 2.7 352"),
+        ({"model": "DeiT-Small","method": "PWFN"}, "78.1 78.5 2.7 356"),
+        ({"model": "DeiT-Tiny","method": "Baseline"}, "72.9 - 15.5 5481081"),
+        ({"model": "DeiT-Tiny","method": "LSQ+"}, "68.1 - - -"),
+        ({"model": "DeiT-Tiny","method": "Q-ViT"}, "69.6 - 11.5 1117630"),
+        ({"model": "DeiT-Tiny","method": "Q-ViT (w/o FL-Bias)"}, "69.6 - 10.5 128793"),
+        ({"model": "DeiT-Tiny","method": "PWFN (no prior)"}, "71.4 71.6 2.8 300"),
+        ({"model": "DeiT-Tiny","method": "PWFN"}, "71.2 71.5 2.8 296"),
+        ({"model": "DenseNet161","method": "Baseline"}, "77.8 - 17.1 26423159"),
+        ({"model": "DenseNet161","method": "PWFN"}, "77.6 78.0 1.1 125"),
+    ],
+    benchmark="ImageNet",
+)
+
+coverage("Extracted Table 1 (p. 8). Parenthetical top-1 scores represent ensembles. The comparison retains the method variants and omits separate codebook flags and training cost. Other tables, figures and appendix results remain outside this extraction.")

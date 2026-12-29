@@ -1,0 +1,46 @@
+# ICLR | QJTmwyJziM
+
+table(
+    7, "Table 1",
+    [
+        {"metric": "IS","direction": "higher"},
+        {"metric": "FID","direction": "lower"},
+        {"metric": "sFID","direction": "lower"},
+        {"metric": "Precision","direction": "higher"},
+        {"metric": "Recall","direction": "higher"},
+    ],
+    [
+        ({"method": "FP16 (Baseline)","format": "FP16","protocol": "steps=100, CFG=1.0"}, "113.79 12.69 19.30 0.66 0.75"),
+        ({"method": "INT","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "2.36 229.16 455.98 0.02 0.02"),
+        ({"method": "NF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "21.95 70.67 212.63 0.29 0.54"),
+        ({"method": "AF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "26.99 74.07 52.69 0.27 0.62"),
+        ({"method": "SF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "13.13 117.77 69.36 0.17 0.48"),
+        ({"method": "BOF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "4.64 184.21 78.14 0.11 0.12"),
+        ({"method": "PXP (Ours)","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.0"}, "85.73 21.57 22.28 0.58 0.73"),
+        ({"method": "FP16 (Baseline)","format": "FP16","protocol": "steps=50, CFG=1.0"}, "111.39 14.19 19.27 0.66 0.74"),
+        ({"method": "INT","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "2.18 235.81 450.15 0.02 0.08"),
+        ({"method": "NF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "19.19 76.70 229.73 0.27 0.53"),
+        ({"method": "AF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "25.76 74.95 51.72 0.28 0.63"),
+        ({"method": "SF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "12.93 119.18 69.66 0.17 0.49"),
+        ({"method": "BOF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "4.49 184.66 78.66 0.12 0.11"),
+        ({"method": "PXP (Ours)","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.0"}, "78.07 25.35 24.54 0.55 0.73"),
+        ({"method": "FP16 (Baseline)","format": "FP16","protocol": "steps=100, CFG=1.5"}, "240.32 5.42 17.77 0.80 0.68"),
+        ({"method": "INT","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "2.81 211.32 422.86 0.03 0.12"),
+        ({"method": "NF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "64.72 39.30 151.76 0.48 0.57"),
+        ({"method": "AF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "74.35 39.02 44.49 0.44 0.69"),
+        ({"method": "SF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "33.22 78.52 63.00 0.26 0.62"),
+        ({"method": "BOF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "7.26 160.48 74.01 0.11 0.26"),
+        ({"method": "PXP (Ours)","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=100, CFG=1.5"}, "191.30 8.62 21.68 0.75 0.67"),
+        ({"method": "FP16 (Baseline)","format": "FP16","protocol": "steps=50, CFG=1.5"}, "236.11 5.40 17.57 0.81 0.67"),
+        ({"method": "INT","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "2.58 220.06 422.06 0.03 0.08"),
+        ({"method": "NF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "53.62 44.36 162.97 0.44 0.56"),
+        ({"method": "AF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "72.87 39.56 43.64 0.45 0.70"),
+        ({"method": "SF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "34.41 77.10 62.21 0.27 0.62"),
+        ({"method": "BOF","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "7.53 160.27 74.08 0.11 0.27"),
+        ({"method": "PXP (Ours)","format": "W4A6","weight_bits": "4","activation_bits": "6","protocol": "steps=50, CFG=1.5"}, "182.50 9.70 23.50 0.73 0.67"),
+    ],
+    model="DiT-XL/2",
+    benchmark="ImageNet 256×256",
+)
+
+coverage("Extracted Table 1 (p. 7). The four step count and classifier-free guidance settings remain separate. Neighboring PixArt-Σ figure values are excluded. Other tables, figures and appendix results remain outside this extraction.")

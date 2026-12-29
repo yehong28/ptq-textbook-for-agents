@@ -1,0 +1,40 @@
+# Azsd2qyK6C  Published as a conference paper at ICLR 2026
+
+table(7, "Table 2", [
+    {"benchmark":"MATH500","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"LiveCodeBench","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MMLU-Redux","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"GPQA-Diamond","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"IFEval","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Five benchmarks","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"Qwen3-1.7B","method":"FP (Baseline)","format":"bfloat16"}, "89.0 53.6 74.7 38.4 70.4 65.2"),
+    ({"model":"Qwen3-1.7B","method":"GPTQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "86.3 36.9 70.2 34.3 66.2 58.8"),
+    ({"model":"Qwen3-1.7B","method":"AWQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "87.4 44.4 71.6 35.9 65.3 60.9"),
+    ({"model":"Qwen3-1.7B","method":"GPTQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "58.2 0.0 42.4 9.3 31.8 28.3"),
+    ({"model":"Qwen3-1.7B","method":"AWQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "58.0 5.8 53.5 17.5 47.7 36.5"),
+    ({"model":"Qwen3-1.7B","method":"Proposal","weight_bits":"3","activation_bits":"16","group_size":"128"}, "82.7 33.0 67.7 31.7 61.0 55.2"),
+    ({"model":"Qwen3-1.7B","method":"GPTQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "2.1 0.0 5.8 4.7 8.5 4.2"),
+    ({"model":"Qwen3-1.7B","method":"AWQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "0.0 0.0 27.3 8.1 12.3 9.5"),
+    ({"model":"Qwen3-1.7B","method":"Proposal","weight_bits":"2","activation_bits":"16","group_size":"128"}, "48.6 6.5 40.1 14.5 32.2 28.4"),
+    ({"model":"Qwen3-4B","method":"FP (Baseline)","format":"bfloat16"}, "93.6 71.2 84.3 51.5 83.6 76.8"),
+    ({"model":"Qwen3-4B","method":"GPTQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "93.4 66.2 82.1 50.7 81.2 74.7"),
+    ({"model":"Qwen3-4B","method":"AWQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "93.0 65.7 83.0 50.2 81.0 75.6"),
+    ({"model":"Qwen3-4B","method":"GPTQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "85.0 21.2 65.6 24.9 54.7 50.3"),
+    ({"model":"Qwen3-4B","method":"AWQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "88.3 37.2 74.2 33.7 71.9 61.1"),
+    ({"model":"Qwen3-4B","method":"Proposal","weight_bits":"3","activation_bits":"16","group_size":"128"}, "89.5 50.2 79.8 46.8 75.3 68.3"),
+    ({"model":"Qwen3-4B","method":"GPTQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "3.7 0.0 7.5 8.9 8.5 5.7"),
+    ({"model":"Qwen3-4B","method":"AWQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "0.0 0.0 0.0 0.0 11.8 2.4"),
+    ({"model":"Qwen3-4B","method":"Proposal","weight_bits":"2","activation_bits":"16","group_size":"128"}, "77.1 19.5 61.7 26.9 50.1 47.1"),
+    ({"model":"Qwen3-8B","method":"FP (Baseline)","format":"bfloat16"}, "94.0 73.0 87.3 61.6 86.5 80.5"),
+    ({"model":"Qwen3-8B","method":"GPTQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "94.6 69.6 86.8 58.1 86.9 79.2"),
+    ({"model":"Qwen3-8B","method":"AWQ","weight_bits":"4","activation_bits":"16","group_size":"128"}, "97.0 54.7 N/A 59.6 N/A N/A"),
+    ({"model":"Qwen3-8B","method":"GPTQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "92.1 39.4 79.0 46.8 76.9 66.8"),
+    ({"model":"Qwen3-8B","method":"AWQ","weight_bits":"3","activation_bits":"16","group_size":"128"}, "92.9 35.3 N/A 46.8 N/A N/A"),
+    ({"model":"Qwen3-8B","method":"Proposal","weight_bits":"3","activation_bits":"16","group_size":"128"}, "91.5 60.0 84.5 47.5 78.8 72.5"),
+    ({"model":"Qwen3-8B","method":"GPTQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "2.8 0.0 6.4 5.2 8.7 4.6"),
+    ({"model":"Qwen3-8B","method":"AWQ","weight_bits":"2","activation_bits":"16","group_size":"128"}, "0.0 0.0 5.9 3.9 10.2 4.0"),
+    ({"model":"Qwen3-8B","method":"Proposal","weight_bits":"2","activation_bits":"16","group_size":"128"}, "80.4 28.5 72.6 34.5 59.3 55.1"),
+])
+
+coverage("Table 2 covers all Qwen3 sizes and W/A settings. The calibration comparison, other QAT methods and component studies are excluded.")

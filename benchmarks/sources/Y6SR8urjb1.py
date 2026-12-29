@@ -1,0 +1,48 @@
+# ICLR | Y6SR8urjb1
+
+table(
+    7, "Table 2",
+    [
+        {"benchmark": "CSR","model": "Llama3.1-8B-Instruct"},
+        {"benchmark": "GSM8K","model": "Llama3.1-8B-Instruct"},
+        {"benchmark": "MMLU","model": "Llama3.1-8B-Instruct"},
+        {"benchmark": "IFEval","model": "Llama3.1-8B-Instruct"},
+        {"benchmark": "Avg.","model": "Llama3.1-8B-Instruct"},
+        {"benchmark": "CSR","model": "Qwen3-8B"},
+        {"benchmark": "GSM8K","model": "Qwen3-8B"},
+        {"benchmark": "MMLU","model": "Qwen3-8B"},
+        {"benchmark": "IFEval","model": "Qwen3-8B"},
+        {"benchmark": "Avg.","model": "Qwen3-8B"},
+    ],
+    [
+        ({"method": "Baseline","format": "16 bits"}, "73.77 85.75 69.32 79.01 76.96 71.52 87.57 74.88 83.76 79.43"),
+        ({"method": "GPTQ","format": "8 bits"}, "73.80 84.84 69.32 78.53 76.62 71.58 87.11 74.90 83.95 79.39"),
+        ({"method": "AP","format": "8 bits"}, "73.81 85.65 69.33 78.16 76.74 71.57 87.43 74.90 84.48 79.60"),
+        ({"method": "AB","format": "8 bits"}, "73.60 84.10 69.11 78.07 76.22 71.74 87.49 74.71 84.48 79.60"),
+        ({"method": "MatQuant","format": "8 bits"}, "73.08 84.23 69.03 78.68 76.26 71.34 87.49 75.10 84.76 79.68"),
+        ({"method": "MatGPTQ","format": "8 bits"}, "73.75 84.69 69.07 77.98 76.37 71.30 87.36 74.73 84.65 79.51"),
+        ({"method": "GPTQ","format": "4 bits"}, "73.66 81.27 68.65 76.79 75.09 71.45 86.96 73.81 83.71 78.98"),
+        ({"method": "AP","format": "4 bits"}, "72.67 81.27 67.27 77.35 74.64 70.81 86.44 73.55 84.24 78.76"),
+        ({"method": "AB","format": "4 bits"}, "72.84 80.49 67.55 77.48 74.59 70.84 86.48 73.49 84.62 78.86"),
+        ({"method": "MatQuant","format": "4 bits"}, "71.70 78.97 66.05 77.12 73.46 70.28 86.60 73.49 83.64 78.50"),
+        ({"method": "MatGPTQ","format": "4 bits"}, "73.08 82.84 68.33 77.23 75.37 71.28 87.14 73.64 84.09 79.04"),
+        ({"method": "GPTQ sliced","format": "4 bits"}, "72.49 81.43 66.78 75.70 74.10 70.00 84.61 73.05 85.99 78.41"),
+        ({"method": "GPTQ","format": "3 bits"}, "71.72 69.90 63.62 70.82 69.02 69.32 80.74 70.66 79.23 74.99"),
+        ({"method": "AP","format": "3 bits"}, "67.49 58.50 60.64 69.66 64.07 67.08 80.83 69.43 80.33 74.42"),
+        ({"method": "AB","format": "3 bits"}, "71.29 64.39 63.90 75.73 68.83 69.50 76.35 69.11 77.62 73.14"),
+        ({"method": "MatQuant","format": "3 bits"}, "55.02 42.58 48.19 52.80 49.65 67.19 77.04 66.96 77.86 72.26"),
+        ({"method": "MatGPTQ","format": "3 bits"}, "70.45 68.28 62.96 73.62 68.83 68.41 80.46 69.08 79.43 74.35"),
+        ({"method": "GPTQ sliced","format": "3 bits"}, "65.16 33.51 50.71 55.25 51.16 57.89 54.44 57.63 55.13 56.27"),
+        ({"method": "GPTQ","format": "6 bits"}, "73.46 84.46 69.05 78.16 76.28 71.17 87.04 74.84 84.31 79.34"),
+        ({"method": "AP","format": "6 bits"}, "73.87 84.31 69.13 78.63 76.48 71.55 87.45 74.97 84.41 79.59"),
+        ({"method": "AB","format": "6 bits"}, "73.63 84.26 69.07 77.94 76.23 71.65 87.29 74.77 83.77 79.37"),
+        ({"method": "MatQuant","format": "6 bits"}, "73.28 83.62 68.91 76.96 75.70 71.10 87.55 74.95 84.39 79.50"),
+        ({"method": "MatGPTQ","format": "6 bits"}, "73.69 84.82 68.93 77.77 76.30 71.46 87.34 74.76 83.60 79.29"),
+        ({"method": "GPTQ sliced","format": "6 bits"}, "73.51 84.53 69.11 78.78 76.48 71.33 87.72 74.83 84.31 79.55"),
+    ],
+    metric="Accuracy",
+    direction="higher",
+    protocol="Mean over three seeds, CSR averages five tasks and IFEval averages prompt and instance strict accuracies",
+)
+
+coverage("Extracted Table 2 (p. 7). The interpolated 6-bit comparison is distinct from optimized bit-widths. Kernel speedups are excluded. Other tables, figures and appendix results remain outside this extraction.")

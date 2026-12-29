@@ -1,0 +1,95 @@
+# Matryoshka Quantization
+acc = dict(benchmark="ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande", metric="Task Avg. accuracy", shots="0", direction="higher")
+ppl = dict(benchmark="C4", metric="log pplx.", direction="lower")
+c4 = dict(**ppl, split="validation", notes="The table caption says validation, while the Evaluation Datasets paragraph says test.")
+models = ["Gemma-2 2B", "Gemma-2 9B", "Mistral 7B"]
+table(5, "Table 1", [dict(model=m, **col) for m in models for col in [acc, c4]], [
+    (dict(method="bfloat16", format="bfloat16", weight_bits="16", training=None), "68.21 2.551 74.38 2.418 73.99 2.110"),
+    (dict(method="Baseline", format="int8", weight_bits="8"), "68.25 2.552 74.59 2.418 73.77 2.110"),
+    (dict(method="MatQuant", format="int8", weight_bits="8"), "68.02 2.570 74.05 2.438 73.65 2.125"),
+    (dict(method="Sliced int8", format="int4", weight_bits="4"), "62.87 2.730 72.26 2.480 38.51 4.681"),
+    (dict(method="Baseline", format="int4", weight_bits="4"), "67.03 2.598 74.33 2.451 73.62 2.136"),
+    (dict(method="MatQuant", format="int4", weight_bits="4"), "66.58 2.618 73.83 2.491 73.06 2.153"),
+    (dict(method="Sliced int8", format="int2", weight_bits="2"), "39.78 17.030 38.11 15.226 37.29 11.579"),
+    (dict(method="Baseline", format="int2", weight_bits="2"), "51.33 3.835 60.24 3.292 59.74 3.931"),
+    (dict(method="MatQuant", format="int2", weight_bits="2"), "52.37 3.800 63.35 3.187 62.75 3.153"),
+    (dict(method="Sliced int8", format="int6", weight_bits="6"), "67.72 2.497 74.64 2.353 73.00 2.071"),
+    (dict(method="Baseline", format="int6", weight_bits="6"), "68.06 2.554 74.23 2.420 74.10 2.112"),
+    (dict(method="MatQuant", format="int6", weight_bits="6"), "67.52 2.574 73.92 2.440 73.63 2.127"),
+    (dict(method="Sliced int8", format="int3", weight_bits="3"), "41.35 6.024 54.18 3.977 39.21 10.792"),
+    (dict(method="Baseline", format="int3", weight_bits="3"), "64.37 2.727 73.23 2.549 71.68 2.211"),
+    (dict(method="MatQuant", format="int3", weight_bits="3"), "64.47 2.618 72.87 2.607 71.16 2.238"),
+], protocol="FFN weights", training="OmniQuant")
+table(6, "Table 2", [dict(model=m, **col) for m in models for col in [acc, c4]], [
+    (dict(method="bfloat16", format="bfloat16", weight_bits="16", training=None), "68.21 2.551 74.38 2.418 73.99 2.110"),
+    (dict(method="Baseline", format="int8", weight_bits="8"), "67.82 2.458 74.17 2.29 73.48 2.084"),
+    (dict(method="MatQuant", format="int8", weight_bits="8"), "67.44 2.449 74.52 2.262 72.58 2.104"),
+    (dict(method="Sliced int8", format="int4", weight_bits="4"), "67.13 2.483 73.36 2.276 71.76 2.18"),
+    (dict(method="Baseline", format="int4", weight_bits="4"), "67.03 2.512 73.26 2.324 72.13 2.105"),
+    (dict(method="MatQuant", format="int4", weight_bits="4"), "66.59 2.499 73.24 2.429 71.99 2.148"),
+    (dict(method="Sliced int8", format="int2", weight_bits="2"), "39.27 10.217 40.40 7.259 37.41 9.573"),
+    (dict(method="Baseline", format="int2", weight_bits="2"), "47.74 3.433 56.02 2.923 54.95 2.699"),
+    (dict(method="MatQuant", format="int2", weight_bits="2"), "52.20 3.055 62.29 2.265 61.97 2.524"),
+    (dict(method="Sliced int8", format="int6", weight_bits="6"), "67.53 2.401 74.15 2.232 73.35 2.097"),
+    (dict(method="Baseline", format="int6", weight_bits="6"), "67.75 2.460 74.31 2.293 72.71 2.077"),
+    (dict(method="MatQuant", format="int6", weight_bits="6"), "67.33 2.453 74.30 2.265 72.59 2.106"),
+    (dict(method="Sliced int8", format="int3", weight_bits="3"), "59.56 2.882 68.70 2.512 64.33 2.493"),
+    (dict(method="Baseline", format="int3", weight_bits="3"), "61.75 2.678 69.9 2.43 68.82 2.197"),
+    (dict(method="MatQuant", format="int3", weight_bits="3"), "60.76 2.734 70.41 2.429 67.16 2.324"),
+], protocol="FFN weights", training="QAT")
+table(7, "Table 3", [dict(model=m) for m in models], [
+    (dict(weight_bits="8", training="Loss weightings (0.1, 0.1, 1)"), "68.02 74.05 73.27"),
+    (dict(weight_bits="8", training="Loss weightings (0.2, 0.2, 1)"), "67.91 73.91 73.44"),
+    (dict(weight_bits="8", training="Loss weightings (0.3, 0.3, 1)"), "68.01 73.88 73.56"),
+    (dict(weight_bits="8", training="Loss weightings (0.4, 0.4, 1)"), "67.95 73.84 73.65"),
+    (dict(weight_bits="4", training="Loss weightings (0.1, 0.1, 1)"), "66.58 73.83 72.76"),
+    (dict(weight_bits="4", training="Loss weightings (0.2, 0.2, 1)"), "67.47 73.8 73.16"),
+    (dict(weight_bits="4", training="Loss weightings (0.3, 0.3, 1)"), "66.97 73.25 73.47"),
+    (dict(weight_bits="4", training="Loss weightings (0.4, 0.4, 1)"), "67.48 74.32 73.66"),
+    (dict(weight_bits="2", training="Loss weightings (0.1, 0.1, 1)"), "52.37 63.35 63.25"),
+    (dict(weight_bits="2", training="Loss weightings (0.2, 0.2, 1)"), "51.88 64.04 63.99"),
+    (dict(weight_bits="2", training="Loss weightings (0.3, 0.3, 1)"), "51.05 64.1 63.6"),
+    (dict(weight_bits="2", training="Loss weightings (0.4, 0.4, 1)"), "51.69 61.98 62.75"),
+], method="MatQuant", **acc)
+table(8, "Table 4", [dict(training=t, **col) for t in ["OmniQuant", "QAT"] for col in [acc, ppl]], [
+    (dict(weight_bits="8", protocol="Co-distillation [8, 4, 2]"), "74.05 2.438 74.52 2.262"),
+    (dict(weight_bits="8", protocol="Co-distillation [8, 4, 8 →2]"), "72.76 2.473 74.75 2.242"),
+    (dict(weight_bits="8", protocol="Co-distillation [8, 4, 2, 8 →2]"), "73.99 2.435 74.87 2.240"),
+    (dict(weight_bits="8", protocol="Co-distillation [8, 4, 2, 8 →4; 2]"), "73.85 2.437 74.81 2.240"),
+    (dict(weight_bits="4", protocol="Co-distillation [8, 4, 2]"), "73.83 2.491 73.24 2.295"),
+    (dict(weight_bits="4", protocol="Co-distillation [8, 4, 8 →2]"), "72.65 2.519 73.76 2.279"),
+    (dict(weight_bits="4", protocol="Co-distillation [8, 4, 2, 8 →2]"), "73.63 2.486 73.77 2.276"),
+    (dict(weight_bits="4", protocol="Co-distillation [8, 4, 2, 8 →4; 2]"), "73.55 2.478 73.93 2.277"),
+    (dict(weight_bits="2", protocol="Co-distillation [8, 4, 2]"), "63.35 3.187 62.29 2.660"),
+    (dict(weight_bits="2", protocol="Co-distillation [8, 4, 8 →2]"), "62.64 3.289 62.31 2.670"),
+    (dict(weight_bits="2", protocol="Co-distillation [8, 4, 2, 8 →2]"), "62.91 3.138 62.70 2.673"),
+    (dict(weight_bits="2", protocol="Co-distillation [8, 4, 2, 8 →4; 2]"), "64.32 3.227 62.60 2.670"),
+], method="MatQuant", model="Gemma-2 9B")
+table(8, "Table 5", [dict(model=m, **col) for m in models for col in [acc, ppl]], [
+    (dict(method="OmniQuant", training="OmniQuant"), "51.33 3.835 60.24 3.292 59.74 3.931"),
+    (dict(method="S.P. MatQuant", training="OmniQuant"), "53.42 3.631 64.02 3.171 63.58 2.976"),
+    (dict(method="MatQuant", training="OmniQuant"), "52.37 3.800 63.35 3.187 62.75 3.153"),
+    (dict(method="QAT", training="QAT"), "47.74 3.433 56.02 2.923 54.95 2.699"),
+    (dict(method="S.P. MatQuant", training="QAT"), "52.08 3.054 62.66 2.656 61.48 2.509"),
+    (dict(method="MatQuant", training="QAT"), "52.20 3.055 62.29 2.660 61.97 2.524"),
+], format="int2", weight_bits="2")
+table(8, "Table 6", [dict(model=m, **col) for m in models[1:] for col in [acc, ppl]], [
+    (dict(method="bfloat16", format="bfloat16", weight_bits="16", training=None), "74.38 2.418 73.99 2.110"),
+    (dict(method="Baseline", format="int8", weight_bits="8"), "74.61 2.353 73.73 2.091"),
+    (dict(method="MatQuant", format="int8", weight_bits="8"), "74.85 2.333 73.88 2.182"),
+    (dict(method="Sliced int8", format="int4", weight_bits="4"), "73.15 2.362 71.46 2.290"),
+    (dict(method="Baseline", format="int4", weight_bits="4"), "72.98 2.40 71.87 2.132"),
+    (dict(method="MatQuant", format="int4", weight_bits="4"), "74.01 2.396 71.44 2.441"),
+    (dict(method="Sliced int8", format="int2", weight_bits="2"), "38.97 23.467 35.06 10.640"),
+    (dict(method="Baseline", format="int2", weight_bits="2"), "- - - -"),
+    (dict(method="S.P. MatQuant", format="int2", weight_bits="2"), "45.69 3.780 35.35 7.761"),
+    (dict(method="MatQuant", format="int2", weight_bits="2"), "44.19 3.826 38.36 10.971"),
+    (dict(method="Sliced int8", format="int6", weight_bits="6"), "74.49 2.290 73.61 2.104"),
+    (dict(method="Baseline", format="int6", weight_bits="6"), "74.65 2.357 73.72 2.093"),
+    (dict(method="MatQuant", format="int6", weight_bits="6"), "74.57 2.340 74.04 2.161"),
+    (dict(method="Sliced int8", format="int3", weight_bits="3"), "64.19 2.895 39.01 6.018"),
+    (dict(method="Baseline", format="int3", weight_bits="3"), "- - - -"),
+    (dict(method="S.P. MatQuant", format="int3", weight_bits="3"), "67.68 2.520 67.59 2.335"),
+    (dict(method="MatQuant", format="int3", weight_bits="3"), "63.63 2.937 40.55 4.776"),
+], protocol="FFN + Attention weights", training="QAT")
+coverage("Main-body Tables 1–6. Preserves per-table log perplexities, including differing Gemma-2 9B QAT entries in Tables 2 and 4–5. Tables 3–6 do not specify the C4 split. No figure or appendix extraction.")

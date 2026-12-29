@@ -1,0 +1,51 @@
+# ICLR | eTic76nLQW
+
+table(
+    7, "Table 2",
+    [
+        {"benchmark": "ARC-Easy","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "ARC-Challenge","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "HellaSwag","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "LAMBADA-OpenAI","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "LAMBADA-Standard","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "PIQA","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "WinoGrande","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "Avg.","metric": "Accuracy","direction": "higher","shots": "0"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower"},
+    ],
+    [
+        ({"method": "Baseline","weight_bits": "16","model": "OLMoE-1B-7B"}, "76.77 49.23 78.21 70.83 65.57 79.76 68.82 69.88 6.65"),
+        ({"method": "AWQ","weight_bits": "3","model": "OLMoE-1B-7B"}, "31.18 27.32 31.22 4.21 0.55 51.02 50.33 27.98 7e2"),
+        ({"method": "GPTQ","weight_bits": "3","model": "OLMoE-1B-7B"}, "59.78 31.22 49.61 45.12 25.88 69.29 58.54 48.49 14.99"),
+        ({"method": "AWQ","weight_bits": "2","model": "OLMoE-1B-7B"}, "25.05 24.11 24.43 0 0 50.31 50.88 24.97 5e4"),
+        ({"method": "GPTQ","weight_bits": "2","model": "OLMoE-1B-7B"}, "25.45 24.45 26.93 0 0 52.08 51.43 25.76 2e3"),
+        ({"method": "MoEQuant","weight_bits": "2","model": "OLMoE-1B-7B"}, "35.54 26.09 36.55 13.22 10.11 58.77 51.22 33.07 6e2"),
+        ({"method": "NoWag","weight_bits": "2.08","model": "OLMoE-1B-7B"}, "60.16 34.64 51.35 30.90 21.77 65.82 55.09 45.68 15.02"),
+        ({"method": "BiLLM","weight_bits": "1.11","model": "OLMoE-1B-7B"}, "44.19 24.91 37.40 18.53 14.13 59.58 51.46 35.74 20.32"),
+        ({"method": "ARB-LLM","weight_bits": "1.11","model": "OLMoE-1B-7B"}, "46.51 26.96 43.45 32.31 24.98 63.33 57.62 42.16 15.49"),
+        ({"method": "BitMoE","weight_bits": "1.11","model": "OLMoE-1B-7B"}, "62.85 34.46 53.24 48.61 30.75 69.60 60.35 51.41 13.76"),
+        ({"method": "Baseline","weight_bits": "16","model": "DeepSeek-V2-Lite"}, "74.03 46.16 73.55 68.37 61.36 79.27 67.64 67.20 6.31"),
+        ({"method": "AWQ","weight_bits": "3","model": "DeepSeek-V2-Lite"}, "28.18 26.38 31.12 2.12 0.26 50.99 51.27 27.19 2e3"),
+        ({"method": "GPTQ","weight_bits": "3","model": "DeepSeek-V2-Lite"}, "45.33 25.22 42.64 33.22 25.88 65.11 53.41 41.54 16.26"),
+        ({"method": "AWQ","weight_bits": "2","model": "DeepSeek-V2-Lite"}, "25.01 25.11 25.41 0 0 50.21 50.52 25.18 6e7"),
+        ({"method": "GPTQ","weight_bits": "2","model": "DeepSeek-V2-Lite"}, "25.58 27.02 27.47 0 0 51.87 51.51 26.21 5e7"),
+        ({"method": "MoEQuant","weight_bits": "2","model": "DeepSeek-V2-Lite"}, "32.11 24.22 36.05 10.21 8.20 55.27 51.92 31.14 9e2"),
+        ({"method": "NoWag","weight_bits": "2.10","model": "DeepSeek-V2-Lite"}, "45.51 25.53 40.88 21.21 19.31 59.86 54.96 38.18 17.22"),
+        ({"method": "BiLLM","weight_bits": "1.11","model": "DeepSeek-V2-Lite"}, "39.44 23.81 36.39 16.61 19.10 60.12 52.96 35.49 22.43"),
+        ({"method": "ARB-LLM","weight_bits": "1.11","model": "DeepSeek-V2-Lite"}, "44.82 26.28 38.97 26.74 27.75 61.59 54.06 40.03 18.77"),
+        ({"method": "BitMoE","weight_bits": "1.11","model": "DeepSeek-V2-Lite"}, "50.09 27.01 44.31 37.27 29.67 67.04 57.03 44.63 15.31"),
+        ({"method": "Baseline","weight_bits": "16","model": "Qwen3-30B-A3B"}, "78.96 55.97 77.64 64.86 63.26 80.47 69.53 70.10 8.70"),
+        ({"method": "AWQ","weight_bits": "3","model": "Qwen3-30B-A3B"}, "38.17 27.32 37.12 4.12 1.22 51.32 51.47 30.11 7e2"),
+        ({"method": "GPTQ","weight_bits": "3","model": "Qwen3-30B-A3B"}, "65.32 43.29 56.62 48.22 41.70 70.19 65.48 55.83 14.21"),
+        ({"method": "AWQ","weight_bits": "2","model": "Qwen3-30B-A3B"}, "25.08 22.70 25.04 0 0 49.51 49.57 24.56 4e4"),
+        ({"method": "GPTQ","weight_bits": "2","model": "Qwen3-30B-A3B"}, "24.24 26.88 25.95 0 0 50.27 50.20 25.36 2e4"),
+        ({"method": "MoEQuant","weight_bits": "2","model": "Qwen3-30B-A3B"}, "32.33 24.76 34.41 12.12 10.15 53.77 51.99 31.36 4e2"),
+        ({"method": "NoWag","weight_bits": "2.11","model": "Qwen3-30B-A3B"}, "65.50 35.53 50.31 42.99 39.31 69.86 64.96 52.64 15.03"),
+        ({"method": "BiLLM","weight_bits": "1.11","model": "Qwen3-30B-A3B"}, "32.45 23.55 35.35 17.19 14.56 55.17 52.80 33.01 52.78"),
+        ({"method": "ARB-LLM","weight_bits": "1.11","model": "Qwen3-30B-A3B"}, "44.15 27.30 44.63 24.72 20.05 63.93 56.20 40.14 26.76"),
+        ({"method": "BitMoE","weight_bits": "1.11","model": "Qwen3-30B-A3B"}, "68.43 45.15 61.62 54.49 47.59 73.96 67.72 59.85 12.26"),
+    ],
+
+)
+
+coverage("Extracted Table 2 (p. 7). Bits denote static target-weight BPW. The component ablation is excluded. Other tables, figures and appendix results remain outside this extraction.")
