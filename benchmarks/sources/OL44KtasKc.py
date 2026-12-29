@@ -58,4 +58,19 @@ table(10, "Table 8", [
 ],
     model="Llava1.6")
 
-coverage("Table 8 covers all six end-to-end model panels. Section 5.1 supplies benchmark names. Kernel diagnostics, throughput, earlier design experiments and adaptive-quantization ablations are omitted.")
+for name,shape,base,orig,sage,speedup in [
+    ("CogvideoX","(2, 30, 17776, 64)","FlashAttn2","163.37","327.57","2.01"),
+    ("Llama2","(4, 32, 1536, 128)","FlashAttn2","130.99","231.74","1.77"),
+    ("UltraPixel","(2, 32, 7285, 64)","FlashAttn2","152.03","325.18","2.14"),
+    ("Unidiffuser","(4, 24, 1105, 64)","xformers","105.68","246.93","2.34"),
+    ("TIMM","(12, 64, 197, 64)","Torch","18.910","111.41","5.89")
+]:
+    setup=dict(benchmark="Attention",hardware="RTX4090",model=name,direction="higher",
+               protocol="Q, K, V shape "+shape)
+    table(9,"Table 7",[dict(metric="Attention speed")],[
+        (dict(method=base),orig), (dict(method="SageAttention"),sage)
+    ],notes="Table 7 omits the speed unit. The later ablation labels the same two SageAttention figures for CogvideoX and Llama2 in TOPS.",**setup)
+    table(9,"Table 7",[dict(metric="Speedup",unit="x")],[
+        (dict(method="SageAttention",notes="Relative to "+base),speedup)
+    ],**setup)
+coverage("Table 7 gives attention speeds on RTX4090. Table 8 covers all six end-to-end model panels. Section 5.1 supplies benchmark names. Kernel diagnostics, throughput plots, earlier design experiments and adaptive-quantization ablations remain outside these tables.")

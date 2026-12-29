@@ -1,0 +1,73 @@
+# arXiv | 2610.30779
+
+table(
+    7, "Table 1",
+    [
+        {"benchmark": "GSM8K"},
+        {"benchmark": "MATH-500"},
+        {"benchmark": "GPQA-Diamond"},
+        {"benchmark": "IFEval"},
+        {"benchmark": "MMLU-Redux"},
+        {"benchmark": "BFCL-v3"},
+        {"benchmark": "AVG"},
+    ],
+    [
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "BF16","effective_bits": "16.0"}, "96.36 95.40 55.05 87.66 88.18 63.02 80.94"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "MxMoE","effective_bits": "2.5"}, "93.86 51.80 36.36 81.17 81.26 30.01 62.41"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "PMQ","effective_bits": "2.5"}, "95.45 39.80 30.81 82.33 79.56 29.82 59.63"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "GEMQ","effective_bits": "2.5"}, "93.93 45.60 31.31 82.66 81.56 30.22 60.88"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "ProQuant","effective_bits": "2.5"}, "95.53 93.20 53.03 87.19 85.44 56.31 78.45"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "GPTQ","effective_bits": "2.0"}, "91.28 76.00 36.36 81.17 81.75 45.29 68.64"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "MxMoE","effective_bits": "2.0"}, "81.43 15.60 21.72 75.80 74.65 30.11 49.89"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "PMQ","effective_bits": "2.0"}, "84.61 12.80 24.24 75.03 71.44 29.75 49.65"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "GEMQ","effective_bits": "2.0"}, "84.31 18.20 24.24 73.95 71.75 30.08 50.42"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "ProQuant","effective_bits": "2.0"}, "94.47 90.20 45.96 84.47 79.82 52.05 74.49"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "MxMoE","effective_bits": "1.5"}, "5.38 3.60 13.64 39.93 55.96 29.61 24.69"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "PMQ","effective_bits": "1.5"}, "1.44 1.40 19.19 36.51 44.26 29.73 22.09"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "GEMQ","effective_bits": "1.5"}, "29.72 2.80 22.22 46.90 53.14 29.73 30.75"),
+        ({"model": "Qwen3-30B-A3B-Instruct-2507","method": "ProQuant","effective_bits": "1.5"}, "93.93 86.00 32.83 77.07 67.26 46.69 67.30"),
+        ({"model": "Qwen3.5-35B-A3B","method": "BF16","effective_bits": "16.0"}, "97.04 93.60 81.82 90.18 92.39 68.87 87.32"),
+        ({"model": "Qwen3.5-35B-A3B","method": "MxMoE","effective_bits": "2.5"}, "96.36 81.80 56.06 87.95 90.04 63.13 79.22"),
+        ({"model": "Qwen3.5-35B-A3B","method": "PMQ","effective_bits": "2.5"}, "96.29 71.20 39.39 86.82 86.53 56.80 72.84"),
+        ({"model": "Qwen3.5-35B-A3B","method": "GEMQ","effective_bits": "2.5"}, "95.68 67.40 45.45 85.51 87.77 45.23 71.17"),
+        ({"model": "Qwen3.5-35B-A3B","method": "ProQuant","effective_bits": "2.5"}, "96.89 93.60 70.20 88.03 91.33 60.75 83.47"),
+        ({"model": "Qwen3.5-35B-A3B","method": "GPTQ","effective_bits": "2.0"}, "93.10 83.00 53.54 82.83 88.44 59.79 76.78"),
+        ({"model": "Qwen3.5-35B-A3B","method": "MxMoE","effective_bits": "2.0"}, "85.60 47.20 27.78 79.22 82.30 40.79 60.48"),
+        ({"model": "Qwen3.5-35B-A3B","method": "PMQ","effective_bits": "2.0"}, "94.31 42.60 26.26 77.01 77.09 45.12 60.40"),
+        ({"model": "Qwen3.5-35B-A3B","method": "GEMQ","effective_bits": "2.0"}, "72.40 29.80 24.24 75.37 78.91 48.13 54.81"),
+        ({"model": "Qwen3.5-35B-A3B","method": "ProQuant","effective_bits": "2.0"}, "95.53 82.60 57.07 87.76 89.05 57.66 78.28"),
+        ({"model": "Qwen3.5-35B-A3B","method": "MxMoE","effective_bits": "1.5"}, "69.29 17.60 22.73 47.05 69.28 22.57 41.42"),
+        ({"model": "Qwen3.5-35B-A3B","method": "PMQ","effective_bits": "1.5"}, "22.29 6.60 14.65 48.46 58.54 17.96 28.08"),
+        ({"model": "Qwen3.5-35B-A3B","method": "GEMQ","effective_bits": "1.5"}, "36.92 11.80 27.27 55.46 64.88 12.03 34.73"),
+        ({"model": "Qwen3.5-35B-A3B","method": "ProQuant","effective_bits": "1.5"}, "94.84 40.20 34.85 81.16 81.72 32.31 60.85"),
+    ],
+    metric="Score",
+    direction="higher",
+    protocol="Generation",
+    notes="Bits are average expert bit widths.",
+)
+
+table(
+    7, "Table 2",
+    [
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "PIQA","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+        {"benchmark": "ARC-Easy","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+        {"benchmark": "ARC-Challenge","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+        {"benchmark": "HellaSwag","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+        {"benchmark": "WinoGrande","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+        {"benchmark": "AVG","metric": "Accuracy","direction": "higher","shots": "0","protocol": "Log-likelihood"},
+    ],
+    [
+        ({"method": "BF16","effective_bits": "16.0"}, "7.26 12.49 80.09 83.88 62.37 79.72 73.40 75.89"),
+        ({"method": "GPTQ","effective_bits": "2.0"}, "9.83 15.45 78.29 80.18 56.83 73.70 71.74 72.15"),
+        ({"method": "MxMoE","effective_bits": "2.0"}, "9.23 13.97 79.54 79.21 55.20 77.84 72.30 72.82"),
+        ({"method": "PMQ","effective_bits": "2.0"}, "10.61 14.84 79.71 78.87 54.69 77.73 72.93 72.79"),
+        ({"method": "GEMQ","effective_bits": "2.0"}, "8.22 13.49 79.65 77.99 56.31 76.97 72.61 72.79"),
+        ({"method": "ProQuant","effective_bits": "2.0"}, "8.94 14.57 79.22 79.08 57.17 75.19 70.64 72.26"),
+    ],
+    model="Qwen3-30B-A3B-Instruct-2507",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 7). Generation scores are separate from zero-shot log-likelihood accuracy. Candidate-set, tuning and sensitivity studies are omitted. Other tables, figures and appendix results remain outside this extraction.")

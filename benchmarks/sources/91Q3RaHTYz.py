@@ -37,7 +37,7 @@ table(8, "Table 1", [
     {"benchmark":"LiveCodeBench","metric":"Accuracy","unit":"%","direction":"higher"},
     {"benchmark":"Reported task average","metric":"Average accuracy","unit":"%","direction":"higher"},
 ], [
-    ({"method":"BF16"}, "75.39 RTN 84.47 92.95 84.20 23.08 74.24"),
+    ({"method":"BF16"}, "85.36 75.39 84.47 92.95 84.20 23.08 74.24"),
     ({"method":"RTN","weight_bits":"3"}, "72.85 60.46 69.50 79.91 67.60 12.64 60.49"),
     ({"method":"RTN","weight_bits":"2"}, "9.47 9.05 8.13 1.97 0.60 0.00 4.87"),
     ({"method":"GPTQ","weight_bits":"3"}, "67.14 64.16 77.63 88.86 72.20 12.09 63.68"),

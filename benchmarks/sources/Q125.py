@@ -1,0 +1,31 @@
+rows=[]
+for j,(m,w,a,s) in enumerate([('ALQ', '3', '3', '115 65.6 87.0'),
+ ('ALQ + ASGA', '3', '3', '92 66.1 87.1'),
+ ('EWGS', '3', '3', '123 53.85 77.9'),
+ ('EWGS + ASGA', '3', '3', '98 53.86 78.12'),
+ ('EdMIPS', '3MP', '3MP', '110 66.4 86.1'),
+ ('EdMIPS + ASGA', '3MP', '3MP', '75 67.9 87.7'),
+ ('GMPQ', '3MP', '3MP', '96 66.3 85.4'),
+ ('GMPQ + ASGA', '3MP', '3MP', '80 66.4 86.1'),
+ ('SEAM*', '3MP', '3MP', '96 65.1 -'),
+ ('SEAM* + ASGA', '3MP', '3MP', '85 65.8 -'),
+ ('HAWQ', '4MP', '4MP', '98 74.6 -'),
+ ('HAWQ + ASGA', '4MP', '4MP', '92 74.9 -'),
+ ('HAQ', '4MP', '8', '125 72.6 91.4'),
+ ('HAQ + ASGA', '4MP', '8', '101 73.5 91.6'),
+ ('EdMIPS', '4MP', '4MP', '119 71.1 90.4'),
+ ('EdMIPS + ASGA', '4MP', '4MP', '108 71.9 91.0'),
+ ('GMPQ', '4MP', '4MP', '104 71.0 90.1'),
+ ('GMPQ + ASGA', '4MP', '4MP', '82 71.5 90.9'),
+ ('DQ', '4MP', '4MP', '94 65.1 -'),
+ ('DQ + ASGA', '4MP', '4MP', '87 65.3 -'),
+ ('HMQ', '4MP', '4MP', '102 68.9 -'),
+ ('HMQ + ASGA', '4MP', '4MP', '90 69.1 -'),
+ ('GMPQ', '4MP', '4MP', '100 68.8 87.4'),
+ ('GMPQ + ASGA', '4MP', '4MP', '91 69.1 88.4')]):
+    rows.append((dict(model="ResNet18" if j<10 else "ResNet50" if j<18 else "MobileNet-V2",method=m,weight_bits=w.rstrip("MP"),
+        activation_bits=a.rstrip("MP"),mixed_precision="W"+w+" A"+a if "MP" in w+a else None),s))
+table(6,"Table 1",[dict(metric="epochs to convergence",direction="lower",unit="epochs"),
+    dict(metric="top-1 accuracy",direction="higher",unit="%"),dict(metric="top-5 accuracy",direction="higher",unit="%")],
+    rows,benchmark="ImageNet",notes="Baseline paired with its +ASGA row. SEAM* is the authors' reproduction.")
+coverage("Table 1, absolute scores and convergence epochs, omitting parenthetic changes. VOC results, other comparisons and prose remain to check.")

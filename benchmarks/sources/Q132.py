@@ -1,0 +1,35 @@
+# AEQA-NAT : Adaptive End-to-end Quantization Alignment Training Framework for Non-autoregressive Machine Translation
+cols=[dict(benchmark=b,training=t,metric="BLEU") for b in ["WMT14 EN-DE","WMT14 DE-EN","WMT16 EN-RO","WMT16 RO-EN"] for t in ["Raw","KD"]]
+cols += [dict(benchmark="WMT14 EN↔DE",metric="Speedup",unit="×")]
+table(5,"Table 1",cols,[
+    (dict(method="Transformer (Vaswani et al., 2017)",model="Transformer",protocol="Idec = M, row 1"), "27.37 27.48 31.33 31.34 33.89 33.65 34.12 34.00 1.0"),
+    (dict(method="Transformer (Ours)",model="Transformer",protocol="Idec = M, row 2"), "28.11 28.37 31.90 31.88 33.70 33.68 34.39 34.05 1.0"),
+    (dict(method="CMLM (Ghazvininejad et al., 2019)",model="CMLM",protocol="Idec = 10, row 3"), "24.61 27.03 29.40 30.53 32.86 33.08 - 33.31 1.7"),
+    (dict(method="JM-NAT (Guo et al., 2020)",model="JM-NAT",protocol="Idec = 10, row 4"), "- 27.69 - 32.24 - 33.52 - 33.72 5.7"),
+    (dict(method="SMART (Ghazvininejad et al., 2020b)",model="SMART",protocol="Idec = 10, row 5"), "25.10 27.65 29.58 31.27 - - - - 2.2"),
+    (dict(method="DisCo (Kasai et al., 2020)",model="DisCo",protocol="Idec = Adv, row 6"), "- 27.34 - 31.31 - 33.22 - 33.25 2.6"),
+    (dict(method="Multi-Task NAT (Hao et al., 2021)",model="Multi-Task NAT",protocol="Idec = 10, row 7"), "25.79 27.98 30.32 31.27 - 33.80 - 33.60 2.6"),
+    (dict(method="RewriteNAT (Geng et al., 2021)",model="RewriteNAT",protocol="Idec = Adv, row 8"), "- 27.83 - 31.52 - 33.63 - 34.09 -"),
+    (dict(method="CMLMC (Huang et al., 2022d)",model="CMLMC",protocol="Idec = 10, row 9"), "26.40 28.37 30.92 31.41 34.14 34.57 34.13 34.14 -"),
+    (dict(method="Con-NAT (Cheng & Zhang, 2022)",model="Con-NAT",protocol="Idec = 10, row 10"), "25.60 27.93 30.05 31.57 - 33.88 - 34.18 -"),
+    (dict(method="Vanilla NAT (Gu et al., 2018)",model="Vanilla NAT",protocol="Idec = 1, row 11"), "10.84 18.21 15.85 24.33 19.82 27.29 21.93 29.06 15.6"),
+    (dict(method="CTC (Libovick´y & Helcl, 2018)",model="CTC",protocol="Idec = 1, row 12"), "17.73 25.52 21.44 28.73 23.12 32.60 25.05 33.46 14.6"),
+    (dict(method="AXE (Ghazvininejad et al., 2020a)",model="AXE",protocol="Idec = 1, row 13"), "20.40 23.53 24.90 27.90 30.47 30.75 31.42 31.54 14.5"),
+    (dict(method="GLAT (Qian et al., 2021)",model="GLAT",protocol="Idec = 1, row 14"), "18.94 25.21 25.71 29.84 26.38 31.19 27.99 32.04 14.2"),
+    (dict(method="OaXE (Du et al., 2021)",model="OaXE",protocol="Idec = 1, row 15"), "22.40 26.10 26.80 30.20 25.43 32.40 28.17 33.30 12.4"),
+    (dict(method="DAT (Huang et al., 2022c)",model="DAT",protocol="Idec = 1, row 16"), "26.57 27.49 30.68 31.37 32.71 32.79 33.25 33.85 13.9"),
+    (dict(method="MgMO (Li et al., 2022)",model="MgMO",protocol="Idec = 1, row 17"), "- 26.40 - 30.30 - 32.90 - 33.60 -"),
+    (dict(method="DePA (Zhan et al., 2023)",model="DePA",protocol="Idec = 1, row 18"), "- 26.43 - 30.42 - 33.07 - 33.82 15.1"),
+    (dict(method="Renew NAT (Guo et al., 2023)",model="Renew NAT",protocol="Idec = 1, row 19"), "- 26.65 - 30.65 - 33.02 - 33.74 11.2"),
+    (dict(method="FA-DAT (Ma et al., 2023)",model="FA-DAT",protocol="Idec = 1, row 20"), "27.47 27.17 31.44 - - - - - 13.2"),
+    (dict(method="CMLM-rephraser (Shao et al., 2023)",model="CMLM-rephraser",protocol="Idec = 1, row 21"), "23.12 26.65 27.44 30.70 32.30 32.72 32.07 33.03 15.0"),
+    (dict(method="DAT* (Li et al., 2024)",model="DAT*",protocol="Idec = 1, row 22"), "26.48 27.01 30.62 31.15 33.18 33.25 33.02 33.14 12.0"),
+    (dict(method="†AEQA-NAT",model="†AEQA-NAT",protocol="Idec = 1, row 23"), "25.96 26.24 28.78 29.04 30.83 31.11 31.29 31.67 17.0"),
+    (dict(method="†AEQA-NAT w/ Reordering",model="†AEQA-NAT w/ Reordering",protocol="Idec = 1, row 24"), "26.82 27.04 29.61 29.85 32.75 32.80 32.07 32.11 17.0"),
+    (dict(method="†AEQA-NAT w/ NPD (m=5)",model="†AEQA-NAT w/ NPD",protocol="Idec = 1, row 25"), "26.87 27.20 30.14 30.53 32.78 32.79 32.25 32.59 13.5"),
+    (dict(method="†+DSLP",model="†+DSLP",protocol="Idec = 1, row 26"), "26.22 26.29 28.95 29.14 28.97 29.16 32.01 32.34 15.3"),
+    (dict(method="†AEQA-NAT w/ Reordering",model="†AEQA-NAT w/ Reordering",protocol="Idec = 1, row 27"), "26.95 27.21 30.25 30.34 32.80 32.83 32.96 33.27 15.3"),
+    (dict(method="†AEQA-NAT w/ NPD (m=5)",model="†AEQA-NAT w/ NPD",protocol="Idec = 1, row 28"), "27.10 27.30 30.71 31.42 33.26 33.31 33.42 33.76 12.2"),
+    (dict(method="†AEQA-DAT",model="†AEQA-DAT",protocol="Idec = 1, row 29"), "27.03 27.62 30.94 31.70 33.09 33.37 33.56 33.89 9.1"),
+],direction="higher",split="test",notes="Speedup at batch 1. Includes cited and reimplemented results. Repeated method labels retain printed row order.")
+coverage("Table 1 translation benchmark with raw and distilled targets. Omits further analyses of training and reranking.")

@@ -1,0 +1,102 @@
+# Q311  Prompt Certified Machine Unlearning with Randomized Gradient Smoothing and Quantization
+
+table(8, "Table 1", [
+    {"metric":"Accuracy","direction":"higher"},
+    {"metric":"Test error"},
+    {"metric":"Remembered-data error"},
+    {"metric":"Forgotten-data error"},
+    {"metric":"Training runtime","direction":"lower","unit":"s"},
+    {"metric":"Unlearning runtime","direction":"lower","unit":"s"},
+    {"metric":"Total runtime","direction":"lower","unit":"s"},
+], [
+    ({"method":"Retrain"}, "88.50 11.50 8.92 11.41 687 629 1,316"),
+    ({"method":"Fisher"}, "86.23 13.77 12.61 13.33 671 2,015 2,686"),
+    ({"method":"certiﬁed removal"}, "77.70 22.30 90.11 89.87 719 181 900"),
+    ({"method":"DeltaGrad"}, "84.22 15.78 14.36 15.27 553 141 694"),
+    ({"method":"NTK"}, "86.02 13.98 12.81 13.25 671 1,879 2,550"),
+    ({"method":"Unrolling SGD"}, "83.44 16.56 41.13 41.00 356 63 419"),
+    ({"method":"SISA"}, "84.46 15.54 14.59 14.52 1,419 1,387 2,806"),
+    ({"method":"Adaptive Unlearning"}, "86.02 13.98 12.80 13.25 1,537 1,481 3,018"),
+    ({"method":"FedEraser"}, "69.86 30.14 29.88 28.14 677 608 1,285"),
+    ({"method":"MCMC unlearning"}, "85.29 14.71 6.62 58.73 621 803 1,424"),
+    ({"method":"PCMU"}, "88.34 11.66 10.68 10.71 802 0 802"),
+],
+    model="CNN",
+    benchmark="Fashion-MNIST",
+    protocol="10% data removal")
+
+table(8, "Table 2", [
+    {"metric":"Accuracy","direction":"higher"},
+    {"metric":"Test error"},
+    {"metric":"Remembered-data error"},
+    {"metric":"Forgotten-data error"},
+    {"metric":"Training runtime","direction":"lower","unit":"s"},
+    {"metric":"Unlearning runtime","direction":"lower","unit":"s"},
+    {"metric":"Total runtime","direction":"lower","unit":"s"},
+], [
+    ({"method":"Retrain"}, "88.21 11.79 9.75 11.76 687 561 1,248"),
+    ({"method":"Fisher"}, "86.02 13.98 12.80 13.25 827 1,939 2,766"),
+    ({"method":"certiﬁed removal"}, "76.69 23.31 90.29 89.82 711 347 1,058"),
+    ({"method":"DeltaGrad"}, "84.11 15.89 14.73 13.21 570 140 710"),
+    ({"method":"NTK"}, "86.03 13.97 12.81 13.25 827 1,807 2,634"),
+    ({"method":"Unrolling SGD"}, "85.56 14.44 38.27 37.50 371 65 436"),
+    ({"method":"SISA"}, "83.90 16.10 14.64 14.71 1,419 1,351 2,770"),
+    ({"method":"Adaptive Unlearning"}, "75.13 24.87 25.37 25.19 1,537 1,419 2,956"),
+    ({"method":"FedEraser"}, "71.93 28.07 27.07 27.13 654 586 1,240"),
+    ({"method":"MCMC unlearning"}, "84.52 15.48 6.95 63.02 995 778 1,773"),
+    ({"method":"PCMU"}, "88.34 11.66 10.25 11.47 802 0 802"),
+],
+    model="CNN",
+    benchmark="Fashion-MNIST",
+    protocol="20% data removal")
+
+table(9, "Table 3", [
+    {"metric":"Accuracy","direction":"higher"},
+    {"metric":"Test error"},
+    {"metric":"Remembered-data error"},
+    {"metric":"Forgotten-data error"},
+    {"metric":"Training runtime","direction":"lower","unit":"s"},
+    {"metric":"Unlearning runtime","direction":"lower","unit":"s"},
+    {"metric":"Total runtime","direction":"lower","unit":"s"},
+], [
+    ({"method":"Retrain"}, "64.31 35.69 27.44 36.16 846 745 1,591"),
+    ({"method":"Fisher"}, "62.39 37.61 33.76 33.78 693 2189 2,882"),
+    ({"method":"certiﬁed removal"}, "36.91 63.09 90.02 89.66 749 174 923"),
+    ({"method":"DeltaGrad"}, "61.46 38.54 23.12 23.92 859 493 1,352"),
+    ({"method":"NTK"}, "62.36 37.64 33.76 35.44 693 2,047 2,740"),
+    ({"method":"Unrolling SGD"}, "59.69 40.31 41.69 49.80 511 168 679"),
+    ({"method":"SISA"}, "58.01 41.99 34.01 34.40 1,594 1,533 3,127"),
+    ({"method":"Adaptive Unlearning"}, "43.35 56.65 55.80 55.21 1,176 293 1,469"),
+    ({"method":"FedEraser"}, "51.63 48.37 43.57 48.62 1,190 984 2,174"),
+    ({"method":"MCMC unlearning"}, "60.70 39.30 4.53 26.98 1,322 718 2,040"),
+    ({"method":"PCMU"}, "64.33 35.67 24.21 37.68 903 0 903"),
+],
+    model="LeNet",
+    benchmark="CIFAR-10",
+    protocol="10% data removal")
+
+table(9, "Table 4", [
+    {"metric":"Accuracy","direction":"higher"},
+    {"metric":"Test error"},
+    {"metric":"Remembered-data error"},
+    {"metric":"Forgotten-data error"},
+    {"metric":"Training runtime","direction":"lower","unit":"s"},
+    {"metric":"Unlearning runtime","direction":"lower","unit":"s"},
+    {"metric":"Total runtime","direction":"lower","unit":"s"},
+], [
+    ({"method":"Retrain"}, "63.29 36.71 24.59 36.89 846 673 1,519"),
+    ({"method":"certiﬁed removal"}, "36.03 63.97 90.14 89.84 749 430 1,179"),
+    ({"method":"DeltaGrad"}, "61.55 38.45 22.61 22.20 864 499 1,363"),
+    ({"method":"Unrolling SGD"}, "60.39 39.61 40.17 47.00 511 327 838"),
+    ({"method":"SISA"}, "57.17 42.83 35.75 35.74 1,594 1,465 3,059"),
+    ({"method":"Adaptive Unlearning"}, "41.23 58.77 57.52 59.22 1,176 321 1,497"),
+    ({"method":"FedEraser"}, "51.66 48.34 48.53 50.14 1,190 980 2,170"),
+    ({"method":"MCMC unlearning"}, "61.33 38.67 5.29 30.42 1,322 714 2,766"),
+    ({"method":"PCMU"}, "64.33 35.67 25.18 35.32 903 0 903"),
+],
+    model="LeNet",
+    benchmark="CIFAR-10",
+    protocol="20% data removal",
+    notes="MCMC unlearning total is printed as 2,766 despite component times of 1,322 and 714. Fisher and NTK failed due to out of memory and have no per-metric scores.")
+
+coverage("Tables 1–4 cover all reported numerical rows. The merged out-of-memory messages in Table 4 were not expanded into individual scores. The paper compares errors to Retrain, so the errors carry no monotone direction.")

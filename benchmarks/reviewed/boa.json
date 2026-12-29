@@ -1,5 +1,24 @@
 {
   "js21L1V6ap": "Main text through the discussion on p. 9. Figure 3 gives synthetic query-family error and schedule comparisons. No main table of measured model scores. Appendix tables untranscribed.",
   "kEzHZvnAee": "Main Tables 1–3 compare resources, describe the trace inventory and define scaling-law inputs. Power and serving measurements are plotted in Figures 2–7. Appendix tables untranscribed.",
-  "khyAiOYkPl": "Section 6 on p. 9 compares Hessian approximations qualitatively and points to Appendix B for results. Main Table 1 defines the variants. Figure 2 plots Llama-3.2-1B KL and perplexity without printed point scores. Tables 2–7 are appendix only."
+  "khyAiOYkPl": "Section 6 on p. 9 compares Hessian approximations qualitatively and points to Appendix B for results. Main Table 1 defines the variants. Figure 2 plots Llama-3.2-1B KL and perplexity without printed point scores. Tables 2–7 are appendix only.",
+  "Q001": "Section 4, p. 5, Tables 1–2 evaluate unconditional image likelihood (bits per dimension) and the variational dequantization of input pixels. Neither table varies network precision.",
+  "Q006": "Section 4, pp. 6–9, Tables 1–4 measure storing compressed examples for later training, including ImageNet offline accuracy on reconstructed memories on p. 7. The quantized objects are replay data and transmitted scans, with no low-precision network comparison.",
+  "Q009": "Sections 5–6, pp. 7–8. Figures 3–4 plot GloVe1.2M nearest-neighbor recall and search throughput. No tabulated model quantization score or explicit model-precision result in the accompanying comparison.",
+  "Q010": "Section 5 pp. 7–8 Figures 1 and 2 show MNIST reconstruction from 1-bit measurements versus linear measurements. Bits refer to measurements, not to neural model precision. The per-pixel error appears only as a plot.",
+  "Q016": "Section 4.1 p. 6 Figure 3 plots Bayesian skip-gram Hits@10 against bitrate. Text says matching quality at less than half the bitrate, with no explicit matched score or operating point. Section 4.2 pp. 7–8 concerns image coding.",
+  "Q018": "Section 6, pp. 8–9 Figure 1 compares regression performance on cpusmall, phishing and german datasets. Costs and convergence appear as curves with no numerical operating point in the discussion.",
+  "Q019": "Pages 7–9 Figures 1–3 plot objectives and classification accuracy against hidden width or time on UCI datasets. No reported precision/accuracy table or explicit final test scores in the comparisons.",
+  "Q022": "Pages 8–9, Figures 4–6, concern quantization of persistence diagrams. The ORBIT5K classification percentages evaluate topological features without a model precision comparison.",
+  "Q028": "Table 1 p. 1 categorizes planning algorithms. Section 5 pp. 6–9 shows agent outcomes in Figures 4–6 and video predictions in Figures 7–8. The discrete representation encodes outcomes of planning, with no model precision benchmark.",
+  "Q034": "Figures 7–9 pp. 6–8 compare control success and returns with quantized actions. The 50% success observation on p. 6 is about action selection. No model precision or inference efficiency comparison.",
+  "Q043": "Table 1 p. 8 estimates slopes for measure quantization in kernel Stein discrepancy and maximum mean discrepancy. These are sample-set convergence statistics with no neural model or precision setting.",
+  "Q049": "Section 4.2 and Table 1 p. 6 use a VQ-VAE to encode subgoals. Tables 2–3 pp. 7–8 compare task success for search and imitation learning algorithms. No model precision comparison.",
+  "Q055": "Tables 1–2 pp. 8–9 evaluate graph coloring approximation, LP bounds and runtime on edge-colored hypergraphs. Rounding concerns discrete optimization of graph labels.",
+  "Q057": "Table 1 p. 2 gives asymptotic guarantees for private kernel density estimation. Figures 1–2 pp. 7–8 compare approximation error against budget or privacy. No precision-specific model evaluation.",
+  "Q076": "Tables 1–2 pp. 5–6 analyze tokenization and rankings. Tables 3–9 pp. 7–8 compare task quality and tokenizer settings for genomic sequence representations. No quantized model precision or deployment benchmark.",
+  "Q084": "Tables 1–3 pp. 7–8 report biological prediction tasks using a vector-quantized representation. The comparisons assess task-level prediction instead of neural weight, activation arithmetic or cache precision.",
+  "Q119": "Theorem 4.1 and the discussion on p. 7 give approximation guarantees for randomized rounding in eigenvalue augmentation. The paper provides neither quantized model experiments nor a neural precision benchmark.",
+  "Q145": "Table 1 p. 5 evaluates top-k accuracy of concept extractors. Tables 2–4 p. 7 evaluate explanations, bias classification and concept frequencies. Vector-quantized tokens are interpreted, with no quantized model precision or compression comparison.",
+  "Q153": "Sections 4–6 pp. 7–9 analyze smoothness, model-based augmentation and lower bounds for behavior cloning with quantized actions. The main text contains analytical bounds without a model benchmark."
 }

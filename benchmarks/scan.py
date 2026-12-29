@@ -66,7 +66,8 @@ def scan():
                 identity=x['title_check'] or x['match_basis']
                 status=x['source_type']
                 if 'arXiv' in status:
-                    version=x['arxiv_id'] or x['revision']
+                    stamp=re.search(r'/pdf/(\d{4}\.\d+v\d+)(?:\.pdf)?$',u)
+                    version=stamp[1] if stamp else (x['arxiv_id'] or x['revision'])
                 if x['text_sha256'] and digest(t.read_bytes())!=x['text_sha256']:
                     identity+=' (local text hash changed)'
         elif re.match(r'https://arxiv.org/abs/\d{4}\.\d+',u):

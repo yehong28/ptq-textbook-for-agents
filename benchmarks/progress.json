@@ -1,45 +1,47 @@
 {
   "catalog_entries": 2849,
   "cell_statuses": {
-    "expression": 7009,
-    "missing": 3426,
-    "nonfinite_or_failed": 192,
-    "numeric": 149675,
-    "oom": 177
+    "expression": 10699,
+    "missing": 4416,
+    "nonfinite_or_failed": 234,
+    "numeric": 182904,
+    "oom": 203
   },
-  "cells": 160479,
+  "cells": 198456,
   "cells_with_non_null_metadata": {
-    "activation_bits": 51854,
-    "benchmark": 160321,
-    "benchmark_version": 1669,
-    "calibration": 15108,
-    "checkpoint": 1230,
-    "direction": 158782,
-    "effective_bits": 20899,
-    "evaluator": 11314,
-    "format": 49589,
-    "group_size": 15199,
-    "hardware": 9509,
-    "kv_bits": 12065,
-    "method": 160471,
-    "metric": 160479,
-    "mixed_precision": 4667,
-    "model": 160342,
-    "notes": 32780,
-    "prompt": 1155,
-    "protocol": 60649,
-    "shots": 36907,
-    "split": 17646,
-    "training": 13706,
-    "unit": 56230,
-    "weight_bits": 80176
+    "activation_bits": 60138,
+    "benchmark": 198298,
+    "benchmark_version": 1913,
+    "calibration": 17258,
+    "checkpoint": 1540,
+    "direction": 194800,
+    "effective_bits": 25742,
+    "evaluator": 13269,
+    "format": 59184,
+    "group_size": 17995,
+    "hardware": 12548,
+    "kv_bits": 13405,
+    "method": 198448,
+    "metric": 198456,
+    "mixed_precision": 5854,
+    "model": 197687,
+    "notes": 53139,
+    "prompt": 2062,
+    "protocol": 82284,
+    "shots": 42736,
+    "split": 22377,
+    "training": 16736,
+    "unit": 72041,
+    "weight_bits": 93704
   },
-  "combined_jsonl_bytes": 142013650,
-  "combined_jsonl_sha256": "5bdaaad36c4a6db883a09b1b1e5fb1f4aea9b99d737cee3a0405eafd18b477d8",
+  "combined_jsonl_bytes": 177021374,
+  "combined_jsonl_sha256": "3bd4ebfd856b51f423560461a989d6f90109fbd6377b3a731a3bc586c4e5b9bd",
+  "core_cells": 14861,
   "core_method_states": {
     "partial": 69
   },
-  "distinct_paper_page_locators": 2015,
+  "core_numeric": 13521,
+  "distinct_paper_page_locators": 2653,
   "identified_texts": 2842,
   "missing_source_keys": [
     "UmfdN8rahl",
@@ -47,11 +49,11 @@
     "zX0LqTw80H"
   ],
   "states": {
-    "inspected": 58,
+    "inspected": 178,
     "missing": 3,
-    "partial": 827,
+    "partial": 1085,
     "reference": 4,
-    "screened": 1957
+    "screened": 1579
   },
   "states_by_source": {
     "OpenReview alternate archive": {
@@ -59,17 +61,16 @@
       "screened": 18
     },
     "OpenReview archive": {
-      "inspected": 29,
-      "partial": 359,
-      "screened": 1609
+      "inspected": 35,
+      "partial": 401,
+      "screened": 1561
     },
     "arXiv PDF": {
       "inspected": 13,
-      "partial": 169,
-      "screened": 68
+      "partial": 237
     },
     "arXiv work-level fallback": {
-      "screened": 1
+      "partial": 1
     },
     "author web article": {
       "partial": 1
@@ -81,12 +82,11 @@
       "missing": 3
     },
     "proceedings": {
-      "inspected": 16,
-      "partial": 297,
-      "screened": 260
+      "inspected": 129,
+      "partial": 444
     },
     "publisher PDF": {
-      "screened": 1
+      "inspected": 1
     }
   },
   "visual_locators": 4

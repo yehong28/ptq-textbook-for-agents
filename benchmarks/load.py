@@ -48,15 +48,34 @@ def load(key=None, **filters):
             yield record
 
 
+def load_core(**filters):
+    """Read every comparison in the core method papers, including their baselines."""
+    for source in records(BASE/'core.jsonl'):
+        if source['shard']:
+            yield from load(source['key'],**filters)
+
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--key',help='one source key from coverage.jsonl')
+    subset=parser.add_mutually_exclusive_group()
+    subset.add_argument('--key',help='one source key from coverage.jsonl')
+    subset.add_argument('--core',action='store_true',help='all results from the core method papers')
     parser.add_argument('--where',action='append',default=[],metavar='FIELD=VALUE')
     parser.add_argument('--limit',type=int,default=5)
     args=parser.parse_args()
-    filters=dict(x.split('=',1) for x in args.where)
+    filters={}
+    for text in args.where:
+        k,sep,v=text.partition('=')
+        if not sep or k not in FIELDS:
+            parser.error('Expected FIELD=VALUE with a field from schema.json')
+        if k in ('page','panel','row','column'):
+            if not re.fullmatch(r'[1-9]\d*',v):
+                parser.error(f'{k} needs a positive integer')
+            v=int(v)
+        filters[k]=v
     counts=Counter()
-    for i,record in enumerate(load(args.key,**filters)):
+    selection=load_core(**filters) if args.core else load(args.key,**filters)
+    for i,record in enumerate(selection):
         if i<args.limit:
             print(json.dumps(record,ensure_ascii=False))
         counts[record['status']]+=1

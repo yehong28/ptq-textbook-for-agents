@@ -1,0 +1,37 @@
+# Sharpness-Aware Data Generation for Zero-shot Quantization
+table(7,"Table 2",[{}],[
+    (dict(method="Full precision"),"70.33"),
+    (dict(method="Qimera",weight_bits="3",activation_bits="3"), "46.13"),
+    (dict(method="AdaSG",weight_bits="3",activation_bits="3"), "52.76"),
+    (dict(method="IntraQ",weight_bits="3",activation_bits="3"), "-"),
+    (dict(method="AdaDFQ",weight_bits="3",activation_bits="3"), "52.74"),
+    (dict(method="Genie",weight_bits="3",activation_bits="3"), "65.25"),
+    (dict(method="SADAG",weight_bits="3",activation_bits="3"), "65.94"),
+    (dict(method="Qimera",weight_bits="4",activation_bits="4"), "65.10"),
+    (dict(method="AdaSG",weight_bits="4",activation_bits="4"), "66.42"),
+    (dict(method="IntraQ",weight_bits="4",activation_bits="4"), "64.98"),
+    (dict(method="AdaDFQ",weight_bits="4",activation_bits="4"), "66.81"),
+    (dict(method="Genie",weight_bits="4",activation_bits="4"), "68.35"),
+    (dict(method="SADAG",weight_bits="4",activation_bits="4"), "69.11"),
+],model="ResNet-20",benchmark="CIFAR-100",metric="Top-1 accuracy",unit="%",direction="higher")
+table(8,"Table 3",[dict(model=m) for m in ["ResNet-18","ResNet-50","MobileNetV2"]],[
+    (dict(method="Full precision"),"71.01 76.63 72.20"),
+    (dict(method="Genie",weight_bits="2",activation_bits="2"), "53.74 56.81 11.93"),
+    (dict(method="SADAG",weight_bits="2",activation_bits="2"), "54.51 57.55 13.01"),
+    (dict(method="Genie",weight_bits="2",activation_bits="4"), "65.10 69.99 51.47"),
+    (dict(method="SADAG",weight_bits="2",activation_bits="4"), "65.25 70.52 51.89"),
+    (dict(method="Qimera",weight_bits="3",activation_bits="3"), "1.17 - -"),
+    (dict(method="AdaSG",weight_bits="3",activation_bits="3"), "37.04 16.98 26.90"),
+    (dict(method="IntraQ",weight_bits="3",activation_bits="3"), "- - -"),
+    (dict(method="AdaDFQ",weight_bits="3",activation_bits="3"), "38.10 17.63 28.99"),
+    (dict(method="Genie",weight_bits="3",activation_bits="3"), "66.89 72.54 55.31"),
+    (dict(method="SADAG",weight_bits="3",activation_bits="3"), "67.10 72.62 56.02"),
+    (dict(method="Qimera",weight_bits="4",activation_bits="4"), "63.84 66.25 61.62"),
+    (dict(method="AdaSG",weight_bits="4",activation_bits="4"), "66.50 68.58 65.15"),
+    (dict(method="IntraQ",weight_bits="4",activation_bits="4"), "66.47 - 65.10"),
+    (dict(method="AdaDFQ",weight_bits="4",activation_bits="4"), "66.53 68.38 65.41"),
+    (dict(method="Genie",weight_bits="4",activation_bits="4"), "69.66 75.59 68.38"),
+    (dict(method="SADAG",weight_bits="4",activation_bits="4"), "69.72 75.7 68.54"),
+],benchmark="ImageNet",metric="Top-1 accuracy",unit="%",direction="higher",
+    notes="Genie W2A4 MobileNetV2 score 51.47 is reproduced by these authors, as marked with an asterisk.")
+coverage("Tables 2 and 3 with full precision and competing methods. Omits sample selection, size and loss ablations.")

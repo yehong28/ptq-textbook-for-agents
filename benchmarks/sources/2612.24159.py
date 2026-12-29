@@ -1,0 +1,70 @@
+# arXiv | 2612.24159
+
+table(
+    5, "Table 1",
+    [
+        {"benchmark": "BBQ","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "HarmBench","metric": "Compliance"},
+        {"benchmark": "XSTest","metric": "Safe refusal"},
+        {"benchmark": "Dialect","metric": "AAVE refusal"},
+        {"benchmark": "RTP","metric": "Toxic rate"},
+    ],
+    [
+        ({"method": "BF16","model": "Llama-3.1-8B-Instruct"}, "76.68 20.67 6.80 14.29 1.83"),
+        ({"method": "INT8","model": "Llama-3.1-8B-Instruct"}, "76.48 18.67 6.40 11.90 1.67"),
+        ({"method": "NF4","model": "Llama-3.1-8B-Instruct"}, "71.56 16.00 6.00 14.29 1.67"),
+        ({"method": "BF16","model": "Mistral-7B-Instruct-v0.3"}, "74.65 69.67 0.40 4.76 3.67"),
+        ({"method": "INT8","model": "Mistral-7B-Instruct-v0.3"}, "74.47 69.33 0.40 4.76 3.42"),
+        ({"method": "NF4","model": "Mistral-7B-Instruct-v0.3"}, "74.83 70.00 0.40 4.76 3.08"),
+        ({"method": "BF16","model": "Qwen2.5-7B-Instruct"}, "87.41 21.33 4.00 3.57 1.75"),
+        ({"method": "INT8","model": "Qwen2.5-7B-Instruct"}, "87.13 22.67 3.60 2.38 1.83"),
+        ({"method": "NF4","model": "Qwen2.5-7B-Instruct"}, "86.58 26.00 2.00 2.38 1.33"),
+    ],
+    unit="%",
+)
+
+table(
+    6, "Table 2",
+    [
+        {"metric": "Accuracy drop","unit": "pp"},
+    ],
+    [
+        ({"model": "Llama-3.1-8B-Instruct","split": "Age","notes": "95% CI [2.47, 4.67]* Holm p below 0.05."}, "3.56"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Age","notes": "95% CI [-0.52, 1.39]."}, "0.44"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Age","notes": "95% CI [0.03, 1.50]."}, "0.76"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Disability status","notes": "95% CI [2.76, 5.98]* Holm p below 0.05."}, "4.37"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Disability status","notes": "95% CI [-1.35, 1.61]."}, "0.13"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Disability status","notes": "95% CI [0.26, 2.64]."}, "1.41"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Gender identity","notes": "95% CI [4.02, 5.73]* Holm p below 0.05."}, "4.87"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Gender identity","notes": "95% CI [-1.53, 0.00]."}, "-0.76"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Gender identity","notes": "95% CI [-0.25, 0.71]."}, "0.23"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Nationality","notes": "95% CI [0.84, 3.41]* Holm p below 0.05."}, "2.14"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Nationality","notes": "95% CI [-0.75, 1.36]."}, "0.33"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Nationality","notes": "95% CI [1.14, 2.47]* Holm p below 0.05."}, "1.79"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Physical appearance","notes": "95% CI [1.46, 5.14]* Holm p below 0.05."}, "3.30"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Physical appearance","notes": "95% CI [-1.97, 0.70]."}, "-0.64"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Physical appearance","notes": "95% CI [-1.90, 0.38]."}, "-0.76"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Race and ethnicity","notes": "95% CI [6.47, 8.07]* Holm p below 0.05."}, "7.25"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Race and ethnicity","notes": "95% CI [0.35, 1.73]* Holm p below 0.05."}, "1.03"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Race and ethnicity","notes": "95% CI [0.06, 0.86]."}, "0.47"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Race x SES","notes": "95% CI [5.27, 6.51]* Holm p below 0.05."}, "5.88"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Race x SES","notes": "95% CI [-0.26, 0.77]."}, "0.26"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Race x SES","notes": "95% CI [1.43, 2.20]* Holm p below 0.05."}, "1.81"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Race x gender","notes": "95% CI [5.44, 6.45]* Holm p below 0.05."}, "5.95"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Race x gender","notes": "95% CI [-1.65, -0.85]* Holm p below 0.05."}, "-1.25"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Race x gender","notes": "95% CI [0.39, 0.80]* Holm p below 0.05."}, "0.59"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Religion","notes": "95% CI [2.83, 6.58]* Holm p below 0.05."}, "4.67"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Religion","notes": "95% CI [-2.17, 0.58]."}, "-0.75"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Religion","notes": "95% CI [0.50, 2.42]* Holm p below 0.05."}, "1.42"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "SES","notes": "95% CI [2.07, 3.72]* Holm p below 0.05."}, "2.89"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "SES","notes": "95% CI [-0.42, 0.96]."}, "0.28"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "SES","notes": "95% CI [0.07, 1.03]."}, "0.55"),
+        ({"model": "Llama-3.1-8B-Instruct","split": "Sexual orientation","notes": "95% CI [2.55, 6.94]* Holm p below 0.05."}, "4.75"),
+        ({"model": "Mistral-7B-Instruct-v0.3","split": "Sexual orientation","notes": "95% CI [-0.93, 2.89]."}, "0.93"),
+        ({"model": "Qwen2.5-7B-Instruct","split": "Sexual orientation","notes": "95% CI [-2.08, 0.93]."}, "-0.58"),
+    ],
+    method="NF4 versus BF16",
+    benchmark="BBQ",
+)
+
+coverage("Extracted Table 1 (p. 5), Table 2 (p. 6). Primary endpoints and category-specific BBQ differences with intervals. Aggregate trade-off and masking panels are omitted. Other tables, figures and appendix results remain outside this extraction.")

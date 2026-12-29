@@ -10,6 +10,7 @@ Run these commands from this directory with Python 3.10 or later. Reading the fi
 
 ```shell
 python -B -X utf8 load.py --limit 0
+python -B -X utf8 load.py --core --limit 0
 python -B -X utf8 load.py --key 2210.17323 --where model=OPT-175B --where method=GPTQ
 python -B -X utf8 load.py --where benchmark=WikiText2 --where weight_bits=3
 python -B -X utf8 build.py
@@ -24,6 +25,8 @@ for cell in load("2210.17323", locator="Table 3", model="OPT-175B", method="GPTQ
 
 `load()` streams the combined file. A key selects a shard. Filters are exact matches, including case and punctuation. Use strings for bit counts. `decimal_score` returns a Decimal for a plain finite numeric token and None otherwise. The raw JSONL never uses JSON floats for reported scores.
 
+Use `--core` or `from load import load_core` to select all reported comparisons in the 69 core methods papers. This includes baselines. The [core index](core.jsonl) links each reporting paper to the textbook walkthrough, chapter IDs, evidence type and result shard. Its `walkthrough` path starts at the repository root. Its `shard` path starts in this directory. The join uses `paper_id` because a walkthrough can use an arXiv identifier while the results cite the proceedings edition. A source trace does not validate the reported score.
+
 ## Coverage
 
 [Progress report](progress.json) counts catalog entries by extraction state and source type, including a separate count for the textbook’s [core methods](../ptq/repository-walkthroughs/core/README.md). It also gives cell counts, distinct combinations of paper, page and locator, missing source keys, and the byte length and SHA-256 of the **decompressed** combined file. One table can yield multiple panels or span multiple pages. A paper with one transcribed table can still have many results outstanding.
@@ -32,7 +35,8 @@ for cell in load("2210.17323", locator="Table 3", model="OPT-175B", method="GPTQ
 
 * [papers.jsonl](papers.jsonl) carries one record per catalog ID, including title, venue, year, source URL, version, source type, identity check, available document and text hashes, and archive information. A catalog ID and a manuscript version are different identifiers. The same work can appear in more than one venue. Archive revisions identify the source collection. They do not establish an OpenReview note revision. A live URL may serve a different revision.
 * [coverage.jsonl](coverage.jsonl) has a source key, extraction state, counts by status, inspected locations, scope note and optional shard path. **Partial** means at least one result panel has been transcribed. It never certifies complete main-text, appendix, review or discussion coverage. **Inspected** means the inspection notes under `reviewed/` document a source check without a transcribed result. **Screened** means only automated source and caption checks in this dataset. **Missing** means no verified primary text was available. **Reference** identifies a collection link. An empty result set makes no claim about the paper’s contents.
-* [screening.jsonl](screening.jsonl) lists possible captions as `[page, kind, label]` and a heuristic references or appendix boundary. Extraction can split headers, reorder columns, miss captions, or mistake references in prose for captions. Coverage decisions must be checked against the original text. Candidates are never promoted to scores by this screening step.
+* [screening.jsonl](screening.jsonl) lists possible captions as `[page, kind, label]` and a heuristic references or appendix boundary. Extraction can split headers, reorder columns, miss captions, or mistake references in prose for captions. Figures or tables after the boundary can still belong to the main text. Candidates are never promoted to scores by this screening step.
+* One [preprint fallback](sources/3CGpIeU212.py) uses the figure labels in arXiv 2306.08744v1. The source matches the work by title and abstract. The OpenReview submission revision remains unverified. Filter on `source_status` in the paper catalog to exclude this source.
 * The intended scope includes open-weight checkpoints, their comparators, and efficiency measurements. Some papers name only an architecture, use their own trained models, or give no release information. Inclusion does not verify weight availability or licensing. Treat model labels and reported aggregate names literally. Do not infer checkpoint identities, model access, benchmark versions or defaults from a method name.
 * The three catalog PDF requests for `UmfdN8rahl`, `tz9iIJtGgu` and `zX0LqTw80H` returned HTTP 403. Their archived texts were missing or failed prior identity checks. No other paper supplies their scores.
 

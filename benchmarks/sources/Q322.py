@@ -27,4 +27,17 @@ table(
     hardware="NVIDIA A40",
 )
 
-coverage("Extracted Table 1 (p. 6). The manifest uses GPT3.int8(), while the manuscript title uses LLM.int8(). The language-modeling models are the fairseq transformers described on p. 5. Hardware feasibility and plotted zero-shot results are not transcribed. Other tables, figures and appendix results remain outside this extraction.")
+table(10,"Table 2", [dict(metric="Listed GPU memory",unit="GB")],[
+    (dict(method=m,weight_bits=b,model=model,hardware=device+" "+size+" GB",protocol=kind),size)
+    for kind,device,size,quant,fp in [
+        ("Enterprise","8x A100","80","OPT-175B / BLOOM","OPT-175B / BLOOM"),
+        ("Enterprise","8x A100","40","OPT-175B / BLOOM","OPT-66B"),
+        ("Academic server","8x RTX 3090","24","OPT-175B / BLOOM","OPT-66B"),
+        ("Academic desktop","4x RTX 3090","24","OPT-66B","OPT-30B"),
+        ("Paid Cloud","Colab Pro","15","OPT-13B","GPT-J-6B"),
+        ("Free Cloud","Colab","12","T0/T5-11B","GPT-2 1.3B"),
+    ]
+    for m,b,model in [("LLM.int8()","8",quant),("16-bit","16",fp)]
+],benchmark="Largest model that can be run",
+    notes="Capacity of the listed GPU configuration. Model column gives the authors' largest feasible model label. No peak memory or minimum requirement was measured here.")
+coverage("Tables 1 and 2. The manifest uses GPT3.int8(), while the manuscript title uses LLM.int8(). The language-modeling models are the fairseq transformers described on p. 5. Plotted zero-shot results, remaining prose and appendix results are excluded.")

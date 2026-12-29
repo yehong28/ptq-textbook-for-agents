@@ -15,11 +15,13 @@ def encode(item):
 
 
 def classify(value):
+    if value=="\\":
+        return 'missing'
     if value is None or value.strip().lower() in {'','-','–','—','−','n/a','na','n.a.','/','n.r.','--','…'}:
         return 'missing'
     if value.strip().lower() in {'oom','o.o.m.','out of memory'}:
         return 'oom'
-    if value.strip().lower() in {'nan','dvg','dnc','inf','-inf','∞','×','explode','✗','div†','fail','failed'}:
+    if value.strip().lower() in {'nan','dvg','dnc','inf','-inf','∞','×','explode','✗','div†','fail','failed','diverge','div.'}:
         return 'nonfinite_or_failed'
     if value.strip().lower()=='n/a∗':
         return 'missing'
@@ -49,9 +51,16 @@ def parse(meta):
                 assert d.get('direction') in {None,'higher','lower'}
                 assert all(x is None or isinstance(x,str) for x in [*d.values(),v]),(key,d,v)
                 status=classify(v)
+                if status=='expression':
+                    assert not v.startswith(("'",'"')) and not v.endswith(("'",'"')),(key,locator,v)
+                    assert re.search(r'\d',v) or v in {'✓','False','censored [censored, censored]'},(key,locator,v)
+                if v=='False' and 'unsupported hardware' in (d.get('notes') or ''):
+                    status='missing'
                 if v and v.lower()=='inf' and 'Inf means >100' in (d.get('notes') or ''):
                     status='expression'
                 if v and v.lower()=='n.a.' and 'diverg' in (d.get('notes') or '').lower():
+                    status='nonfinite_or_failed'
+                if v=='–' and 'A dash indicates divergent inference' in (d.get('notes') or ''):
                     status='nonfinite_or_failed'
                 record=dict(id=f'{key}/{panel}/{i}/{j}',**{k:meta[k] for k in
                     ('paper_id','version','source_url','pdf_sha256','text_sha256')},
@@ -94,6 +103,11 @@ def validate_pages(meta,rows,paths,visual):
             # The mean and its smaller, subscript SD sometimes touch in PDF text.
             sd=re.search(r'Standard deviation (\d+\.\d+)',r['notes'] or '')
             if sd and token+sd[1] in pages[page]:
+                continue
+            # Fused subscripts in the Monte Carlo simulations. Check each error
+            # against the correct coverage or shortfall column.
+            mc=re.search(r'Monte Carlo standard errors from subscripts, coverage (\d+\.\d+), shortfall (\d+\.\d+)',r['notes'] or '')
+            if mc and r['column'] in (1,2) and token+mc[r['column']] in pages[page]:
                 continue
             # Superscripted accuracy loss can immediately follow the printed score.
             loss=re.search(r'Reported loss (\d+\.\d+%↓)',r['notes'] or '')
@@ -184,14 +198,29 @@ def build(write=False,check_source=False):
     assert next(combined_rows,None) is None
     states=Counter(r['state'] for r in manifest)
     with (BASE.parent/'ptq/repository-walkthroughs/core/catalog.tsv').open(encoding='utf8') as fp:
-        core={r['paper_id'] for r in csv.DictReader(fp,delimiter='\t') if r['category']=='method'}
-    assert core<={r['paper_id'] for r in manifest}
+        entries=[r for r in csv.DictReader(fp,delimiter='\t') if r['category']=='method']
+    core={r['paper_id']:r for r in entries}
+    assert len(core)==len(entries) and core.keys()<={r['paper_id'] for r in manifest}
+    crosswalk=[]
+    for source in manifest:
+        pid=source['paper_id']
+        if pid not in core:
+            continue
+        item=core[pid]
+        assert (BASE.parent/item['source']).is_file()
+        crosswalk.append(dict(paper_id=pid,key=source['key'],title=item['title'],
+            walkthrough=item['source'],chapters=item['chapters'].split(','),
+            evidence=item['evidence'],state=source['state'],shard=source['shard'],
+            cells=source['cells'],numeric=source['numeric']))
+    write_or_check(BASE/'core.jsonl',b''.join(map(encode,crosswalk)),write)
     by_source={}
     for entry in manifest:
         by_source.setdefault(entry['source_status'],Counter())[entry['state']]+=1
     report=dict(catalog_entries=len(manifest),states=states,
                 identified_texts=sum(bool(p['text_sha256']) for p in papers),
                 core_method_states=Counter(r['state'] for r in manifest if r['paper_id'] in core),
+                core_cells=sum(r['cells'] for r in crosswalk),
+                core_numeric=sum(r['numeric'] for r in crosswalk),
                 states_by_source=by_source,
                 missing_source_keys=[r['key'] for r in manifest if r['state']=='missing'],
                 cells=len(ids),cell_statuses=summary,

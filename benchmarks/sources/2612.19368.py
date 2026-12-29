@@ -1,0 +1,148 @@
+# arXiv | 2612.19368
+
+table(
+    7, "Table 1",
+    [
+        {"model": "Llama-3.1-8B-Instruct"},
+        {"model": "Llama-3.1-70B-Instruct"},
+    ],
+    [
+        ({"method": "FP16","effective_bits": "16","format": "FP16"}, "73.97 78.99"),
+        ({"method": "GPTQ†","effective_bits": "2.25","format": "2-bit"}, "37.53 57.38"),
+        ({"method": "QuIP†","effective_bits": "2.25","format": "2-bit"}, "39.20 61.57"),
+        ({"method": "GSQ† (block-wise)","effective_bits": "2.13","format": "2-bit"}, "65.54 74.45"),
+        ({"method": "SignRoundV2","effective_bits": "2.125","format": "2-bit"}, "65.30 75.45"),
+        ({"method": "ReCast+GPTQ","effective_bits": "2.125","format": "2-bit"}, "66.08 75.60"),
+        ({"method": "ReCast+SRV2","effective_bits": "2.125","format": "2-bit"}, "66.21 75.53"),
+        ({"method": "ReCast+GPTQ, asym","effective_bits": "2.25","format": "2-bit"}, "67.07 76.98"),
+        ({"method": "ReCast+SRV2, asym","effective_bits": "2.25","format": "2-bit"}, "68.57 76.71"),
+        ({"method": "SignRoundV2","effective_bits": "1.71","format": "Ternary"}, "60.31 70.95"),
+        ({"method": "ReCast+GPTQ","effective_bits": "1.71","format": "Ternary"}, "59.93 72.66"),
+        ({"method": "ReCast+SRV2","effective_bits": "1.71","format": "Ternary"}, "62.09 73.21"),
+        ({"method": "GPTQ†","effective_bits": "3.25","format": "3-bit"}, "59.18 77.01"),
+        ({"method": "QuIP†","effective_bits": "3.25","format": "3-bit"}, "71.02 77.51"),
+        ({"method": "GSQ†","effective_bits": "3.13","format": "3-bit"}, "72.32 77.99"),
+        ({"method": "ReCast+GPTQ","effective_bits": "3.125","format": "3-bit"}, "72.74 78.63"),
+        ({"method": "ReCast+SRV2","effective_bits": "3.125","format": "3-bit"}, "72.70 -"),
+    ],
+    benchmark="Five-task average",
+    metric="Accuracy",
+    direction="higher",
+    unit="%",
+    group_size="128",
+    training="Without end-to-end refinement",
+    notes="† denotes values from GSQ. Two bpw values in a row correspond to 8B / 70B.",
+)
+
+table(
+    7, "Table 2",
+    [
+        {"model": "Llama-3.1-8B-Instruct"},
+        {"model": "Llama-3.1-70B-Instruct"},
+    ],
+    [
+        ({"method": "EfficientQAT†","effective_bits": "2.25","format": "2-bit"}, "63.79 71.43"),
+        ({"method": "GSQ†","effective_bits": "2.13","format": "2-bit"}, "68.55 75.57"),
+        ({"method": "SignRoundV2","effective_bits": "2.125","format": "2-bit"}, "67.80 76.72"),
+        ({"method": "ReCast+GPTQ","effective_bits": "2.125","format": "2-bit"}, "67.93 77.14"),
+        ({"method": "ReCast+SRV2","effective_bits": "2.125","format": "2-bit"}, "67.58 76.82"),
+        ({"method": "ReCast+GPTQ, asym","effective_bits": "2.25","format": "2-bit"}, "68.77 77.63"),
+        ({"method": "ReCast+SRV2, asym","effective_bits": "2.25","format": "2-bit"}, "69.69 77.19"),
+        ({"method": "GSQ†","effective_bits": "1.71","format": "Ternary"}, "63.44 -"),
+        ({"method": "SignRoundV2","effective_bits": "1.71","format": "Ternary"}, "63.83 74.52"),
+        ({"method": "ReCast+GPTQ","effective_bits": "1.71","format": "Ternary"}, "63.12 75.52"),
+        ({"method": "ReCast+SRV2","effective_bits": "1.71","format": "Ternary"}, "64.56 75.32"),
+        ({"method": "EfficientQAT†","effective_bits": "3.25","format": "3-bit"}, "72.02 77.40"),
+        ({"method": "ReCast+GPTQ","effective_bits": "3.125","format": "3-bit"}, "73.00 79.17"),
+        ({"method": "PV-Tuning†, 2-bit","effective_bits": "2.27 / 2.07","format": "Other formats"}, "69.83 76.27"),
+        ({"method": "QTIP†, 2-bit","effective_bits": "2.00","format": "Other formats"}, "69.88 77.25"),
+        ({"method": "QTIP†, 3-bit","effective_bits": "3.00","format": "Other formats"}, "72.81 78.17"),
+    ],
+    benchmark="Five-task average",
+    metric="Accuracy",
+    direction="higher",
+    unit="%",
+    group_size="128",
+    training="After scale refinement",
+    notes="† denotes values from GSQ. Two bpw values in a row correspond to 8B / 70B.",
+)
+
+table(
+    8, "Table 3",
+    [
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%","model": "Qwen3-1.7B"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower","model": "Qwen3-1.7B"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower","model": "Qwen3-1.7B"},
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%","model": "Qwen3-4B"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower","model": "Qwen3-4B"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower","model": "Qwen3-4B"},
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%","model": "Qwen3-8B"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower","model": "Qwen3-8B"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower","model": "Qwen3-8B"},
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%","model": "Qwen3-14B"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower","model": "Qwen3-14B"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower","model": "Qwen3-14B"},
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%","model": "Qwen3-32B"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower","model": "Qwen3-32B"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower","model": "Qwen3-32B"},
+    ],
+    [
+        ({"method": "BF16"}, "62.54 9.40 15.42 66.72 7.90 13.31 69.07 7.00 11.91 71.75 6.38 10.99 71.49 7.61 12.45"),
+        ({"method": "GPTQ†","weight_bits": "2"}, "36.74 441.7 1301 42.54 27.75 72.68 41.40 32.88 89.37 41.67 40.98 125.9 52.77 35.95 553.2"),
+        ({"method": "AWQ†","weight_bits": "2"}, "37.37 2.5e7 2.7e7 36.61 1.9e7 2.1e7 37.86 3.4e7 2.8e7 37.50 2.1e7 1.9e7 36.57 5.1e6 4.4e6"),
+        ({"method": "LDLQ†","weight_bits": "2"}, "36.52 442.0 1280 42.64 29.78 72.96 41.21 35.00 89.64 41.61 42.31 151.3 51.20 23.21 4690"),
+        ({"method": "ADMM-Q†","weight_bits": "2"}, "37.62 42.72 252.5 43.01 24.04 66.07 47.06 17.69 45.31 51.58 12.62 36.45 55.65 18.15 50.00"),
+        ({"method": "SignRoundV2","weight_bits": "2"}, "48.26 15.65 52.24 52.31 14.05 37.20 56.63 11.16 33.11 60.36 9.30 25.72 67.01 10.33 26.75"),
+        ({"method": "ReCast+GPTQ","weight_bits": "2"}, "47.32 16.96 46.07 53.86 12.03 30.41 57.98 10.49 26.32 61.55 9.12 21.88 66.15 10.63 23.08"),
+        ({"method": "ReCast+SRV2","weight_bits": "2"}, "49.69 14.17 43.50 55.56 11.15 30.23 56.78 9.76 26.99 62.83 8.77 24.91 67.83 10.00 24.83"),
+        ({"method": "SqueezeLLM†","weight_bits": "2"}, "42.02 154.1 240.1 51.33 22.81 35.60 57.07 15.07 24.94 60.91 10.73 17.78 66.51 12.82 19.94"),
+        ({"method": "ADMM-Q+SqueezeLLM†","weight_bits": "2"}, "46.49 17.28 47.34 55.02 11.80 26.06 58.55 9.66 19.16 62.83 8.37 16.21 68.25 10.07 17.64"),
+    ],
+    protocol="Per channel",
+    notes="† from ADMM-Q.",
+)
+
+table(
+    8, "Table 4",
+    [
+        {"benchmark": "Nine-task average","metric": "Accuracy","direction": "higher","unit": "%"},
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower"},
+    ],
+    [
+        ({"method": "BF16"}, "71.75 6.38"),
+        ({"method": "GPTQ†","weight_bits": "3"}, "64.73 9.50"),
+        ({"method": "AWQ†","weight_bits": "3"}, "53.45 14.34"),
+        ({"method": "LDLQ†","weight_bits": "3"}, "63.94 9.47"),
+        ({"method": "ADMM-Q†","weight_bits": "3"}, "66.53 8.16"),
+        ({"method": "ReCast+GPTQ","weight_bits": "3"}, "69.80 6.90"),
+    ],
+    model="Qwen3-14B",
+    protocol="Per channel",
+    notes="† from ADMM-Q.",
+)
+
+table(
+    8, "Table 5",
+    [
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","shots": "5","unit": "%"},
+    ],
+    [
+        ({"model": "Llama-3.1-8B","method": "Full prec."}, "68.18"),
+        ({"model": "Llama-3.1-8B","format": "2-bit","method": "SignRoundV2"}, "50.78"),
+        ({"model": "Llama-3.1-8B","format": "2-bit","method": "ReCast+SRV2"}, "54.90"),
+        ({"model": "Llama-3.1-8B","format": "ternary","method": "SignRoundV2"}, "41.47"),
+        ({"model": "Llama-3.1-8B","format": "ternary","method": "ReCast+SRV2"}, "44.12"),
+        ({"model": "Llama-3-8B","method": "Full prec."}, "65.40"),
+        ({"model": "Llama-3-8B","format": "2-bit","method": "SignRoundV2"}, "44.35"),
+        ({"model": "Llama-3-8B","format": "2-bit","method": "ReCast+SRV2"}, "49.59"),
+        ({"model": "Qwen3-8B","method": "Full prec."}, "76.83"),
+        ({"model": "Qwen3-8B","format": "2-bit","method": "SignRoundV2"}, "42.40"),
+        ({"model": "Qwen3-8B","format": "2-bit","method": "ReCast+SRV2"}, "44.54"),
+        ({"model": "Qwen3-14B","method": "Full prec."}, "80.50"),
+        ({"model": "Qwen3-14B","format": "2-bit","method": "SignRoundV2"}, "54.06"),
+        ({"model": "Qwen3-14B","format": "2-bit","method": "ReCast+SRV2"}, "57.11"),
+    ],
+    training="Without end-to-end refinement",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 7), Table 3 (p. 8), Table 4 (p. 8), Table 5 (p. 8). Scale-refinement and per-channel panels are kept separate. MMLU references appear once per model. Initialization, cost and component controls are omitted. Other tables, figures and appendix results remain outside this extraction.")

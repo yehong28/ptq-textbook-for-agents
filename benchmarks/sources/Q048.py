@@ -1,0 +1,26 @@
+# Straightening Out the Straight-Through Estimator: Overcoming Optimization Challenges in Vector Quantized Networks
+table(8,"Table 3",[dict(metric="MSE (10⁻³)",direction="lower"),dict(metric="Perplexity",direction="higher"),dict(metric="LPIPS (10⁻¹)",direction="lower")],[
+    (dict(method="VQVAE",benchmark="CIFAR10"), "5.65 14.0 5.43"),
+    (dict(method="VQVAE + l2",benchmark="CIFAR10"), "3.21 57.0 3.64"),
+    (dict(method="VQVAE + replace",benchmark="CIFAR10"), "4.07 109.8 4.30"),
+    (dict(method="VQVAE + l2 + replace",benchmark="CIFAR10"), "3.24 115.6 3.56"),
+    (dict(method="SQVAE",benchmark="CIFAR10"), "3.36 769.3 3.99"),
+    (dict(method="Gumbel-VQVAE",benchmark="CIFAR10"), "6.16 20.3 5.73"),
+    (dict(method="VQVAE + Affine",benchmark="CIFAR10"), "5.15 69.5 5.18"),
+    (dict(method="VQVAE + OPT",benchmark="CIFAR10"), "4.73 15.5 4.82"),
+    (dict(method="VQVAE + Affine + OPT",benchmark="CIFAR10"), "4.00 79.3 4.36"),
+    (dict(method="VQVAE + Affine + OPT + replace",benchmark="CIFAR10"), "1.81 290.9 2.56"),
+    (dict(method="VQVAE + Affine + OPT + replace + l2",benchmark="CIFAR10"), "1.74 608.6 2.27"),
+    (dict(method="VQVAE",benchmark="CelebA"), "10.02 16.2 2.71"),
+    (dict(method="VQVAE + l2",benchmark="CelebA"), "6.49 188.7 1.82"),
+    (dict(method="VQVAE + replace",benchmark="CelebA"), "4.77 676.4 1.55"),
+    (dict(method="VQVAE + l2 + replace",benchmark="CelebA"), "4.93 861.7 1.47"),
+    (dict(method="SQVAE",benchmark="CelebA"), "9.17 769.1 2.68"),
+    (dict(method="Gumbel-VQVAE",benchmark="CelebA"), "7.34 96.7 2.30"),
+    (dict(method="VQVAE + Affine",benchmark="CelebA"), "7.47 112.6 2.22"),
+    (dict(method="VQVAE + OPT",benchmark="CelebA"), "7.78 30.5 2.25"),
+    (dict(method="VQVAE + Affine + OPT",benchmark="CelebA"), "6.60 186.6 1.82"),
+    (dict(method="VQVAE + Affine + OPT + replace",benchmark="CelebA"), "3.84 650.4 1.35"),
+    (dict(method="VQVAE + Affine + OPT + replace + l2",benchmark="CelebA"), "4.42 872.6 1.36"),
+],model="Takida et al. (2022) base architecture",split="test")
+coverage("Image reconstruction in Table 3. Omits classification ablation and collapse prevention.")

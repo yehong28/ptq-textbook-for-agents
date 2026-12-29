@@ -1,0 +1,63 @@
+# Q345  Disentanglement via Latent Quantization
+
+table(8, "Table 1", [
+    {"benchmark":"Aggregated","metric":"InfoM"},
+    {"benchmark":"Aggregated","metric":"InfoE"},
+    {"benchmark":"Aggregated","metric":"InfoC"},
+    {"benchmark":"Shapes3D","metric":"InfoM"},
+    {"benchmark":"Shapes3D","metric":"InfoE"},
+    {"benchmark":"Shapes3D","metric":"InfoC"},
+    {"benchmark":"MPI3D","metric":"InfoM"},
+    {"benchmark":"MPI3D","metric":"InfoE"},
+    {"benchmark":"MPI3D","metric":"InfoC"},
+    {"benchmark":"Falcor3D","metric":"InfoM"},
+    {"benchmark":"Falcor3D","metric":"InfoE"},
+    {"benchmark":"Falcor3D","metric":"InfoC"},
+    {"benchmark":"Isaac3D","metric":"InfoM"},
+    {"benchmark":"Isaac3D","metric":"InfoE"},
+    {"benchmark":"Isaac3D","metric":"InfoC"},
+], [
+    ({"method":"AE","model":"AE"}, "0.40 0.81 0.26 0.41 0.98 0.28 0.37 0.72 0.36 0.39 0.74 0.20 0.42 0.80 0.21"),
+    ({"method":"β-VAE","model":"β-VAE"}, "0.59 0.81 0.55 0.59 0.99 0.49 0.45 0.71 0.51 0.71 0.73 0.70 0.60 0.80 0.51"),
+    ({"method":"β-TCVAE","model":"β-TCVAE"}, "0.58 0.72 0.59 0.61 0.82 0.62 0.51 0.60 0.57 0.66 0.74 0.71 0.54 0.70 0.46"),
+    ({"method":"BioAE","model":"BioAE"}, "0.54 0.75 0.36 0.56 0.98 0.44 0.45 0.66 0.36 0.54 0.73 0.31 0.63 0.65 0.33"),
+    ({"method":"VQ-VAE","model":"VQ-VAE"}, "0.58 0.81 0.39 0.72 0.97 0.47 0.43 0.57 0.22 0.61 0.83 0.42 0.57 0.87 0.45"),
+    ({"method":"QLAE (ours)","model":"QLAE (ours)"}, "0.76 0.84 0.50 0.95 0.99 0.55 0.61 0.63 0.51 0.71 0.77 0.44 0.78 0.97 0.49"),
+    ({"method":"InfoWGAN-GP","model":"InfoWGAN-GP"}, "0.50 0.57 0.29 0.61 0.78 0.41 0.43 0.40 0.20 0.44 0.60 0.30 0.53 0.51 0.24"),
+    ({"method":"QLInfoWGAN-GP (ours)","model":"QLInfoWGAN-GP (ours)"}, "0.63 0.59 0.47 0.73 0.75 0.48 0.62 0.51 0.37 0.54 0.53 0.56 0.63 0.58 0.49"),
+],
+    direction="higher",
+    protocol="Disentanglement",
+    notes="The paper filters autoencoder variants for near-perfect data reconstruction and compares InfoGANs separately.")
+
+table(8, "Table 1", [
+    {"benchmark":"Aggregated","metric":"DCI D"},
+    {"benchmark":"Aggregated","metric":"DCI I"},
+    {"benchmark":"Aggregated","metric":"DCI C"},
+    {"benchmark":"Shapes3D","metric":"DCI D"},
+    {"benchmark":"Shapes3D","metric":"DCI I"},
+    {"benchmark":"Shapes3D","metric":"DCI C"},
+    {"benchmark":"MPI3D","metric":"DCI D"},
+    {"benchmark":"MPI3D","metric":"DCI I"},
+    {"benchmark":"MPI3D","metric":"DCI C"},
+    {"benchmark":"Falcor3D","metric":"DCI D"},
+    {"benchmark":"Falcor3D","metric":"DCI I"},
+    {"benchmark":"Falcor3D","metric":"DCI C"},
+    {"benchmark":"Isaac3D","metric":"DCI D"},
+    {"benchmark":"Isaac3D","metric":"DCI I"},
+    {"benchmark":"Isaac3D","metric":"DCI C"},
+], [
+    ({"method":"AE","model":"AE"}, "0.12 0.81 0.10 0.11 0.82 0.08 0.15 0.83 0.14 0.08 0.76 0.07 0.13 0.85 0.10"),
+    ({"method":"β-VAE","model":"β-VAE"}, "0.37 0.89 0.30 0.61 0.99 0.47 0.31 0.83 0.27 0.32 0.84 0.28 0.23 0.88 0.19"),
+    ({"method":"β-TCVAE","model":"β-TCVAE"}, "0.31 0.87 0.27 0.46 0.99 0.38 0.22 0.77 0.21 0.36 0.90 0.33 0.19 0.84 0.16"),
+    ({"method":"BioAE","model":"BioAE"}, "0.29 0.86 0.23 0.33 0.93 0.25 0.24 0.79 0.19 0.21 0.81 0.17 0.38 0.91 0.31"),
+    ({"method":"VQ-VAE","model":"VQ-VAE"}, "0.28 0.79 0.27 0.40 0.84 0.34 0.09 0.63 0.14 0.30 0.79 0.29 0.33 0.89 0.31"),
+    ({"method":"QLAE (ours)","model":"QLAE (ours)"}, "0.59 0.95 0.47 0.81 0.99 0.61 0.36 0.85 0.36 0.50 0.96 0.38 0.69 0.99 0.54"),
+    ({"method":"InfoWGAN-GP","model":"InfoWGAN-GP"}, "0.14 0.72 0.12 0.23 0.80 0.18 0.09 0.63 0.09 0.11 0.74 0.08 0.13 0.71 0.11"),
+    ({"method":"QLInfoWGAN-GP (ours)","model":"QLInfoWGAN-GP (ours)"}, "0.26 0.77 0.26 0.38 0.85 0.29 0.24 0.71 0.25 0.20 0.73 0.24 0.24 0.79 0.25"),
+],
+    direction="higher",
+    protocol="Disentanglement",
+    notes="The paper filters autoencoder variants for near-perfect data reconstruction and compares InfoGANs separately.")
+
+coverage("Table 1 covers all InfoMEC and nonlinear DCI entries including aggregate values. Ablations and appendix confidence intervals are excluded.")

@@ -1,0 +1,41 @@
+cols=[dict(metric="top-1 accuracy",direction="higher",unit="%"),dict(metric="FP top-1 reference",direction="higher",unit="%"),
+    dict(metric="WCR",direction="higher",unit="×")]
+table(6,"Table 1",cols,[(dict(method=m,weight_bits=w,mixed_precision="mixed" if i>=3 else None),v) for i,(m,w,v) in enumerate([
+    ("Dorefa","2","88.2 92.4 16×"),("PACT","2","89.7 92.4 16×"),("LQ-net","2","91.1 92.4 16×"),("TTQ","2.00","91.2 92.4 16×"),
+    ("Uhlich et al.","2.00","91.4 92.4 16×"),("BSQ","2.08","91.9 92.6 15.4×"),("DDQ","2.00","91.6 92.4 16×"),("SDQ","1.93","92.1 92.4 16.6×")])],
+    model="ResNet20",activation_bits="32",benchmark="CIFAR-10")
+for model,g in zip(["ResNet18","MobileNetV2"],[[('Dorefa†', '4', '4', '68.1 70.5 8× 5.8 35.2'),
+  ('PACT†', '4', '4', '69.2 70.5 8× 5.8 35.2'),
+  ('LQ-net', '4', '4', '69.3 70.5 8× 5.8 35.2'),
+  ('APOT', '4', '4', '70.7 70.5 8× 5.8 34.7'),
+  ('DNAS†', '-', '-', '70.6 71.0 8× 5.8 35.2'),
+  ('HAQ', '4', '32', '70.4 70.5 8× 5.8 465'),
+  ('EdMIPS', '4', '4', '68.0 70.2 8× 5.8 34.7'),
+  ('HAWQ-V3†', '4.8', '7.5', '70.4 71.5 6.7× 7.0 72.0'),
+  ('Chen et al.', '3.85', '4', '69.7 69.8 8.3× 5.6 33.4'),
+  ('FracBits-SAT', '4', '4', '70.6 70.2 8× 5.8 34.7'),
+  ('Uhlich et al.', '3.88', '4', '70.1 70.3 8.3× 5.6 33.7'),
+  ('RMSMP', '4', '4', '70.7 70.3 8× 5.8 34.7'),
+  ('DDQ', '4', '4', '71.2 70.5 8× 5.8 34.7'),
+  ('SDQ', '3.61', '8', '72.1 70.5 8.9× 5.2 62.6'),
+  ('SDQ', '3.61', '4', '71.7 70.5 8.9× 5.2 31.3'),
+  ('SDQ', '3.61', '3', '70.2 70.5 8.9× 5.2 23.5'),
+  ('SDQ', '3.61', '2', '69.1 70.5 8.9× 5.2 15.7')],
+ [('Dorefa†', '4', '4', '61.8 71.9 8× 1.8 7.42'),
+  ('PACT†', '4', '4', '61.4 71.9 8× 1.8 7.42'),
+  ('LQ-net', '4', '4', '64.4 71.9 8× 1.8 7.42'),
+  ('APOT', '4', '4', '71.0 71.9 8× 1.8 5.35'),
+  ('HAQ', '4', '32', '71.5 71.9 8× 1.8 42.8'),
+  ('HMQ', '3.98', '4', '70.9 71.9 8.1× 1.7 5.32'),
+  ('Chen et al.', '4.27', '8', '71.8 71.9 7.5× 1.9 5.32'),
+  ('FracBits-SAT', '4', '4', '71.6 71.8 8× 1.8 5.35'),
+  ('Uhlich et al.', '3.75', '4', '69.8 70.2 8.5× 1.6 5.01'),
+  ('RMSMP', '4', '4', '69.0 71.9 8× 1.8 5.35'),
+  ('DDQ', '4', '4', '71.8 71.9 8× 1.8 5.35'),
+  ('SDQ', '3.66', '8', '72.9 71.9 8.7× 1.8 9.79'),
+  ('SDQ', '3.66', '4', '72.0 71.9 8.7× 1.8 4.89')]]):
+    table(7,"Table 2",cols+[dict(metric="model size",direction="lower",unit="MB"),dict(metric="BitOPs",direction="lower",unit="G")],
+        [(dict(method=m,weight_bits=None if w=="-" else w,activation_bits=None if a=="-" else a,mixed_precision="mixed" if m=="SDQ" else None),v)
+        for m,w,a,v in g],model=model,benchmark="ImageNet-1K",
+        notes="Reported W/A averages. Dagger indicates reimplementation. FP top-1 is the reference for that row, before quantization.")
+coverage("Tables 1–2 including FP reference values. Mixed and uniform checkmarks for comparators, other ablations, hardware timings and prose remain to check.")

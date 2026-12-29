@@ -1,0 +1,78 @@
+# LAQuant
+tasks = [dict(benchmark=x) for x in ["AIME24","AIME25","GPQA","LSAT","MMLU-Pro","LiveCodeBench 2024.10-2025.02","Avg."]]
+tasks.append(dict(benchmark="Decoding",metric="Speedup",unit="×"))
+table(7,"Table 1",tasks,[
+    (dict(model="Qwen3-1.7B", method="FP16",protocol="W3 panel"), "45.84 35.94 40.70 64.10 57.31 33.71 46.27 1.0"),
+    (dict(model="Qwen3-1.7B", method="GPTQ",protocol="W3 panel", weight_bits="3", group_size="128"), "0.00 0.00 25.03 18.78 22.34 0.00 11.03 2.29"),
+    (dict(model="Qwen3-1.7B", method="R-QAT",protocol="W3 panel", weight_bits="3", group_size="128"), "25.52 23.70 31.03 47.69 47.48 19.90 32.55 2.29"),
+    (dict(model="Qwen3-1.7B", method="ParoQ",protocol="W3 panel", weight_bits="3", group_size="128"), "7.24 16.88 30.49 36.10 43.79 12.94 24.57 2.05"),
+    (dict(model="Qwen3-1.7B", method="ParoQ++",protocol="W3 panel", weight_bits="3", group_size="128"), "33.65 28.23 30.81 49.30 45.84 19.40 34.54 2.05"),
+    (dict(model="Qwen3-1.7B", method="LAQuant",protocol="W3 panel", weight_bits="3", group_size="128"), "34.64 29.33 31.79 54.86 47.94 21.02 36.60 2.29"),
+    (dict(model="Qwen3-4B", method="FP16",protocol="W3 panel"), "73.23 63.75 55.59 81.14 70.23 54.48 66.40 1.0"),
+    (dict(model="Qwen3-4B", method="GPTQ",protocol="W3 panel", weight_bits="3", group_size="128"), "12.92 12.76 33.65 40.41 53.32 2.99 26.01 3.42"),
+    (dict(model="Qwen3-4B", method="R-QAT",protocol="W3 panel", weight_bits="3", group_size="128"), "43.75 35.31 46.21 67.64 63.24 37.31 48.91 3.42"),
+    (dict(model="Qwen3-4B", method="ParoQ",protocol="W3 panel", weight_bits="3", group_size="128"), "41.30 39.58 44.41 68.94 63.41 38.31 49.33 3.01"),
+    (dict(model="Qwen3-4B", method="ParoQ++",protocol="W3 panel", weight_bits="3", group_size="128"), "59.74 52.76 46.17 77.07 62.41 45.03 57.20 3.01"),
+    (dict(model="Qwen3-4B", method="LAQuant",protocol="W3 panel", weight_bits="3", group_size="128"), "62.92 54.69 46.21 77.15 62.63 45.15 58.12 3.42"),
+    (dict(model="Qwen3-8B", method="FP16",protocol="W3 panel"), "74.95 67.66 58.78 85.57 73.44 58.46 69.81 1.0"),
+    (dict(model="Qwen3-8B", method="GPTQ",protocol="W3 panel", weight_bits="3", group_size="128"), "44.48 40.68 48.17 69.92 65.71 37.94 51.15 5.15"),
+    (dict(model="Qwen3-8B", method="R-QAT",protocol="W3 panel", weight_bits="3", group_size="128"), "53.75 43.91 48.61 77.23 68.33 44.16 56.00 5.15"),
+    (dict(model="Qwen3-8B", method="ParoQ",protocol="W3 panel", weight_bits="3", group_size="128"), "59.53 52.92 52.30 78.53 68.93 44.65 59.48 4.63"),
+    (dict(model="Qwen3-8B", method="ParoQ++",protocol="W3 panel", weight_bits="3", group_size="128"), "67.19 58.39 53.09 79.48 63.32 51.12 62.10 4.63"),
+    (dict(model="Qwen3-8B", method="LAQuant",protocol="W3 panel", weight_bits="3", group_size="128"), "68.33 61.30 53.66 83.80 66.86 51.74 64.28 5.15"),
+    (dict(model="R1-Distill-Llama-8B", method="FP16",protocol="W3 panel"), "43.44 31.20 48.17 59.78 58.84 36.32 46.29 1.0"),
+    (dict(model="R1-Distill-Llama-8B", method="GPTQ",protocol="W3 panel", weight_bits="3", group_size="128"), "15.45 19.64 37.97 42.47 47.10 24.13 31.13 5.56"),
+    (dict(model="R1-Distill-Llama-8B", method="R-QAT",protocol="W3 panel", weight_bits="3", group_size="128"), "30.16 27.50 40.50 48.48 51.05 29.11 37.80 5.56"),
+    (dict(model="R1-Distill-Llama-8B", method="ParoQ",protocol="W3 panel", weight_bits="3", group_size="128"), "0.89 0.05 32.99 29.65 44.29 1.12 18.17 4.90"),
+    (dict(model="R1-Distill-Llama-8B", method="ParoQ++",protocol="W3 panel", weight_bits="3", group_size="128"), "30.63 25.57 40.37 48.89 51.44 29.47 37.73 4.90"),
+    (dict(model="R1-Distill-Llama-8B", method="LAQuant",protocol="W3 panel", weight_bits="3", group_size="128"), "31.46 28.54 43.31 50.98 51.70 31.22 39.54 5.56"),
+    (dict(model="Qwen3-1.7B", method="FP16",protocol="W4 panel"), "45.84 35.94 40.70 64.10 57.31 33.71 46.27 1.0"),
+    (dict(model="Qwen3-1.7B", method="GPTQ",protocol="W4 panel", weight_bits="4", group_size="128"), "24.17 25.47 33.14 48.29 50.49 20.40 33.66 1.64"),
+    (dict(model="Qwen3-1.7B", method="R-QAT",protocol="W4 panel", weight_bits="4", group_size="128"), "32.61 27.29 35.70 53.48 54.44 25.87 38.23 1.64"),
+    (dict(model="Qwen3-1.7B", method="ParoQ",protocol="W4 panel", weight_bits="4", group_size="128"), "39.53 32.55 35.86 58.30 54.58 28.61 41.57 1.48"),
+    (dict(model="Qwen3-1.7B", method="ParoQ++",protocol="W4 panel", weight_bits="4", group_size="128"), "41.82 32.71 36.30 60.52 55.44 28.98 42.63 1.48"),
+    (dict(model="Qwen3-1.7B", method="LAQuant",protocol="W4 panel", weight_bits="4", group_size="128"), "42.35 35.47 36.43 61.14 55.58 31.84 43.80 1.64"),
+    (dict(model="Qwen3-4B", method="FP16",protocol="W4 panel"), "73.23 63.75 55.59 81.14 70.23 54.48 66.40 1.0"),
+    (dict(model="Qwen3-4B", method="GPTQ",protocol="W4 panel", weight_bits="4", group_size="128"), "63.44 58.67 51.61 78.10 68.03 48.75 61.43 2.0"),
+    (dict(model="Qwen3-4B", method="R-QAT",protocol="W4 panel", weight_bits="4", group_size="128"), "64.64 57.66 52.15 78.45 68.28 46.76 61.32 2.0"),
+    (dict(model="Qwen3-4B", method="ParoQ",protocol="W4 panel", weight_bits="4", group_size="128"), "67.29 60.78 52.46 79.43 69.41 50.00 63.23 1.84"),
+    (dict(model="Qwen3-4B", method="ParoQ++",protocol="W4 panel", weight_bits="4", group_size="128"), "70.37 61.72 53.44 80.87 68.73 51.62 64.46 1.84"),
+    (dict(model="Qwen3-4B", method="LAQuant",protocol="W4 panel", weight_bits="4", group_size="128"), "70.42 62.66 53.60 81.03 68.41 52.74 64.81 2.0"),
+    (dict(model="Qwen3-8B", method="FP16",protocol="W4 panel"), "74.95 67.66 58.78 85.57 73.44 58.46 69.81 1.0"),
+    (dict(model="Qwen3-8B", method="GPTQ",protocol="W4 panel", weight_bits="4", group_size="128"), "71.56 65.21 57.89 82.31 72.67 52.99 67.10 2.45"),
+    (dict(model="Qwen3-8B", method="R-QAT",protocol="W4 panel", weight_bits="4", group_size="128"), "68.44 59.48 58.49 85.24 72.65 51.62 65.99 2.45"),
+    (dict(model="Qwen3-8B", method="ParoQ",protocol="W4 panel", weight_bits="4", group_size="128"), "73.39 64.52 56.85 84.43 72.43 55.47 67.85 2.32"),
+    (dict(model="Qwen3-8B", method="ParoQ++",protocol="W4 panel", weight_bits="4", group_size="128"), "73.81 64.27 56.66 83.99 72.59 55.72 67.84 2.32"),
+    (dict(model="Qwen3-8B", method="LAQuant",protocol="W4 panel", weight_bits="4", group_size="128"), "74.17 66.98 57.23 85.24 71.52 56.69 68.62 2.45"),
+    (dict(model="R1-Distill-Llama-8B", method="FP16",protocol="W4 panel"), "43.44 31.20 48.17 59.78 58.84 36.32 46.29 1.0"),
+    (dict(model="R1-Distill-Llama-8B", method="GPTQ",protocol="W4 panel", weight_bits="4", group_size="128"), "38.44 29.85 46.65 56.66 56.78 34.21 43.66 2.46"),
+    (dict(model="R1-Distill-Llama-8B", method="R-QAT",protocol="W4 panel", weight_bits="4", group_size="128"), "40.63 29.53 46.09 57.01 55.96 34.33 43.92 2.46"),
+    (dict(model="R1-Distill-Llama-8B", method="ParoQ",protocol="W4 panel", weight_bits="4", group_size="128"), "39.12 28.54 46.34 54.81 56.69 33.33 43.14 2.33"),
+    (dict(model="R1-Distill-Llama-8B", method="ParoQ++",protocol="W4 panel", weight_bits="4", group_size="128"), "38.86 27.60 46.46 56.66 56.77 35.45 43.63 2.33"),
+    (dict(model="R1-Distill-Llama-8B", method="LAQuant",protocol="W4 panel", weight_bits="4", group_size="128"), "41.41 31.77 45.55 58.67 54.98 35.70 44.68 2.46"),
+],metric="Pass@1",direction="higher")
+table(8, "Table 2", [dict(model=m,**x) for m in ["Qwen3-1.7B-Base","Qwen3-4B-Base","Qwen3-8B-Base","Llama3.1-8B"]
+    for x in [dict(benchmark="WikiText2",protocol="Context length 8192"),dict(benchmark="C4",protocol="Context length 8192"),
+              dict(benchmark="ARC-C, ARC-E, BoolQ, HellaSwag",metric="average accuracy",shots="0",direction="higher")]], [
+    (dict(method="FP16", weight_bits="16"), "8.31 8.71 59.95 7.01 7.63 66.28 6.23 6.97 68.95 5.61 6.76 68.68"),
+    (dict(method="GPTQ", weight_bits="3",group_size="128"), "10.56 10.88 51.72 8.12 8.71 60.11 6.96 7.65 67.34 6.79 7.90 63.08"),
+    (dict(method="ParoQ", weight_bits="3",group_size="128"), "8.91 9.38 58.53 7.57 8.21 66.01 6.56 7.32 68.61 6.38 7.49 65.51"),
+    (dict(method="LAQuant", weight_bits="3",group_size="128"), "8.99 9.52 58.61 7.44 8.16 65.39 6.57 7.37 69.35 6.31 7.48 65.64"),
+    (dict(method="GPTQ", weight_bits="4",group_size="128"), "8.74 9.14 58.95 7.23 7.85 65.79 6.39 7.11 69.48 5.85 6.98 68.25"),
+    (dict(method="ParoQ", weight_bits="4",group_size="128"), "8.43 8.83 60.75 7.09 7.73 67.36 6.29 7.04 69.32 5.78 6.91 68.12"),
+    (dict(method="LAQuant", weight_bits="4",group_size="128"), "8.46 8.91 60.20 7.12 7.77 66.44 6.32 7.07 69.32 5.80 6.94 68.36"),
+],metric="perplexity",direction="lower")
+table(8,"Table 3",[dict(model=m) for m in ["Qwen3-1.7B","Qwen3-4B","Qwen3-8B","Llama3.1-8B"]],[
+    (dict(method="FP16", weight_bits="16"), "138.4 67.6 38.2 40.47"),
+    (dict(method="ParoQuant", weight_bits="4"), "205.3 124.5 88.7 94.35"),
+    (dict(method="LAQuant", weight_bits="4"), "227.3 135.1 93.8 99.74"),
+    (dict(method="ParoQuant", weight_bits="3"), "283.7 203.5 177.0 198.13"),
+    (dict(method="LAQuant", weight_bits="3"), "316.9 231.3 196.8 225.01"),
+],benchmark="Decoding",protocol="Batch size 1",hardware="RTX A6000",metric="Throughput",unit="tokens/sec",direction="higher")
+table(9,"Table 4",[dict(method=m, metric=k,unit=u) for m in ["ParoQuant","ReasoningQAT","LAQuant"]
+    for k,u in [("VRAM","GB"),("Time","h")]],[
+    (dict(model="Qwen3-1.7B",protocol="Batch 32"), "113.9 3.29 79.79 30.96 102.2 1.82"),
+    (dict(model="Qwen3-4B",protocol="Batch 16"), "138.7 8.76 98.03 66.41 126.5 4.63"),
+    (dict(model="Qwen3-8B",protocol="Batch 16, sharded"), "121.3 19.82 126.3 78.44 119.2 14.91"),
+],benchmark="Training resources",direction="lower")
+coverage("Tables 1–3 and VRAM and hours from Table 4. Excludes Table 5 ablations.")

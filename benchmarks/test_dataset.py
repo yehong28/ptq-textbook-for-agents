@@ -4,13 +4,37 @@ from decimal import Decimal
 import gzip
 import hashlib
 import json
+import subprocess
 import sys
 import unittest
 
-from load import BASE, FIELDS, records, load, decimal_score
+from load import BASE, FIELDS, records, load, load_core, decimal_score
 
 
 class Dataset(unittest.TestCase):
+    def test_cli(self):
+        args=[sys.executable,'-B','-X','utf8',str(BASE/'load.py'),'--key','2210.17323',
+              '--where','model=OPT-175B','--where','method=GPTQ','--where','weight_bits=4',
+              '--where','benchmark=WikiText2','--where','locator=Table 3']
+        result=subprocess.check_output(args,encoding='utf8')
+        record=json.loads(result.splitlines()[0])
+        self.assertEqual(record['score'],'8.37')
+        by_page=subprocess.check_output(args+['--where',f"page={record['page']}"],encoding='utf8')
+        self.assertEqual(result,by_page)
+
+    def test_core(self):
+        import csv
+        with (BASE.parent/"ptq/repository-walkthroughs/core/catalog.tsv").open(encoding="utf8") as fp:
+            expected={r["paper_id"] for r in csv.DictReader(fp,delimiter="\t") if r["category"]=="method"}
+        sources=list(records(BASE/"core.jsonl"))
+        self.assertEqual({r["paper_id"] for r in sources},expected)
+        counts=Counter(r["paper_id"] for r in load_core())
+        self.assertEqual(counts,{r["paper_id"]:r["cells"] for r in sources})
+        report=json.loads((BASE/"progress.json").read_text("utf8"))
+        self.assertEqual(sum(counts.values()),report["core_cells"])
+        self.assertEqual(sum(1 for _ in load_core(status="numeric")),report["core_numeric"])
+        self.assertEqual(list(load_core(paper_id="chapter:2210.17323")),list(load("2210.17323")))
+
     def test_index(self):
         sys.path.insert(0,str(BASE.parent))
         from paper_filters import read_index
@@ -30,9 +54,19 @@ class Dataset(unittest.TestCase):
     def test_schema_and_totals(self):
         schema=json.loads((BASE/'schema.json').read_text('utf8'))
         self.assertEqual(schema['required'],FIELDS)
+        nullable={k for k,p in schema['properties'].items() if 'null' in p.get('type',[]) or None in p.get('enum',[])}
+        integers={'page','panel','row','column'}
         counts=Counter()
         for r in load():
             self.assertEqual(list(r),FIELDS)
+            for k,v in r.items():
+                if v is None:
+                    self.assertIn(k,nullable)
+                elif k in integers:
+                    self.assertIs(type(v),int)
+                    self.assertGreaterEqual(v,1)
+                else:
+                    self.assertIsInstance(v,str)
             self.assertIn(r['status'],schema['properties']['status']['enum'])
             self.assertIn(r['direction'],schema['properties']['direction']['enum'])
             self.assertEqual(r['score'] is not None,r['status'] in {'numeric','expression'})
@@ -63,6 +97,23 @@ class Dataset(unittest.TestCase):
             self.assertEqual([r['reported'] for r in cells if r['benchmark']==key],values)
         # The shared baseline spans five comparison columns in the printed table.
         self.assertEqual(len(list(load('2506.12044',method='Full precision'))),4)
+
+    def test_qlora_conflicting_tables(self):
+        a=next(load("Q330",locator="Table 1",model="Guanaco 13B",metric="Elo"))
+        b=next(load("Q330",locator="Table 6",model="Guanaco-13B",metric="Elo",
+                    evaluator="GPT-4",benchmark="Vicuna"))
+        self.assertEqual((a["reported"],b["reported"]),("916 ± 1","913"))
+        c=next(load("Q330",locator="Table 1",model="Guanaco 7B",metric="Size"))
+        d=next(load("Q330",locator="Table 4",model="Guanaco 7B",metric="Memory"))
+        self.assertEqual((c["score"],d["score"]),("6","5"))
+
+    def test_table_text_order(self):
+        baseline=list(load("91Q3RaHTYz",model="Qwen3-8B",locator="Table 1",method="BF16"))
+        self.assertEqual([r["reported"] for r in baseline],["85.36","75.39","84.47","92.95","84.20","23.08","74.24"])
+        self.assertEqual(next(load("03MfCNn3pF",method="Full Precision",benchmark="PartiPrompts",metric="CLIP"))["score"],"0.336")
+        self.assertEqual(next(load("Q021",reported="Div."))["status"],"nonfinite_or_failed")
+        self.assertEqual(next(load("TyycdsNeeg",reported="–"))["status"],"nonfinite_or_failed")
+        self.assertIsNone(next(load("Q054",reported="False"))["score"])
 
     def test_progress(self):
         report=json.loads((BASE/'progress.json').read_text('utf8'))
