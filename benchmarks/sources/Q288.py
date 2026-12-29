@@ -71,7 +71,6 @@ table(8, "Table 3", [
     ({"method":"LQ-Net [76]","weight_bits":"1","activation_bits":"2"}, "62.6 84.3"),
     ({"method":"HWGQ [5]","weight_bits":"1","activation_bits":"2"}, "59.6 82.2"),
     ({"method":"TBN [63]","weight_bits":"1","activation_bits":"2"}, "55.6 79.0"),
-    ({"method":"HWGQ [5]","weight_bits":"1","activation_bits":"2"}, "59.6 82.2"),
     ({"method":"SLB","weight_bits":"1","activation_bits":"2"}, "64.8 85.5"),
     ({"method":"DoReFa [78]","weight_bits":"1","activation_bits":"4"}, "59.2 -"),
     ({"method":"SLB","weight_bits":"1","activation_bits":"4"}, "66.0 86.4"),
@@ -95,4 +94,4 @@ table(8, "Table 3", [
     model="ResNet18",
     benchmark="ILSVRC2012")
 
-coverage("Tables 1–3 include all bit-width panels with the repeated FP32 reference once. Figure-derived results and appendix tables are omitted.")
+coverage("Tables 1–3 include all bit-width panels with the repeated FP32 reference and duplicate HWGQ W1A2 entry shown once. Figure-derived results and appendix tables are omitted.")

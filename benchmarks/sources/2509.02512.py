@@ -1,0 +1,122 @@
+# arXiv | 2509.02512
+
+table(
+    8, "Table 2",
+    [
+        {"benchmark": "DocVQA","split": "VAL"},
+        {"benchmark": "InfoVQA","split": "VAL"},
+        {"benchmark": "MME-Reasoning"},
+        {"benchmark": "MME-Perception"},
+        {"benchmark": "MMMU","split": "VAL"},
+        {"benchmark": "RealWorldQA"},
+        {"benchmark": "ScienceQA","split": "VAL"},
+        {"benchmark": "BLINK"},
+    ],
+    [
+        ({"method": "Uniform","weight_bits": "16","notes": "Model size 13.45 GB"}, "76.605 53.974 265.71 1360.67 35.333 58.562 33.953 40.978"),
+        ({"method": "Uniform-AutoRound","weight_bits": "8","notes": "Model size 4 GB","protocol": "Equal"}, "4.08 75.937 53.587 272.5 1300.088 32.444 57.386 33.0"),
+        ({"method": "Uniform-AutoRound","weight_bits": "4","notes": "Model size 7.20 GB","protocol": "Equal"}, "76.574 53.464 260.0 1368.128 35.333 58.562 34.049 40.347"),
+        ({"method": "Activation Frequency","notes": "Model size 2.82 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "73.313 48.246 271.071 1112.078 32.667 54.51 31.712 38.874"),
+        ({"method": "Activation Frequency","notes": "Model size 2.80 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "73.137 48.927 234.285 1013.495 31.778 54.771 31.283 40.4"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 3.31 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "75.206 49.897 266.428 1304.265 30.667 55.163 32.427 38.033"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 3.41 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "75.495 51.288 291.071 1338.090 33.333 56.34 32.141 41.399"),
+        ({"method": "MoPEQ","notes": "Model size 2.77 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "72.526 49.007 249.286 1019.842 35.333 53.856 32.332 39.663"),
+        ({"method": "MoPEQ","notes": "Model size 2.79 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "72.668 48.41 257.143 1245.821 30.778 52.026 30.567 38.927"),
+    ],
+    model="MolmoE-1B",
+    evaluator="VLMEvalKit",
+    metric="Score",
+    direction="higher",
+)
+
+table(
+    8, "Table 3",
+    [
+        {"benchmark": "AI2D","split": "Test, no mask"},
+        {"benchmark": "DocVQA","split": "VAL"},
+        {"benchmark": "InfoVQA","split": "VAL"},
+        {"benchmark": "MME-Reasoning"},
+        {"benchmark": "MME-Perception"},
+        {"benchmark": "MMMU","split": "VAL"},
+        {"benchmark": "RealWorldQA"},
+        {"benchmark": "ScienceQA","split": "VAL"},
+        {"benchmark": "BLINK"},
+    ],
+    [
+        ({"method": "Uniform","weight_bits": "16","notes": "Model size 6.278 GB"}, "84.326 88.467 63.892 364.643 1554.758 40.222 65.49 88.46 40.505"),
+        ({"method": "Uniform-AutoRound","weight_bits": "8","notes": "Model size 3.854 GB","protocol": "Equal"}, "84.294 88.632 64.003 357.143 1549.785 40.111 65.229 88.317 40.768"),
+        ({"method": "Uniform-AutoRound","weight_bits": "4","notes": "Model size 2.642 GB","protocol": "Equal"}, "83.549 88.162 62.959 357.857 1563.248 39.111 65.098 87.458 42.083"),
+        ({"method": "Activation Frequency","notes": "Model size 2.427 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "84.003 87.652 61.955 358.214 1561.679 37.111 66.144 86.934 41.189"),
+        ({"method": "Activation Frequency","notes": "Model size 2.410 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "83.776 87.666 62.004 340.0 1561.810 38.111 66.013 86.552 42.188"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 2.367 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "83.97 87.334 61.645 371.786 1561.112 38.556 63.791 87.172 42.609"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 2.349 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "83.323 87.633 60.983 374.643 1560.403 32.0 64.837 87.458 40.505"),
+        ({"method": "MoPEQ","notes": "Model size 2.311 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "83.258 87.106 60.858 370.0 1532.439 38.111 64.052 86.028 42.188"),
+        ({"method": "MoPEQ","notes": "Model size 2.348 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "83.355 87.95 61.695 376.786 1585.692 33.333 64.575 87.029 40.768"),
+    ],
+    model="DeepSeek-VL2-Tiny",
+    evaluator="VLMEvalKit",
+    metric="Score",
+    direction="higher",
+)
+
+table(
+    8, "Table 4",
+    [
+        {"benchmark": "AI2D","split": "Test, no mask"},
+        {"benchmark": "DocVQA","split": "VAL"},
+        {"benchmark": "InfoVQA","split": "VAL"},
+        {"benchmark": "MME-Reasoning"},
+        {"benchmark": "MME-Perception"},
+        {"benchmark": "MMMU","split": "VAL"},
+        {"benchmark": "RealWorldQA"},
+        {"benchmark": "ScienceQA","split": "VAL"},
+        {"benchmark": "BLINK"},
+    ],
+    [
+        ({"method": "Uniform","weight_bits": "16","notes": "Model size 30.078 GB"}, "88.342 92.296 72.38 513.214 1649.135 48.0 69.804 94.373 52.236"),
+        ({"method": "Uniform-AutoRound","weight_bits": "8","notes": "Model size 15.845 GB","protocol": "Equal"}, "73.154 63.372 44.328 494.643 1643.240 33.222 58.431 94.564 42.557"),
+        ({"method": "Uniform-AutoRound","weight_bits": "4","notes": "Model size 8.728 GB","protocol": "Equal"}, "71.503 62.58 42.274 485.357 1640.147 34.0 57.124 95.279 41.82"),
+        ({"method": "Activation Frequency","notes": "Model size 7.357 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "51.036 13.193 24.568 372.857 1532.495 9.333 43.007 85.312 38.611"),
+        ({"method": "Activation Frequency","notes": "Model size 7.305 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "70.531 62.005 41.174 486.071 1678.309 32.556 55.425 95.136 41.189"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 7.215 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "41.767 62.018 40.589 481.071 1675.200 30.0 56.601 93.515 41.767"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 7.141 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "69.56 61.737 40.054 466.786 1659.337 32.0 55.425 93.562 42.767"),
+        ({"method": "MoPEQ","notes": "Model size 6.941 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "55.019 14.194 24.255 372.857 1552.618 18.889 46.797 87.935 39.663"),
+        ({"method": "MoPEQ","notes": "Model size 7.113 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "70.045 62.356 41.169 485.714 1666.1694 30.667 55.163 94.278 42.083"),
+    ],
+    model="DeepSeek-VL2-Small",
+    evaluator="VLMEvalKit",
+    metric="Score",
+    direction="higher",
+)
+
+table(
+    8, "Table 5",
+    [
+        {"benchmark": "AI2D","split": "Test, no mask"},
+        {"benchmark": "DocVQA","split": "VAL"},
+        {"benchmark": "InfoVQA","split": "VAL"},
+        {"benchmark": "MME-Reasoning"},
+        {"benchmark": "MME-Perception"},
+        {"benchmark": "MMMU","split": "VAL"},
+        {"benchmark": "RealWorldQA"},
+        {"benchmark": "ScienceQA","split": "VAL"},
+        {"benchmark": "BLINK"},
+    ],
+    [
+        ({"method": "Uniform","weight_bits": "16","notes": "Model size 51.186 GB"}, "91.159 93.184 74.167 594.643 1641.053 51.556 70.588 96.996 54.866"),
+        ({"method": "Uniform-AutoRound","weight_bits": "8","notes": "Model size 26.630 GB","protocol": "Equal"}, "76.49 78.618 57.652 585.714 1628.288 30.667 62.222 96.948 47.449"),
+        ({"method": "Uniform-AutoRound","weight_bits": "4","notes": "Model size 14.353 GB","protocol": "Equal"}, "76.263 77.397 56.2 539.286 1614.607 37.667 61.699 96.614 46.66"),
+        ({"method": "Activation Frequency","notes": "Model size 11.374 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "75.324 76.669 55.284 571.429 1596.320 36.0 61.699 96.09 46.239"),
+        ({"method": "Activation Frequency","notes": "Model size 11.044 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "75.712 76.055 54.74 564.286 1611.655 36.667 62.876 96.233 45.818"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 11.554 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "75.032 76.985 55.054 578.571 1623.521 37.0 63.268 96.09 46.923"),
+        ({"method": "Hessian Sensitivity","notes": "Model size 10.485 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "75.389 76.341 55.555 576.426 1623.449 37.444 61.176 96.28 45.502"),
+        ({"method": "MoPEQ","notes": "Model size 10.582 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Layer-wise"}, "75.421 76.308 54.313 573.929 1607.808 37.889 61.961 95.947 45.818"),
+        ({"method": "MoPEQ","notes": "Model size 10.664 GB","mixed_precision": "2, 3, 4 expert bits","protocol": "Model-wise"}, "74.903 75.945 54.649 547.5 1627.548 32.0 61.699 95.851 45.239"),
+    ],
+    model="DeepSeek-VL2",
+    evaluator="VLMEvalKit",
+    metric="Score",
+    direction="higher",
+)
+
+coverage("Extracted Table 2 (p. 8), Table 3 (p. 8), Table 4 (p. 8), Table 5 (p. 8). Reported model sizes accompany each score row. The mixed panels separate layer-wise and model-wise assignment. MolmoE does not have an AI2D column. Other tables, figures and appendix results remain outside this extraction.")

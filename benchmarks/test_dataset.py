@@ -81,6 +81,8 @@ class Dataset(unittest.TestCase):
         self.assertEqual({r['hardware']:r['score'] for r in latency},{'2 × A6000 48GB':'130','1 × A100 80GB':'71'})
 
     def test_unavailable_and_unknown(self):
+        limit=next(load('2502.15779',reported='Inf'))
+        self.assertEqual((limit['status'],limit['score'],decimal_score(limit)),('expression','Inf',None))
         self.assertEqual(next(load('HQQ',status='oom'))['score'],None)
         self.assertEqual(next(load('HQQ'))['page'],None)
         self.assertEqual(next(load('5n4xeaG7bM',reported='×'))['status'],'nonfinite_or_failed')

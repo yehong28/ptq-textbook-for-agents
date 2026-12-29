@@ -1,0 +1,41 @@
+# 2405.06219  Published as a conference paper at COLM 2024
+
+table(7, "Table 1", [
+    {"benchmark":"LongBench Method"},
+    {"benchmark":"LongBench LCC"},
+    {"benchmark":"LongBench RepoBench-P"},
+    {"benchmark":"LongBench PR-en"},
+    {"benchmark":"LongBench TREC"},
+    {"benchmark":"LongBench 2wikimqa"},
+    {"benchmark":"LongBench GovReport"},
+    {"benchmark":"LongBench MQA-zh"},
+], [
+    ({"model":"Llama-2-7B-chat","method":"FP16"}, "52.33 44.05 10.25 63 32.09 27.29 11.39 38.50"),
+    ({"model":"Llama-2-7B-chat","method":"RTN","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "15.44 8.76 0.79 4.00 0.30 1.93 0.07 6.76"),
+    ({"model":"Llama-2-7B-chat","method":"SmoothQuant","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "35.31 32.18 0.79 28.75 7.45 11.83 1.68 21.92"),
+    ({"model":"Llama-2-7B-chat","method":"RPTQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "22.37 19.08 5 47.5 15.57 20.07 3.24 19.50"),
+    ({"model":"Llama-2-7B-chat","method":"KIVI","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "49.32 43.71 4.50 63 24.07 24.73 10.24 35.91"),
+    ({"model":"Llama-2-7B-chat","method":"SKVQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "50.69 45.4 5.5 63 28.5 27.07 10.7 37.50"),
+    ({"model":"Llama-2-13B-chat","method":"FP16"}, "50.54 52.1 15.25 68.5 13.21 27.52 7.23 38.83"),
+    ({"model":"Llama-2-13B-chat","method":"RTN","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "20.89 18.62 0.33 0 0.52 1.68 0.16 10.15"),
+    ({"model":"Llama-2-13B-chat","method":"SmoothQuant","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "32.17 33.86 2.65 48 3.53 12.47 0.47 23.22"),
+    ({"model":"Llama-2-13B-chat","method":"RPTQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "49.18 47.63 5.25 63.5 10.92 23.83 4.54 35.01"),
+    ({"model":"Llama-2-13B-chat","method":"KIVI","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "48.6 48.81 13.5 68 14.32 25.7 7.01 37.21"),
+    ({"model":"Llama-2-13B-chat","method":"SKVQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "49.53 49.76 12.25 67.5 14.03 26.68 6.63 37.53"),
+    ({"model":"Mistral-7B","method":"FP16"}, "68.06 60.46 17.71 68 10.87 20.09 17.1 45.51"),
+    ({"model":"Mistral-7B","method":"RTN","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "27.98 26.18 3.34 13 1.11 2.49 0.45 15.58"),
+    ({"model":"Mistral-7B","method":"SmoothQuant","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "40.63 35.14 3.40 30.5 6.03 5 4.12 23.85"),
+    ({"model":"Mistral-7B","method":"RPTQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "55.29 47.12 5.11 59.5 9.71 7.81 12.36 35.05"),
+    ({"model":"Mistral-7B","method":"KIVI","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "65.16 58.33 12.43 65 11.03 13.22 13.87 42.43"),
+    ({"model":"Mistral-7B","method":"SKVQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "67.81 60.54 13.21 67 10.91 17.72 15.9 43.47"),
+    ({"model":"Mistral-7B-Instruct","method":"FP16"}, "55.07 48.96 60 70 22.63 31.18 42.74 48.66"),
+    ({"model":"Mistral-7B-Instruct","method":"RTN","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "32.36 33.23 0.67 1 2.25 10.03 2.3 18.02"),
+    ({"model":"Mistral-7B-Instruct","method":"SmoothQuant","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "43.84 38.63 4.79 39.5 10.34 23.61 8.33 29.27"),
+    ({"model":"Mistral-7B-Instruct","method":"RPTQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "46.85 44.07 27.67 64.5 16.99 28 24.68 38.91"),
+    ({"model":"Mistral-7B-Instruct","method":"KIVI","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "53.13 48.6 47.5 69 20.68 29.37 33.88 45.48"),
+    ({"model":"Mistral-7B-Instruct","method":"SKVQ","kv_bits":"2","group_size":"128","protocol":"Average group size 128, window size 128"}, "54.86 49.05 56.42 70 20.94 30.82 42.4 46.23"),
+],
+    metric="Score",
+    direction="higher")
+
+coverage("Table 1 includes every LongBench task and average for four models and six cache methods. Lower-bit plots, ablations and runtime comparisons are excluded.")

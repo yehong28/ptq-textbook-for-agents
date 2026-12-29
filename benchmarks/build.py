@@ -19,7 +19,7 @@ def classify(value):
         return 'missing'
     if value.strip().lower() in {'oom','o.o.m.','out of memory'}:
         return 'oom'
-    if value.strip().lower() in {'nan','dvg','dnc','inf','-inf','∞','×','explode','✗','div†'}:
+    if value.strip().lower() in {'nan','dvg','dnc','inf','-inf','∞','×','explode','✗','div†','fail','failed'}:
         return 'nonfinite_or_failed'
     if value.strip().lower()=='n/a∗':
         return 'missing'
@@ -49,6 +49,8 @@ def parse(meta):
                 assert d.get('direction') in {None,'higher','lower'}
                 assert all(x is None or isinstance(x,str) for x in [*d.values(),v]),(key,d,v)
                 status=classify(v)
+                if v and v.lower()=='inf' and 'Inf means >100' in (d.get('notes') or ''):
+                    status='expression'
                 if v and v.lower()=='n.a.' and 'diverg' in (d.get('notes') or '').lower():
                     status='nonfinite_or_failed'
                 record=dict(id=f'{key}/{panel}/{i}/{j}',**{k:meta[k] for k in
@@ -92,6 +94,10 @@ def validate_pages(meta,rows,paths,visual):
             # The mean and its smaller, subscript SD sometimes touch in PDF text.
             sd=re.search(r'Standard deviation (\d+\.\d+)',r['notes'] or '')
             if sd and token+sd[1] in pages[page]:
+                continue
+            # Superscripted accuracy loss can immediately follow the printed score.
+            loss=re.search(r'Reported loss (\d+\.\d+%↓)',r['notes'] or '')
+            if loss and token+loss[1] in pages[page]:
                 continue
             exceptions.append((r['locator'],r['page'],r['reported']))
             continue

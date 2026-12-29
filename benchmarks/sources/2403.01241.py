@@ -1,0 +1,122 @@
+# 2403.01241  IntactKV: Improving Large Language Model Quantization by
+
+table(6, "Table 1", [
+    {"model":"LLaMA-7B"},
+    {"model":"LLaMA-13B"},
+    {"model":"LLaMA-30B"},
+    {"model":"LLaMA-65B"},
+    {"model":"LLaMA-2-7B"},
+    {"model":"LLaMA-2-13B"},
+    {"model":"LLaMA-2-70B"},
+], [
+    ({"method":"FP16"}, "7.36 6.82 6.15 5.83 7.28 6.75 5.73"),
+    ({"method":"RTN","weight_bits":"3","group_size":"128"}, "9.15 7.89 6.85 6.33 8.97 7.60 6.27"),
+    ({"method":"RTN+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "8.52 7.66 6.69 6.20 8.61 7.48 6.13"),
+    ({"method":"GPTQ","weight_bits":"3","group_size":"128"}, "8.59 7.49 6.73 6.29 9.58 7.43 6.33"),
+    ({"method":"GPTQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "8.30 7.42 6.62 6.23 9.27 7.36 6.28"),
+    ({"method":"OmniQuant","weight_bits":"3","group_size":"128"}, "8.26 7.39 6.65 6.18 8.35 7.43 6.12"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "8.25 7.39 6.64 6.18 8.33 7.40 6.11"),
+    ({"method":"AWQ","weight_bits":"3","group_size":"128"}, "8.26 7.38 6.59 6.16 8.31 7.32 6.05"),
+    ({"method":"AWQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "8.12 7.36 6.54 6.12 8.18 7.29 6.04"),
+],
+    benchmark="C4",
+    metric="Perplexity",
+    direction="lower")
+
+table(6, "Table 2", [
+    {"benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher","shots":"5","model":"Vicuna-v1.5-7B"},
+    {"benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher","shots":"5","model":"Vicuna-v1.5-13B"},
+    {"benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher","shots":"5","model":"Vicuna-v1.3-7B"},
+    {"benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher","shots":"5","model":"Vicuna-v1.3-13B"},
+    {"benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher","shots":"5","model":"Vicuna-v1.3-33B"},
+    {"benchmark":"Common Sense QA","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Vicuna-v1.5-7B"},
+    {"benchmark":"Common Sense QA","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Vicuna-v1.5-13B"},
+    {"benchmark":"Common Sense QA","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Vicuna-v1.3-7B"},
+    {"benchmark":"Common Sense QA","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Vicuna-v1.3-13B"},
+    {"benchmark":"Common Sense QA","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0","model":"Vicuna-v1.3-33B"},
+], [
+    ({"method":"FP16"}, "49.84 55.78 47.12 52.10 59.30 65.33 68.38 64.52 67.22 69.53"),
+    ({"method":"RTN","weight_bits":"3","group_size":"128"}, "44.62 51.44 39.33 44.56 53.18 61.36 66.12 59.05 63.43 67.33"),
+    ({"method":"RTN+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "45.93 51.89 41.74 46.73 55.20 61.94 65.91 61.26 63.94 67.95"),
+    ({"method":"GPTQ","weight_bits":"3","group_size":"128"}, "43.99 52.95 40.12 47.83 55.84 58.61 66.34 59.56 65.11 66.66"),
+    ({"method":"GPTQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "44.86 52.49 41.55 48.53 56.32 59.12 66.53 60.46 65.13 67.93"),
+    ({"method":"OmniQuant","weight_bits":"3","group_size":"128"}, "46.62 52.82 42.95 48.23 55.21 62.30 65.58 60.89 64.62 67.61"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "46.27 52.67 43.85 48.31 55.51 62.01 65.67 60.66 64.89 67.61"),
+    ({"method":"AWQ","weight_bits":"3","group_size":"128"}, "46.45 52.92 43.08 48.56 56.09 62.18 66.51 60.75 64.56 67.67"),
+    ({"method":"AWQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "46.87 53.58 44.67 49.05 56.91 62.49 66.93 61.93 65.02 67.90"),
+])
+
+table(7, "Table 3", [
+    {"shots":"0","benchmark":"MMLU","metric":"Humanities accuracy","unit":"%","direction":"higher"},
+    {"shots":"0","benchmark":"MMLU","metric":"STEM accuracy","unit":"%","direction":"higher"},
+    {"shots":"0","benchmark":"MMLU","metric":"Social accuracy","unit":"%","direction":"higher"},
+    {"shots":"0","benchmark":"MMLU","metric":"Others accuracy","unit":"%","direction":"higher"},
+    {"shots":"0","benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher"},
+    {"shots":"5","benchmark":"MMLU","metric":"Humanities accuracy","unit":"%","direction":"higher"},
+    {"shots":"5","benchmark":"MMLU","metric":"STEM accuracy","unit":"%","direction":"higher"},
+    {"shots":"5","benchmark":"MMLU","metric":"Social accuracy","unit":"%","direction":"higher"},
+    {"shots":"5","benchmark":"MMLU","metric":"Others accuracy","unit":"%","direction":"higher"},
+    {"shots":"5","benchmark":"MMLU","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"method":"FP16"}, "47.89 39.96 58.86 57.34 50.77 49.78 40.46 60.61 58.24 52.10"),
+    ({"method":"RTN","weight_bits":"3","group_size":"128"}, "42.06 32.87 47.61 49.51 43.02 42.42 34.46 50.34 51.57 44.56"),
+    ({"method":"RTN+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "42.49 35.35 50.37 52.44 44.98 44.65 36.98 53.04 52.84 46.73"),
+    ({"method":"GPTQ","weight_bits":"3","group_size":"128"}, "45.06 35.88 52.23 51.26 46.09 45.82 37.57 54.83 53.64 47.83"),
+    ({"method":"GPTQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "44.72 35.42 52.94 52.07 46.22 45.61 38.34 55.83 55.31 48.53"),
+    ({"method":"OmniQuant","weight_bits":"3","group_size":"128"}, "43.51 36.85 52.16 53.05 46.18 45.91 37.44 55.31 54.94 48.23"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "44.19 36.61 53.33 53.52 46.72 46.27 37.54 54.99 54.94 48.31"),
+    ({"method":"AWQ","weight_bits":"3","group_size":"128"}, "45.14 36.18 52.55 53.79 46.84 46.65 37.64 55.54 54.87 48.56"),
+    ({"method":"AWQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "45.91 36.65 53.75 54.60 47.64 46.57 38.40 56.03 55.95 49.05"),
+],
+    model="Vicuna-v1.3-13B")
+
+table(7, "Table 4", [
+    {"benchmark":"OBQA","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"WinoGrande","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"ARC-C","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"ARC-E","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"HellaSwag","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"LAMBADA","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"Seven tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+], [
+    ({"method":"FP16"}, "45.40 71.03 47.70 73.70 82.81 77.00 72.91 67.22"),
+    ({"method":"RTN","weight_bits":"3","group_size":"128"}, "44.00 70.96 44.03 67.30 80.40 73.33 64.00 63.43"),
+    ({"method":"RTN+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "44.80 69.93 45.05 68.35 79.42 74.81 65.22 63.94"),
+    ({"method":"GPTQ","weight_bits":"3","group_size":"128"}, "45.20 69.77 46.08 70.33 81.90 74.89 67.59 65.11"),
+    ({"method":"GPTQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "44.00 70.80 44.97 70.75 81.35 75.03 69.03 65.13"),
+    ({"method":"OmniQuant","weight_bits":"3","group_size":"128"}, "45.20 69.22 45.22 68.90 80.95 74.72 68.15 64.62"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "45.40 70.32 45.31 68.86 81.28 74.52 68.52 64.89"),
+    ({"method":"AWQ","weight_bits":"3","group_size":"128"}, "42.80 68.98 46.08 68.98 81.31 74.97 68.78 64.56"),
+    ({"method":"AWQ+INTACTKV[B]","weight_bits":"3","group_size":"128"}, "43.20 69.46 46.16 69.74 81.80 75.11 69.67 65.02"),
+    ({"method":"RTN","weight_bits":"4","group_size":"128"}, "45.20 71.43 48.04 73.15 82.87 76.56 70.62 66.84"),
+    ({"method":"RTN+INTACTKV[B]","weight_bits":"4","group_size":"128"}, "44.80 71.51 47.44 73.36 82.75 77.01 70.99 66.84"),
+    ({"method":"GPTQ","weight_bits":"4","group_size":"128"}, "44.60 70.01 47.87 73.32 82.23 76.55 71.78 66.62"),
+    ({"method":"GPTQ+INTACTKV[B]","weight_bits":"4","group_size":"128"}, "45.00 71.35 46.76 73.02 83.33 77.00 71.55 66.86"),
+    ({"method":"OmniQuant","weight_bits":"4","group_size":"128"}, "45.60 70.56 46.76 73.02 82.81 76.74 70.41 66.56"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"4","group_size":"128"}, "45.20 71.43 46.25 72.52 82.63 76.90 70.31 66.46"),
+    ({"method":"AWQ","weight_bits":"4","group_size":"128"}, "45.20 70.32 47.27 73.91 82.81 76.79 71.32 66.80"),
+    ({"method":"AWQ+INTACTKV[B]","weight_bits":"4","group_size":"128"}, "45.60 71.19 47.10 73.32 82.72 76.95 71.38 66.89"),
+],
+    model="Vicuna-v1.3-13B")
+
+table(9, "Table 6", [
+    {"model":"LLaMA-7B","benchmark":"C4","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-7B","benchmark":"WikiText2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-13B","benchmark":"C4","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-13B","benchmark":"WikiText2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-2-7B","benchmark":"C4","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-2-7B","benchmark":"WikiText2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-2-13B","benchmark":"C4","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-2-13B","benchmark":"WikiText2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-3-8B","benchmark":"C4","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA-3-8B","benchmark":"WikiText2","metric":"Perplexity","direction":"lower"},
+], [
+    ({"method":"FP16"}, "7.36 5.69 6.82 5.08 7.28 5.48 6.75 4.89 9.48 6.15"),
+    ({"method":"OmniQuant","weight_bits":"4","activation_bits":"4"}, "17.03 12.17 15.65 11.16 21.40 14.74 16.24 12.28 - -"),
+    ({"method":"OmniQuant+INTACTKV[B]","weight_bits":"4","activation_bits":"4"}, "16.24 11.32 13.87 10.04 20.01 13.70 15.91 11.00 - -"),
+    ({"method":"QuaRot","weight_bits":"4","activation_bits":"4"}, "8.23 6.29 7.40 5.55 8.30 6.11 7.51 5.39 13.42 8.21"),
+    ({"method":"QuaRot+INTACTKV[B]","weight_bits":"4","activation_bits":"4"}, "8.05 6.15 7.32 5.45 8.12 5.97 7.25 5.21 12.23 7.54"),
+])
+
+coverage("Tables 1–4 and 6 include all perplexities and QA results. INTACTKV rows retain their underlying method. GPT-4 judging and appendix tables are excluded.")

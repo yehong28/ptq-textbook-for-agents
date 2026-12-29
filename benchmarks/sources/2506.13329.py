@@ -1,0 +1,80 @@
+# arXiv | 2506.13329
+
+table(
+    6, "Table 1",
+    [
+        {"benchmark": "WikiText2","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "ARC-C","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "ARC-E","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "BoolQ","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "PIQA","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "WG","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "Avg.","metric": "Accuracy","direction": "higher"},
+    ],
+    [
+        ({"method": "FP","format": "16-16","weight_bits": "16","activation_bits": "16","model": "OLMoE-7B"}, "7.49 10.52 48.46 78.45 74.56 80.69 69.22 70.28"),
+        ({"method": "DuQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "8.64 11.51 46.25 74.83 71.28 77.53 63.54 66.69"),
+        ({"method": "EAQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "8.52 11.41 47.35 76.14 72.29 78.84 65.67 68.06"),
+        ({"method": "DuQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "10.77 13.59 41.64 70.71 65.75 75.35 63.06 63.30"),
+        ({"method": "EAQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "10.41 13.20 44.80 73.53 69.27 76.61 63.69 65.58"),
+        ({"method": "DuQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "16.88 19.23 34.64 61.20 57.22 67.79 56.12 55.39"),
+        ({"method": "EAQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "14.14 16.68 37.71 67.13 58.90 69.64 58.41 58.36"),
+        ({"method": "DuQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "8279.52 5508.23 24.15 34.01 41.19 55.28 51.46 41.22"),
+        ({"method": "EAQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "OLMoE-7B","mixed_precision": "W8A8 router"}, "78.57 62.56 29.86 53.66 51.68 65.51 53.67 50.88"),
+        ({"method": "FP","format": "16-16","weight_bits": "16","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "6.51 9.10 47.70 75.88 72.81 80.41 70.40 69.44"),
+        ({"method": "DuQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "7.10 9.85 43.52 72.43 70.80 76.93 65.67 65.87"),
+        ({"method": "EAQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "7.06 9.78 44.03 72.90 71.35 78.89 67.96 67.02"),
+        ({"method": "DuQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "8.28 11.41 40.44 70.20 65.23 76.22 61.64 62.75"),
+        ({"method": "EAQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "8.19 11.14 42.49 71.17 65.17 75.35 66.22 64.08"),
+        ({"method": "DuQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "14.02 18.63 31.66 57.95 62.54 66.81 57.06 55.20"),
+        ({"method": "EAQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "11.62 15.31 35.15 60.82 61.68 71.44 57.62 57.34"),
+        ({"method": "DuQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "10006.75 4114.85 23.98 29.38 39.79 53.43 50.43 39.40"),
+        ({"method": "EAQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "DeepSeek-MoE-16B","mixed_precision": "W8A8 router"}, "138.27 82.51 25.94 45.12 55.99 64.58 54.62 49.25"),
+        ({"method": "FP","format": "16-16","weight_bits": "16","activation_bits": "16","model": "Mixtral-8x7B"}, "3.84 6.98 55.80 83.29 84.56 83.41 75.85 76.58"),
+        ({"method": "DuQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "4.47 7.47 52.22 79.21 81.25 80.74 71.90 73.06"),
+        ({"method": "EAQuant","format": "4-4","weight_bits": "4","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "4.44 7.42 52.13 81.73 82.23 81.07 73.88 74.21"),
+        ({"method": "DuQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "5.43 8.51 47.35 75.38 77.55 78.62 66.77 69.14"),
+        ({"method": "EAQuant","format": "3-4","weight_bits": "3","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "5.27 8.23 50.68 78.45 78.69 79.05 69.30 71.23"),
+        ({"method": "DuQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "11.18 16.47 32.94 59.47 53.06 66.10 53.67 53.05"),
+        ({"method": "EAQuant","format": "3-3","weight_bits": "3","activation_bits": "3","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "7.46 10.98 40.87 67.21 67.58 74.76 61.88 62.46"),
+        ({"method": "DuQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "7626.38 6822.75 26.71 25.34 44.37 52.29 49.25 39.59"),
+        ({"method": "EAQuant","format": "2-4","weight_bits": "2","activation_bits": "4","model": "Mixtral-8x7B","mixed_precision": "W8A8 router"}, "21.94 25.24 32.00 57.15 55.90 67.46 54.46 53.40"),
+    ],
+
+)
+
+table(
+    8, "Table 7",
+    [
+        {"benchmark": "WikiText2","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "C4","metric": "Perplexity","direction": "lower"},
+    ],
+    [
+        ({"method": "GPTQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "OLMoE-7B"}, "11.65 18.86"),
+        ({"method": "MoEPTQ","format": "3.26-16","model": "OLMoE-7B"}, "15.44 26.04"),
+        ({"method": "MoQa","format": "2.95-16","model": "OLMoE-7B"}, "10.59 18.42"),
+        ({"method": "EAQuant (Ours)","format": "3-16","weight_bits": "3","activation_bits": "16","model": "OLMoE-7B"}, "9.60 12.38"),
+        ({"method": "MoEQuant-AWQ","format": "4-16","weight_bits": "4","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "6.94 9.32"),
+        ({"method": "MoEQuant-GPTQ","format": "4-16","weight_bits": "4","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "6.78 9.22"),
+        ({"method": "EAQuant (Ours)","format": "4-16","weight_bits": "4","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "6.70 9.18"),
+        ({"method": "GPTQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "10.47 15.19"),
+        ({"method": "MoEPTQ","format": "3.31-16","model": "DeepSeek-MoE-16B"}, "8.49 15.61"),
+        ({"method": "MoQa","format": "2.98-16","model": "DeepSeek-MoE-16B"}, "7.94 13.49"),
+        ({"method": "MoEQuant-AWQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "5100 4924"),
+        ({"method": "MoEQuant-GPTQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "7.55 10.88"),
+        ({"method": "EAQuant (Ours)","format": "3-16","weight_bits": "3","activation_bits": "16","model": "DeepSeek-MoE-16B"}, "7.27 10.04"),
+        ({"method": "MoEQuant-AWQ","format": "4-16","weight_bits": "4","activation_bits": "16","model": "Mixtral-8x7B"}, "5.15 7.84"),
+        ({"method": "MoEQuant-GPTQ","format": "4-16","weight_bits": "4","activation_bits": "16","model": "Mixtral-8x7B"}, "4.12 7.34"),
+        ({"method": "EAQuant (Ours)","format": "4-16","weight_bits": "4","activation_bits": "16","model": "Mixtral-8x7B"}, "4.03 7.10"),
+        ({"method": "MoEQuant-AWQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "Mixtral-8x7B"}, "8.77 11.44"),
+        ({"method": "MoEQuant-GPTQ","format": "3-16","weight_bits": "3","activation_bits": "16","model": "Mixtral-8x7B"}, "4.90 8.24"),
+        ({"method": "EAQuant (Ours)","format": "3-16","weight_bits": "3","activation_bits": "16","model": "Mixtral-8x7B"}, "4.49 7.47"),
+        ({"method": "MCMoE","format": "2.2-16","model": "Mixtral-8x7B"}, "5.72 -"),
+        ({"method": "MCMoE","format": "2.05-16","model": "Mixtral-8x7B"}, "5.91 -"),
+        ({"method": "EAQuant (Ours)","format": "2-16","weight_bits": "2","activation_bits": "16","model": "Mixtral-8x7B"}, "5.65 8.56"),
+    ],
+
+)
+
+coverage("Extracted Table 1 (p. 6), Table 7 (p. 8). Parenthetical changes in average accuracy are excluded. Table 7 preserves fractional W-A formats and blank C4 results. The module and parameter ablations are omitted. Other tables, figures and appendix results remain outside this extraction.")
