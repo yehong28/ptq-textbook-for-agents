@@ -1,0 +1,24 @@
+{
+  "row": 261,
+  "id": "Q434",
+  "repo": "https://github.com/THU-MIG/PrefixKV",
+  "revision": "597f1ab032704951550f93bcc8a23f1454b80aa4",
+  "checkout": "ptq/codebases/git-clones/THU-MIG/PrefixKV/597f1ab032704951550f93bcc8a23f1454b80aa4",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/87b8bc2289d95bda4a8b620fc2232a9b-Paper-Conference.pdf#page=1",
+  "method": "PrefixKV sorts the attention cache in each layer of a vision-language model by estimated importance. It retains a prefix of each sorted list, which can contain tokens from anywhere in the input. A binary search assigns different cutoffs to different layers while respecting the total number of entries available.\n\nWithin a layer the method normalizes the scores and forms a running sum over the ranked entries. For a proposed retention target it finds how far down each list it must go to reach that fraction of the total score. A layer with a few dominant entries reaches the target sooner. The algorithm adds the lengths across layers and changes the target until the total fits the available cache. [Manuscript, pp. 1, 4–8](https://proceedings.neurips.cc/paper_files/paper/2025/file/87b8bc2289d95bda4a8b620fc2232a9b-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `obtain_cdf_num` sorts each layer’s importance scores, normalizes each to total one and computes a cumulative distribution. A binary search uses one shared cumulative threshold and counts how many slots can be removed after protecting the designated positions. This lets layers end up with different lengths under a global removal target. [prefixkv.py, lines 20–53](https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L20-L53)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/87b8bc2289d95bda4a8b620fc2232a9b-Paper-Conference.pdf",
+    "data/quant_conferences/434.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/THU-MIG/PrefixKV",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/87b8bc2289d95bda4a8b620fc2232a9b-Paper-Conference.pdf#page=1",
+    "https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L20-L53",
+    "https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L89-L108",
+    "https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L106-L125",
+    "https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L129-L161",
+    "https://github.com/THU-MIG/PrefixKV/blob/597f1ab032704951550f93bcc8a23f1454b80aa4/prefixkv.py#L162-L174"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

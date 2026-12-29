@@ -1,0 +1,14 @@
+{
+  "row": 104,
+  "id": "Q338",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/7183f4fc87598f6c6e947b96714acbd6-Paper-Conference.pdf",
+  "method": "PEQA first rounds and clips weights to fixed integer codes and subtracts a fixed zero point. During task adaptation it learns only the scale for each group. If the dequantized weights are s times c, the gradient on s sums the component gradients weighted by their frozen codes c. Two weights in a group can change magnitude together but cannot change their ratio. Separate tasks can share the integer array and store their own scales. The paper uses groups of 256 for the Llama 2 instruction-tuning experiments. [Manuscript, pp. 4–5](https://proceedings.neurips.cc/paper_files/paper/2023/file/7183f4fc87598f6c6e947b96714acbd6-Paper-Conference.pdf#page=4).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/7183f4fc87598f6c6e947b96714acbd6-Paper-Conference.pdf#page=4",
+    "data/quant_conferences/338.txt"
+  ]
+}

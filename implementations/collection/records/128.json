@@ -1,0 +1,18 @@
+{
+  "row": 128,
+  "id": "Q1u25ahSuy",
+  "repo": "https://github.com/Vahe1994/SpQR",
+  "revision": "543d10e56f921e5eeb10d5f0aaaccd30b6662d0e",
+  "checkout": "ptq/codebases/SpQR",
+  "status": "local-code",
+  "evidence": "https://github.com/Vahe1994/SpQR/blob/543d10e56f921e5eeb10d5f0aaaccd30b6662d0e/README.md",
+  "method": "SpQR uses a small per-row group grid for most weights and stores high-cost exceptions separately. Compressing the grid scales and zero points themselves matters when groups are short. Inference must account for both the dense reconstruction and the contribution of preserved exceptions. [Manuscript, pp. 3–6](https://openreview.net/pdf?id=Q1u25ahSuy#page=3).\n\n`SPQRUtil` applies a common permutation to both axes of the activation Gram, adds damping proportional to its mean absolute diagonal, resets dead directions and zeros their weights. It then takes the upper Cholesky factor of the inverse. This factor controls compensation and exception decisions, so `percdamp` and feature order affect which values survive in higher precision. [Implementation](https://github.com/Vahe1994/SpQR/blob/543d10e56f921e5eeb10d5f0aaaccd30b6662d0e/spqr_engine.py#L98-L119).",
+  "sources": [
+    "https://openreview.net/pdf?id=Q1u25ahSuy#page=3",
+    "https://github.com/Vahe1994/SpQR/blob/543d10e56f921e5eeb10d5f0aaaccd30b6662d0e/spqr_engine.py#L98-L119",
+    "https://github.com/Vahe1994/SpQR",
+    "tmp/ptq_papers/Q1u25ahSuy.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

@@ -1,0 +1,125 @@
+you and a classmate have exported the same layer both files take the same space both use the fast kernel from chapter you even saved the inputs and checked them one at a time every number agrees
+your classmate got a different byte before looking for a rounding bug ask where she took the average
+suppose you kept eight token positions from a guide and two from each of four short questions to make the arithmetic easy the guide always produces input u from chapter the questions always produce v
+you are choosing between the same two bytes as before on u byte b costs more in squared output error than byte a on v b saves if p is the share of the average that goes to v we have
+give every token one vote eight of sixteen come from questions so b costs an extra you save a
+your classmate averages within each document first four of five documents are questions so b saves she writes b
+the loader hands you windows of two positions each the guide fills four windows each question fills one your classmate now averages the error in each window and then averages the eight results
+which byte does she write
+the windows have the same length so equal window weights give every token the same influence the guide gets four votes because we cut it into four pieces
+we can give the guide one vote again even if the loader has to cut it up keep the source identifier and count the valid positions from that source give each document one fifth of the total weight and share its fifth among its positions
+check the sum eight fortieths plus eight tenths is one
+this example uses disjoint windows each cut from one source and counts every retained position once if windows overlap a position can occur repeatedly decide whether each appearance counts if the loader adds padding to make a batch rectangular count the positions that actually enter the fit
+in chapter we saved a matrix h instead of keeping all the inputs every entry was an average of a product give each input column x a weight r and make the weights sum to one now the matrix is
+look at just one entry the average product of coordinates two and three the guide contributes at each position each question contributes
+we have changed the number that tells the quantizer how often those two features point in the same direction that can change a repair in chapter and the repair can change the next code
+there is a common trap here suppose your program can only add outer products so you multiply a saved column by its weight before calling the program the weight appears on both sides of the product you have given that column a factor of r
+multiply the column by r instead in our example a question position deserves four times the weight of a guide position make its column twice as large relative to the guide column squaring supplies the other factor of two
+for each fit take vectors from each topic keep all vectors in place label topic b with short windows and topic a with long ones
+fit twice once by token and once by window each pair uses the same original weights input order and grids both fits use three bit gptq with groups of blocks of and damping of of the mean diagonal only the contributions to h change
+the experiment repeats this comparison for three layers with inputs and outputs each using three calibration draws per layer both fits in a pair face exactly the same held out vectors each layer reuses those evaluation vectors across draws
+pick a winner before you read on if topic b gets of the influence during fitting how much influence should it get during scoring
+your answer depends on where you plan to use the model we can score a new mixture without fitting either layer again
+for each topic add up the squared differences between the original and compressed outputs divide by the sum of the squared original outputs for that topic this relative error gives us two numbers per fit a smaller number is better
+give a a fraction q of the score give b the rest try q first then q
+to get the first percentage divide by subtract one and multiply by neither fit changed when we moved to the second line of scores the only change is what we ask the score to value
+for each of the nine pairs compute the percentage change just as we did on the previous page then average those nine percentages count how often the window fit has the lower score
+every pair reversed between and at the average conceals a close contest
+we can find the exact switch for one pair on our first draw the window fit costs an extra on a and saves on b set the two effects equal
+the switch is near a at this particular pair still favors tokens the individual switches range from about to across all nine pairs
+these are nine comparisons on three simulated layers the counts tell us how consistently this example behaves they cannot tell us the chances of success on a new language model
+if a service expects a on weekdays and a on weekends ask how many requests arrive on each a calendar gives each day one vote
+it would be easy to tell the following story short prompts made topic b easier to learn look again at what we did the windows were labels we put on numbers we had already saved no token got to see a shorter prefix
+try swapping the labels then give half the vectors in each topic short labels the table shows the average percentage change from token fitting to window fitting scored one topic at a time
+the advantage follows the extra weight in the middle row both topics receive equal shares individual vectors within each topic still count differently so we have no reason to expect exactly zero change
+to test context we need fresh activations keep the same final passage and the same token positions run the model twice once letting those tokens see the whole prefix and once hiding part of it save only the aligned positions in the final passage
+apply both weighting rules to each collection keep a mix of window lengths in both now we can ask two separate questions does shortening the visible prefix matter under the same weighting rule does it change the benefit of giving short windows more influence
+imagine finding yesterday s test question in the guide you used for calibration nobody supplied the answer should you still be concerned
+if you want evidence about new questions yes the model has already supplied calibration vectors for that exact wording even a procedure that only computes h can give those vectors influence over the fitted weights
+before cutting windows split the source documents keep related versions of a document together check the resulting sets for shared questions reordered answer choices and copied passages read suspected matches a change of one word can reverse the meaning
+use one pool to fit the codes and another to choose the procedure decide how to weight the topics from the intended workload keep a final pool untouched until the choice is fixed if the final results persuade you to change the mixture or switch methods evaluate the new choice on fresh examples
+what if you find a duplicate too late removing it from the score tells you how the two fitted models did on the remaining questions to find out what influence it had on calibration replace the exposed material and fit again that can change answers to questions that never appeared in the guide
+we have worked hard to give both models the same test next we will give them exactly the same passage and discover how two evaluators can still score different words
+two people test the same compressed model on the same story one says the model got better the other says it got worse they send you their programs both give exactly the numbers they reported
+here s the entire story
+for this experiment each word is a token ignore punctuation the first evaluator reads four tokens at a time at the start of each group she gives the model the first word and asks it to predict the next one
+after each prediction she shows the model the word the writer actually used she finishes the group clears the context and starts again she drops any group shorter than four
+she scored six words the clock struck thirteen and the model never had to see that coming the last word stopped fell off the end
+the second evaluator also lets the model see at most three earlier words at a time she scores every word after the to score thirteen she shows the model town clock struck
+let s give these two readers some probabilities to work with we ll invent the numbers so we can trace the entire disagreement to a single word
+after reading the a model assigns a probability to every possible next token suppose the probability it assigns to town is after reading the town it gives clock a probability of
+the probability of getting both words in that order given the is
+we used the probability of clock given that town came first the words can depend on each other this product viewed as a score for the model on the observed continuation is its likelihood
+multiplying thousands of probabilities soon produces numbers too small to handle comfortably there s an easier way count how many times we must halve to reach each probability
+the cost of seeing a token with probability p is log p this works for fractional numbers of halvings too adding those costs gives the negative log likelihood of the continuation measured in bits
+the average cost here is bits per prediction raise to that power to get perplexity about a model spreading its probability evenly over k choices always including the observed word would have perplexity k on the same predictions lower perplexity means higher likelihood
+here are the probabilities for our story to isolate the effect of skipping a word assume each reader gets the same probabilities wherever both score a word even if one shows a shorter context
+the first evaluator sees the original model spend two bits per prediction and the compressed model spend one perplexity falls from to
+the second sees the compressed model save six bits on the familiar words then spend eleven bits where the original needed only three both spend a final bit on stopped
+eight extra bits on one word outweighed six small improvements now perplexity rises
+on a real passage even the six common targets can be different tests the first reader asks for and after thirteen the second asks for it after clock struck thirteen to compare two models keep both the target and the preceding words fixed for every prediction
+the first reader followed a real convention open the gptq repository s evaluator for opt models set the block length to four on paper and imagine passing in our nine tokens
+the code divides the token count by the block length and rounds down two complete blocks survive within each block it lines up the predictions at positions and with the tokens at positions and
+at the end there s a puzzle the code multiplies each block s mean loss by four adds the results then divides by eight didn t we score six words
+call the two sums of token losses a and b the code computes
+the factors cancel because both blocks have the same number of targets if we keep a short final block use its actual target count add the losses and divide by the total count before converting to perplexity
+the code calls this mean loss cross entropy it uses natural logarithms and exponentiates the mean we used base two and raised two to the mean both recover the same perplexity
+ask a different question about the story how many times did the clock strike give the model three possible answers and ask it to pick whichever it considers most likely
+the compressed model assigns less probability to the right answer it gets the question right because its support for twelve fell even more the lead of the correct answer over its strongest rival went from to
+these probabilities belong to the new question in the earlier test the model had yet to read thirteen now it can see the whole story
+suppose we ask both models the same hundred questions and each gets eighty right did they solve the same ones keep the question identifiers and pair the scores
+sixteen questions changed hands eight improvements exactly paid for eight regressions those sixteen pairs are called discordant because the two correctness scores differ
+on the twelve questions both models missed they may even have chosen different wrong answers a table of correct and incorrect scores can t tell us save the answers too
+for the hundred questions on the page the difference in accuracy is exactly zero what if we care about the next hundred
+give each question a number d write for a new success for a lost success and zero for a tie the average of these numbers is the gain in accuracy we have eight of each sign so the average is zero and the sum of their squares is
+suppose the questions were sampled independently from the same population to estimate how much the average would vary across new samples take the sample standard deviation of d and divide by the square root of the number of questions this is the standard error of the paired average
+that s about four percentage points we used because we estimated the mean from the same hundred observations for a nonzero mean subtract it from each d before squaring
+now imagine the hundred questions came from just independently sampled stories four questions each within a story all four scores changed in exactly the same way average within each story we have two stories at two at and at zero
+same table twice the uncertainty the extra questions gave us four chances to observe the same mistake
+in broken on arrival aditi patodiya reports a comparison on programming problems from humaneval a phi mini build solved adding a calibration step using a matrix of importance weights raised the count to
+why compare with the registry version solved zero in the rebuild changing the precision of attention tensors had already raised the count to the comparison from to holds that choice fixed
+how many programs did calibration fix the published totals alone allow either of these hypothetical tables
+the gain is sixteen either way how surprising is that gain if each independent discordant problem has even odds of going either way
+in the first table all sixteen tosses went alike the chance of seeing either extreme is in the second at least of tosses must go the same way the chance is about
+this is the exact two sided mcnemar test the paper reports for its actual pairing our two invented pairings show why we need the problem identifiers to check it
+what if the compressed model was unusually lucky in the text used to calibrate it more questions about the same model won t settle that
+build it again change the random seed that selects the calibration examples when comparing two fitting rules give both the same examples on each run save their identities the same seed can produce different samples if the programs draw random numbers in different orders
+here s an invented comparison on a fixed hundred questions
+the four paired gains average one percentage point we have four draws of calibration data we still have only a hundred distinct questions a standard error across the four gains describes variation from rebuilding on this fixed test assuming independent draws and other randomness held fixed
+we ve counted an answer as one success or one failure what if the new model takes twice as long to discover it s wrong in the last chapter we ll put a clock beside the score sheet
+at the end of a trial the engineer who runs the server says we finished the queue two minutes earlier the engineer who checks the answers says we spent more time on each problem we solved
+both have done the arithmetic correctly would you keep the new model
+start with three requests served one after another on a machine reserved for this job they take and seconds the first two answers are correct the last one fails
+the ten seconds spent on a failure appear in the first and third calculations they vanish entirely from the second
+if you have one hour of machine time and a long queue of similar requests which number would you use to estimate how many correct answers you can deliver
+at seconds per success an hour buys roughly successes if the same pattern continues using seconds would promise three times as many you would need to know which requests were going to fail and skip them for free
+now let s give the two engineers a queue with real questions
+in a study of reasoning models xinyu lian and colleagues asked a model to solve programming problems from mbpp they checked the programs against tests look at qwen b a b thinking before and after the authors used gptq to store its weights with three bit codes
+the counts follow from the reported percentages on questions bf is a bit floating point format the last row counts the reasoning part of a response a complete request also includes reading the prompt and producing the final answer
+here comes the assumption that makes our calculation an experiment on paper suppose the original produces reasoning tokens per second give the quantized model let each rate be constant and run one request at a time for now we will time only the reasoning
+the server finishes seconds earlier the speed advantage is real inside this example the trouble starts when we count what came out of the queue
+divide each time by its number of successes it costs about seconds per correct program with the original model and with the quantized model we finish the queue about earlier and spend about more per success
+how fast would the quantized model have to run to win on both counts first ask how much work we have to do then ask how quickly we can do it
+the first ratio gives the speed multiplier needed to tie on time per attempt the second gives the multiplier needed to tie on time per success our choice of falls between them
+this works because we counted all the tokens in the trial before dividing we never had to assume that the correct and incorrect programs took equally long
+if you set a separate requirement of at least correct programs on this test no amount of extra speed could make pass it
+each attempt has to read a prompt it might also have to start a tool run a test or wait for an answer from another machine suppose those steps take ten seconds on either system should an equal cost on both sides matter
+it cancels when comparing two attempts when we compare time per success the original pays that charge times per success the quantized model pays it times
+let s be the speed multiplier over tokens per second mean reasoning times are now and s seconds to tie on total time per correct program we need
+start on the right the original can spend about seconds per success to match it at an success rate the new model may spend about seconds per attempt after the common charge only seconds remain for reasoning
+the common charge raised the threshold if the fee alone used up the entire allowance per attempt even instantaneous generation could do no better than tie
+this argument doesn t require an automatic retry our queue contains a hundred different requests we are counting the cost of everything we attempted and dividing by the number of useful results
+the original solved problems the new model solved did five people lose a working program
+mark one square on a sheet of paper for every problem circle the original successes there are eleven squares outside the circle how many of the new successes could land there
+at one extreme the new model loses five successes and gains none at the other it loses sixteen and gains eleven the published totals alone are compatible with both stories chapter s paired record would tell them apart
+we also lack the lengths for the problems that both systems solved the extra reasoning tokens per attempt might be concentrated among failures an average over the whole queue cannot tell us whether a particular successful answer got longer
+we can still make a limited decision if our only goal is to lower the time spent per correct program on this queue at the assumed rates keep the original if we want to understand which users would have to fix a broken program ask for the paired outcomes
+the programming task was one of six reasoning tasks in the study suppose instead that we serve all prompts from those six tasks once each from the same two tables multiply each task s mean length by its number of prompts and add
+at zero overhead the new break even multiplier is about a service delivering times as many tokens per second would clear that threshold comfortably it still misses the threshold on the programming task we just examined
+what changed the model and hardware assumptions stayed fixed the fraction of requests from each task changed a service for people writing short programs has little reason to use the mix from a six task research paper
+if you know how often each type of request arrives work through a representative day multiply each type s expected time by its expected request count add the times do the same for expected successes divide the two totals at the end taking an average of the six task ratios would give a short easy question the same influence as an expensive one if you weighted each task equally
+here is the test i would run before moving the queue keep a fresh sample of requests in their original arrival order send the same requests to each system with the same stopping rules answer checker and time limit keep every failure if the system retries put the retry on the same bill as the first attempt
+count successful requests over the same amount of occupied device time for a fixed pool you can also count how many successes finish in an hour in a busy service summing request latencies counts overlapping time more than once record waiting times separately someone stuck at the back of the queue will care about them
+for this example i would keep the original for the programming queue i would test the smaller model on the mixed queue and look closely at the programming subset before changing anything for those users a good result on the mixed queue gives us a reason to run that test it can t run the test for us
+we began by rounding to on one input that was a bad idea on another it was the best we could do by the end of the first chapter we knew enough to ask for a fresh input where two positions differed
+at the end of the book the question is still concrete which requests will we see tomorrow what does it cost to answer them and which answers can people use

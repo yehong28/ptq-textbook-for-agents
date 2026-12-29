@@ -1,0 +1,15 @@
+{
+  "row": 210,
+  "id": "MuusqOAmAG",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "In an analog memory array, programming error is unknown when the model is prepared. Each output channel on a 512-by-512 tile uses a scale set by its largest weight magnitude. That same scale multiplies the programming errors when the outputs are converted back to model units. The authors minimize expected squared output distortion. Under independent zero-mean noise, this splits into the deterministic cost of changing the weights and a sum of noise variances weighted by input second moments.\n\nWeight-Range Adaptation for Robustness to Perturbations (WARP) first learns positive input-channel multipliers and divides corresponding weight columns by them. It then recomputes input statistics and fits clipping thresholds separately for each tile row. The authors approximate the deterministic cost using only the diagonal of the input second-moment matrix. Sorted magnitudes divide the possible thresholds into intervals with a fixed set of clipped weights. For additive noise the objective on each interval is quadratic, so the authors test its stationary point or the nearest endpoint and keep the best candidate overall. WARP+ keeps the chosen thresholds fixed and uses GPTQ to redistribute clipping error over unprocessed columns.\n\nFor digital quantization the authors replace programming noise with rounding error. One variant treats errors as uniform within a grid step. The other tracks each weight’s actual rounding transitions as the range changes and solves the quadratic between successive transitions. [pp. 3–7](https://openreview.net/pdf?id=MuusqOAmAG#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=MuusqOAmAG",
+    "tmp/ptq_papers/MuusqOAmAG.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

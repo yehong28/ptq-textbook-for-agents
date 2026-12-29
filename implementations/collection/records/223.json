@@ -1,0 +1,15 @@
+{
+  "row": 223,
+  "id": "jYLRArW7rw",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "Score-Guided Anisotropic Block-wise Reconstruction (SABRE) changes how a quantizer scores block-output errors. At each position of a fixed calibration sequence the authors draw one token from the full-precision predictor. They differentiate the summed log probabilities of these draws with respect to the outputs of every block. By causality, a position’s gradient includes contributions from its own prediction and later ones. A single forward and backward pass per sequence supplies the vectors, which remain fixed during quantization.\n\nFor each token, the authors penalize both the squared norm of the output error and the squared inner product between that error and the cached gradient. The authors divide the latter by the gradient’s squared norm plus the median nonzero squared norm for that block. This caps the extra weight on the gradient direction. The ordinary error term still penalizes directions perpendicular to the sampled gradient. The directional strength can increase toward later blocks.\n\nBlocks are fitted sequentially against full-precision outputs with inputs supplied by the quantized prefix. Only the current block receives updates. For Block-AP, the variables remain latent weights and group scales. [pp. 3–5](https://openreview.net/pdf?id=jYLRArW7rw#page=3) · [p. 13](https://openreview.net/pdf?id=jYLRArW7rw#page=13) · [p. 16](https://openreview.net/pdf?id=jYLRArW7rw#page=16)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=jYLRArW7rw",
+    "tmp/ptq_papers/jYLRArW7rw.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

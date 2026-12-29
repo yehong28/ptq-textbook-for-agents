@@ -1,0 +1,30 @@
+# LRQ: Optimizing Post-Training Quantization for Large Language Models by Learning Low-Rank Weight-Scaling Matrices
+Coverage | Paper: archived extracted text pp. 1–25 of 25 including appendices. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 8 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=MU6jInwj7p) · ICLR 2024 · [Rejected](https://openreview.net/forum?id=MU6jInwj7p&noteId=ppRVYLrxbt)
+
+## Is calibration capacity the bottleneck?
+
+The authors diagnose a gap between near-baseline common-sense performance and degraded five-shot MMLU after flexible rounding. [Equations 1–2](https://openreview.net/pdf?id=MU6jInwj7p#page=3) restrict the *log divisor used to choose integer codes* to a learned product plus row and column offsets. The final dequantization still uses the shared step. The exponential need not preserve matrix rank, and the factors are calibration variables. A low-rank deployed weight operation would be a different claim. [Section 3](https://openreview.net/pdf?id=MU6jInwj7p#page=5) uses 512 C4 sequences of 1,024 tokens and typical widths of 1,024 or 2,048.
+
+Read [Table 2](https://openreview.net/pdf?id=MU6jInwj7p#page=7) beside [Table 4](https://openreview.net/pdf?id=MU6jInwj7p#page=9). For Llama 2 7B W8A8 with eight-bit cache, static per-tensor activations yield 39.70→42.04 MMLU for FlexRound→LRQ. Per-token activations yield 45.76→45.83, with even nearest rounding at 45.24. Changing the activation workflow gains more than changing the scaling model. [Appendix C](https://openreview.net/pdf?id=MU6jInwj7p#page=20) reveals a confound. Static reconstruction follows QDrop settings. In the per-token variant, BRECQ-style weight reconstruction precedes activation quantization. Also [page 21](https://openreview.net/pdf?id=MU6jInwj7p#page=21) documents FlexRound on the 7B feed-forward and 70B attention modules for four-bit LRQ. Headline W4A8 rows include hybrids.
+
+## Experiments extracted by the reviewers
+
+- [VLPY](https://openreview.net/forum?id=MU6jInwj7p&noteId=MFeD3qR9ST) notices a flat rank curve, questions SmoothQuant tuning and requests the missing row/column ablation. [The extended sweep](https://openreview.net/forum?id=MU6jInwj7p&noteId=p2jpyHURjR) shows common-sense accuracy varies only 60.38–60.75. MMLU peaks at 34.47 at width 1,024 then falls to 31.51 at 8,192. Once width exceeds a matrix dimension the product rank is capped, while trainable parameter count still grows. The sweep tests parameterization as well as rank. The authors also compare two smoothing coefficients and LLM-QAT. [They clarify](https://openreview.net/forum?id=MU6jInwj7p&noteId=aPnv7CkIJ4) exponentiation matches their reading of the FlexRound code. [The strongest result](https://openreview.net/forum?id=MU6jInwj7p&noteId=GFPclWP5WH) decomposes Llama 7B static MMLU into 29.43 full, 33.96 factor-only and 34.39 with offsets. Most of the gain survives removing offsets.
+- [F2mg](https://openreview.net/forum?id=MU6jInwj7p&noteId=4PxAnKILvi) identifies the static exception and asks about activation rounding. [Authors confirm nearest rounding](https://openreview.net/forum?id=MU6jInwj7p&noteId=uhc6P8CB1L) and concede the per-token eight-bit tie. At four bits, Table 4's mean gains are 0.22, 0.72 and 0.39 points.
+- [m3qc](https://openreview.net/forum?id=MU6jInwj7p&noteId=t2IbBIWytV) asks for cost and challenges the W4A8 priority claim using the paper's own baselines. [Matched batch-two timings](https://openreview.net/forum?id=MU6jInwj7p&noteId=K6CuLxA8w7) on Llama 7B show 25.4→23.5 GB peak but 5h07→5h22. Factor multiplication consumes time. The authors narrow priority to reporting the experiment, which this comparison cannot establish historically.
+- [ok57](https://openreview.net/forum?id=MU6jInwj7p&noteId=KjbS0N5fJk) checks reversals and requests uncertainty and sample counts. [Three trials](https://openreview.net/forum?id=MU6jInwj7p&noteId=OjHFXgLr7j) on Llama 2 7B give 59.72 ± 0.73 vs 59.90 ± 0.18 zero-shot. Figure 3 showed individual examples. [Appendices E–F](https://openreview.net/pdf?id=MU6jInwj7p#page=23) expand these examples and vary sample count, leaving population held-out errors unresolved. [The continuation](https://openreview.net/forum?id=MU6jInwj7p&noteId=hEl4yjg2DB) invokes a ceiling on common-sense tasks. [A reminder](https://openreview.net/forum?id=MU6jInwj7p&noteId=LVqb37by46) receives no archived reviewer follow-up.
+
+[The chair](https://openreview.net/forum?id=MU6jInwj7p&noteId=g9dCNE7aVT) weighs the skeptical report heavily. Preserve the conditional gain. Cross activation granularity with *when* activations are quantized during calibration. Compare a parameter-matched nonfactorized control, report train and held-out error distributions and repeat MMLU across draws. This could distinguish reduced overfitting from a useful way to compensate static activation error.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [VLPY](https://openreview.net/forum?id=MU6jInwj7p&noteId=MFeD3qR9ST) | 70 | substantive | Links the flat curve to the mechanism and isolates offset vectors and exponentiation. Width changes both rank capacity and optimization. |
+| [F2mg](https://openreview.net/forum?id=MU6jInwj7p&noteId=4PxAnKILvi) | 60 | substantive | Finds the activation-specific exception and requests the rounding rule. Does not isolate reconstruction timing. |
+| [m3qc](https://openreview.net/forum?id=MU6jInwj7p&noteId=t2IbBIWytV) | 60 | substantive | Tests a priority statement against existing-method rows and obtains a matched cost comparison. Timing covers one configuration. |
+| [ok57](https://openreview.net/forum?id=MU6jInwj7p&noteId=KjbS0N5fJk) | 70 | substantive | Checks the 0.07-point difference, reversals and figure sample counts. The requested trials leave the main MMLU contrast unreplicated. |
+
+<!-- checked pages=1-25 reviews=all discussion=all -->

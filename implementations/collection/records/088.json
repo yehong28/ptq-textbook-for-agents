@@ -1,0 +1,22 @@
+{
+  "row": 88,
+  "id": "Q471",
+  "repo": "https://github.com/SNU-ARC/any-precision-llm",
+  "revision": "372c732ce326f74edd542c99d5a646c797ae7580",
+  "checkout": "ptq/codebases/git-clones/SNU-ARC/any-precision-llm/372c732ce326f74edd542c99d5a646c797ae7580",
+  "status": "local-code",
+  "evidence": "https://github.com/SNU-ARC/any-precision-llm",
+  "method": "Any-Precision LLM constructs the smallest supported weight representation first. The authors use SqueezeLLM to cluster the original weights into eight groups for a three-bit seed within each quantized channel. Each index identifies a centroid. To add one bit, they split each cluster independently with weighted two-means on its original weight values. The sensitivity weights come from an approximation to second derivatives. The new bit selects one of the two children, leaving all earlier bits intact.\n\nRepeating these splits produces an eight-bit parent whose leading bits identify the original clusters at every supported precision. Each precision retains its own centroid table. A shorter index retrieves the centroid fitted to the entire ancestor cluster, so decoding never requires rounding a finer centroid to a coarser numeric format. [Manuscript](https://raw.githubusercontent.com/mlresearch/v235/main/assets/park24e/park24e.pdf#page=3)\n\n**Implementation.** `_upscale_group` repeatedly calls `_increment_group` to split each existing cluster into two. Local weighted two-means receives sorted samples and prefix sums confined to the parent interval. If a parent is empty, both children inherit its centroid. Appending one decision bit per split preserves the previous clustering at every earlier precision. [Source lines](https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/quantization/quantize.py#L12-L74)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/park24e/park24e.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/park24e/park24e.pdf",
+    "https://github.com/SNU-ARC/any-precision-llm",
+    "https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/quantization/quantize.py#L12-L74",
+    "https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/quantization/quantize.py#L109-L134",
+    "https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/quantization/quantize.py#L43-L74",
+    "https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/modules/AnyPrecisionLinear.py#L29-L38",
+    "https://github.com/SNU-ARC/any-precision-llm/blob/372c732ce326f74edd542c99d5a646c797ae7580/any_precision/modules/AnyPrecisionLinear.py#L54-L69"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

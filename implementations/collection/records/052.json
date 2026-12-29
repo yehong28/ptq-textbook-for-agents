@@ -1,0 +1,14 @@
+{
+  "row": 52,
+  "id": "sqsJWJ5DII",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "LDC-FP4 coordinates the encoding of groups of 16 weights across an entire output row. Each candidate specifies all 16 four-bit floating-point codes and their shared eight-bit scale. The candidate list keeps the initial GPTAQ encoding and tries 16 nearby scales. For each scale it includes both nearest-even rounding and the result of two passes updating individual codes under the local reconstruction loss. Removing duplicates leaves at most 33 choices per group.\n\nThe encoder approximates input curvature by dense local blocks plus a shared factor of rank 16. Each candidate then contributes a local cost and a 16-dimensional residual. The squared length of the sum of those residuals enters the objective, allowing errors in different groups to cancel. A convex relaxation assigns probabilities to candidates. The authors optimize its smoothed dual and remove excess candidates while preserving the combined residual and avoiding any increase in local cost. [Manuscript](https://openreview.net/pdf?id=sqsJWJ5DII#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=sqsJWJ5DII#page=3",
+    "https://openreview.net/pdf?id=sqsJWJ5DII"
+  ]
+}

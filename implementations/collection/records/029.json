@@ -1,0 +1,19 @@
+{
+  "row": 29,
+  "id": "wJv4AIt4sK",
+  "repo": "https://github.com/parsa-epfl/quantization-sparsity-interplay",
+  "revision": "bed02bf39c79ae4523bb3de021643c6b95181d05",
+  "checkout": "ptq/codebases/collection/parsa-epfl/quantization-sparsity-interplay/bed02bf39c79ae4523bb3de021643c6b95181d05",
+  "status": "local-code",
+  "evidence": "https://sq-interplay.github.io/",
+  "method": "The authors examine how a magnitude mask interacts with quantization whose scale comes from the largest magnitude in a block. If the mask keeps that maximum, pruning first preserves the scale and the rounding choices for surviving weights. In the other order, rounding can make distinct magnitudes tie at the pruning threshold and change which entries survive. The paper analyzes the norm of the resulting tensor error under each order.\n\nFor a dot product, the activations also undergo rounding. The authors therefore examine how the activation errors interact with discarded weights and with errors on surviving weights. For model evaluation they define a separate additive reference. They add the increases measured with sparsity alone and quantization alone to dense FP32 perplexity. A joint perplexity above that threshold indicates a larger degradation than the two individual changes predict. [Manuscript](https://openreview.net/pdf?id=wJv4AIt4sK#page=4)\n\n**Implementation.** The released Llama 3 inference recipe sets `first=s`, unstructured sparsity, a fraction of 0.5, and an eight-bit integer mantissa configuration. Although N=2 and M=4 also appear in the script, its selected mode is unstructured. The executable recipe documents one specific pruning-first condition in the paper’s order comparison. [Source lines](https://github.com/parsa-epfl/quantization-sparsity-interplay/blob/bed02bf39c79ae4523bb3de021643c6b95181d05/examples/pytorch/language-modeling/quantization_sparsity_scripts/llama3-s-q-int8-0.5-inference.sh#L1-L28)",
+  "sources": [
+    "https://openreview.net/pdf?id=wJv4AIt4sK#page=4",
+    "https://openreview.net/pdf?id=wJv4AIt4sK",
+    "https://github.com/parsa-epfl/quantization-sparsity-interplay",
+    "https://sq-interplay.github.io/",
+    "https://github.com/parsa-epfl/quantization-sparsity-interplay/blob/bed02bf39c79ae4523bb3de021643c6b95181d05/examples/pytorch/language-modeling/quantization_sparsity_scripts/llama3-s-q-int8-0.5-inference.sh#L1-L28"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "row": 202,
+  "id": "yiMlVBAoQi",
+  "repo": "https://github.com/nowazrabbani/moe_quantization",
+  "revision": "f10a5c3eb43f0be623fb488b8e3cc15df5f2a519",
+  "checkout": "ptq/codebases/git-clones/nowazrabbani/moe_quantization/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=yiMlVBAoQi#page=1",
+  "method": "The authors rank experts by the change in the length of each router vector, subtracting its initial Euclidean norm from its trained norm. Smaller increases receive higher priority for precision. In their analysis of a binary classifier with one mixture-of-experts block, each sequence has one informative token. Experts specializing in rarer informative tokens acquire smaller norm increases and weaker activations, making their predictions more sensitive to rounding. When initial vectors are unavailable the practical rule uses the final norm alone.\n\nA second pass checks the first weight matrix of each expert. It computes the variance within each neuron’s weight vector and takes the largest. A lower-ranked expert moves ahead of a higher-ranked one if its maximum variance is at least three times as large. The procedure repeats until the ordering stabilizes. The authors assign the highest bit width to the front of this list. With three levels and a middle-range budget, they maximize the number at the highest level subject to putting no more experts at the lowest than at the middle level. [pp. 4–8](https://openreview.net/pdf?id=yiMlVBAoQi#page=4)\n\n**Released implementation.** In `compute_variance_scores` the release computes one variance per row of the expert’s first projection, ranks rows by Euclidean norm, then takes the variance of the highest-norm row. This need not equal the maximum row variance in the manuscript description. `compute_combined_order` promotes an expert only when its score exceeds a competing score multiplied by `zeta`. [bitallocutils.py, lines 23–81](https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/bitallocutils.py#L23-L81)",
+  "sources": [
+    "https://openreview.net/pdf?id=yiMlVBAoQi",
+    "tmp/ptq_papers/yiMlVBAoQi.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/nowazrabbani/moe_quantization",
+    "https://openreview.net/pdf?id=yiMlVBAoQi#page=1",
+    "https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/bitallocutils.py#L23-L81",
+    "https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/bitallocutils.py#L4-L46",
+    "https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/bitallocutils.py#L48-L79",
+    "https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/quantize_mixtral.py#L48-L67",
+    "https://github.com/nowazrabbani/moe_quantization/blob/f10a5c3eb43f0be623fb488b8e3cc15df5f2a519/quantize_mixtral.py#L255-L266"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

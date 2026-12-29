@@ -1,0 +1,24 @@
+{
+  "row": 132,
+  "id": "Q552",
+  "repo": "https://github.com/MAGICS-LAB/OutEffHop",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf",
+  "method": "Ordinary softmax assigns all attention probability to the available keys. Hu and colleagues give a query the option of retrieving a zero vector. In the Hopfield model this is an extra memory pattern whose inner product with every query is zero. Its contribution to the sum of exponentials is therefore exactly one. The authors include this term in the log-sum-exp part of the energy and derive a corresponding retrieval update.\n\nOne retrieval step gives the attention layer used in the transformer experiments. For each query, the layer exponentiates the scaled query–key scores and divides each exponential by one plus their sum. The extra pattern contributes nothing to the weighted sum of values. If all actual scores are strongly negative, their combined weight can approach zero. If one exponential dwarfs both the extra term and its competitors, that token still receives most of the weight.\n\nThe authors replace ordinary attention during pretraining, learn the projections from scratch and evaluate the resulting checkpoints before and after quantizing weights and activations to eight bits. Section 4.1 describes the W8A8 format as eight-bit floating point. [pp. 3–4](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf#page=3) · [pp. 7–8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf#page=7)\n\n**Released implementation.** The [OPT training driver](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/run_clm.py#L212-L233) can select [Softmax1](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/softmax.py#L22-L25) and, with alpha unset, [keeps that function](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L69-L79). Its [normalization](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/vutils/softmax_1.py#L4-L28) adds one zero-logit alternative to the denominator, accounting for the same maximum subtraction as the ordinary scores. The real tokens can therefore receive total mass below one, shrinking the [value update](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L255-L263) when every score is negative. One compatibility issue is visible in the source. The [FP16 attention branch](https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L226-L232) passes a `dtype` argument that the selected `softmax_1` function does not accept.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf",
+    "https://github.com/MAGICS-LAB/OutEffHop",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/hu24a/hu24a.pdf#page=7",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/run_clm.py#L212-L233",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/softmax.py#L22-L25",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L69-L79",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/vutils/softmax_1.py#L4-L28",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L255-L263",
+    "https://github.com/MAGICS-LAB/OutEffHop/blob/ca8aa2931fdaf1c60845557b6d9b7152b4d46163/OutEffHop/transformers_language/models/opt_attention.py#L226-L232"
+  ],
+  "revision": "ca8aa2931fdaf1c60845557b6d9b7152b4d46163",
+  "checkout": "ptq/codebases/git-clones/MAGICS-LAB/OutEffHop/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

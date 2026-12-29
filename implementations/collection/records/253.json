@@ -1,0 +1,25 @@
+{
+  "row": 253,
+  "id": "gkUyYcY1W9",
+  "repo": "https://github.com/microsoft/MInference",
+  "revision": "eaa226e211caf3ae2d523e5abc3805b354b2770f",
+  "checkout": "ptq/codebases/git-clones/microsoft/MInference/eaa226e211caf3ae2d523e5abc3805b354b2770f",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/readme.md",
+  "method": "SCBench organizes long-context methods by when they change the cache. Sparse prefill changes how states are generated. Quantization and eviction change what is stored. A serving system can also retrieve a matching prefix from storage or selectively load parts of a retained cache during decoding. Each choice changes what evidence remains available when a second question asks about another part of the document.\n\nThe benchmark uses 931 sessions and 4,853 queries across 12 tasks. In a multi-turn session the authors supply reference answers in the history before asking the next question. In multi-request mode they encode a common prefix for separate questions, so the cache builder has no access to the eventual question. One string-retrieval task places 2,500 key–value pairs in a large object and asks about five targets spread across positions. A mixed task alternates between retrieving a function by description and looking up an inserted key.\n\nThe authors also introduce Tri-shape sparse prefill. For most queries it preserves attention to initial sink positions and a local window. Queries in the final window regain dense causal access to earlier positions, allowing the last part of the prompt to use distant context. [pp. 4–8](https://openreview.net/pdf?id=gkUyYcY1W9#page=4)\n\n**Released implementation.** `get_pred` builds either a shared-context, different-query request or a multi-turn exchange. It truncates the initial prompt in tokenizer units, then dispatches to `test_scdq` or `test`; the multi-turn path separately controls whether reference context is supplied. Repeating independent single-turn predictions would change the benchmark’s intended cache-reuse workload. [scbench/run_scbench.py, lines 83–131](https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/run_scbench.py#L83-L131)",
+  "sources": [
+    "https://openreview.net/pdf?id=gkUyYcY1W9",
+    "tmp/ptq_papers/gkUyYcY1W9.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/microsoft/MInference",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/readme.md",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/run_scbench.py#L83-L131",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/run_scbench.py#L98-L129",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/eval_utils.py#L1204-L1239",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/eval_utils.py#L1241-L1279",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/eval_utils.py#L505-L525",
+    "https://github.com/microsoft/MInference/blob/eaa226e211caf3ae2d523e5abc3805b354b2770f/scbench/eval_utils.py#L1343-L1373"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

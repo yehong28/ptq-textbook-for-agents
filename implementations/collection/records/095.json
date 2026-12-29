@@ -1,0 +1,24 @@
+{
+  "row": 95,
+  "id": "qVQVVZMRVT",
+  "repo": "https://github.com/maoshanwen/NuBitQ-OCP",
+  "revision": "8826dc389112c0b91aa363a31c9f3f82e46c2fd6",
+  "checkout": "ptq/codebases/git-clones/maoshanwen/NuBitQ-OCP/8826dc389112c0b91aa363a31c9f3f82e46c2fd6",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=qVQVVZMRVT",
+  "method": "NuBitQ divides a weight matrix into short vectors and partitions them into groups with learned scales. Each group has a sequence of codebooks. The first approximates the original vectors, the next encodes what remains after subtracting the first approximation, and later stages repeat that subtraction. The authors use beam search during clustering and vary the number of codebooks, entries per book and vector length. Each extra stage adds one index per vector.\n\nThe Outlier Compensation Plug-in (OCP) makes two decisions at different scales. A sliding window over the original weights marks entries more than a threshold number of standard deviations from the local mean. The authors cluster these entries separately, keeping a second set of indices and centroids for the marked positions. [Manuscript](https://openreview.net/pdf?id=qVQVVZMRVT#page=4)\n\n**Implementation.** `compensation_groupwise` identifies frequently implicated weight coordinates across validation batches. It flattens row/column indices, counts repeats and takes a fixed `14336 × 6` most frequent coordinates before converting back to row/column form. This specific recovery routine therefore has a model-shaped budget; its constants should be checked when transferring the method. [Source lines](https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/src/compensation_utils.py#L833-L866)",
+  "sources": [
+    "https://openreview.net/pdf?id=qVQVVZMRVT#page=4",
+    "https://openreview.net/pdf?id=qVQVVZMRVT",
+    "https://github.com/maoshanwen/NuBitQ-OCP",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/src/compensation_utils.py#L833-L866",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L1199-L1228",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L462-L506",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L104-L121",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L511-L535",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L150-L169",
+    "https://github.com/maoshanwen/NuBitQ-OCP/blob/8826dc389112c0b91aa363a31c9f3f82e46c2fd6/quant_beta_llama.py#L74-L86"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

@@ -1,0 +1,15 @@
+{
+  "row": 283,
+  "id": "M3CeHnZKNC",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "ThinKV estimates the kind of segment a reasoning model is generating from attention sparsity. The authors measure sparsity using a threshold of 1% of the maximum attention weight in a row. On 100 prompts from s1K they fit density curves, look for layers with three modes and average the locations of the intervening minima. Every 128 decoding steps they compare average sparsity across four selected layers to the two thresholds. From low to high sparsity the categories are execution, reasoning and transition.\n\nIn the evaluated configuration, reasoning and execution segments use four-bit NVFP4 and transition segments use two-bit ternary codes. Prompt tokens count as reasoning. A buffer holds tokens at full precision until groups of 16 can be quantized, with keys grouped by channel and values by token.\n\nA transition triggers another reduction of earlier segments. Successive reductions leave 64, 32, 16, eight and finally four entries from a segment. ThinKV clusters position-encoded keys by k-means and keeps representatives with their associated values. If the cache still needs space it reduces old, low-importance segments. A modified block table marks reusable slots so later entries of the same type can overwrite them in place. [pp. 3–8](https://openreview.net/pdf?id=M3CeHnZKNC#page=3) · [p. 22](https://openreview.net/pdf?id=M3CeHnZKNC#page=22)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=M3CeHnZKNC",
+    "tmp/ptq_papers/M3CeHnZKNC.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

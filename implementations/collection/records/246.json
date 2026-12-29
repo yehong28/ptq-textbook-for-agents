@@ -1,0 +1,22 @@
+{
+  "row": 246,
+  "id": "Q396",
+  "repo": "https://github.com/AkideLiu/MiniCache",
+  "revision": "f1baccacba6bc83dc499f5db9257576397bb4ed8",
+  "checkout": "ptq/codebases/git-clones/AkideLiu/MiniCache/f1baccacba6bc83dc499f5db9257576397bb4ed8",
+  "status": "repo-only",
+  "evidence": "Repository attribution: https://minicache.vmv.re",
+  "method": "MiniCache compresses entries for the same token across neighboring layers of a language model. It combines the directions of similar attention vectors and retains the length of each vector separately. A threshold determines which dissimilar entries remain separate. The model reconstructs the inputs needed by each layer from this representation.\n\nFor a pair of layers the method divides each vector by its norm, computes the angle between the two unit vectors and interpolates along the shorter arc of the unit sphere. It records the resulting direction together with information about the original lengths. Entries whose angular separation places them in the retained set bypass interpolation. The method applies this procedure to the key and value states of corresponding token positions. [Manuscript, pp. 1, 6–7, 9](https://proceedings.neurips.cc/paper_files/paper/2024/file/fd0705710bf01b88a60a3d479ea341d9-Paper-Conference.pdf#page=1)\n\nThe [authors’ project page](https://minicache.vmv.re) points to a [repository](https://github.com/AkideLiu/MiniCache) whose checked revision contains a README and no implementation files.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/fd0705710bf01b88a60a3d479ea341d9-Paper-Conference.pdf",
+    "data/quant_conferences/396.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/AkideLiu/MiniCache",
+    "https://minicache.vmv.re",
+    "https://github.com/AkideLiu/MiniCache/blob/f1baccacba6bc83dc499f5db9257576397bb4ed8/index.html#L385-L391",
+    "https://github.com/AkideLiu/MiniCache/blob/f1baccacba6bc83dc499f5db9257576397bb4ed8/index.html#L141-L146",
+    "https://github.com/AkideLiu/MiniCache/blob/f1baccacba6bc83dc499f5db9257576397bb4ed8/index.html#L469-L474"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

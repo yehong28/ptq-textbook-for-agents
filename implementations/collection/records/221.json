@@ -1,0 +1,15 @@
+{
+  "row": 221,
+  "id": "Q180",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "A diffusion language model predicts many masked positions in parallel. In each round it commits to some predictions, which become context for later rounds. FAIR-Calib observes when a full-precision model makes these commitments and how reliable its predictions were while each position remained masked. It uses these measurements to weight the error in hidden states during layerwise calibration.\n\nThe authors add the two signals over the teacher’s diffusion trajectory, align the resulting weights to the calibration window and normalize them. They then reuse this fixed positional prior while passing fully observed tokens through the model. The optimization changes quantization parameters layer by layer, with the pretrained weights frozen and the teacher’s hidden states supplying reconstruction targets. [Manuscript, pp. 1, 4, 7–8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26br/huang26br.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26br/huang26br.pdf",
+    "data/quant_conferences/180.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "row": 148,
+  "id": "Q155",
+  "repo": "https://github.com/IST-DASLab/WUSH",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf",
+  "method": "Changing the coordinates of a layer’s activations requires a compensating change to the weights so that their product remains the same before rounding. WUSH estimates how large values typically are on both sides of the product. It uses these second moments to adapt a fixed Hadamard transform within blocks, allowing scaling as well as rotation.\n\nIn the single-operand derivation, the authors factor the input second moment into directions and squared scales. They minimize a bound involving both the transformed magnitudes and the norm of the inverse transform. The solution sets the new directional scales proportional to the square roots of the old ones. At inference a fused kernel applies a distinct dense matrix to each block and quantizes its output. [p. 1](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=1) · [p. 5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=5) · [pp. 7–9](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=7) · [p. 25](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=25)\n\n**Released implementation.** WUSH [chooses the activation statistic](https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/quantize_layer.py#L85-L107) from either a damped diagonal block of the full Hessian or the effective GPTQ subproblem. The [transform constructor](https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/block_transform.py#L197-L234) factors the weight Gram matrix by Cholesky, uses that factor to change the basis of the activation statistic and diagonalizes the result. It scales each eigendirection by the inverse fourth root of its eigenvalue before Hadamard mixing. The [WUSH dispatch](https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/quantize_layer.py#L154-L162) fixes the global multiplier to the balanced setting, so choosing which Hessian enters the fit can change the transform even with the same weights and block size.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf",
+    "https://github.com/IST-DASLab/WUSH",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=7",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26z/chen26z.pdf#page=25",
+    "https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/quantize_layer.py#L85-L107",
+    "https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/block_transform.py#L197-L234",
+    "https://github.com/IST-DASLab/WUSH/blob/0b69f66cb88aae673d63ae8b5fd96ac751c5a957/src/quantize_layer.py#L154-L162"
+  ],
+  "revision": "0b69f66cb88aae673d63ae8b5fd96ac751c5a957",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/WUSH/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

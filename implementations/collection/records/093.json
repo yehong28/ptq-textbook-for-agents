@@ -1,0 +1,23 @@
+{
+  "row": 93,
+  "id": "Q214",
+  "repo": "https://github.com/merantix-momentum/entquant",
+  "revision": "a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98",
+  "checkout": "ptq/codebases/git-clones/merantix-momentum/entquant/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/putzky26a/putzky26a.pdf",
+  "method": "A fixed two-bit index permits four possible values. EntQuant starts with a larger set of floating-point values and gives common symbols shorter encodings. It adjusts how concentrated the distribution of weights is to meet an average storage target. At about two bits per weight the authors report roughly 35 distinct values in use, with the actual code length varying across symbols.\n\nEach layer starts with scales determined by maximum absolute weights. An L-BFGS optimizer updates only the scales, using a straight-through estimate of derivatives through rounding. A penalty on the sum of absolute reconstructed weights encourages concentration near zero. The authors vary its coefficient to target different symbol entropies and examine the fraction of weights assigned exactly zero separately. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/putzky26a/putzky26a.pdf#page=1)\n\n**Implementation.** `SymmetricEntropyOptimizer.optimize` uses LBFGS with a strong-Wolfe line search on the scale parameters. Its closure adds reconstruction distortion to a weighted regularizer on the quantized symbols. It reports actual symbol entropy separately and returns the optimized scales. A failed numerical optimization retries with half the learning rate, making that parameter part of the realized fitting path. [Source lines](https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L194-L234)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/putzky26a/putzky26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/putzky26a/putzky26a.pdf",
+    "https://github.com/merantix-momentum/entquant",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L194-L234",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L175-L185",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L67-L101",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L199-L224",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L104-L127",
+    "https://github.com/merantix-momentum/entquant/blob/a957fec2f68ec5cd51fe3401bf3c6d6e2693ce98/entquant/quantization/optimizer.py#L226-L238"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

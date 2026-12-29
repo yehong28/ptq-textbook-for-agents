@@ -1,0 +1,19 @@
+{
+  "row": 89,
+  "id": "Q133",
+  "repo": "https://github.com/cookiedoth/nestquant",
+  "revision": "6b269f84264afad990a09248d8eeb45d5f6248ff",
+  "checkout": "ptq/codebases/collection/cookiedoth/nestquant/6b269f84264afad990a09248d8eeb45d5f6248ff",
+  "status": "local-code",
+  "evidence": "https://github.com/cookiedoth",
+  "method": "Rounding each coordinate separately places vectors on a rectangular grid. NestQuant encodes a group of coordinates together using a finer lattice inside a region defined by a coarser lattice. The region controls how many distinct codes must be stored. The authors use a Gosset lattice to place more of those codes in the region occupied by typical weight and activation vectors.\n\nThe implementation works with eight coordinates at a time. It distinguishes ordinary rounding to a nearby lattice point from overload, where the nearest point lies outside the region that the code can represent. Increasing the scale expands that region and simultaneously increases the squared distance between neighbors. The paper analyzes both contributions when choosing the scale for a block. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/savkin25a/savkin25a.pdf#page=1)\n\n**Implementation.** `encode` maps eight-dimensional values to E8, converts the lattice coordinates to integers and stores their residues modulo `q`. `decode` reconstructs a representative via the basis, optional dither and coarse-lattice subtraction. `encode_matrix_first_beta` tries scales in sequence only for pieces that still overflow, storing the selected scale index per piece and requiring every piece to be covered. [Source lines](https://github.com/cookiedoth/nestquant/blob/6b269f84264afad990a09248d8eeb45d5f6248ff/coder.py#L12-L71)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/savkin25a/savkin25a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/savkin25a/savkin25a.pdf",
+    "https://github.com/cookiedoth/nestquant",
+    "https://github.com/cookiedoth",
+    "https://github.com/cookiedoth/nestquant/blob/6b269f84264afad990a09248d8eeb45d5f6248ff/coder.py#L12-L71"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

@@ -1,0 +1,38 @@
+# Gradual Binary Search and Dimension Expansion : A general method for activation quantization in LLMs
+Coverage | Paper: archived extracted text pp. 1–18 of 18 including appendices. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 5 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=oOrd3XZaqg) · ICLR 2026 · [Rejected](https://openreview.net/forum?id=oOrd3XZaqg&noteId=5wnfKKpyaS)
+
+## Does a gradual search work because the final loss is smooth?
+
+[Algorithm 1 and Section 4.2](https://openreview.net/pdf?id=oOrd3XZaqg#page=6) combine distinct interventions. Gradual Binary Search (GBS) quantizes one more projection at a time, evaluating whole-model calibration perplexity while earlier choices remain fixed and later weights remain in full precision. It alternates probing the two sides of the current best clipping ratio. The second intervention pads dimensions with zeros to admit a structured orthogonal transform, including some widths outside the power-of-two family. Searching ratios is offline. Expanding tensors changes inference shapes.
+
+[Tables 1–2](https://openreview.net/pdf?id=oOrd3XZaqg#page=8) show why this deserves attention. At three bits for weights, activations and KV, Mistral 7B v0.1 goes from QuaRot 18.43 to 58.31 mean accuracy. That is **39.88 percentage points** from a severely degraded baseline. Full precision is 71.08. At four bits the change is 66.41 to 69.56. On Llama 3 8B at three bits the striking 1,315 to 12.62 perplexity improvement still leaves accuracy at 46.92 vs 70.30. [Appendix F](https://openreview.net/pdf?id=oOrd3XZaqg#page=17) gives other starting points. On Mistral v0.1 the three-bit SpinQuant gain is 27.16 to 52.84 and DFRot 42.46 to 62.60. Check task order and scoring before using individual columns. Several purported multiple-choice baselines in Table 2 approach zero, while other columns remain near chance.
+
+The more diagnostic comparison is [Appendix C](https://openreview.net/pdf?id=oOrd3XZaqg#page=15). For Llama 3 8B at four bits, starting from full precision gives test perplexity 7.40 vs 7.69 starting from the quantized model. Earlier decisions may be easier to evaluate before downstream damage obscures small differences. That hypothesis survives even if individual clipping curves have multiple minima.
+
+## The exchange
+
+- [1Li6](https://openreview.net/forum?id=oOrd3XZaqg&noteId=LvOgKN2vxz) challenges the theorem, clipping definition, projection coverage, signed scale, cost arithmetic and presentation. The [first response](https://openreview.net/forum?id=oOrd3XZaqg&noteId=hHH5Yi8gdr) argues the components reinforce each other. The [correction](https://openreview.net/forum?id=oOrd3XZaqg&noteId=3nrMXKbMxb) restricts k to positive values, clarifies Haar sampling and fixes the k/√n factor. That removes the reviewer's zero-outlier ambiguity. The clipping ratio is a fraction of the maximum. The reply still leaves exact treatment of weights vs activation vs KV sites unclear, including the loop ending at n−1. Within the authors' own formula the largest integral expansion at 4,096 going from four bits to three is 1,365. [Appendix A.2](https://openreview.net/pdf?id=oOrd3XZaqg#page=14) counts mn²p products for an m by n times n by p multiplication. The ordinary count is mnp. Recompute the budget from the actual padded projections, bit operations and transform costs.
+- [nCLa](https://openreview.net/forum?id=oOrd3XZaqg&noteId=jLQsd0kqO3) credits the results but asks about the global solution and repeated evaluations. The [reply](https://openreview.net/forum?id=oOrd3XZaqg&noteId=QGhuDp0pgM) reports comparable forward and reverse search without numbers. Agreement is weak evidence for optimality. On two binary decisions with losses 1, 2, 2, 0 for 00, 01, 10, 11, either order from 00 stays there despite a better joint choice. The proposed second pass would also miss it.
+- [cumg](https://openreview.net/forum?id=oOrd3XZaqg&noteId=fkYsKnle27) asks why avoid learned clipping, how randomized signs affect the theorem, why expand instead of using a different rotation, and requests broader baselines, domains and hardware. The [reply](https://openreview.net/forum?id=oOrd3XZaqg&noteId=1mHePYDUf5) correctly points to SpinQuant and DFRot and avoids backpropagation. This leaves learned clipping at matched budget and DuQuant, ResQ and OSTQuant open. A fixed ratio and unchanged shapes may preserve a kernel. This rationale cannot be carried over to padding.
+- [2go9](https://openreview.net/forum?id=oOrd3XZaqg&noteId=oSgQTPglG7) asks for actual latency and memory increments, fixed and searched controls, seed sensitivity, unimodality and ClipQ. The [reply](https://openreview.net/forum?id=oOrd3XZaqg&noteId=TDhH5B24rt) reports a kernel bug, identifies 0.9 as QuaRot's fixed setting and distinguishes ClipQ by loss. There is no matched search run or hardware trace. [Table 3](https://openreview.net/pdf?id=oOrd3XZaqg#page=16) cuts three-bit Llama 3 calibration from 80 to 10 hours at a cost of 12.62 to 15.72 perplexity. A fixed-ratio comparator and plots across projections cannot verify one-dimensional convexity.
+
+The [chair](https://openreview.net/forum?id=oOrd3XZaqg&noteId=YouksISzRM) treats order reversal and offline GBS favorably while retaining objections to expanded inference, theory and comparators. No reviewer returned after the replies. The archived appendix covers SpinQuant and DFRot. DuQuant appears in references, with no corresponding result table.
+
+## Restrict the theorem and run a paired test
+
+[Theorem 3.1](https://openreview.net/pdf?id=oOrd3XZaqg#page=5) and [Appendix A](https://openreview.net/pdf?id=oOrd3XZaqg#page=12) predict a ratio of maximum amplitudes about √(k/(2 log n)) for equal positive spikes, negligible background and a normalized aligned Hadamard row vs a Haar rotation. Even this approximation favors Hadamard only for k below 2 log n. Random input signs preserve an upper bound, but equality can fail. For four equal spikes the normalized order-four transform has peak 2. Flipping just the last input sign yields peak 1. The synthetic test uses up to eight spikes and fits a 0.9 correction to the rotation curve.
+
+**Textbook verdict.** Keep gradual calibration as an empirical hypothesis. Compare a coarse grid, the alternating search and a second pass under equal forward evaluations. Sweep a few neighboring projection pairs jointly, with both signed and aligned transforms. Record held-out regret relative to the dense pair sweep, search cost and packed latency separately.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [1Li6](https://openreview.net/forum?id=oOrd3XZaqg&noteId=LvOgKN2vxz) | 70 | substantive | Checks notation, scaling, the integral expansion limit and missing quantizer details independently. The zero-outlier example is avoidable by restricting the domain. |
+| [nCLa](https://openreview.net/forum?id=oOrd3XZaqg&noteId=jLQsd0kqO3) | 50 | mixed | Raises a genuine local versus global distinction but largely accepts the theory and deployment claims without testing either. |
+| [cumg](https://openreview.net/forum?id=oOrd3XZaqg&noteId=fkYsKnle27) | 60 | substantive | Identifies the randomized-sign mismatch and an unexpanded alternative. Overlooks the SpinQuant appendix. |
+| [2go9](https://openreview.net/forum?id=oOrd3XZaqg&noteId=oSgQTPglG7) | 70 | substantive | Specifies width increments, simpler search controls and calibration perturbations. Gives more credit to existing practical validation than the measurements warrant. |
+
+<!-- checked pages=1-18 reviews=all discussion=all -->

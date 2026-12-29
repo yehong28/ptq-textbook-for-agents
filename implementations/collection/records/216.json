@@ -1,0 +1,26 @@
+{
+  "row": 216,
+  "id": "aDeYmEcvv2",
+  "repo": "https://github.com/wwjzhy/E-PMQ",
+  "revision": "d384068d50237928c04a8d7ee837740296f54b6a",
+  "checkout": "ptq/codebases/git-clones/wwjzhy/E-PMQ/d384068d50237928c04a8d7ee837740296f54b6a",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/README.md",
+  "method": "Expert-Guided Post-Merge Quantization (E-PMQ) starts after several task specialists have been combined into one model. On a common layer input, the discrepancy between a low-bit output and a specialist’s output contains two terms. One comes from quantizing the merged layer. The other was already present when the expert weights were merged. Reconstructing the merged output alone gives the optimizer no direct information about the second term.\n\nThe authors calibrate in forward order. They run each specialist’s examples through the partially quantized merged network, then apply the corresponding specialist’s current layer weights to those incoming activations. The resulting targets describe how each specialist would act on inputs encountered along the merged path. The candidate layer minimizes summed squared output discrepancies on those examples plus a penalty on squared weight distance from the original merged layer.\n\nThe penalty coefficient scales with total calibration activation energy divided by input width. It adds a diagonal term to the pooled input second moments and a multiple of the merged weights to the expert-weighted regression target. The authors feed these statistics to sequential GPTQ-style rounding. Deployment uses only the resulting merged network. [pp. 3–5](https://openreview.net/pdf?id=aDeYmEcvv2#page=3)\n\n**Released implementation.** `collect_epmq_terms` hooks the same named linear projection in the merged model and an expert. Both receive the same calibration batch, but each hook saves the inputs actually arriving down its own path. Those paired inputs build the right-hand side and Gram matrix for `solve_epmq_weight`. Replacing both with activations from one model would erase the mismatch this correction targets. [LLM/llm_quant_core.py, lines 246–321](https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_core.py#L246-L321)",
+  "sources": [
+    "https://openreview.net/pdf?id=aDeYmEcvv2",
+    "tmp/ptq_papers/aDeYmEcvv2.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/wwjzhy/E-PMQ",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/README.md",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_core.py#L246-L321",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_export.py#L277-L317",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_core.py#L264-L301",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_core.py#L286-L301",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_export.py#L78-L88",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_core.py#L304-L321",
+    "https://github.com/wwjzhy/E-PMQ/blob/d384068d50237928c04a8d7ee837740296f54b6a/LLM/llm_quant_export.py#L318-L331"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

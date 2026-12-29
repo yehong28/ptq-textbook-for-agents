@@ -1,0 +1,24 @@
+{
+  "row": 268,
+  "id": "Q194",
+  "repo": "https://github.com/Sakuraaa0/RaBitQCache",
+  "revision": "02e486d417eb43b0af3b76607fff61aba83bd0a3",
+  "checkout": "ptq/codebases/git-clones/Sakuraaa0/RaBitQCache/02e486d417eb43b0af3b76607fff61aba83bd0a3",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26al/li26al.pdf#page=1",
+  "method": "RaBitQCache builds a short binary representation of each key after a randomized rotation. The model can score these codes against a query before reading the full entries. It uses the estimated concentration of attention to vary how many entries to retrieve, so the cost includes both the preliminary search and the final attention calculation.\n\nThe retrieval rule sets a target for the cumulative probability carried by selected tokens. To find a cutoff without sorting every score, the implementation starts from the minimum and maximum estimates and inserts two pivots between them. It accumulates the probability above each pivot and uses those totals to narrow the interval containing the desired cutoff. [Manuscript, pp. 1, 5, 8, 22](https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26al/li26al.pdf#page=1)\n\n**Released implementation.** `RabitQState.quantize_keys_batch` slices a temporal interval, subtracts the calibrated key centroid per head, computes each norm and thresholds rotated coordinates to obtain binary signs. The state also keeps norms and inner-product corrections alongside codes. A byte estimate that counts only the signs omits information later used to estimate distances. [rabitqcache/pyimpl/rabitq.py, lines 98–153](https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L98-L153)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26al/li26al.pdf",
+    "data/quant_conferences/194.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/Sakuraaa0/RaBitQCache",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/li26al/li26al.pdf#page=1",
+    "https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L98-L153",
+    "https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L116-L157",
+    "https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L351-L384",
+    "https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L181-L204",
+    "https://github.com/Sakuraaa0/RaBitQCache/blob/02e486d417eb43b0af3b76607fff61aba83bd0a3/rabitqcache/pyimpl/rabitq.py#L386-L408"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

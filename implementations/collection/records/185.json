@@ -1,0 +1,23 @@
+{
+  "row": 185,
+  "id": "Q126",
+  "repo": "https://github.com/Mohammad-Mozaffari/slim",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf",
+  "method": "SLiM removes weights in a fixed sparsity pattern and rounds the surviving values. It approximates the difference between the original and compressed matrices with two thin factors whose product supplies a correction. An alternative way to reduce rounding error is to divide weights into small groups and give each its own scale, which the processor must load along with the weights.\n\nSLiM computes the difference between the compressed and original weights and rescales it using the average calibration input for each coordinate. It shifts these averages to avoid division by zero. A truncated singular value decomposition then supplies two factors for the rescaled error. Multiplying the first factor by the inverse scales converts the correction back to the coordinates used by the layer. [p. 1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=1) · [pp. 4–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=4) · [p. 26](https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=26)\n\n**Released implementation.** When a positive rank ratio is requested, the [pruning driver](https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/prune.py#L287-L301) passes the mask and activation statistics into the low-rank fit. In SLiM mode, [residual construction](https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L140-L178) weights columns by the square roots of their input statistics, falling back to unweighted error if any statistic is zero. The [SVD step](https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L180-L215) takes the integer part of the rank ratio times the smaller matrix dimension and rounds it up to a tile boundary when padding or factor quantization is enabled. After undoing the weighting, the [final pass](https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L216-L231) subtracts the correction, reapplies the mask and optionally requantizes the remainder. The resulting sparse component can therefore differ from the one used to estimate the initial residual.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf",
+    "https://github.com/Mohammad-Mozaffari/slim",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf#page=26",
+    "https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/prune.py#L287-L301",
+    "https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L140-L178",
+    "https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L180-L215",
+    "https://github.com/Mohammad-Mozaffari/slim/blob/d5ae86762db4f75d2f1fb83c9f23849ce489811a/slim/lora.py#L216-L231"
+  ],
+  "revision": "d5ae86762db4f75d2f1fb83c9f23849ce489811a",
+  "checkout": "ptq/codebases/git-clones/Mohammad-Mozaffari/slim/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

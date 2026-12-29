@@ -1,0 +1,21 @@
+{
+  "row": 38,
+  "id": "Q414",
+  "repo": "https://github.com/DHdroid/NSNQuant",
+  "revision": "604db3ca34e8de7026b404048eca58b894769701",
+  "checkout": "ptq/codebases/git-clones/DHdroid/NSNQuant/604db3ca34e8de7026b404048eca58b894769701",
+  "status": "local-code",
+  "evidence": "https://github.com/DHdroid/NSNQuant",
+  "method": "Coupled Quantization (CQ) learns a vocabulary of key and value vectors from calibration text and stores an index for each group of coordinates. NSNQuant uses a fixed reference distribution. It normalizes each token, centers each channel and normalizes again, combining those operations with a Hadamard transform.\n\nWithin one attention head, the first normalization gives each token a length equal to the square root of the head dimension. The method computes a mean across tokens for each channel and subtracts it. Subtraction changes the lengths, so the authors normalize the tokens a second time. A Hadamard transform mixes the coordinates before quantization. The quantities used to scale and shift the vectors are retained for reconstruction. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/3d8ee933c215fbb7b4d1948ff4906299-Paper-Conference.pdf#page=1)\n\n**Implementation.** `CodeBookLearner.forward` assigns half-precision vectors to their nearest table entries and optimizes cosine similarity after restoring the original grouping. Its training inputs are fresh Gaussian samples, optionally absolute-valued. The generator keeps the table with the best rolling training loss. This explains how the stored table can be learned without a model-specific KV calibration set. [Source lines](https://github.com/DHdroid/NSNQuant/blob/604db3ca34e8de7026b404048eca58b894769701/generate_codebook.py#L27-L66)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3d8ee933c215fbb7b4d1948ff4906299-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3d8ee933c215fbb7b4d1948ff4906299-Paper-Conference.pdf",
+    "https://github.com/DHdroid/NSNQuant",
+    "https://github.com/DHdroid/NSNQuant/blob/604db3ca34e8de7026b404048eca58b894769701/generate_codebook.py#L27-L66",
+    "https://github.com/DHdroid/NSNQuant/blob/604db3ca34e8de7026b404048eca58b894769701/src/quantizers/nsn_quantizer.py#L50-L74",
+    "https://github.com/DHdroid/NSNQuant/blob/604db3ca34e8de7026b404048eca58b894769701/src/quantizers/nsn_quantizer.py#L322-L349",
+    "https://github.com/DHdroid/NSNQuant/blob/604db3ca34e8de7026b404048eca58b894769701/src/quantizers/nsn_quantizer.py#L285-L317"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

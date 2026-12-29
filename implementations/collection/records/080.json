@@ -1,0 +1,22 @@
+{
+  "row": 80,
+  "id": "LB5cKhgOTu",
+  "repo": "https://github.com/ChengZhang-98/QERA",
+  "revision": "bd7fc86a2e44d41f95b9b0421f27f5624dd37064",
+  "checkout": "ptq/codebases/git-clones/ChengZhang-98/QERA/bd7fc86a2e44d41f95b9b0421f27f5624dd37064",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=LB5cKhgOTu",
+  "method": "QERA holds a quantized weight matrix fixed and asks which rank-limited correction minimizes the expected squared error of the linear layer’s outputs. With tokens represented by rows, the same input multiplies the original weights and the corrected quantized weights. Averaging over inputs turns the problem into approximating the weight error after multiplying it on the left by the square root of the input second-moment matrix.\n\nQERA-exact estimates that matrix from activations, takes its symmetric square root and applies it to the difference between the original and decoded weights. The authors retain the leading singular components of the scaled error. Applying the inverse square root to the retained left singular vectors gives the first correction factor. The singular values and right singular vectors form the second. An invertible scaling preserves the rank constraint, so truncation solves this particular output reconstruction problem. A small diagonal perturbation can handle a singular input moment matrix. [Manuscript](https://openreview.net/pdf?id=LB5cKhgOTu#page=4)\n\n**Implementation.** `_compute_scales_and_error_for_fc` uses either a diagonal vector or a full square matrix to weight the transposed residual before SVD. Both paths keep the configured rank and solve for the unscaled left factor. The right factor is quantized under `x_quantizer` settings, so a dense mathematical optimum and the released two-factor correction can differ at the same rank. [Source lines](https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/approximate.py#L92-L151)",
+  "sources": [
+    "https://openreview.net/pdf?id=LB5cKhgOTu#page=4",
+    "https://openreview.net/pdf?id=LB5cKhgOTu",
+    "https://github.com/ChengZhang-98/QERA",
+    "https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/approximate.py#L92-L151",
+    "https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/approximate.py#L113-L150",
+    "https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/approximate.py#L68-L87",
+    "https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/approximate.py#L157-L166",
+    "https://github.com/ChengZhang-98/QERA/blob/bd7fc86a2e44d41f95b9b0421f27f5624dd37064/src/qera/quantize/quantized_layers/linear.py#L55-L87"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

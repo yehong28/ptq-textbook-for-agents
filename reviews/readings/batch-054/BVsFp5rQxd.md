@@ -1,0 +1,33 @@
+# VoiceNoNG — High-Quality Speech Editing Model without Hallucinations
+
+Coverage | Paper: pp. 1–17, all extracted text including references, through Appendix Figure 11. Pages 15–17 provide captions in extraction. Audio demos and image-only plot contents were not audited | Reviews: 4/4 | Discussion: 8/8 archived responses and comments, chair report and decision
+
+[ICLR 2025 manuscript · BVsFp5rQxd](https://openreview.net/pdf?id=BVsFp5rQxd) · [Reject](https://openreview.net/forum?id=BVsFp5rQxd&noteId=SKrorD34AV)
+
+## Distinguish a local rounding benefit from a sequence-level guarantee
+
+VoiceNoNG tackles two problems in speech editing, preserving background conditions and following the requested words. [§2 and Eq. 1](https://openreview.net/pdf?id=BVsFp5rQxd#page=4) predict features just before a Descript Audio Codec residual vector quantizer using latent flow matching. An auxiliary cross-entropy loss favors the target token over dictionary alternatives. Quantization can remove a perturbation if the prediction stays in the same decision region. This is an inference-time representation choice in a trained editor. It supplies a useful analogy for PTQ when discrete decisions downstream may absorb some approximation error.
+
+[Tables 1–2](https://openreview.net/pdf?id=BVsFp5rQxd#page=6) compare five seeds over 310 RealEdit examples. Whole-utterance word error rates are 4.97% for the GigaSpeech Mel baseline, 4.73% for post-quantization prediction, 4.62% for pre-quantization without the extra loss and 4.54% for the full system. The last 0.08 points require a paired uncertainty analysis. The no-loss variant scores slightly higher on estimated clean SI-SDR, 23.36 versus 23.15. [§3.1.6](https://openreview.net/pdf?id=BVsFp5rQxd#page=7) reports about 0.2 PESQ advantage with moderate injected Gaussian noise. The experiment supports local robustness under that perturbation. It cannot identify an attention failure or establish zero transcript errors. Even [Appendix Tables 4–5](https://openreview.net/pdf?id=BVsFp5rQxd#page=13) contain recurring extra recognized words for VoiceNoNG.
+
+## Separate corrections from live objections
+
+- [P8Yw](https://openreview.net/forum?id=BVsFp5rQxd&noteId=TcawyihFWd) questions novelty, the RealEdit comparison, reliance on a recognizer capable of filling in language, audible differences and listening sample size. [Authors](https://openreview.net/forum?id=BVsFp5rQxd&noteId=phnTQogY1E) describe the mix of edits and defend WER by precedent. [They also correct](https://openreview.net/forum?id=BVsFp5rQxd&noteId=H4dR8CtFDf) the reviewer’s count. [§3.1.5](https://openreview.net/pdf?id=BVsFp5rQxd#page=6) really does specify 24 clips per condition and 15 listeners. The rebuttal’s 3.66 dB advantage compares against one clean baseline. Its perceptibility needs the paired listening results, and the listening question concerns naturalness and signs of editing, distinct from exact content.
+- [xqLA](https://openreview.net/forum?id=BVsFp5rQxd&noteId=i7L4tcJU8t) proposes sampling and codebook alternatives to the attention explanation and spots the Spotify exception. [Authors](https://openreview.net/forum?id=BVsFp5rQxd&noteId=7qcMbEIvMA) emphasize quantization robustness and [clarify](https://openreview.net/forum?id=BVsFp5rQxd&noteId=skbzLigrBo) they retrained Voicebox themselves but lacked a GigaSpeech-trained HiFi-GAN result. Good audio quality cannot exclude a codebook effect on content. VoiceCraft 330M wins Spotify WER 4.63 to 4.92.
+- [vP9D](https://openreview.net/forum?id=BVsFp5rQxd&noteId=V0mzj2DZpF) asks whether the data, latent target or auxiliary loss drives the advance, requesting a clearer diagram and speech synthesis transfer. [Authors](https://openreview.net/forum?id=BVsFp5rQxd&noteId=pVeof3gM5F) defer synthesis and point to GigaSpeech-trained Voicebox. Matching the editor’s training data still leaves the vocoder’s data uncontrolled.
+- [5Wua](https://openreview.net/forum?id=BVsFp5rQxd&noteId=Lq2jlVPXLK) identifies prior codec embeddings and auxiliary loss in NaturalSpeech 2, questions the background-audio premise and asks if re-rendering unedited audio confounds WER. [Authors](https://openreview.net/forum?id=BVsFp5rQxd&noteId=79TkDcLzwh) promise clearer attribution and [specify copying](https://openreview.net/forum?id=BVsFp5rQxd&noteId=CUMEHezBNe) the unmasked waveform. Full resynthesis is a distinct detector experiment. This resolves a major implementation concern while leaving contextual recognition effects. After an [author reminder](https://openreview.net/forum?id=BVsFp5rQxd&noteId=006BHV1EVU), no reviewer follow-up is archived. The [chair](https://openreview.net/forum?id=BVsFp5rQxd&noteId=tjT28IkjLS) flags organization as consequential because underlying comparisons remain difficult to assess.
+
+## Keep the control that removes an easy cue
+
+[§3.2 and Table 3](https://openreview.net/pdf?id=BVsFp5rQxd#page=8) use Zephyr to propose edited transcripts for detector data. This is a disclosed experimental use. When the detector must localize edits against codec-resynthesized surroundings, frame F1 declines from 95.84 to 82.63 despite utterance accuracy changing only from 98.08 to 96.99. Apply that logic to a PTQ claim. Hold upstream predictions fixed, measure downstream decision flips versus distance to boundaries under actual residuals, and score failure on the affected spans. An acceptable global metric can conceal the very events the mechanism promises to prevent.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer P8Yw](https://openreview.net/forum?id=BVsFp5rQxd&noteId=TcawyihFWd) | 60 | mixed | Raises the language prior in automatic transcription and separates audibility from estimated distortion. The listening sample counts are contradicted by the text. |
+| [Reviewer xqLA](https://openreview.net/forum?id=BVsFp5rQxd&noteId=i7L4tcJU8t) | 70 | substantive | Checks a subset winner and elicits the missing vocoder training control. Alternative causes remain hypotheses. |
+| [Reviewer vP9D](https://openreview.net/forum?id=BVsFp5rQxd&noteId=V0mzj2DZpF) | 60 | mixed | Separates dataset choice from architecture and locates organizational problems. Broader synthesis evaluation would address a different claim. |
+| [Reviewer 5Wua](https://openreview.net/forum?id=BVsFp5rQxd&noteId=Lq2jlVPXLK) | 70 | substantive | Proposes a specific unedited-region confound and identifies prior use of the auxiliary objective. The authors clarify that the hypothesized full regeneration does not apply. |
+
+<!-- checked pages=1-17 reviews=all discussion=all -->

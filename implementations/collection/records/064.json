@@ -1,0 +1,22 @@
+{
+  "row": 64,
+  "id": "VQIvBpL5ag",
+  "repo": "https://github.com/csguoh/OBR",
+  "revision": "960913ce40e662f6045edf3c06e77b5d8e597d5f",
+  "checkout": "ptq/codebases/git-clones/csguoh/OBR/960913ce40e662f6045edf3c06e77b5d8e597d5f",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=VQIvBpL5ag",
+  "method": "Optimal Brain Restoration (OBR) inserts two correction steps between pruning and final quantization. A Hadamard rotation first spreads large coordinates across channels. An external pruning algorithm supplies a binary mask, which stays fixed throughout restoration. The authors approximate the effect of a weight change by its squared output error on calibration inputs. Treating output channels independently leaves one quadratic problem per row, with curvature given by twice the input Gram matrix.\n\nFor the first correction the mask splits each row into removed and surviving weights. The changes on the removed coordinates are fixed. The cross block of the Gram matrix maps their error onto the surviving coordinates. Solving a linear system with the surviving block gives the continuous adjustment that minimizes the row objective for those fixed changes. [Manuscript](https://openreview.net/pdf?id=VQIvBpL5ag#page=4)\n\n**Implementation.** `optimal_brain_restoration` first makes a Wanda mask. For each output row it partitions the damped input Gram matrix into retained and removed input coordinates, then solves a Cholesky system to move the removed coordinates’ contribution onto retained weights. A second partition controlled by `obr_alpha` compensates the retained weights’ rounding errors. Empty retained or removed sets skip the first solve. [Source lines](https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/obr_utils.py#L192-L244)",
+  "sources": [
+    "https://openreview.net/pdf?id=VQIvBpL5ag#page=4",
+    "https://openreview.net/pdf?id=VQIvBpL5ag",
+    "https://github.com/csguoh/OBR",
+    "https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/obr_utils.py#L192-L244",
+    "https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/obr_utils.py#L192-L229",
+    "https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/obr_utils.py#L231-L258",
+    "https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/obr_utils.py#L20-L62",
+    "https://github.com/csguoh/OBR/blob/960913ce40e662f6045edf3c06e77b5d8e597d5f/FlatQuant/flatquant/args_utils.py#L35-L36"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

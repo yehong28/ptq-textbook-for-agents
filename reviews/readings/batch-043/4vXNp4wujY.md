@@ -1,0 +1,34 @@
+# AMS-Quant: Adaptive Mantissa Sharing for Floating-Point Quantization
+Coverage | Paper: archived extracted text pp. 1–11 of 11 through references. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 7 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=4vXNp4wujY) · ICLR 2026 · [Rejected](https://openreview.net/forum?id=4vXNp4wujY&noteId=w4VWw0MO0C)
+
+## What is bought with a third of a bit?
+
+Between neighboring floating point formats, can one recover most of the finer grid's accuracy without fetching every bit? [Sections 3.1–3.3, pp. 5–6](https://openreview.net/pdf?id=4vXNp4wujY#page=5) first round channel-scaled weights to the finer format, freeze the high bits and choose a single last mantissa bit for each group of k weights along the input dimension. Try both values and keep the lower summed weight reconstruction loss. The displayed minimum in §3.1 should return the minimizing bit, and specializes to three FP6 values despite the general description. Three five-bit prefixes plus a shared bit fit one 16-bit word. Starting from E2M2, 64 four-bit prefixes and 16 shared bits fit 17 words. These are payload rates before channel scales. The kernel reconstructs for FP16 computation.
+
+[Table 2, pp. 7–8](https://openreview.net/pdf?id=4vXNp4wujY#page=8) gives credible intermediate operating points across four models. Llama-3.2-3B averages 69.12 in FP16, 69.22 in FP6, 69.71 at 5.33, 68.17 at 5, 67.13 at 4.25 and 63.74 at 4 bits over IFEval, GSM8K and MMLU. GSM8K falls from 77.41 to 73.09 at 4.25. For Qwen2.5-7B, 4.25 scores 74.37 against 74.82 in FP16 and 72.68 at 4. Interpret the small positive differences cautiously without repeated trials. [Figure 6 and §4, p. 9](https://openreview.net/pdf?id=4vXNp4wujY#page=9) test Qwen MLP down projections on a GPU described by peak throughput and bandwidth. The text reports peak factors of 2.77 and 3.08 over FP16 at 5.33 and 4.25. The abstract's decoding claim of 2.8 and 3.2 overreaches that evidence. The authors disclose LLM assistance with illustrations, tables and writing on p. 9.
+
+## The review experiments
+
+- [k41G](https://openreview.net/forum?id=4vXNp4wujY&noteId=010tKaXCZw) favored the simple implementation and asked about offline expense, runtime portability, activation quantization and combination with established methods. The [reply](https://openreview.net/forum?id=4vXNp4wujY&noteId=7dEx4gBd7A) reports about 15 and 30 minutes for Qwen3-4B and 8B on a four-core 2.1 GHz CPU. The NPU comparison lacks the detail needed to predict deployment elsewhere. Adding AWQ to 5.33 raises the Llama-3.2-3B average to 70.12 and lowers Llama-3.1-8B from 75.95 to 75.41.
+- [5aq1](https://openreview.net/forum?id=4vXNp4wujY&noteId=9sNSxnlXvx) put the format up against microscaling, asked if output-channel grouping changes cache access, and raised calibration and activation costs. The [response](https://openreview.net/forum?id=4vXNp4wujY&noteId=Nr1d3Zh1kU) uses RTN FP8 activations in W5.33A8. Sharing remains weight-only. MXFP4 with one E8M0 scale per 32 weights costs 4.25 bits. The comparison on Llama-3.1-8B gives 65.92 against 74.95 and 75.95 at 4.5 and 5.33. It omits the natural AMS 4.25 comparator. The output-channel experiment combines AWQ calibration and orientation, with the same mixed scores above and no paired latency.
+- [j2b7](https://openreview.net/forum?id=4vXNp4wujY&noteId=CHAGtNuL4i) challenged novelty, motivation, figure clarity, kernel dependence and omission of low-bit codebooks and attention or KV methods. The [added comparison](https://openreview.net/forum?id=4vXNp4wujY&noteId=SMnjYuM87R), also [sent to VgPA](https://openreview.net/forum?id=4vXNp4wujY&noteId=hQ2fc7b5rH), gives Qwen3-4B averages of 80.45 for GPTQ, 80.09 for NF4, 79.06 for AWQ, 80.08 for AMS 4.5 and 80.77 for AMS 5.33. Account for differing budgets before interpreting the ranking. The [second reply](https://openreview.net/forum?id=4vXNp4wujY&noteId=kxh3mIyHS2) acknowledges TC-FPx reuse and explains the target accuracy regime. Extreme compression and KV performance remain untested.
+- [VgPA](https://openreview.net/forum?id=4vXNp4wujY&noteId=p3z9zAmqra) asked how far k can grow and how much acceleration survives decoding. The [critical second response](https://openreview.net/forum?id=4vXNp4wujY&noteId=7uBRi9aIeH) reports a shorter stack with the same layer shapes. At 4.25 the Qwen3-8B proxy falls from 1.70× at batch one to 1.22× at eight, the 32B proxy from 2.21× to 1.74×. FP5.33 loses to FP5 throughout. Increasing k from 2 to 10 lowers Llama-3.2-3B from 68.77 to 64.79, near plain FP4, with minor reversals in the sweep. Neither the proxy nor the [general response](https://openreview.net/forum?id=4vXNp4wujY&noteId=roMKrn70eK) establishes full-model throughput.
+
+The [chair](https://openreview.net/forum?id=4vXNp4wujY&noteId=z60cO9gAkN) credits answers to k41G and VgPA, notes no subsequent reviewer engagement and retains concerns over novelty, rationale, low-bit comparisons and timing. The [same-title 2027 manuscript](https://openreview.net/pdf?id=dZVIGLXkqO#page=7) retains the four original accuracy blocks and adds a fifth model. Treat them as shared evidence. The earlier discussion contains controls and runtime qualifications absent there.
+
+## What to carry forward
+
+Split the question into the value of a fractional rate and the value of choosing the shared bit by reconstruction loss. Hold the byte layout and unpacking fixed. Compare constant, majority and optimized bits, then let each weight round afresh on each constrained grid before choosing a group. Measure output error on held-out activations and tokens per second across full models with scales included. This can separate a useful packing trick from an avoidable rounding penalty.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [k41G](https://openreview.net/forum?id=4vXNp4wujY&noteId=010tKaXCZw) | 60 | substantive | Asks for a concrete preparation cost and deployment paths. The positive verdict precedes the additional timings. |
+| [5aq1](https://openreview.net/forum?id=4vXNp4wujY&noteId=9sNSxnlXvx) | 70 | substantive | Connects grouping direction to cache locality and identifies a near-rate microscaling control. The proposed changes would need separate ablations. |
+| [j2b7](https://openreview.net/forum?id=4vXNp4wujY&noteId=CHAGtNuL4i) | 60 | mixed | Identifies a real dependency on the TC-FPx implementation. Several requested competitors serve distinct rate or cache regimes. |
+| [VgPA](https://openreview.net/forum?id=4vXNp4wujY&noteId=p3z9zAmqra) | 60 | substantive | Links the group-size limit to the missing full decode comparison. No follow-up evaluates the shortened stack. |
+
+<!-- checked pages=1-11 reviews=all discussion=all -->

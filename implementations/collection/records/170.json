@@ -1,0 +1,21 @@
+{
+  "row": 170,
+  "id": "Q394",
+  "repo": "https://github.com/cs-giung/lpe-bsr",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf",
+  "method": "The authors take one pretrained image classifier and round its weights several times. Each time, a random draw decides which of two adjacent values to store. Ten such draws produce ten classifiers from a single checkpoint. The authors average their predicted probabilities.\n\nFor a weight between two levels the relative position of the weight supplies the probability of selecting the higher level. The authors redraw all these choices to make each ensemble member. They run the same image through the resulting networks and combine predictions at the output. A second calculation breaks the prediction loss into the losses of the individual members and a term measuring the disagreement among their predictions. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf#page=1) · [pp. 4–6](https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf#page=4)\n\n**Released implementation.** The [ensemble evaluator](https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/scripts/eval_lpe_bsr.py#L167-L188) seeds each draw by its sample index, splits that key across parameters and skips tensors below rank two plus paths containing `embeddings` or `projection`. The [quantizer](https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/src/quantization/core.py#L124-L148) divides by a symmetric maximum-based scale and rounds up from the floor with probability equal to the fractional part, including for negative values. It stores codes in int8 even at lower requested precision, and the evaluator materializes the weights before prediction. The [reported metrics](https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/scripts/eval_lpe_bsr.py#L209-L238) distinguish averaging class probabilities from applying softmax after averaging logits, which can yield different predictions.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf",
+    "https://github.com/cs-giung/lpe-bsr",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/f10ceee5c6979988f334058561cac89f-Paper-Conference.pdf#page=4",
+    "https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/scripts/eval_lpe_bsr.py#L167-L188",
+    "https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/src/quantization/core.py#L124-L148",
+    "https://github.com/cs-giung/lpe-bsr/blob/c356ff929f8b111fb1ea21b3a4570279cd4cb431/scripts/eval_lpe_bsr.py#L209-L238"
+  ],
+  "revision": "c356ff929f8b111fb1ea21b3a4570279cd4cb431",
+  "checkout": "ptq/codebases/git-clones/cs-giung/lpe-bsr/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

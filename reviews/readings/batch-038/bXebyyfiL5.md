@@ -1,0 +1,31 @@
+# The Model Knows Where to Look — Distilling Attention Selectors for Long-Context Inference
+
+Coverage | Paper: pp. 1–41, all extracted text including references, through Appendix L | Reviews: 3/3 | Discussion: 8/8 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · bXebyyfiL5](https://openreview.net/pdf?id=bXebyyfiL5) · [Reject](https://openreview.net/forum?id=bXebyyfiL5&noteId=QfBX2fQ6Qh)
+
+## What is faster, and where is quality checked?
+
+Highlight trains four narrow heads per full-attention layer to score cached tokens of a frozen model. [Eqs. 1–3](https://openreview.net/pdf?id=bXebyyfiL5#page=3) match teacher and selector distributions conditional on blocks the selector chose. No gradient reaches excluded tokens. [Appendix A](https://openreview.net/pdf?id=bXebyyfiL5#page=14) keeps the original BF16 KV cache complete. A separate key cache supports fresh selection at every decode step. Fixed budgets pick 16-token blocks. Dual top-p reserves 128 prefix and 256 recent tokens before applying a threshold to the remainder, with a 512-token floor.
+
+The [2.53× peak](https://openreview.net/pdf?id=bXebyyfiL5#page=27) is Qwen3-8B decode throughput at 16K on one B200 with MXFP4 **selector** keys and p = 0.8, one measurement per cell. Each method fills its own memory pool. [Appendix G](https://openreview.net/pdf?id=bXebyyfiL5#page=25) excludes prefill and drain. Timings to 255.5K extend far beyond this model’s accuracy tests. The [serving gate](https://openreview.net/pdf?id=bXebyyfiL5#page=31) accepts a point difference of −1.88 on RULER even though its paired interval reaches −4.38. That is a screening rule. [Table 13](https://openreview.net/pdf?id=bXebyyfiL5#page=24) uses a different harness and pooled confidence bound. The [8× comparison](https://openreview.net/pdf?id=bXebyyfiL5#page=7) is a batch-one selector call against Twilight, whose downstream reads differ sharply in [Table 26](https://openreview.net/pdf?id=bXebyyfiL5#page=34). [The authors](https://openreview.net/pdf?id=bXebyyfiL5#page=10) disclose AI assistance with kernels, plugin, writing and checks.
+
+## Three distinct tests from overlapping reviews
+
+- [TtUn](https://openreview.net/forum?id=bXebyyfiL5&noteId=JXGjTijegx) requests whole-model comparisons, a learned baseline and adaptive versus fixed selection at matched average reads. [The authors](https://openreview.net/forum?id=bXebyyfiL5&noteId=96kocgdBtq) compare released SeerAttention-R gates on the same backbone, with different training data. At 2,048 tokens Highlight gains 10.8 RULER and 7.1 BABILong points after multiplicity correction. At the planned 4,096 budget neither lead is significant. [Matching fixed budgets on development data](https://openreview.net/forum?id=bXebyyfiL5&noteId=dALzjCsU6p) leaves every paired top-p advantage interval crossing zero on 435 held-out examples. Adaptivity can spare per-task calibration. [TtUn keeps the score](https://openreview.net/forum?id=bXebyyfiL5&noteId=A0Dv9xPirp) because DSA already freezes the model in stage one. [The final reply](https://openreview.net/forum?id=bXebyyfiL5&noteId=ZAkEjY9II6) credits both objectives to DSA. [Table 31](https://openreview.net/pdf?id=bXebyyfiL5#page=39) still shows a useful recipe distinction. Selected-support training gets 94.3 versus 68.2 RULER at 512 tokens despite nearly identical half-context perplexity.
+- [nUvy](https://openreview.net/forum?id=bXebyyfiL5&noteId=57l6kHwYiZ) checks [Table 10](https://openreview.net/pdf?id=bXebyyfiL5#page=22) and finds Quest matches or beats Highlight on fixed-budget retrieval. [The authors agree](https://openreview.net/forum?id=bXebyyfiL5&noteId=7JV1sq1Qpc). In a new fixed-batch runner around vLLM, at 85% memory with cache and workspace charged, Highlight achieves 1.57× and 1.26× Quest throughput at 16K and 32K, 3.27× and 2.54× Twilight. Different sparse kernels remain part of the comparison. [The second reply](https://openreview.net/forum?id=bXebyyfiL5&noteId=HjV94tRJFL) confirms three other throughput models lack matching engine gates, the 128K evidence is hybrid-only with nine RULER examples per longest bin, and SAS, long reasoning and capacity sweeps remain open. It also corrects the review’s conflation of DSA warm-up with selected-token KL.
+- [3yQY](https://openreview.net/forum?id=bXebyyfiL5&noteId=YsTECNidlO) asks whether training and extra memory still pay once the **main** cache is quantized. [The authors](https://openreview.net/forum?id=bXebyyfiL5&noteId=p737HQH4Bq) distinguish the prefill and decode baselines. [Their cost table](https://openreview.net/forum?id=bXebyyfiL5&noteId=B2o2wYrVwR) gives about two hours on four B200s for 8B training. The 272-byte selector row costs 6.6% of BF16 KV but about 24% of NVFP4 KV. The latter is accounting only.
+
+## What survives rejection
+
+[The chair](https://openreview.net/forum?id=bXebyyfiL5&noteId=S4LaXFRsT8) credits engineering and still finds limited novelty. Only TtUn explicitly restates a score in the archive. Carry forward the distinction between recipe, allocation and systems evidence. Repeat the matched-read comparison at a fixed latency target with quantized main KV and measure where training GPU-hours are recovered. Equal accuracy can still support a deployment contribution. A faster component alone cannot price that contribution.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer TtUn](https://openreview.net/forum?id=bXebyyfiL5&noteId=JXGjTijegx) | 80 | substantive | Identifies both the unmatched adaptive budget and missing downstream attention time. Returns to isolate what DSA actually required, though the reply distinguishes the training objectives further. |
+| [Reviewer nUvy](https://openreview.net/forum?id=bXebyyfiL5&noteId=57l6kHwYiZ) | 70 | substantive | Cross-checks Quest accuracy by model against absent throughput rows and asks for a feasible two-length test. Misidentifies which loss DSA uses while frozen. |
+| [Reviewer 3yQY](https://openreview.net/forum?id=bXebyyfiL5&noteId=YsTECNidlO) | 60 | substantive | Recomputes the relevant comparison conceptually when the main cache shrinks, eliciting a useful byte table. No measured quantized-main-cache comparison follows. |
+
+<!-- checked pages=1-41 reviews=all discussion=all -->

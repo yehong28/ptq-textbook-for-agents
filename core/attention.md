@@ -4,6 +4,8 @@ One head computes `P=softmax(QKᵀ/√d + mask)` and `Y=PV`. A constant shift of
 
 **First check.** Freeze Q, K, V and masks. Replace the scores, probabilities and values one at a time. Compare PV on valid rows. Then change only future tokens and check earlier outputs for leakage through group statistics.
 
+**In the code.** A correct attention output can hide a score error canceled by a value error. The [two-position replay](../implementations/cache.md#an-output-can-agree-for-the-wrong-reason) separates the two changes and their interaction. For [QJL](../implementations/traces/QJL.md), retain the query magnitude when checking sketches.
+
 ## Evidence
 
 - [SageAttention, §4.2, Eq. 6](https://arxiv.org/abs/2410.02367v9) — Subtracting one common key mean across tokens shifts each query’s logits by a constant and preserves its softmax before rounding.

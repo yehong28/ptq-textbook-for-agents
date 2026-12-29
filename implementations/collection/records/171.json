@@ -1,0 +1,23 @@
+{
+  "row": 171,
+  "id": "Q348",
+  "repo": "https://github.com/lzcemma/Scissorhands",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf",
+  "method": "Scissorhands limits the number of earlier keys and values a language model stores during generation. It tracks how often each entry receives low attention over a recent history of queries. When the cache exceeds its budget, it protects a window of recent tokens and uses the counts to remove older entries that repeatedly received low scores.\n\nAt generation step t, the algorithm counts attention probabilities below 1/t over the history window. It resets the counts for protected tokens to zero and drops the entries with the highest remaining counts. Each compression event removes a number of entries equal to half the budget, leaving space for subsequent tokens. The authors give later layers more capacity and divide each layer’s allocation equally among its heads. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=1) · [pp. 6–7](https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=6) · [p. 9](https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=9)\n\n**Released implementation.** The [OPT-66B C4 script](https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/run_infer_opt_66b_sparse_c4.sh#L7-L25) sets a history of 100 queries and protects the most recent ten positions. The [layer loader](https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/modules/hf_opt_dropkv.py#L455-L467) enables compression only at indices 5 through 35 and starts at position 100. The [prompt evaluator](https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/modules/hf_opt_dropkv.py#L302-L355) tests whether each older token ever exceeded the attention value at the 90% sorted index in the recent window, masks unprotected tokens with zero hits and recomputes softmax. This path skips single-token calls, so it cannot establish the memory savings of budget-triggered eviction during generation. The [release checklist](https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/README.md#L18-L34) lists generation code as pending.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf",
+    "https://github.com/lzcemma/Scissorhands",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=6",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/a452a7c6c463e4ae8fbdc614c6e983e6-Paper-Conference.pdf#page=9",
+    "https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/run_infer_opt_66b_sparse_c4.sh#L7-L25",
+    "https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/modules/hf_opt_dropkv.py#L455-L467",
+    "https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/Decentralized_FM_alpha/modules/hf_opt_dropkv.py#L302-L355",
+    "https://github.com/lzcemma/Scissorhands/blob/d0bf444b7f78127b2052fe8edfd4d386efd33455/README.md#L18-L34"
+  ],
+  "revision": "d0bf444b7f78127b2052fe8edfd4d386efd33455",
+  "checkout": "ptq/codebases/git-clones/lzcemma/Scissorhands/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

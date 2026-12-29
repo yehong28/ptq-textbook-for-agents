@@ -1,0 +1,14 @@
+{
+  "row": 46,
+  "id": "Q492",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "MoE-SVD uses routing observations to decide which expert layers to compress and which factor matrices to share. For each expert the authors measure how often the router selects it, how many singular values exceed a threshold, and what fraction of activations exceed a multiple of their mean absolute value. Summing the products of these three quantities across experts gives the layer score. A threshold determined by the compression target protects sensitive layers from decomposition.\n\nFor selected layers, the authors multiply each expert weight matrix by a Cholesky factor of its input activation Gram matrix. They take a singular value decomposition, discard the smallest components and apply the inverse scaling on the input side. They then share the right factor of the most frequently selected expert across the layer. The retained left factors carry their associated singular values. Appendix D.3 specifies keeping left factors from the two most frequent experts out of eight for Mixtral-8×7B and four out of sixteen for Phi-3.5-MoE. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25az/li25az.pdf#page=4)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25az/li25az.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25az/li25az.pdf"
+  ]
+}

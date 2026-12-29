@@ -1,0 +1,26 @@
+{
+  "row": 211,
+  "id": "Q330",
+  "repo": "https://github.com/artidoro/qlora",
+  "revision": "7f4e95a68dc076bea9b3a413d2b512eca6d004e5",
+  "checkout": "ptq/codebases/git-clones/artidoro/qlora/7f4e95a68dc076bea9b3a413d2b512eca6d004e5",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Paper-Conference.pdf#page=1",
+  "method": "QLoRA stores the pretrained model in four bits and keeps its weights fixed during adaptation. For selected matrices, the method trains a pair of smaller matrices whose product supplies a low-rank update. The paper also introduces NormalFloat levels designed for approximately normal weights and double quantization, which compresses the scales used to decode the weights.\n\nThe first pass encodes blocks of 64 weights with a shared scale. The second pass stores those scales as eight-bit floating-point values in groups of 256 with a further scale per group. At computation time, the layer decodes the scales and then the weights into BF16. Its output adds the product through the two BF16 adapter matrices. Backpropagation carries gradients through the frozen base to earlier adapters. [Manuscript, pp. 1, 4–6, 8, 17–19](https://proceedings.neurips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `get_accelerate_model` loads the pretrained checkpoint using a `BitsAndBytesConfig`. The storage width, four-bit codebook (`quant_type`), precision of the statistics (`double_quant`) and compute dtype are distinct arguments. Full-model fine-tuning is guarded to 16 or 32 bits. Four-bit storage therefore does not specify the numerical precision of every operation. [qlora.py, lines 294–343](https://github.com/artidoro/qlora/blob/7f4e95a68dc076bea9b3a413d2b512eca6d004e5/qlora.py#L294-L343)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Paper-Conference.pdf",
+    "data/quant_conferences/330.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/artidoro/qlora",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/1feb87871436031bdc0f2beaa62a049b-Paper-Conference.pdf#page=1",
+    "https://github.com/artidoro/qlora/blob/7f4e95a68dc076bea9b3a413d2b512eca6d004e5/qlora.py#L294-L343",
+    "https://github.com/artidoro/qlora/blob/7f4e95a68dc076bea9b3a413d2b512eca6d004e5/qlora.py#L307-L328",
+    "https://github.com/artidoro/qlora/blob/7f4e95a68dc076bea9b3a413d2b512eca6d004e5/qlora.py#L248-L259",
+    "https://github.com/artidoro/qlora/blob/7f4e95a68dc076bea9b3a413d2b512eca6d004e5/qlora.py#L376-L406"
+  ],
+  "additional_repos": [
+    "https://github.com/TimDettmers/bitsandbytes"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

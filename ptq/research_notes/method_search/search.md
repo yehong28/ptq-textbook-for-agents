@@ -1,0 +1,54 @@
+# What has already worked in automated quantizer discovery
+
+[Decision memo](README.md) · [Primary evidence](evidence.csv)
+
+**My recommendation is to spend Claude’s search budget on edits to the quantization algorithm itself.** The two closest precedents already automate recipe selection and code discovery. A credible result here is a small, reproducible change in how a checkpoint is quantized that still wins after removing the expensive discovery loop.
+
+## Three precedents with different objectives
+
+### 1. QDA already used Claude to search post-training quantization recipes
+
+[QDA §§4–6, Figures 2–5 and Tables 2–5](https://arxiv.org/html/2611.23388) is the closest public precedent I found for this specific workflow. Its authors give Claude Code a toolkit of quantization operations, isolated scoring and GPU job scheduling. The main runs budget eight hours on eight GH200s for each model and precision, reported as 64 GPU-hours. The smaller token bill in §6.1 does not include those GPUs. The 320B GLM experiment is separate, about 6.5 hours on 16 GB300s, or roughly 104 allocated GPU-hours (§6.2). These are hardware-specific reports.
+
+| QDA comparison | What the authors measured | Consequence for us |
+|---|---|---|
+| Choosing proxies, §4.1 / Fig. 2 | Across 44 comparisons the teacher–student KL ranked candidates the same way as task accuracy 82% of the time. Layer error agreed 73% of the time. | Use cached activations to screen, then the installed model to rank. Check the ordering on our own candidates. |
+| One failure, §4.3 | Self-generated calibration lowered KL 30% on Qwen3.6-35B-A3B W4A16. Yet 12/191 answers hit the cap versus 3/191 in the original. | Test free generation even after a large divergence gain. Inspect the cases that run long. |
+| Strongest public method vs QDA, Table 4 | On this MoE, W4A16 rose 77.7 → 79.0, W4A8 rose 77.4 → 77.5 and W3A16 **fell 75.9 → 75.7**. | A positive average across model sizes does not establish a win on the target model. |
+| Search vs simple algorithms, Table 5a | On the same model, QDA beat the better of greedy and ASHA by 0.1, 1.0 and 0.2 points in the three formats above. | If search is part of the claimed contribution, compare equal compute with greedy and successive halving. |
+| A reusable recipe, Table 5b | GPTQ on 640 model answers plus two rounds of scale distillation gave 61.8 on Qwen3.5-9B W3A16, below the public 65.2 and searched 66.8. | Freeze the proposed algorithm and transfer it to another model without per-model reinvention. |
+| Larger model, Table 3 and §6.2 | GLM-5.3-Flash NVFP4 reached 76.4 against 75.3 and 74.8 for two public NVFP4 releases. FP8 scored 77.7. The reported checkpoints were 183.6, 190.4 and 184.3 GiB respectively for the three NVFP4 versions. | A large-model win has precedent. Keep comparable inference coverage and show the full storage ledger. |
+
+Their evaluation uses top-128 teacher probabilities with a single remainder bucket. This gives a lower bound on full KL. A model can move probability between omitted tokens without affecting this statistic. Use some of the available HBM for full-vocabulary spot checks on fixed trajectories, especially near a promotion boundary. Their searches allow scale distillation and updates to some parameters stored in BF16. Keep a separate weight-only calibration result if competing with methods that forbid gradient recovery. The public comparison and the agent-plus-ModelOpt comparison have different controls. In the latter the competing agent saw test scores, per §6.2.
+
+### 2. QuantForge searched code and found a multi-stage W4A4 quantizer
+
+[QuantForge §3, Tables 1, 3–4, 45 and 47](https://arxiv.org/html/2609.34680) reports two different projects. The production run starts with GPTQ and develops HiRes over 56 rounds. The controlled search starts at nearest rounding, sees Qwen3-4B performance and tests transfer on Llama-3.1-8B. Keep the runs separate.
+
+- **What worked.** Test the actual proposed change on the same hidden states with and without the suspected cause. In round 30, reusing the original curvature after transforming the weights raised local error by 4.1%. Refreshing the input statistics became part of the algorithm. In round 43, attention recovery fitted before 4-bit activation encoding reduced error by 0.02%, versus 7.1% when fitted after encoding. These are local diagnostics.
+- **What the search cost.** Of 240 evaluator calls, 141 tested new programs and 99 checked explanations or implementations. The held-out median perplexity was 7.80 versus 8.09 with structured textual reflection and 10.03 with score-only search. The corresponding numbers of seeds passing the 8.0 threshold were 6, 3 and 1 out of 8. Reported median A100 search budgets were 73.0 vs 109.8 GPU-hours for the paper’s paired compute comparison (§5.2). The small controls need fewer resources per call. The authors also report a four-seed Claude comparison in Table 4b.
+- **Which gains cost extra storage.** Table 45 gives the 4.25 bits/weight of MXFP4 plus auxiliary bits. On Qwen3-8B, WUSH and HiRes without the online one-code step both add 0.196 bits/weight and score 0.0500 and 0.0401 on Fit-7 (lower is better). Full HiRes uses an extra 0.492 bits/weight and scores 0.0324. On Llama-3-8B the matched-footprint variants tie in the reported three-seed mean. The full method's larger advantage should be priced separately.
+- **What this preempts.** An agent using a BF16 teacher to inspect local errors, refresh caches and change quantization code already exists. The method we develop must earn its lead on independently scored outputs.
+
+### 3. A simple random proposer is genuinely competitive in one published search
+
+[AutoQS §4.3, Table 2](https://arxiv.org/html/2611.11975) adjusts group sizes at fixed weight precision. In the matched-seed Qwen2.5-7B W4 study, the best three-task scores were 73.8521 with the agent, 73.4465 with legal random changes and 72.5777 with feedback disabled. The best random candidate appeared at iteration 15. Across 100 iterations there was one physical evaluation per five iterations. The three-task score was used in search and there was a single matched seed. External rows in Table 1 are imported from another paper. Heterogeneous group sizes can also change scale overhead. Treat this as a reason to include the random control.
+
+## A practical design for five hours of human review
+
+The following is a proposed search protocol. It has not been run here.
+
+1. **Lock the comparison.** Specify checkpoint revision, tensors, representation, calibration budget, scoring engine, prompt templates, shot counts, decoding and maximum allowed bytes. Save the unquantized and strongest low-bit outputs per item. Use the same accelerator and loader for both low-bit arms. Report differences between simulation and packed reload separately.
+2. **Calibrate the cheap scorer first.** Choose 12 deliberately varied quantizers including competitive small changes, then actually score all 12 on a development panel. For 100 resamples of the cheap panel, record whether the best full-development candidate survives the top four, the score lost by selecting the proxy winner, and elapsed time. Proposed minimum is 80% winner retention, with negligible regret on tied candidates. Compare against random selection, which retains a unique best candidate one third of the time. Use fresh candidates to validate the proxy once more. Failure means larger panels or fewer builds.
+3. **Allocate the first 100 calls deliberately.** A starting allocation is 40 proposed changes, 20 matched control changes, 20 numerical or ablation checks, 12 assembled model evaluations and eight independent rebuilds. Calls differ sharply in expense. Apply a second budget in device-hours based on measured pilot time. Cheap calls can run on cached states, expensive ones need whole-model evaluation. Do not schedule all 100 until timing the first batch.
+4. **Separate search memory from evidence.** Preserve a candidate that scores well even if its proposed explanation fails. Record which code paths actually changed, which baseline it beat, number of failures, hashes, split IDs, devices, bytes and scores. Keep the original test set and one model family absent from automated feedback. Allow one rerun for transient infrastructure failure. A NaN, unexplained BF16 mismatch or silently changed format invalidates the comparison.
+5. **Remove the search.** Rebuild the best recipe from unquantized weights or a named released base. Compare to the same base, optimized simple controls, the cheapest successful variant and an equal-time generic search. Quantize a second checkpoint with the selected rule frozen. A per-checkpoint search win can be useful, but costs must include the search.
+6. **Report once a week.** One page showing the top reproduced development gain, strongest counterexample, promotion decisions, spent/remaining device-hours, critical failures and one proposed algorithm change. Use one hour on faults, two on the actual candidate and baseline, one on replication and one on the next batch. During setup or paper writing five hours may be too little.
+
+### A compact Claude assignment for research rounds
+
+> Work inside the fixed benchmark and format contract. Read the current best implementation, two close papers and the last failures. Propose two distinct changes to how the quantizer chooses its numeric output. For each, give the equation or discrete update, the tensors it changes, the strongest cheaper explanation and a legal edit that would test it. Show the recovered weights are representable in the chosen file format. Reuse activations only while their upstream computation is unchanged. Submit bounded trials on development data. Return a paired score against a named baseline, actual model bytes, time, confirmatory tests still missing and the exact change to reproduce. If the gain disappears after rounding the saved scales or enabling real routing, report the failure. Never edit the benchmark evaluator or use the private evaluation split for feedback.
+
+### Why the search should stay conservative about small wins
+
+For equal-quality candidates with independent Gaussian score noise, the expected maximum among 1,000 estimates is about 3.24 standard errors above the shared mean. This is an illustrative order-statistic calculation, not a correction for correlated PTQ sweeps. Use paired differences on fresh examples after selection. For multiple tasks, resample within each task and reapply the exact published weighting. With several completions per question, resample questions. Report variability across independent checkpoint builds separately. [The calibration execution study, Tables 1–3](https://arxiv.org/html/2612.26652) demonstrates a specific setting where a tiny change in perplexity concealed large changes in long-context retrieval. It does not predict the same effect on Intel hardware.

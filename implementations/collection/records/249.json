@@ -1,0 +1,24 @@
+{
+  "row": 249,
+  "id": "Q246",
+  "repo": "https://github.com/jiamingyy/CapKV",
+  "revision": "cf9c89429a19cabb5ae44621c185ee74b1f7b89e",
+  "checkout": "ptq/codebases/git-clones/jiamingyy/CapKV/cf9c89429a19cabb5ae44621c185ee74b1f7b89e",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/README.md",
+  "method": "CAPKV treats the choice of cached keys and values as a joint selection problem. Under a linear model of attention with Gaussian variables, the authors derive a measure of the information retained by a subset. A matrix determinant in the approximation depends on the relationships among retained entries, so a token’s contribution depends on which others are already present.\n\nThe approximation assigns a weight to each key based on alignment with the query distribution. The associated value vector stands in for its output contribution. The authors combine these terms into a shared capacity matrix, calculate a leverage score for each entry relative to that matrix and retain the highest-scoring indices up to the cache budget. The same matrix enters each score. [Manuscript, pp. 1–5, 9](https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26bv/yang26bv.pdf#page=1)\n\n**Released implementation.** `CapPress.score` discards the externally supplied attention matrix. It protects the configured initial sink-token region, replicates grouped KV heads to the query-head count and constructs a query anchor from the module’s hidden states before scoring the remaining positions. This is a cache-retention statistic computed from model state, not a simple sort of previously observed attention weights. [cap_press.py, lines 223–284](https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L223-L284)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26bv/yang26bv.pdf",
+    "data/quant_conferences/246.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/jiamingyy/CapKV",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/README.md",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L223-L284",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L164-L182",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L200-L221",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L252-L288",
+    "https://github.com/jiamingyy/CapKV/blob/cf9c89429a19cabb5ae44621c185ee74b1f7b89e/cap_press.py#L289-L302"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

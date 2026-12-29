@@ -1,0 +1,34 @@
+# SAuBER: Neural Audio Coding via a Learnable MDCT Tokenizer and Energy-Based Refinement
+Coverage | Paper: archived extracted text pp. 1–19 of 19 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 4 author responses, 2 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=gC6mdwY8O7) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=gC6mdwY8O7&noteId=32IGgtPdl6)
+
+## What the codec is trying to protect
+
+The authors want improved fidelity as bitrate rises while retaining plausible high frequencies at the low end. [Sections 3.1–3.3](https://openreview.net/pdf?id=gC6mdwY8O7#page=4) preserve the grid of modified discrete cosine transform patches and learn a near-identity transform under injected noise and distribution regularization. That transform is then frozen. A binary bottleneck uses separate gradient paths for conditional bit probability estimation and target rate matching. A final stage jointly trains the bottlenecked autoencoder and a causal frame-wise refiner conditioned on transmitted bits, prior refined frames and decoder output. Rate here is modeled self-information. The text does not demonstrate the realized size of a packaged bitstream.
+
+[Table 2, p. 19](https://openreview.net/pdf?id=gC6mdwY8O7#page=19) contains a useful interaction at 24 kbps. With token loss the learned representation gives a 2f-model predicted listening score of 39.46 before refinement and 43.11 afterward. Applying refinement directly in the patchified, equalized MDCT domain takes 27.90 to 3.70. The latter baseline already has a slightly better unrefined log-spectral distance. Preserving structure for a later correction can demand different properties from minimizing current reconstruction error.
+
+## What the reviews changed
+
+- [4tJw](https://openreview.net/forum?id=gC6mdwY8O7&noteId=qoM6F0rcb3) liked the ingredients but wanted a readable pipeline, MDCT details, main-text architectures, a noise-free ablation and a comparison to other refiners. The review conflates MUSDB training with the original USAC evaluation. The [reply](https://openreview.net/forum?id=gC6mdwY8O7&noteId=DAL2jayUWn) clarifies this and reports a rewrite. With otherwise matched training, removing tokenizer noise changes predicted score from 39.5 to 22.1 for the autoencoder and from 44.2 to 20.7 after refinement. The clean transform can still look nearly transparent. This is substantially more informative than the noise sweep alone in [Figure 7](https://openreview.net/pdf?id=gC6mdwY8O7#page=9). [4tJw kept the rating](https://openreview.net/forum?id=gC6mdwY8O7&noteId=EJ3wXNyhur).
+- [875q](https://openreview.net/forum?id=gC6mdwY8O7&noteId=gvLTlEbj8r) identified the default token energy target as a scaled conditional flow velocity, asked where the FlowDec result had actually been measured, and requested matched head, conditioning, training and bitrate controls, a regression comparator, streaming context and rounding details. The [response](https://openreview.net/forum?id=gC6mdwY8O7&noteId=RsK7XzMtbV) withdraws the qualitative claim. [Equation 13](https://openreview.net/pdf?id=gC6mdwY8O7#page=6) gives the flow velocity times γ. Changing only that target yields 0.5–0.8 predicted points on a uniform schedule. Joint training without side information adds 1.08 ± 0.15 points. Yet the complete FlowDec-style comparator **beats** default SAuBER on this score and spectral distance at 30 steps while losing on noise-to-mask ratio. One-step regression buys little. The reply adds Stream.FM context and states a straight-through rounding gradient. A controlled listening comparison remains missing. [875q retained weak rejection](https://openreview.net/forum?id=gC6mdwY8O7&noteId=k3ikbmfeej).
+- [9SG6](https://openreview.net/forum?id=gC6mdwY8O7&noteId=R0gdGWv7Xd) asked for latency, actual DAC training conditions, listener exclusions, a GAN refiner, Opus and larger tests, and questioned the separate bitrate models, training stages and transparency claim. The [answer](https://openreview.net/forum?id=gC6mdwY8O7&noteId=ax8oyyNKAo) confines transparency to the tokenizer. It adds 198 objective test items and a matched GAN head that trails on several metrics. DAC wins all measures on the 48 EARS speech items. A single dropout DAC serves four rates, while two dedicated no-dropout runs diverged. The authors withdraw the general plateau claim. Fully joint and variable-rate training remain proposals.
+
+## Reading the new measurements cautiously
+
+[Appendix A.4](https://openreview.net/pdf?id=gC6mdwY8O7#page=16) retains nine of twenty listeners for nine clips. Under three screening choices the paired SAuBER minus DAC mean lies between −1.2 and +0.7 points, but with the paper rule the 90% interval is +0.7 ± 7.2. This cannot establish tight equivalence. The [general response](https://openreview.net/forum?id=gC6mdwY8O7&noteId=L0VF8E3QNI) reports 29 ms algorithmic latency and batch-one RTX A5000 real-time factors of 0.86 at 30 steps, 0.35 at 10 and 0.007 for DAC. Causal operation leaves a considerable compute penalty. The [chair](https://openreview.net/forum?id=gC6mdwY8O7&noteId=AvLBTjJSJY) judged the evidence insufficient despite the rewrite.
+
+Check versions before implementation. The [submitted configuration](https://openreview.net/pdf?id=gC6mdwY8O7#page=17) lists a 256-sample window, the reply specifies 512, and the extracted [Eq. 17](https://openreview.net/pdf?id=gC6mdwY8O7#page=15) nests a maximum with one inside a minimum with zero, which would zero the claimed adaptive noise. The revised formulas are unavailable here. [Authors disclose](https://openreview.net/pdf?id=gC6mdwY8O7#page=10) AI assistance with experimental feedback, parameter suggestions, code and writing.
+
+For PTQ, hold clean round-trip error fixed and inject measured downstream quantization residuals into candidate representations. Compare correction on and off across each transform. A transform that looks equivalent before quantization may amplify the very error the next module must remove.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [4tJw](https://openreview.net/forum?id=gC6mdwY8O7&noteId=qoM6F0rcb3) | 50 | mixed | Requests the informative no-noise control but misidentifies the evaluation data. The brief follow-up gives no substantive reassessment. |
+| [875q](https://openreview.net/forum?id=gC6mdwY8O7&noteId=gvLTlEbj8r) | 70 | substantive | Identifies the scaling in the vector field and isolates what a fair FlowDec comparison must hold fixed. Later judgment is brief. |
+| [9SG6](https://openreview.net/forum?id=gC6mdwY8O7&noteId=R0gdGWv7Xd) | 70 | substantive | Traces the listening sample attrition and dropout confound and asks for dedicated higher-rate DAC controls. No follow-up on the divergent runs. |
+
+<!-- checked pages=1-19 reviews=all discussion=all -->

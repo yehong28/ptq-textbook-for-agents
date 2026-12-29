@@ -1,0 +1,20 @@
+{
+  "row": 226,
+  "id": "Q372",
+  "repo": "https://github.com/PKU-DAIR/LoRA_Inlaid",
+  "revision": "a236f7e64cf855a40f07d43dd94add9ff9d38d4f",
+  "checkout": "ptq/codebases/collection/PKU-DAIR/LoRA_Inlaid/a236f7e64cf855a40f07d43dd94add9ff9d38d4f",
+  "status": "repo-only",
+  "evidence": "Authors’ repository link in the manuscript, physical page 7: https://proceedings.neurips.cc/paper_files/paper/2024/file/747dc7c6566c74eb9a663bcd8d057c78-Paper-Conference.pdf#page=7",
+  "method": "LoRA-Inlaid serves multiple tasks with separate low-rank adapters on one quantized language model. Each adapter adds a task-specific change to the same base weights. MLGPTQ calibrates one set of rounded base weights by comparing layer outputs before and after quantization across the different tasks.\n\nThe authors run the calibration inputs for each task through the model with that task’s adapter loaded. The inputs seen by a later layer thus include the effects of the adapter in earlier layers. For a shared weight matrix the authors compare the outputs made with the original and rounded weights while using the same adapter on both sides. They keep task-specific information during the computation and apply a maximum-based aggregation when choosing the correction. [Manuscript, pp. 1, 4–9](https://proceedings.neurips.cc/paper_files/paper/2024/file/747dc7c6566c74eb9a663bcd8d057c78-Paper-Conference.pdf#page=1)\n\nThe [repository README](https://github.com/PKU-DAIR/LoRA_Inlaid/blob/a236f7e64cf855a40f07d43dd94add9ff9d38d4f/README.md#L1-L40) describes modified GPTQ and a serving library. Its pinned tree contains only that README. The described fitting and serving code could not be traced.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/747dc7c6566c74eb9a663bcd8d057c78-Paper-Conference.pdf",
+    "data/quant_conferences/372.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/PKU-DAIR/LoRA_Inlaid",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/747dc7c6566c74eb9a663bcd8d057c78-Paper-Conference.pdf#page=7",
+    "https://github.com/PKU-DAIR/LoRA_Inlaid/blob/a236f7e64cf855a40f07d43dd94add9ff9d38d4f/README.md#L1-L40"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

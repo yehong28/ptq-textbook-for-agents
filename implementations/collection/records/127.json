@@ -1,0 +1,21 @@
+{
+  "row": 127,
+  "id": "Q472",
+  "repo": "https://github.com/zirui-ray-liu/compress-then-prompt",
+  "revision": "f15c3345a1fa2dac170a6c9f0d84842cf051eb0c",
+  "checkout": "ptq/codebases/git-clones/zirui-ray-liu/compress-then-prompt/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c",
+  "status": "local-code",
+  "evidence": "https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/README.md",
+  "method": "A trained sequence of soft prompt embeddings acts as a small correction for a frozen compressed language model. The added prefix changes hidden-state trajectories and next-token probabilities without modifying the quantized or pruned weights. Transferring the learned embeddings to another compressed checkpoint tests whether the correction is shared across compression schemes. [Manuscript, pp. 3–5](https://raw.githubusercontent.com/mlresearch/v235/main/assets/xu24s/xu24s.pdf#page=3).\n\n`freeze_model` enables gradients only for parameters with `soft_prompt` in their names. The loss shifts the logits and labels for next-token prediction, masks prefix positions marked by negative input token IDs with `-100`, and sums token losses per example before averaging the batch. The optimizer therefore learns the prefix from predictions on actual text. [Implementation](https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/soft_prompt_learning.py#L44-L94).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/xu24s/xu24s.pdf#page=3",
+    "https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/soft_prompt_learning.py#L44-L94",
+    "https://github.com/zirui-ray-liu/compress-then-prompt",
+    "tmp/combined/472.txt",
+    "https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/prompt/model_llama.py#L145-L170",
+    "https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/soft_prompt_learning.py#L266-L277",
+    "https://github.com/zirui-ray-liu/compress-then-prompt/blob/f15c3345a1fa2dac170a6c9f0d84842cf051eb0c/soft_prompt_learning.py#L76-L94"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

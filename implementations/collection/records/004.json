@@ -1,0 +1,14 @@
+{
+  "row": 4,
+  "id": "Q110",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The available third-party reproduction covers hardware area. Author implementation attribution remains unresolved.",
+  "method": "BlockDialect offers several four-bit formats with different sets of representable values. For a block of activations the two-stage selector first uses the largest magnitude to narrow the choice to a pair of formats. It then counts how many entries fall in the range where each candidate has lower rounding error.\n\nThe preprocessing circuit derives a shared exponent from the block maximum. It aligns each mantissa to that exponent and truncates it to an intermediate number with three integer and two fractional bits. The extra fractional bit supports rounding. For the two candidate formats the authors tabulate where one has smaller error and reduce the resulting range tests to Boolean expressions over those five bits. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/jang25c/jang25c.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jang25c/jang25c.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jang25c/jang25c.pdf"
+  ]
+}

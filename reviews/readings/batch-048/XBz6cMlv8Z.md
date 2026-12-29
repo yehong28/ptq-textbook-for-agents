@@ -1,0 +1,34 @@
+# Quantization-based optimization | Check the equation the authors call original
+
+[Manuscript](https://openreview.net/pdf?id=XBz6cMlv8Z#page=1) · [Rejected](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=InI9Rv30r3) · 39 extracted pages, four reports, nine replies, chair and decision. Several equations and the trajectories on pp. 32–33 are flattened. I used the printed definitions and tabulated values. This concerns rounding in optimization.
+
+## Ask what the theory claims to explain
+
+[Algorithm 1](https://openreview.net/pdf?id=XBz6cMlv8Z#page=4) accepts proposals with nonincreasing **rounded objective values**, including ties. A changing resolution alters the allowed uphill movement. In contrast, the image experiments round an **update direction** using an additional decaying term to resist stagnation [pp. 35 and 38](https://openreview.net/pdf?id=XBz6cMlv8Z#page=35). Connecting the methods requires a statement about the behavior of each. Performance of one alone cannot validate a shared physical interpretation.
+
+[6Heq](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=c1youQ7mHv) asks what quality of solution follows from finding a ground state and what transition probability the argument predicts. The [reply](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=LWEgvuIXQU) identifies [Eq. 19](https://openreview.net/pdf?id=XBz6cMlv8Z#page=7) as the central new claim. The [continuation](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=VUViEa8Gqg) refers to a convergence sketch for the continuous dynamics and leaves rates open. Appendix C.4 uses an auxiliary barrier model. A positive transition probability for that model does not specify how often Algorithm 1 proposes an improving point.
+
+**Our scalar check.** Take f = 3/8 and b = 2 with unit initial grid spacing and one resolution increase. The coarse value is zero. On the half-unit grid [Definition 1](https://openreview.net/pdf?id=XBz6cMlv8Z#page=3) gives ½. Equation 19 gives (1−½) × 3/8 + ½ × 0 = 3/16. This is not even on the grid. Truncating instead of rounding would give zero, also different. The argument in [Eqs. a50–a53](https://openreview.net/pdf?id=XBz6cMlv8Z#page=23) implicitly replaces a shifted digit tail by the original fractional part. Both tails need not match. This test addresses the equivalence claim independently of whether the optimizer works.
+
+## Three objections with different answers
+
+- [UiYk](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=yuYh83n8sJ) asks how a random search becomes gradient flow. [The authors outline their argument](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=hzHT2Xdovv), then [distinguish accepted steps from proposals](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=CGa2kQbaoZ). Decreasing loss does not specify the path. With f(x) = x² on [−1,1], a move from 1 to −½ improves the objective. Continuous gradient flow starting at 1 remains positive at every finite time. Even the example in the reply needs correction. At Q = 4, nearest-grid rounding of √3 gives 7/4. The reply gets 2 by adding ½ before scaling instead of after. [The final reply](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=XxOO9NFixd) resolves a label issue. All comparisons used conventional hardware.
+- [K2p8](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=tG51AJ3Roa) asks whether the virtual wave function follows from rounding and what survives beyond Langevin dynamics. The authors [distinguish Eq. 25 from the intermediate Eq. 24](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=eIwVpShPB8), [call the surrogate an analytical device](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=mDqd1bGfXO) and [choose an arbitrary phase](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=RAZu3vkswM). The displayed complex exponential has **positive** real exponent proportional to the residual, so its squared magnitude has the opposite sign in the exponent from the factor it is meant to match. More fundamentally, giving the residual the right range cannot establish its dynamics. [Page 22](https://openreview.net/pdf?id=XBz6cMlv8Z#page=22) substitutes a stationary density to relate Eqs. 16 and 22. Equality at equilibrium alone cannot identify how the system approaches equilibrium.
+- [VFFg](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=xXBZd7Cx65) cites two earlier analyses and asks for the search rule. The [reply](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=OxzqYkDQxQ) acknowledges similarity in one transformation and says the second paper was unread. The first appears in the bibliography. The reviewer does not demonstrate a complete reduction.
+
+## Who actually agrees?
+
+The [chair](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=kiCM61VNAM) summarizes four reports as sharing an objection about Assumption 4. Only K2p8 explicitly develops that objection. The same report misreads CIFAR-100. [Table 12](https://openreview.net/pdf?id=XBz6cMlv8Z#page=39) gives 49.60 versus Adam 46.32 and 37.77 versus SGD 25.90. The SGD variant does lose on FashionMNIST, 89.29 versus 91.47. [Table 6](https://openreview.net/pdf?id=XBz6cMlv8Z#page=31) also has a Salomon reversal on iterations, 1,727 versus 1,312 for simulated annealing. No single narrative covers all these comparisons.
+
+Keep the rounded-objective heuristic as an empirical question. Report best-so-far cost for every solver. [Algorithm 2](https://openreview.net/pdf?id=XBz6cMlv8Z#page=27) overwrites the variable named optimum even when accepting a worse state. Ending worse than initialization is possible when reporting the current state, impossible for a correctly recorded running minimum. In the image study, first isolate the added update term and retune the unrounded baseline. Neither experiment needs the quantum interpretation.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [UiYk](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=yuYh83n8sJ) | 70 | substantive | Tracks the missing link between accepted moves, gradients and probability, and catches a label that changes the comparator. Appears to conflate supremum with spectrum. |
+| [VFFg](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=xXBZd7Cx65) | 50 | mixed | Identifies relevant neighboring work but never maps an earlier result onto a particular claim. |
+| [6Heq](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=c1youQ7mHv) | 70 | substantive | Distinguishes transforming equations from proving approximation quality, transition rate and optimization advantage. Does not test Eq. 19 directly. |
+| [K2p8](https://openreview.net/forum?id=XBz6cMlv8Z&noteId=tG51AJ3Roa) | 70 | substantive | Identifies the unmotivated probability model and demands its construction for a fixed objective. Confuses the intermediate update with the implementation and misreads one baseline comparison. |
+
+<!-- checked pages=1-39 reviews=all discussion=all -->

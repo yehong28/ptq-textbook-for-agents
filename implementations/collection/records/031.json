@@ -1,0 +1,22 @@
+{
+  "row": 31,
+  "id": "Q497",
+  "repo": "https://github.com/xinhaoH/SVD-Compen",
+  "revision": "62ce1bea2fece084e359615f21ec8225e5bb0fde",
+  "checkout": "ptq/codebases/git-clones/xinhaoH/SVD-Compen/62ce1bea2fece084e359615f21ec8225e5bb0fde",
+  "status": "local-code",
+  "evidence": "https://github.com/xinhaoH/SVD-Compen",
+  "method": "Decomper measures how far the output of a decomposed transformer block moves from its original counterpart when every earlier block also uses compressed weights. For an isolated linear map with identical inputs on both paths, the best constant correction under squared error is the difference between original and approximated weights multiplied by the mean input. This removes the average residual while leaving its input-dependent variation.\n\nDecomper fits the corrections jointly within each block. Their main procedure applies singular value decomposition to weights scaled by a Cholesky factor of the input second moment. It allocates compression using Fisher information and excludes the first and last layers. Each decomposed linear projection receives a trainable output vector. The full-precision model supplies the target block output for each calibration sequence. The compressed block receives the hidden state from the already corrected prefix. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26q/huang26q.pdf#page=3)\n\n**Implementation.** `set_model_param_bias` adds a trainable zero-initialized vector only to projections listed with positive target rank. Gate and up use the intermediate width. Key and value dimensions account for grouped-query attention. On reload, fitted vectors are attached as BF16 module fields, which explains how this path can correct a decomposition without adding a second dense matrix multiplication. [Source lines](https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L353-L395)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26q/huang26q.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26q/huang26q.pdf",
+    "https://github.com/xinhaoH/SVD-Compen",
+    "https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L353-L395",
+    "https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L314-L350",
+    "https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L353-L399",
+    "https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L414-L459",
+    "https://github.com/xinhaoH/SVD-Compen/blob/62ce1bea2fece084e359615f21ec8225e5bb0fde/playground_llama.py#L461-L475"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

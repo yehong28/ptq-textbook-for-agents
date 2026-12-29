@@ -1,0 +1,24 @@
+{
+  "row": 331,
+  "id": "9a4dEL5xo8",
+  "repo": "https://github.com/leapquant/LeapQuant",
+  "evidence": "https://openreview.net/pdf?id=9a4dEL5xo8",
+  "method": "LeapQuant targets linear attention layers that carry a recurrent matrix from one token to the next. Each update decays the previous state and adds an outer product of a key and a correction vector computed using that state. Rounding the matrix after every token feeds rounding error into the next correction. LeapQuant freezes a compressed boundary state for 16 tokens and buffers the decays, keys and corrections at higher precision. Reads combine the boundary state with the decayed contributions of the buffered updates.\n\nAt the next boundary, the method reconstructs the matrix and uses power iteration to fit a low-rank approximation. Each pair of factors acts like an extra rank-one update with identity decay. These compensator tokens produce no language output. The kernel processes them before the next window’s real updates. The authors keep four such pairs in FP16, increasing to eight for 4-bit storage.\n\nThe method subtracts the approximation and divides each residual row by the square root of its mean absolute value, with a positive floor. It quantizes the smoothed residual and stores the row scales for reconstruction. The factors and scales are fitted anew at each boundary. [pp. 3–7](https://openreview.net/pdf?id=9a4dEL5xo8#page=3) · [p. 15](https://openreview.net/pdf?id=9a4dEL5xo8#page=15)\n\n**Released implementation.** LeapQuant [defaults to 16 tokens and rank four](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L13-L17). Its [state views](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L29-L40) place the INT8 matrix, FP32 row and column scales and FP16 correction factors inside an existing FP32 recurrent state slot. The [allocator](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L50-L82) separately reserves BF16 key and update buffers plus gates, counters and other window state. An eight-bit matrix therefore does not imply that the runtime reserves one quarter of the original memory. Each [decode step](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L99-L116) invokes the flush kernel, whose [work selection](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/kernels.py#L1205-L1220) checks whether the head counter has reached the window length before [resetting completed counters](https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/kernels.py#L2021-L2032).",
+  "sources": [
+    "https://openreview.net/pdf?id=9a4dEL5xo8",
+    "https://github.com/leapquant/LeapQuant",
+    "https://openreview.net/pdf?id=9a4dEL5xo8#page=3",
+    "https://openreview.net/pdf?id=9a4dEL5xo8#page=15",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L13-L17",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L29-L40",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L50-L82",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/state.py#L99-L116",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/kernels.py#L1205-L1220",
+    "https://github.com/leapquant/LeapQuant/blob/cd137e74928ce7284aef087233a390360d3ff073/leapquant/kernels.py#L2021-L2032"
+  ],
+  "revision": "cd137e74928ce7284aef087233a390360d3ff073",
+  "checkout": "ptq/codebases/git-clones/leapquant/LeapQuant/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

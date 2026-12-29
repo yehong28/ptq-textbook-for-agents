@@ -1,0 +1,15 @@
+{
+  "row": 193,
+  "id": "1RrOtCmuKr",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "The Jointly Learnable Codebooks and Mappings (JLCM) method spends a specified memory budget on scalar codewords and the indices that select them. In the transformer version, the authors cluster output neurons using their weight rows, then put similar rows next to each other. Where connections permit, they compensate for the permutation in the next layer’s input columns. Each contiguous region gets its own codebook. The row position determines which table to read, so a weight only stores its index within that table.\n\nHierarchical clustering initializes the values and assignments. A second stage fits one layer at a time. Softmax probabilities over entries temporarily replace each discrete index. The compressed layer sees inputs produced by preceding compressed layers and tries to reproduce the original layer’s outputs on its original inputs. Two penalties discourage weight drift and push the probabilities toward hard assignments.\n\nThe codewords receive ordinary gradient updates. For the assignment variables the authors substitute an update that depends on the direction and distance from the currently selected value to each candidate. Nearby entries receive more weight, reducing the tendency of large-magnitude entries to dominate a reassignment. [pp. 4–7](https://openreview.net/pdf?id=1RrOtCmuKr#page=4)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=1RrOtCmuKr",
+    "tmp/ptq_papers/1RrOtCmuKr.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

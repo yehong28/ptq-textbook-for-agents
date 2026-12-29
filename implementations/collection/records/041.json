@@ -1,0 +1,23 @@
+{
+  "row": 41,
+  "id": "Q219",
+  "repo": "https://github.com/Xilinx/brevitas",
+  "revision": "8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925",
+  "checkout": "ptq/codebases/git-clones/Xilinx/brevitas/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925",
+  "status": "local-code",
+  "evidence": "https://xilinx.github.io/brevitas/dev/papers/perq.html",
+  "method": "A Hadamard rotation mixes coordinates by taking sums and differences. Applying it to short blocks reduces the amount of work, but the values in a block can spread only to other positions in that block. PeRQ measures activation magnitudes on calibration data and greedily permutes channels to balance the expected sum of absolute values across blocks before rotation.\n\nMassDiff first computes a mean absolute activation for each channel across calibration examples. It visits channels in descending order of that statistic. For each channel the algorithm calculates the sum that would result from adding it to each block still open and picks the smallest. A block leaves the candidate list as soon as it reaches capacity. Concatenating the blocks defines the channel order. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/sanjeet26a/sanjeet26a.pdf#page=1)\n\n**Implementation.** The released PeRQ* recipe selects the mass-difference permutation and 32-channel Hadamard blocks for online rotations, while allowing full rotations to be fused. Qronos uses alpha 0.001. The recipe specifies dynamic four-bit scales per activation row and symmetric four-bit weights per output channel. These settings define the published comparison more narrowly than the name PeRQ alone. [Source lines](https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas_examples/papers/perq/llama3-perq_star-int4.yml#L1-L38)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sanjeet26a/sanjeet26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/sanjeet26a/sanjeet26a.pdf",
+    "https://github.com/Xilinx/brevitas",
+    "https://xilinx.github.io/brevitas/dev/papers/perq.html",
+    "https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas_examples/papers/perq/llama3-perq_star-int4.yml#L1-L38",
+    "https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas/graph/permute.py#L191-L205",
+    "https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas/graph/permute.py#L121-L147",
+    "https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas/graph/permute.py#L271-L289",
+    "https://github.com/Xilinx/brevitas/blob/8efc4b1305c5fdc1c1d0fee88b90e95e88b8f925/src/brevitas_examples/papers/perq/llama3-perq_star-int4.yml#L1-L7"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

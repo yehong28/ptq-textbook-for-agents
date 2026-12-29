@@ -1,0 +1,29 @@
+{
+  "row": 81,
+  "id": "nFjj8NEBqv",
+  "repo": "https://github.com/acalabys/SERQ",
+  "revision": "23da465258ddb71e835490c69b3781eea4cfc15d",
+  "checkout": "ptq/codebases/git-clones/acalabys/SERQ/23da465258ddb71e835490c69b3781eea4cfc15d",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=nFjj8NEBqv",
+  "method": "SERQ reserves its correction budget for selected input channels. It first divides activations by static per-channel scales estimated during calibration and folds the reciprocal change into the corresponding weight rows. Channels with large activation outliers now have enlarged weight rows. The authors use these scales to rank rows and permute the most salient ones to the front. Matching permutations in upstream projections produce the required activation order. For example, the gate and up projections can both emit their outputs in the order the down projection expects.\n\nWith nearest rounding, the correction matrix contains the difference between the selected scaled rows and their quantized versions. The authors quantize that difference too. At inference, the main matrix consumes all activation channels, while the correction matrix multiplies only the selected channels. The two outputs are added. This uses one narrow matrix product for correction and avoids quantizing an intermediate result between two low-rank factors. [Manuscript](https://openreview.net/pdf?id=nFjj8NEBqv#page=4)\n\n**Implementation.** `SVDLinear.serq_quant` smooths weight columns with measured activation factors, permutes them into salience order and isolates a prefix. It quantizes this prefix to MXFP4 with group size 32, subtracts that approximation, then quantizes the full remainder to the same format. It saves the prefix component and main weights separately, so only the selected columns get a second contribution. [Source lines](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L130-L187) [Saliency calibration](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/run_calib.py#L36-L40) uses consecutive windows. [Random offsets](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/utils/data_utils.py#L22-L32) appear in the later GPTQ sampler. For MXFP4, a group peaking at seven has scale one under the [evaluation formula](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L247-L263) and two under the [CUDA encoder](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/kernel/mx_quant.cu#L192-L205) with [peak level six](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/kernel/mx_quant.cu#L41-L51). The [packed layer](https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/nn/linear.py#L13-L31) initializes its two matrices with random values. Its benchmark does not verify that the fitted matrices give the same outputs.",
+  "sources": [
+    "https://openreview.net/pdf?id=nFjj8NEBqv#page=4",
+    "https://openreview.net/pdf?id=nFjj8NEBqv",
+    "https://github.com/acalabys/SERQ",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L130-L187",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/eval_ppl.py#L88-L95",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L158-L184",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L218-L233",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/run_gptq.py#L122-L136",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L130-L153",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/run_calib.py#L36-L40",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/utils/data_utils.py#L22-L32",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq_quant/int_quant.py#L247-L263",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/kernel/mx_quant.cu#L192-L205",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/kernel/mx_quant.cu#L41-L51",
+    "https://github.com/acalabys/SERQ/blob/23da465258ddb71e835490c69b3781eea4cfc15d/serq/nn/linear.py#L13-L31"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

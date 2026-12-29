@@ -1,0 +1,28 @@
+{
+  "row": 154,
+  "id": "zCBGe9AqJZ",
+  "repo": "https://github.com/IST-DASLab/FP-Quant",
+  "evidence": "https://openreview.net/pdf?id=zCBGe9AqJZ",
+  "method": "MXFP4 and NVFP4 encode each number with a sign, two exponent bits and one fraction bit. Their scale choices differ. MXFP4 shares a power of two across 32 values. NVFP4 shares an eight-bit floating-point scale with three fraction bits across 16 values and also has a tensor scale. Thus the two schemes spend 4.25 and 4.5 bits per value before the tensor scale. The authors test whether methods for controlling outliers transfer between them.\n\nTheir Micro-Rotated GPTQ (MR-GPTQ) variant applies matching block Hadamard transforms to weight and activation features. The transform preserves the unrounded dot product and changes which magnitudes compete for each scale. For NVFP4 they alternate between block and tensor scales to reduce mean squared error. For rotated MXFP4 they use a fixed setting across layers.\n\nThe authors fix groups and grids in original column order, then process weights in descending order of the associated input second moments during GPTQ compensation. Restoring original column order afterward preserves the groups and avoids an inference-time permutation. Activations use nearest rounding after rotation. [p. 3](https://openreview.net/pdf?id=zCBGe9AqJZ#page=3) · [pp. 6–8](https://openreview.net/pdf?id=zCBGe9AqJZ#page=6)\n\n**Released implementation.** [§4.1, p. 7](https://openreview.net/pdf?id=zCBGe9AqJZ#page=7) describes MR-GPTQ with an optimized grid, static activation ordering and paired rotations. [The README defaults](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/README.md#L106-L120) select W4A16, minmax, identity transform and no GPTQ. [Its command](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/README.md#L175-L197) nevertheless appends `--export_quantized_model pseudoquant`, while [export validation](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/model_quant.py#L338-L343) requires W4A4. Those defaults would fail before quantization. On a compatible [GPTQ invocation](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/model_quant.py#L392-L399), [the implementation](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L142-L157) fits scales in the original column layout. With activation ordering enabled, the descending Hessian permutation carries the original group indices. [The column loop](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L166-L195) uses those fixed scales for corrected weights and reverses the permutation on both codes and decoded weights. This realizes the paper’s static ordering without a runtime shuffle. For NVFP4, [the MSE observer](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/quantizer.py#L117-L134) tests shrunken group scales before [the E4M3 path](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/quantizer.py#L143-L160) applies a maximum-derived global factor. This routine alone does not show the alternating global and group optimization described in §4.1. [Real export](https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L421-L444) packs FP4 codes and scales, while pseudoquant export saves decoded weights.",
+  "sources": [
+    "https://openreview.net/pdf?id=zCBGe9AqJZ",
+    "https://github.com/IST-DASLab/FP-Quant",
+    "https://openreview.net/pdf?id=zCBGe9AqJZ#page=3",
+    "https://openreview.net/pdf?id=zCBGe9AqJZ#page=6",
+    "https://openreview.net/pdf?id=zCBGe9AqJZ#page=7",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/README.md#L106-L120",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/README.md#L175-L197",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/model_quant.py#L338-L343",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/model_quant.py#L392-L399",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L142-L157",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L166-L195",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/quantizer.py#L117-L134",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/quantizer.py#L143-L160",
+    "https://github.com/IST-DASLab/FP-Quant/blob/d2e3092f968262c4de5fb050e1aef568a280dadd/src/quantization/gptq.py#L421-L444"
+  ],
+  "revision": "d2e3092f968262c4de5fb050e1aef568a280dadd",
+  "checkout": "ptq/codebases/FP-Quant",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

@@ -4,6 +4,8 @@ With fixed routes and gates, a token’s output error is `Σ gₑ δₑ`. Squari
 
 **First check.** Keep token IDs aligned. Replay with original IDs and gates, then the same IDs and new gates, then free routing. A changed top-k set measures a selection change. Its effect on the output depends on the replacement and renormalization.
 
+**In the code.** [MC-MoE’s nine plans](../implementations/traces/MC-MoE.md) meet each block budget, yet 36 widths decrease across consecutive budgets. The [routing example](../implementations/allocation.md#allocate-the-bit-to-a-decision) separates storage from the precision seen by a particular workload.
+
 ## Evidence
 
 - [MoEQuant, §4.2, Eq. 10](https://arxiv.org/abs/2505.03804v1) — Sampling balances mean negative log probability against unequal expert visits.

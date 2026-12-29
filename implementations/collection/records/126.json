@@ -1,0 +1,22 @@
+{
+  "row": 126,
+  "id": "YNqZqw4fLT",
+  "repo": "https://github.com/deep-optimization/SliderQuant",
+  "revision": "bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf",
+  "checkout": "ptq/codebases/git-clones/deep-optimization/SliderQuant/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf",
+  "status": "local-code",
+  "evidence": "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/README.md",
+  "method": "SliderQuant reconstructs groups of neighboring layers with sliding windows whose shapes depend on depth. The shallow and deep portions, especially the first and last layers, can be more sensitive than the intermediate layers. Inside a window it introduces quantization incrementally, limiting how many new error sources appear at each fitting step. [Manuscript, pp. 3–6](https://openreview.net/pdf?id=YNqZqw4fLT#page=3).\n\n`SliderLlamaRMSNorm.forward` computes the mean square in float32, applies the reciprocal-square-root normalization, and selects temporary scale and bias during reconstruction or persistent parameters afterward. It casts the final result back to the input dtype. Reading only the original RMSNorm weights misses parameters present during a window fit. [Implementation](https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/quantize/slider_norm.py#L79-L93).",
+  "sources": [
+    "https://openreview.net/pdf?id=YNqZqw4fLT#page=3",
+    "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/quantize/slider_norm.py#L79-L93",
+    "https://github.com/deep-optimization/SliderQuant",
+    "tmp/ptq_papers/YNqZqw4fLT.txt",
+    "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/quantize/sliderquant.py#L493-L531",
+    "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/quantize/sliderquant.py#L429-L460",
+    "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/main.py#L93-L98",
+    "https://github.com/deep-optimization/SliderQuant/blob/bf2641ece550d5f6edb0028c2ae8b0ee658bc9bf/quantize/sliderquant.py#L691-L722"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

@@ -1,0 +1,23 @@
+{
+  "row": 78,
+  "id": "Q163",
+  "repo": "https://github.com/SamsungLabs/NanoQuant",
+  "revision": "bd1802a31a5eea936a7925eff0004eff696f2b91",
+  "checkout": "ptq/codebases/git-clones/SamsungLabs/NanoQuant/bd1802a31a5eea936a7925eff0004eff696f2b91",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chong26a/chong26a.pdf",
+  "method": "A binary weight has a sign and usually shares a scale with other weights. NanoQuant represents a whole matrix as a product of smaller binary matrices with scales. When the internal dimension is small enough, the two factors together contain fewer signs than the original matrix has entries. The authors alternate updates to initialize the factors and scales, then refine them by matching block and model outputs.\n\nThe linear operation places magnitude scales at the input and output boundaries. Its two binary matrix operations then run consecutively with no scaling step in between. For a target layer, training adjusts continuous proxies for both binary factors along with their scales. The reconstruction target is the output of the full transformer block containing that layer. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chong26a/chong26a.pdf#page=1)\n\n**Implementation.** `_admm_solve_step` builds and symmetrizes the Gram matrix in FP32. It adds a stabilizer based on the Gram diagonal, the ADMM penalty and a regularization constant, then solves against `XᵀY + ρ(Z−U)`. It uses Cholesky when factorization succeeds and a general linear solve otherwise. The continuous result returns to the input dtype before the separate binary projection. [Source lines](https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/admm_nq.py#L63-L94)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chong26a/chong26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chong26a/chong26a.pdf",
+    "https://github.com/SamsungLabs/NanoQuant",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/admm_nq.py#L63-L94",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/compress_model.py#L64-L105",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/compress_block.py#L119-L133",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/admm_nq.py#L166-L187",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/admm_nq.py#L40-L59",
+    "https://github.com/SamsungLabs/NanoQuant/blob/bd1802a31a5eea936a7925eff0004eff696f2b91/src/nanoquant/core/compress_block.py#L161-L201"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

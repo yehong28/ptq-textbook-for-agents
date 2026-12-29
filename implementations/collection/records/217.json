@@ -1,0 +1,15 @@
+{
+  "row": 217,
+  "id": "Q337",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "The paper examines whether language models trained with different numerical formats and optimization settings respond differently to a common post-training conversion. The authors vary floating-point precision, weight decay, dropout and gradient clipping during pretraining. They inspect the spread and rounding error of activations entering attention projections and measure changes in downstream task scores after conversion.\n\nEach model learns next-token prediction on a mixture of Common Crawl and C4. AdamW keeps a full-precision copy of the parameters while the forward and backward passes use the chosen half-precision format. The authors cross FP16 and BF16 with weight decay values of 0.1 and 0.01. In separate experiments, they apply dropout to attention and feed-forward outputs immediately before the residual additions. [Manuscript, pp. 1, 4–8, 10](https://proceedings.neurips.cc/paper_files/paper/2023/file/6c0ff499edc529c7d8c9f05c7c0ccb82-Paper-Conference.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/6c0ff499edc529c7d8c9f05c7c0ccb82-Paper-Conference.pdf",
+    "data/quant_conferences/337.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

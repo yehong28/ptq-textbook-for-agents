@@ -1,0 +1,22 @@
+{
+  "row": 9,
+  "id": "Q197",
+  "repo": "https://github.com/egorlifar/watersic",
+  "revision": "f837398c4a3c0287a2296817791577c34fcbb5e9",
+  "checkout": "ptq/codebases/git-clones/egorlifar/watersic/f837398c4a3c0287a2296817791577c34fcbb5e9",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lifar26a/lifar26a.pdf",
+  "method": "Each column of a linear layer multiplies one input feature. The impact of a rounding error therefore depends on the statistics of that feature and how it varies with other inputs. WaterSIC estimates those statistics from calibration text and divides an overall bit budget among columns. The paper studies the output error achieved for a given compressed length.\n\nThe basic algorithm works backward through the columns of a transformed target. For each column it rounds after dividing by the product of the chosen grid spacing and the corresponding diagonal entry of a triangular factor. It subtracts the resulting contribution from the target before processing the next column. PlainWaterSIC chooses spacings inversely proportional to those diagonal magnitudes and entropy-codes the resulting integers. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/lifar26a/lifar26a.pdf#page=1)\n\n**Implementation.** `find_optimal_rescalers3` represents two diagonal scalings with a row vector `t` and a column vector `gamma`. It accepts separate input moments for original and quantized activations and a residual cross term for upstream compensation. The default gamma bounds are −0.1 and 1.5, and the solver normalizes the row-scale magnitude to remove redundancy between the two sides. [Source lines](https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L310-L350)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lifar26a/lifar26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lifar26a/lifar26a.pdf",
+    "https://github.com/egorlifar/watersic",
+    "https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L310-L350",
+    "https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L310-L355",
+    "https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L380-L391",
+    "https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L544-L587",
+    "https://github.com/egorlifar/watersic/blob/f837398c4a3c0287a2296817791577c34fcbb5e9/quant_layerwise/methods/zsic.py#L591-L619"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

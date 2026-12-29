@@ -1,0 +1,15 @@
+{
+  "row": 275,
+  "id": "QlvNqskhdY",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "This study asks how much answer loss two compressions incur together beyond the sum of their separate costs. For each prompt the authors evaluate four combinations of BF16 or quantized model weights and a full or pruned key–value cache. Each model chooses its own retained prompt positions once after prefill. They subtract the two single-compression losses from the joint loss and add back the uncompressed baseline. A positive difference means that combining the two operations causes extra damage.\n\nTo identify the part attributable to position selection, the authors save the BF16 model’s chosen indices and apply them to the quantized model’s own cache. Subtracting the loss of this run from the quantized model’s loss using its own selection measures the cost of changing the selected tokens at fixed weights. The remainder measures how differently the models respond to the same pruning. A reverse transplant tests the quantized selection on the BF16 model.\n\nThe synthetic retrieval score sums teacher-forced negative log probabilities over the gold answer after its first token. Prefill already predicts that token before eviction. The units are nats per answer. [p. 3](https://openreview.net/pdf?id=QlvNqskhdY#page=3) · [pp. 5–6](https://openreview.net/pdf?id=QlvNqskhdY#page=5)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=QlvNqskhdY",
+    "tmp/ptq_papers/QlvNqskhdY.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

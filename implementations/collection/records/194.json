@@ -1,0 +1,16 @@
+{
+  "row": 194,
+  "id": "Ww8nQMWeiH",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches. The submission points to the anonymized release at https://anonymous.4open.science/r/LoopQ/. Its source files could not be retrieved.",
+  "method": "A looped transformer sends a hidden state through the same stack repeatedly. LoopQ starts with shared FlatQuant transforms but gives each activation group a scale for each pass. It fits base scales by squared activation error, then learns multiplicative corrections. A second search decides where to pay for distinct transforms. It temporarily lets passes diverge and estimates the prediction loss of forcing each group back to a common transform using a blockwise Gauss–Newton approximation. As the budget shrinks, groups can reenter the selection before the final set is fixed.\n\nBefore a state enters the next pass, an adapter computes the update made by the preceding stack. A gate adjusts the magnitude of that update and a low-rank branch adds a correction perpendicular to it within each feature group. With pretrained weights frozen, calibration differentiates through all passes. Its loss combines divergence from the teacher’s final token probabilities with squared errors on the corrected states before reuse. [pp. 4–6](https://openreview.net/pdf?id=Ww8nQMWeiH#page=4) · [p. 17](https://openreview.net/pdf?id=Ww8nQMWeiH#page=17)\n\nThe manuscript links an [anonymized release](https://anonymous.4open.science/r/LoopQ/). The method account above follows the paper. Implementation details in that release remain unverified.",
+  "sources": [
+    "https://openreview.net/pdf?id=Ww8nQMWeiH",
+    "tmp/ptq_papers/Ww8nQMWeiH.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://anonymous.4open.science/r/LoopQ/"
+  ]
+}

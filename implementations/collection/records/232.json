@@ -1,0 +1,26 @@
+{
+  "row": 232,
+  "id": "pjMDZJd4rT",
+  "repo": "https://github.com/cau-hai-lab/SSDi8",
+  "revision": "99980ceba70e60706ee0512f346f563fb4ac0d94",
+  "checkout": "ptq/codebases/git-clones/cau-hai-lab/SSDi8/99980ceba70e60706ee0512f346f563fb4ac0d94",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=pjMDZJd4rT#page=1",
+  "method": "Mamba-2 uses structured state space duality to combine two ways of processing a sequence divided into chunks. Within each chunk it computes the interactions between tokens directly. Earlier chunks contribute through a recurrent state. The same input-dependent projections B and C occur in several of these operations. SSDi8 quantizes them once while heads still share them in groups, before broadcasting to individual heads.\n\nTo build a chunk state, the usual computation multiplies B by a factor containing the time step and decay, then contracts with the input X over positions. The factor depends on position and head, so it can multiply either operand before the sum over positions. SSDi8 applies it to X, quantizes the scaled input separately by head and feature, and multiplies by the reusable integer B. It converts the 32-bit accumulator to an 8-bit state in registers. States share scales across chunks, so the recurrent update can apply a fixed-point decay with a seven-bit shift.\n\nThe cross-chunk output uses integer C and state. The within-chunk scan still uses half precision, with the scale of the quantized CB product folded into its decay factor. Layer by layer, the authors estimate the mean full-precision minus quantized output in each channel and apply 0.15 times that correction at the output projection. [pp. 3–8](https://openreview.net/pdf?id=pjMDZJd4rT#page=3)\n\n**Released implementation.** `Quamba2ChunkScan.from_fp16` quantizes the transition parameter and optional skip weights to int8 with distinct scales. Where calibrated head and dimension groups exist, it expands the state scales through those ranges. The time-step bias is explicitly kept in float16 in the displayed path. It is an exception to a blanket eight-bit description. [ssdi8/qChunkScan.py, lines 98–154](https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/ssdi8/qChunkScan.py#L98-L154)",
+  "sources": [
+    "https://openreview.net/pdf?id=pjMDZJd4rT",
+    "tmp/ptq_papers/pjMDZJd4rT.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/cau-hai-lab/SSDi8",
+    "https://openreview.net/pdf?id=pjMDZJd4rT#page=1",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/ssdi8/qChunkScan.py#L98-L154",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/ssdi8/modelutils_mamba.py#L645-L676",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/ssdi8/qMamba2.py#L906-L916",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/utils.py#L110-L114",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/SSDi8_W4A8.sh#L25-L30",
+    "https://github.com/cau-hai-lab/SSDi8/blob/99980ceba70e60706ee0512f346f563fb4ac0d94/SSDi8_W8A8.sh#L26-L30",
+    "https://openreview.net/pdf?id=pjMDZJd4rT#page=8"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "row": 250,
+  "id": "Q251",
+  "repo": "https://github.com/HCOOOH/PatternKV",
+  "revision": "aba09a82e14732f6a0ed1f2b133925ff368d0538",
+  "checkout": "ptq/codebases/collection/HCOOOH/PatternKV/aba09a82e14732f6a0ed1f2b133925ff368d0538",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 6: https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ci/zhang26ci.pdf#page=6",
+  "method": "PatternKV uses shared structure among a prompt’s keys and values to compress the attention cache. It estimates representative vectors as the prompt arrives and assigns each cache vector to its closest representative. Only the deviation from that representative goes through the low-bit quantizer. Reconstructing an entry adds the shared pattern back to its decoded residual.\n\nPrompt processing uses Euclidean k-means independently for each attention head. During decoding the method updates representatives using centers that minimize the worst distance within a group. When choosing a pattern for a particular vector, it subtracts each candidate and measures the difference between the largest and smallest residual coordinates. The index of the pattern giving the narrowest range is stored with the quantization parameters. [Manuscript, pp. 1–3, 5, 7–8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ci/zhang26ci.pdf#page=1)\n\n**Released implementation.** `_assign_minmax_hnk` compares a key with each candidate centroid by the largest residual coordinate minus the smallest, processing candidates in blocks. A centroid with the narrowest residual range wins, even if it is not the nearest in Euclidean distance. `_chebyshev_center_per_head` builds a center from coordinate-wise minima and maxima, another choice tailored to bounding residuals. [models/llama_patternkv.py, lines 481–531](https://github.com/HCOOOH/PatternKV/blob/aba09a82e14732f6a0ed1f2b133925ff368d0538/models/llama_patternkv.py#L481-L531)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ci/zhang26ci.pdf",
+    "data/quant_conferences/251.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/HCOOOH/PatternKV",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26ci/zhang26ci.pdf#page=6",
+    "https://github.com/HCOOOH/PatternKV/blob/aba09a82e14732f6a0ed1f2b133925ff368d0538/models/llama_patternkv.py#L481-L531"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

@@ -1,0 +1,25 @@
+{
+  "row": 297,
+  "id": "Q374",
+  "repo": "https://github.com/ThisisBillhe/ZipCache",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf",
+  "method": "ZipCache assigns higher precision to the cached keys and values of tokens that receive more attention. An early token can receive attention from more positions than a late one. The authors normalize each score by the number of later positions that can access the token.\n\nEach selected query supplies one row of the matrix of attention weights. The method combines those rows to estimate how much individual earlier tokens contribute across the prompt. Causal masking limits which pairs can contribute. The authors use the resulting ranking to decide which entries keep finer levels and which are represented more coarsely. Their implementation computes the selected rows separately from the main attention operation. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf#page=1) · [pp. 5–9](https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf#page=5)\n\n**Released implementation.** In §§4.2–4.3, Eqs. (8)–(9), substituting probe attention into the normalized score suggests counting visible probe rows for each key. The [Llama demo](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache_generation_demo.py#L8-L18) on the [mixed-attention path](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L1378-L1388) samples roughly 5% recent queries and 5% earlier queries with replacement. The [prefill calculation](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L775-L797) sums over grouped heads and probes but divides by the full causal column lengths, from prompt length down to one. A key visible to two probes can therefore receive a different score from its probe-only mean. The bottom 40% of positions are shared by K and V and receive two bits. The rest receive four, reversing the proportions in Table 2. The [key path](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_function.py#L232-L259) quantizes the two sets channelwise. The [value path](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_function.py#L645-L685) first divides by the square root of the channel maximum magnitude and then quantizes by token. The [streaming cache](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_class.py#L730-L764) appends a floating tail between recompressions. Every 100 decoding steps the [latest query](https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L799-L813) ranks the new segment and extends the saved indices.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf",
+    "https://github.com/ThisisBillhe/ZipCache",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/7e57131fdeb815764434b65162c88895-Paper-Conference.pdf#page=5",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache_generation_demo.py#L8-L18",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L1378-L1388",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L775-L797",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_function.py#L232-L259",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_function.py#L645-L685",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/CompressUtils/compress_class.py#L730-L764",
+    "https://github.com/ThisisBillhe/ZipCache/blob/8833f675a938b019fccc531bfdf932abe6e622ad/zipcache/models/modeling_llama.py#L799-L813"
+  ],
+  "revision": "8833f675a938b019fccc531bfdf932abe6e622ad",
+  "checkout": "ptq/codebases/ZipCache",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

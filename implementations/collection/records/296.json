@@ -1,0 +1,22 @@
+{
+  "row": 296,
+  "id": "OoetS6pSkM",
+  "repo": "https://github.com/Dreamer-Toby/STEPQuant",
+  "evidence": "https://openreview.net/pdf?id=OoetS6pSkM",
+  "method": "STEPQuant targets a delta-rule model’s persistent state. At a decoding step the model reconstructs the stored matrix, updates it in floating point, computes the current head output and then compresses the updated matrix. This ordering makes the cost of a rounding error depend on how long it survives and which future queries read it.\n\nCalibration estimates each unit’s mean log retention. The authors use it to approximate the sum of squared survival factors over a finite horizon. They multiply the reconstruction distortion at each candidate precision by this lifetime weight and minimize total weighted distortion under an average code budget. A unit is a head in Qwen and a key row in Kimi. A small set of especially vulnerable units receives separate FP16 storage.\n\nWithin a matrix, each decoded entry equals its normalized code times a key-row factor and a value-column factor. The authors estimate row importance by applying the transpose of the state transition to the query and averaging each squared coordinate. During decoding the row factor grows with current magnitude and shrinks with importance. Column scales then minimize weighted reconstruction error, penalizing errors in important rows more heavily. [pp. 3–6](https://openreview.net/pdf?id=OoetS6pSkM#page=3) · [pp. 20–21](https://openreview.net/pdf?id=OoetS6pSkM#page=20)\n\n**Released implementation.** STEPQuant [fits candidate widths on saved state snapshots](https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/calibration.py#L47-L73) and multiplies each distortion by a [finite geometric sum of squared retention](https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/core.py#L32-L39). With perfect retention the multiplier equals the horizon. The [pivot selector](https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/calibration.py#L89-L129) ranks Gated DeltaNet heads by residual risk after an initial allocation, whereas KDA rows are ranked by their gain from switching eight bits to FP16. The [allocator](https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/allocation.py#L36-L81) uses dynamic programming for heads and a Lagrange multiplier followed by gain-per-bit upgrades for rows. Each pivot uses FP16 but consumes only eight bits of the nominal allocation budget, so that budget alone understates the pivot storage.",
+  "sources": [
+    "https://openreview.net/pdf?id=OoetS6pSkM",
+    "https://github.com/Dreamer-Toby/STEPQuant",
+    "https://openreview.net/pdf?id=OoetS6pSkM#page=3",
+    "https://openreview.net/pdf?id=OoetS6pSkM#page=20",
+    "https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/calibration.py#L47-L73",
+    "https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/core.py#L32-L39",
+    "https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/calibration.py#L89-L129",
+    "https://github.com/Dreamer-Toby/STEPQuant/blob/44a0f659d38143f3b7a4faf9aa0082a43f60bdc6/stepquant/allocation.py#L36-L81"
+  ],
+  "revision": "44a0f659d38143f3b7a4faf9aa0082a43f60bdc6",
+  "checkout": "ptq/codebases/git-clones/Dreamer-Toby/STEPQuant/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

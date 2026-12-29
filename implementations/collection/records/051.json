@@ -1,0 +1,22 @@
+{
+  "row": 51,
+  "id": "Q165",
+  "repo": "https://github.com/jndeng/GEMQ",
+  "revision": "5eb2240cb46d9811bc9f79026100b46f62a7b642",
+  "checkout": "ptq/codebases/git-clones/jndeng/GEMQ/5eb2240cb46d9811bc9f79026100b46f62a7b642",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26t/deng26t.pdf",
+  "method": "In a mixture-of-experts model a router chooses a few subnetworks to process each token. GEMQ estimates the error associated with giving each expert different bit widths and solves a linear program to distribute a single storage budget across the whole model. The procedure also fine-tunes the router as the experts change under quantization.\n\nThe loss estimate uses a local expansion around a reference model. A change to one expert can alter which experts are subsequently selected for a token. GEMQ therefore proceeds through successive budgets, updating the router and using the resulting model as the reference for estimating the cost of the next reduction. This changes the point at which expert importance is evaluated. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26t/deng26t.pdf#page=1)\n\n**Implementation.** `GEMQSolver.build_objective` flattens the measured cost for each layer, expert and candidate bit width. `build_constraints` enforces one option per expert with a sparse equality matrix and an upper limit on the total assigned bits. Optional constraints further restrict the choice of high-bit experts. The model scores must supply the costs before the allocation can be solved. [Source lines](https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocation/ilp_solvers.py#L61-L128)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26t/deng26t.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/deng26t/deng26t.pdf",
+    "https://github.com/jndeng/GEMQ",
+    "https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocation/ilp_solvers.py#L61-L128",
+    "https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocate_bits.py#L37-L69",
+    "https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocation/ilp_solvers.py#L61-L108",
+    "https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocation/ilp_solvers.py#L110-L135",
+    "https://github.com/jndeng/GEMQ/blob/5eb2240cb46d9811bc9f79026100b46f62a7b642/gemq/allocate_bits.py#L113-L116"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

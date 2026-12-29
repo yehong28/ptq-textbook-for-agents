@@ -1,0 +1,34 @@
+# STRIDE: An Efficient SNN Training-to-Deployment Framework on Real-World Vision Tasks
+Coverage | Paper: archived extracted text pp. 1–17 of 17 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 5 author responses, 2 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=OBDZfSiQXp) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=OBDZfSiQXp&noteId=D0B8k6K1pT)
+
+## What does an eight-step representation buy on silicon?
+
+The authors want one low-bit checkpoint to travel from compact training into a physical spiking circuit. [Equations 1–2](https://openreview.net/pdf?id=OBDZfSiQXp#page=4) round and clip each activation to an integer C between 0 and 8, then produce C ones followed by zeros over eight deployment steps. [Section 3.2](https://openreview.net/pdf?id=OBDZfSiQXp#page=5) trains floating-point master weights with W4 fake quantization and straight-through gradients. A frozen FP32-weight teacher shares the activation format. Feature matching supplements task supervision, with detection-head terms for YOLO. [Equations 6–7](https://openreview.net/pdf?id=OBDZfSiQXp#page=6) compute the first spike-weight term at every location and recompute later terms only when the spike differs from that first value.
+
+[Table 1](https://openreview.net/pdf?id=OBDZfSiQXp#page=7) covers three tasks. Avoiding unrolled backpropagation saves substantial training memory versus LIF-SQUAT. Other compact methods sometimes use less memory than STRIDE itself. The detector's 16.04 mAP50:95 compares with 16.01 for LSQ on a small dataset with [12 test images](https://openreview.net/pdf?id=OBDZfSiQXp#page=13). Only SpikingLETNet enters the energy comparison. [Table 3](https://openreview.net/pdf?id=OBDZfSiQXp#page=8) labels zero accelerator mIoU loss as expected. [Appendix B](https://openreview.net/pdf?id=OBDZfSiQXp#page=15) actually validates six convolution configurations on 2,400 input groups. GPU and CPU accuracy was evaluated end to end. Their INT8 graphs derive from additional [static PTQ on 300 patches](https://openreview.net/pdf?id=OBDZfSiQXp#page=14), with some operators remaining floating point.
+
+## Three distinct asks about deployment
+
+- [Gc8Y](https://openreview.net/forum?id=OBDZfSiQXp&noteId=6A2goL4t3B) requested direct chip readings, different training methods on the same chip, same-chip ablations of the savings and event-based inputs. [The reply](https://openreview.net/forum?id=OBDZfSiQXp&noteId=Q7jhAVe3Zd) replaces the [ten sampled blocks per layer](https://openreview.net/pdf?id=OBDZfSiQXp#page=17) estimate of 2.15 mJ with 2.29 mJ above idle per inference, excluding the host. At 80% sparsity, enabling skipping cuts single-core compute power from 84.90 to 67.46 μW, excluding memory accesses. The authors report 80.10 ± 0.95% top-1 on CIFAR10-DVS. They anticipate comparable energy for compatible checkpoints with comparable execution patterns. That assumption still needs measurement because training changes spike statistics.
+- [CKdR](https://openreview.net/forum?id=OBDZfSiQXp&noteId=mfW9NWdHQ2) asked for measured whole-network accuracy, equal precision, latency, better spiking and distillation baselines and error bars. [The reply](https://openreview.net/forum?id=OBDZfSiQXp&noteId=MItxe1yRok) says final outputs matched on tested hardware inputs. Full validation mIoU still comes from simulation. The authors describe W8A8 as the lowest available integer path on their general-purpose backends, add MINT and logit-based QAD-SNN and report repeating compact methods over three seeds. The original small detection margin cannot be judged from the statement that the highest mean persisted. [CKdR held the rating](https://openreview.net/forum?id=OBDZfSiQXp&noteId=bMOq2GuNiZ).
+- [wSYJ](https://openreview.net/forum?id=OBDZfSiQXp&noteId=O4eBy3kEmx) pressed on fabrication, host work, weak temporal controls and whether one-step training differs from a quantized ANN. [The first reply](https://openreview.net/forum?id=OBDZfSiQXp&noteId=uJyXiXSLJJ) identifies fabricated silicon at 0.8 V and 340 MHz. The first convolution runs on the host. The 62.03 ms frame latency includes communication while chip energy omits host power. A separate dense W4A4 comparison at 1 V and 600 MHz gives 174.64 versus 123.46 mW for the spike path. [The second reply](https://openreview.net/forum?id=OBDZfSiQXp&noteId=CtM3ox7cqO) confirms activation equivalence to a quantized ANN at one training step with zero initial state. Even after learning-rate sweeps, LIF-SQUAT peaks at just 1.60 mAP50. [wSYJ raised soundness only](https://openreview.net/forum?id=OBDZfSiQXp&noteId=AHAh20XJu0) because elapsed time, simpler gating and a matched teacher ablation were still missing.
+
+## A counterfactual the power measurement missed
+
+The [general response](https://openreview.net/forum?id=OBDZfSiQXp&noteId=NfAQ7g3sDF) reports 96.96% spike sparsity and 70.29% reference skipping across 59 layers. Under the paper's rule, a location with C = 1 costs eight evaluations because each later zero differs from the initial one. A zero-spike gate would process only one. C = 8 reverses the comparison. The count distribution can therefore predict when each scheme should win, while the electrical result depends on control logic and time.
+
+The [chair](https://openreview.net/forum?id=OBDZfSiQXp&noteId=dqgZ0lacdE) credited the measurement but rejected the attribution. Replay identical checkpoint traces through dense, ungated temporal, zero-gated and reference-gated modes. Integrate power over complete invocations, include host energy separately, and report layer-level counts versus prediction. Repeat with and without matched teacher supervision. A genuine training and hardware interaction would appear if the teacher changed the code histogram enough to change which execution mode wins.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [Gc8Y](https://openreview.net/forum?id=OBDZfSiQXp&noteId=6A2goL4t3B) | 70 | substantive | Asks for measured same-chip ablations and training alternatives to isolate the hardware saving from the method. |
+| [CKdR](https://openreview.net/forum?id=OBDZfSiQXp&noteId=mfW9NWdHQ2) | 70 | substantive | Returns to the scope of whole-network accuracy and precision matching after receiving additional evidence. |
+| [wSYJ](https://openreview.net/forum?id=OBDZfSiQXp&noteId=O4eBy3kEmx) | 70 | substantive | Separates host computation from chip timing and revisits whether a one-step network is an informative detection baseline. |
+
+<!-- checked pages=1-17 reviews=all discussion=all -->

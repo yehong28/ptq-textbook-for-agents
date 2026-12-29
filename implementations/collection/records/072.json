@@ -1,0 +1,23 @@
+{
+  "row": 72,
+  "id": "of2rhALq8l",
+  "repo": "https://github.com/bytedance/AffineQuant",
+  "revision": "0f3ba9392bb0037f30750c4b2dbdd38469a2d7da",
+  "checkout": "ptq/codebases/git-clones/bytedance/AffineQuant/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=of2rhALq8l",
+  "method": "AffineQuant learns how to mix input channels before rounding a layer’s weights. With tokens written as rows, it multiplies the weight matrix on the left by an invertible matrix and multiplies the activations on the right by its inverse. A learned shift can also be subtracted from the activations, with the corresponding contribution added back to the bias. These operations preserve the original linear output in exact arithmetic. Rounding the transformed weights breaks the cancellation, and the authors fit the transformation by minimizing squared output error over a transformer block.\n\nThe matrix starts diagonal, initialized with SmoothQuant scales. The shift starts from Outlier Suppression+. Training first updates the diagonal, then releases a widening band of entries around it. A stability factor below one attenuates the newly available entries in the forward pass and their gradients during optimization. This gradual mask is intended to keep the inverse numerically stable as the transformation acquires more freedom. [Manuscript](https://openreview.net/pdf?id=of2rhALq8l#page=4)\n\n**Implementation.** `smooth_ln_fcs_temporary` adjusts normalization bias for shifts and adjusts each adjacent linear bias by the original weight times those shifts. In matrix mode it installs the inverse of the masked scale matrix on normalization and right-multiplies the linear weights by its transpose. In diagonal mode the operations become division and channelwise multiplication. Invertibility is required in the matrix branch. [Source lines](https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/models/transformation.py#L24-L58)",
+  "sources": [
+    "https://openreview.net/pdf?id=of2rhALq8l#page=4",
+    "https://openreview.net/pdf?id=of2rhALq8l",
+    "https://github.com/bytedance/AffineQuant",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/models/transformation.py#L24-L58",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/quantize/affinequant.py#L183-L201",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/quantize/affinequant.py#L225-L260",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/models/transformation.py#L24-L56",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/quantize/affinequant.py#L262-L270",
+    "https://github.com/bytedance/AffineQuant/blob/0f3ba9392bb0037f30750c4b2dbdd38469a2d7da/quantize/affinequant.py#L165-L173"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

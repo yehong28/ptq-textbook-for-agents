@@ -1,0 +1,23 @@
+{
+  "row": 179,
+  "id": "Q321",
+  "repo": "https://github.com/microsoft/DeepSpeed",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf",
+  "method": "ZeroQuant divides weight matrices into groups that receive separate rounding scales. For low-precision activations the method computes a scale from each incoming token. An optional distillation step fits one compressed layer at a time to reproduce outputs from the original layer. The rest of the network need not be optimized jointly in that step.\n\nFor a target block the authors first pass an input through the preceding original blocks. Both versions of the target block receive that same hidden state. The local training objective is the mean squared difference between their outputs. This procedure uses the example as input without requiring its task label. The paper permits either the original training set or another accessible source of examples. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=1) · [p. 4](https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=4) · [p. 6](https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=6) · [p. 8](https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=8)\n\n**Released implementation.** This DeepSpeed revision [identifies the original compression library as removed](https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/compression/__init__.py#L5-L10). The remaining [weight conversion routine](https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/runtime/weight_quantizer.py#L11-L40) flattens the matrix, computes a multiplier from each group’s maximum absolute value and rounds and clamps to the requested signed range before casting to int8. In [model conversion](https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/runtime/weight_quantizer.py#L110-L130), matrices matching the MLP shape test can receive twice the base group count and a fused BERT QKV matrix can receive three times that count. These routines establish how grouped weights are handled, while the paper’s token-wise activation scaling and layer-wise distillation remain unverified at this revision.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf",
+    "https://github.com/microsoft/DeepSpeed",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=6",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/adf7fa39d65e2983d724ff7da57f00ac-Paper-Conference.pdf#page=8",
+    "https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/compression/__init__.py#L5-L10",
+    "https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/runtime/weight_quantizer.py#L11-L40",
+    "https://github.com/microsoft/DeepSpeed/blob/f0a9f58c991130c9d6a7370dba37056383c236b0/deepspeed/runtime/weight_quantizer.py#L110-L130"
+  ],
+  "revision": "f0a9f58c991130c9d6a7370dba37056383c236b0",
+  "checkout": "ptq/codebases/git-clones/microsoft/DeepSpeed/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

@@ -1,0 +1,43 @@
+﻿# Calibration follow-up
+
+**Start by matching what reaches the quantizer.** A calibration set can contain 128 documents, 128 token windows or 128 prompt strings. Each procedure exposes a different amount and distribution of text. A second distinction concerns what the evaluation rewards. Accuracy on labeled tasks, agreement with a full-precision model and perplexity can move in different directions.
+
+The [reading ledger](reading_ledger.csv) upgrades three [second-wave screens](../discovery/wave2/README.md) to focused primary-text readings. It adds no new paper IDs. I also checked selected passages and tables in two existing seed PDFs. No model experiment was rerun.
+
+## What the data support
+
+| Evidence | Sampling unit and budget | Finding that changes the comparison |
+|---|---|---|
+| [Williams and Aletras](Williams-Aletras.md) | Five corpora × ten disjoint draws. Each draw uses 128 × 2,048 tokens. | W4 GPTQ has a median 0.2-point spread across corpus means. The wider 0.9–1.6-point range over individual draws includes within-corpus variability. The best accuracy and perplexity sources coincide in only two of nine GPTQ cases at printed precision. |
+| [PV-Tuning](PV-Tuning.md) | Compares document excerpts and packed streams in the discussion. Global recovery uses RedPajama and a reported batch of 2²⁰ tokens. | On LLaMA 2 7B with GPTQ, subspace PV gains 23.17 points over the calibration-only checkpoint and 1.56 over STE. The optimizer ablation has no clean estimate for changing the sampler alone. |
+| [Target-aware selection](DPQ.md) | Scores 1,024 training candidates. The r75 recipe includes 96 selected strings and 32 anchors with the GPTQ sequence setting at 512. | On SQuAD2, r75 raises reference agreement 10.49 points over WikiText but only 0.82 over boundary-random. On broad multiple choice, r50 beats r75 by 1.42 points of agreement. The boundary accuracy deviation needs a normalization definition before interpreting its scale. |
+| [COLA](../../papers/CalibrationCuration.md) | Random defaults use 128 × 2,048 tokens. The curated arm mixes sources, reformats text and clusters activation features. | For W4 GPTQ on LLaMA3-8B, the commonsense gain is 2.29 points versus WikiText or 1.05 versus the strongest individual random corpus. The missing mixture-matched control matters. |
+| [FragCal](../../papers/FragCal.md) | 208 raw documents before packing compared with 200 requested controls. Effective counts vary by loader. | W2 SR-V2 gains 1.83 points on the six-model panel. The five-model GSM8K result falls by 1.00 point. Test each target, width and quantizer separately. |
+
+## Seed checks in context
+
+[COLA, pp. 3, 8–9, 18 and 30](https://arxiv.org/pdf/2510.10618v1#page=9) describes a balanced WikiText, C4 and SlimPajama source mixture for general deployment. The procedure filters short examples, can make reasoning explicit, projects activations and takes a sample near each cluster centroid. The [local text](https://arxiv.org/pdf/2510.10618v1) gives these Table 2 GPTQ commonsense scores for LLaMA3-8B. The random corpora score 65.23, 66.15 and 66.47 respectively. Self-Gen gives 67.14 and COLA 67.52. The last comparison is just **0.38 points**. Five seeds are described, but the table lacks their spread. Averaging the three single-source scores would not reconstruct the performance of a jointly calibrated mixture. Fit the compression procedure on that mixture.
+
+[FragCal, Tables 3–4, 22 and Appendix F.2](https://arxiv.org/pdf/2611.11079v1#page=5) compares 128 Pile documents plus 32 MMLU, 32 ARC/OpenBookQA and 16 HellaSwag documents with Pile-200. Short items are combined before document sampling. The [local text](https://arxiv.org/pdf/2611.11079v1) records four paired seeds and sequence lengths 512 for AWQ/OmniQuant and 2,048 for GPTQ/SR-V2. The W3 contrast between the two method groups is +0.06 points with a 95% interval of −0.68 to +0.80. W4 GPTQ changes by −0.07 points. This intervention and evaluation differ from COLA’s general mixture and seven-task commonsense average.
+
+Two FragCal transfer checks point in different directions.
+
+- [Table 40, p. 31](https://arxiv.org/pdf/2611.11079v1#page=31) reports SR-V2 strict GSM8K eight-shot accuracy 0.058 to 0.048 at W2 and 0.135 to 0.142 at W3. Both comparisons use Pile-200 as the reference on the same five-model subset. Each target needs its own baseline.
+- [Tables 58–59, p. 44](https://arxiv.org/pdf/2611.11079v1#page=44) give a more controlled source substitution. Add 32 ARC/OpenBookQA or 32 MMLU documents to Pile-128. MMLU accuracy favors the ARC/OpenBookQA supplement by 1.50 points across five models, positive for 19 of 20 seed pairs. The five printed model gains average 1.506 points, compatible with the reported 1.50 after allowing for rounding of each entry. Shared QA format and possible content matches leave the mechanism unresolved. Normalized question-key matches alone do not establish full-item overlap.
+
+## A small experiment with interpretable controls
+
+The following design is a proposal. Its run counts and budgets are planning arithmetic.
+
+1. **Fix the model and execution.** Start with one instruction checkpoint, one GPTQ implementation, W4G128, a fixed activation-order flag and attention backend. Save the original model’s predictions. Hold tokenizer, delimiters, padding side, task prompts, precision and scoring code constant. Record group symmetry, damping and the effective token count before comparing with a paper.
+2. **Isolate the sampling rule.** Use one immutable corpus pool and restrict to documents longer than 512 tokens in all arms. Draw A uniformly by document, B by document probability proportional to token length, and C by packing the same eligible pool in shuffled order. In A and B draw a uniform valid start within the document. In C log cross-document boundaries. Use 128 full windows of 512 positions per arm, four paired pool seeds and two sources. This yields 24 quantizations at 65,536 positions each. A versus B measures document weighting. B versus C also changes boundaries and within-document position exposure.
+3. **Isolate selection from format.** Reuse a disjoint pool of answerable and unanswerable training questions. Compare high doubt with a random draw matched on source, answerability, formatting, number of options and token-length bins. Cross these two selectors with r50 and r75 at size 128 and four paired seeds for 16 more quantizations. Use identical anchors within a ratio and nested anchor subsets across ratios. Match total nonpadding tokens within each paired contrast and disclose any residual imbalance. Draw new pools for each seed and record fallback counts when matching is infeasible.
+4. **Test transfer.** Choose the primary metric on a development split, then evaluate a held-out in-domain split, a separate QA family and a free-response task. Keep ordinary accuracy, FP agreement, Jensen–Shannon divergence, WikiText perplexity and generated-token counts separate. Audit exact and near-duplicate question-plus-option matches across splits. Include a sensitivity run that removes matched evaluation items.
+5. **Keep recovery separate.** The first 40 runs have no global tuning. If a two-bit follow-up is warranted, cross the initial sampler and recovery sampler independently. Reuse each initial checkpoint, keep its zero-update result and fix both optimization steps and nonpadding tokens. Report activation collection, candidate scoring, teacher forward passes and update time separately.
+6. **Report uncertainty at the correct level.** Save each seed-paired difference and both raw endpoints. Four pool draws measure calibration variability on one checkpoint. They do not represent four independent model families. In a multi-model replication average paired seed differences within checkpoint first, then report the checkpoint-level distribution and any model exclusions.
+
+[MaCa](../discovery/MaCa.md) adds a reason to log each sequence’s contribution to the activation Gram matrix. [The backend comparison](../discovery/calibration-execution.md) adds a reason to hold attention execution fixed. Equal token counts alone leave both factors unconstrained.
+
+## Reproducible calculations
+
+Run `python ptq/research_notes/calibration_followup/validate.py` from the project root. [The script](validate.py) checks the ledger, source joins, [90 corpus measurements](williams.csv), [21 tuning configurations](pv_tuning.csv), [21 boundary rows](dpq_boundary.csv) and [eight leave-one-out comparisons](dpq_leave_one_out.csv). It also enumerates the sampling example and checks local links. Source figures, raw prediction files and full training traces are outside the verification.

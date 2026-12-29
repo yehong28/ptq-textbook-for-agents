@@ -1,0 +1,39 @@
+# Disaggregated Quantization · How much of a gain could a rival explanation buy?
+
+[ICLR 2027 paper](https://openreview.net/pdf?id=pBIUl16cPA#page=1) · [Decision](https://openreview.net/forum?id=pBIUl16cPA&noteId=R1S7tfxZYp) · [Research taste](../../taste.md) · [Contrarian questions](../../contrarian.md)
+
+## What is being separated?
+
+On long prompts a matrix is reused across many tokens. At batch-one decode each weight is read for just one multiply-add. [Sections 1–2](https://openreview.net/pdf?id=pBIUl16cPA#page=2) ask whether using one numerical representation for both forces a bad compromise. Earlier work already varied precision by phase ([§4](https://openreview.net/pdf?id=pBIUl16cPA#page=9)). The important choices here can be unbundled.
+
+* Keep one checkpoint, perform hardware-native NVFP4 computation at prefill, then skip activation quantization for decode. In [Table 1](https://openreview.net/pdf?id=pBIUl16cPA#page=7) the Qwen 3 family mean on generation-heavy tasks goes from 61.8 to 63.7. Using weight-only computation in both phases scores 64.7 but loses fast prefill. [Table 2](https://openreview.net/pdf?id=pBIUl16cPA#page=9) extends the first comparison much further in scale with PTQ alone. Eleven of thirteen task–model changes are positive, six individually significant under paired sign flips with four passes and no multiplicity correction.
+* Give the phases separate weights. Both train from response loss because the final prompt position predicts the first response token and later responses read the prompt's keys and values ([Appendix A](https://openreview.net/pdf?id=pBIUl16cPA#page=14)). The two-bit Qwen family mean on RULER rises from 61.0 with just the format split to 76.6 with separate weights, above 64.1 with weight-only inference. The bit count for the stored LUT2 weights including block scales is 2.5, plus 4.5 for separate prefill weights. A common 100M-token schedule does not equalize training memory or compute. Separating even the high-precision parameters adds little on the small model in [B.1](https://openreview.net/pdf?id=pBIUl16cPA#page=18). This leaves precision and specialization confounded in the big gain.
+* Stream the extra checkpoint through two slots borrowed from decode. The Qwen3-8B weight footprint for LUT2 falls from 8.57 to 4.66 GB. [Appendix C](https://openreview.net/pdf?id=pBIUl16cPA#page=21) charges SSD cold load and restoration of an equivalent byte payload for the core stack benchmark. Latency depends on prompt length and expert sparsity. Table 1 combines family-mean accuracy with speeds on the largest member of each family. Its LUT autocast prefill timings reuse native NVFP4 timing and omit conversion, while the uniform LUT decode comparison adds activation quantization but discards its output ([B.3](https://openreview.net/pdf?id=pBIUl16cPA#page=19)). Separately, the [27B llama.cpp test](https://openreview.net/pdf?id=pBIUl16cPA#page=8) measures 12.27 to 6.90 seconds to first token at 8K. It loses at short prompts. No inference about total response time follows without the output length.
+
+## Three reviews, three different competitors
+
+**[NhdJ](https://openreview.net/forum?id=pBIUl16cPA&noteId=EQQoPvPasx)** valued the hardware argument and asked how much of the 27B result came from stopping properly. The authors actually fixed the *maximum* at 32,768 tokens, counted truncations in the denominator and ran only one evaluation per format ([A.5](https://openreview.net/pdf?id=pBIUl16cPA#page=17)). They did not hold realized token use constant. The decoder is frozen and dequantized for quality evaluation. Its prompt representation still changes what comes next.
+
+[Tables 5](https://openreview.net/pdf?id=pBIUl16cPA#page=15) and [8](https://openreview.net/pdf?id=pBIUl16cPA#page=20) let us put a ceiling on one explanation. On MMMU-Pro with IQ1_S, accuracy rises from 24.39% to 59.65%, mean length falls from 14,579 to 6,582 and truncation falls from 24.57% to 4.16%. Give the rival explanation **every** originally truncated answer. Even if every one was wrong and becomes correct, that buys at most 24.57 of 35.26 points. At least about 10.69 net points must come from items whose baseline did not truncate, up to rounding. Subtracting the two marginal truncation rates would assume more about the overlap than the table tells us. Changes in parsing, stopping *before* the cap, sampling or reasoning can still affect that remainder. On MMLU-Pro the same decoder gains 32.50 points even as mean length and truncation rise. To go further, publish the paired transitions among truncated, unparseable, wrong and correct, and repeat the sampling.
+
+**[mRWJ](https://openreview.net/forum?id=pBIUl16cPA&noteId=cQqw8CczLd)** regarded the split as natural, identified phase-specific precedents and wanted a cheaper independently quantized baseline, batched serving and short-prompt and MoE tests. [Table 7](https://openreview.net/pdf?id=pBIUl16cPA#page=20) makes a sharper three-way distinction. On MMLU-Pro with frozen IQ1_S the original 29.04 becomes 48.39 with a separate round-to-nearest NVFP4 prefill, 61.54 with a trained matched prefiller and **65.02 with one trained for IQ1_M**. On MMMU-Pro the matched one wins that swap 59.65 to 52.60. A gain from training need not imply a gain from pairing. For IQ2_XXS on the visual benchmark even the matched 65.90 trails the simple 66.18. Text-only distillation transferred in the weakest regimes. The recipe is not uniformly favorable across all eight formats.
+
+**[uktw](https://openreview.net/forum?id=pBIUl16cPA&noteId=upRSi0jYmt)** liked the mask, real kernels and low-bit recovery. They asked for untrained BF16 prefill, the same 95M training tokens spent on the decoder and peak memory including pinned staging, caches and workspaces on a unified-memory machine. Reusing a slice of device weights establishes a precise storage result. The data given do not establish a constant total allocation. Single-turn tests also leave unresolved whether rebuilding assistant history with the other pathway changes behavior.
+
+The [chair](https://openreview.net/forum?id=pBIUl16cPA&noteId=Y1vfxp7AH2) credited the rebuttal on reliability and novelty while leaving the incremental benefit of QADD and high-concurrency use open. The archive contains no author reply here. Do not infer the missing numbers from acceptance. The extracted [Appendix D](https://openreview.net/pdf?id=pBIUl16cPA#page=24) preserves chart labels and captions but loses curve positions. The quantitative comparisons above use printed tables and prose.
+
+## What transfers
+
+Bound the strongest version of an objection before designing an expensive experiment. Then cross two supposedly matched components and keep a cheap untrained one in the comparison. Report separately the value of freeing a choice, spending more resources and tailoring the chosen parts to one another.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [NhdJ](https://openreview.net/forum?id=pBIUl16cPA&noteId=EQQoPvPasx) | 70 | substantive | Proposes that stopping behavior could explain a large-model result. The token limit makes that alternative measurable. |
+| [mRWJ](https://openreview.net/forum?id=pBIUl16cPA&noteId=cQqw8CczLd) | 60 | substantive | Identifies prior phase-specific work and asks how a cheaper independently quantized system compares under batching. |
+| [uktw](https://openreview.net/forum?id=pBIUl16cPA&noteId=upRSi0jYmt) | 70 | substantive | Specifies a matched training-token alternative and includes pinned storage in peak accounting. Both can change the deployment choice. |
+
+<!-- checked pages=1-29 reviews=all discussion=all -->

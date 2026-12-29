@@ -1,0 +1,21 @@
+{
+  "row": 123,
+  "id": "kVojSLUcvS",
+  "repo": "https://github.com/ahnselim/GlowQ",
+  "revision": "4e78f3d58077c8b58af32928d4eaabfd884d4c15",
+  "checkout": "ptq/codebases/git-clones/ahnselim/GlowQ/4e78f3d58077c8b58af32928d4eaabfd884d4c15",
+  "status": "local-code",
+  "evidence": "https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/README.md",
+  "method": "GlowQ shares one side of a low-rank approximation across a group of weight residuals rather than paying for two independent factors at each projection. A common factor is valuable when the residuals point in similar directions; the activation covariance determines which errors affect outputs most. [Manuscript, pp. 3–5](https://openreview.net/pdf?id=kVojSLUcvS#page=3).\n\nThe released covariance routine divides accumulated `X.T @ X` by the sample count, then shrinks toward a scaled identity with matching trace. `calculate_matrix_sqrt_and_inv_sqrt` converts to float64 for eigendecomposition and floors eigenvalues at 1e-8 before constructing both roots used by the weighted residual fit. [Implementation](https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/src/step2_rsvd.py#L273-L311).",
+  "sources": [
+    "https://openreview.net/pdf?id=kVojSLUcvS#page=3",
+    "https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/src/step2_rsvd.py#L273-L311",
+    "https://github.com/ahnselim/GlowQ",
+    "tmp/ptq_papers/kVojSLUcvS.txt",
+    "https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/src/step2_rsvd.py#L64-L87",
+    "https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/src/step2_rsvd.py#L326-L370",
+    "https://github.com/ahnselim/GlowQ/blob/4e78f3d58077c8b58af32928d4eaabfd884d4c15/src/step2_rsvd.py#L466-L494"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

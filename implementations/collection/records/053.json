@@ -1,0 +1,27 @@
+{
+  "row": 53,
+  "id": "Q416",
+  "repo": "https://github.com/IST-DASLab/Quartet",
+  "revision": "00ccd38e544ac5fd56b7837844a427114b884ef8",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/Quartet/00ccd38e544ac5fd56b7837844a427114b884ef8",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3e11872d3bc9bfba34e1752fef87639c-Paper-Conference.pdf",
+  "method": "Quartet uses four-bit floating-point arithmetic for the linear layers during language-model pretraining. The paper compares recipes for reducing precision during both the forward computation and the gradient calculation. Those experiments include an integer method, LSS-INT4, and another floating-point method, LUQ-FP4.\n\nA linear layer involves a forward matrix multiplication and two more products in training, one for the gradient of the inputs and one for the gradient of the weights. The authors specify rounding and scaling for the operands of each product. They also use a block Hadamard transform that combines coordinates before rounding. The implementation uses a fixed matrix with 32 rows and columns for this operation and accumulates the transform in higher precision. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/3e11872d3bc9bfba34e1752fef87639c-Paper-Conference.pdf#page=1)\n\n**Implementation.** `QuestMXFP4QuantizerFn` sends the input and a Hadamard matrix to the MXFP4 kernel with deterministic rounding, a fixed Gaussian scale and a requested clipping mask. Backpropagation applies that mask before multiplying by the transposed transform. The wrapper initializes a normalized size-32 Hadamard matrix by default and can rerandomize it, so a training recipe needs to report the chosen quantizer variant. [Source lines](https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/quantizers/mxfp4.py#L127-L173)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3e11872d3bc9bfba34e1752fef87639c-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3e11872d3bc9bfba34e1752fef87639c-Paper-Conference.pdf",
+    "https://github.com/IST-DASLab/Quartet",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/quantizers/mxfp4.py#L127-L173",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/main_setup.sh#L77-L93",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/quantizers/mxfp4.py#L127-L161",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/quantizers/mxfp4.py#L15-L60",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/__init__.py#L31-L42",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/src/models/quantization/backward.py#L57-L85",
+    "https://github.com/IST-DASLab/Quartet/blob/00ccd38e544ac5fd56b7837844a427114b884ef8/README.md#L28-L40"
+  ],
+  "additional_repos": [
+    "https://github.com/IST-DASLab/qutlass"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

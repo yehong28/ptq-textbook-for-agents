@@ -1,0 +1,19 @@
+{
+  "row": 11,
+  "id": "9lEvG6Tfku",
+  "repo": "https://github.com/Euphoria040201/JARQ",
+  "revision": "31c6f50091448eb90221b3aa3ba4e8b1db62145d",
+  "checkout": "ptq/codebases/git-clones/Euphoria040201/JARQ/HEAD",
+  "status": "repo-only",
+  "evidence": "The authors identify their repository on page 1 of arXiv 2609.38599v2. At the inspected commit its only file is README.md.",
+  "method": "Joint Alternating Refinement for Quantization (JARQ) starts from an existing groupwise uniform quantizer and retains its bit width, groups and integer zero points. To set a target for each layer, the authors pass calibration tokens through the already quantized preceding layers and apply the original weights to those inputs. They minimize the squared discrepancy between this response and the quantized response, plus a penalty on squared weight deviations. The penalty constrains directions poorly represented in calibration.\n\nWith integer codes fixed, each group produces a known contribution before scaling. For each output channel, JARQ fits all group scales together by least squares so that the fit includes correlations across groups. With these scales fixed, it visits each group in turn, subtracts the current contributions of all the other groups from the target and proposes a replacement set of codes. It rounds from the last coordinate back to the first, clipping each choice to the allowed integer range and accounting for choices already made within the group. It accepts a group change only if the residual decreases. A new scale fit can then accommodate the revised codes. The finished layer supplies inputs to the next layer. [Manuscript](https://openreview.net/pdf?id=9lEvG6Tfku#page=3)\n\n**Repository coverage.** The [public preprint](https://arxiv.org/pdf/2609.38599v2#page=1) points to the [official repository](https://github.com/Euphoria040201/JARQ/blob/31c6f50091448eb90221b3aa3ba4e8b1db62145d/README.md#L1-L5). The pinned tree contains only the README. The implementation of the scale solve, code update and stopping rule remains unverified.",
+  "sources": [
+    "https://openreview.net/pdf?id=9lEvG6Tfku#page=3",
+    "https://openreview.net/pdf?id=9lEvG6Tfku",
+    "https://github.com/Euphoria040201/JARQ",
+    "https://github.com/Euphoria040201/JARQ/blob/31c6f50091448eb90221b3aa3ba4e8b1db62145d/README.md#L1-L5",
+    "https://arxiv.org/pdf/2609.38599v2#page=1"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

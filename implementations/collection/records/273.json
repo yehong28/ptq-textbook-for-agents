@@ -1,0 +1,17 @@
+{
+  "row": 273,
+  "id": "Q173",
+  "repo": "https://github.com/Taylor-Gavel/EntroKV",
+  "revision": "",
+  "checkout": "",
+  "status": "repo-only",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26a/gao26a.pdf#page=1",
+  "method": "An attention head that puts nearly all its weight on one token has low entropy. A head spreading the same total weight over many tokens has higher entropy. EntroKV measures this spread during inference and gives higher-entropy heads more places in the cache. An existing selection method then decides which individual tokens occupy those places.\n\nAt each decision point the algorithm reuses attention weights from recent queries. It divides entropy by the logarithm of sequence length, placing the score between zero and one. A calibration set supplies a reference averaged over examples, layers and heads. A weighted combination of the reference and current head score determines the retention fraction, which the selection method converts into a token count. [Manuscript, pp. 1, 4, 14](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26a/gao26a.pdf#page=1)\n\nThe [GitHub address supplied in the paper](https://github.com/Taylor-Gavel/EntroKV) returned 404 through the connected GitHub API. The method account follows the manuscript.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26a/gao26a.pdf",
+    "data/quant_conferences/173.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/Taylor-Gavel/EntroKV",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gao26a/gao26a.pdf#page=1"
+  ]
+}

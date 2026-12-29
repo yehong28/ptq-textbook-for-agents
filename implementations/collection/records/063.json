@@ -1,0 +1,14 @@
+{
+  "row": 63,
+  "id": "XFg3wEzJXQ",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "ASQ revisits which weights to keep each time it adjusts the quantization grid. The alternating direction method of multipliers maintains continuous weights, a sparse quantized copy and a running correction for their disagreement. The continuous update minimizes the model objective with a quadratic penalty pulling it toward the corrected discrete copy. The next step projects the updated weights plus the running correction onto the allowed sparse quantized set, then updates the correction from the remaining discrepancy.\n\nFor each coordinate, the projection compares the squared error of setting it to zero with the error of keeping its nearest nonzero grid value. Their difference measures the gain from retaining the coordinate. For a fixed grid, selecting up to the allowed count of largest positive gains solves this projection exactly. ASQ then searches candidate scales using only the retained weights and repeats the support selection with the new grid. [Manuscript](https://openreview.net/pdf?id=XFg3wEzJXQ#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=XFg3wEzJXQ#page=3",
+    "https://openreview.net/pdf?id=XFg3wEzJXQ"
+  ]
+}

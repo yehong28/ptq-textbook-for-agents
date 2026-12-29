@@ -1,0 +1,18 @@
+{
+  "row": 48,
+  "id": "Q405",
+  "repo": "https://github.com/snu-mllab/Q-Palette",
+  "revision": "025f27f311774d4618fcc0d47e4c8d33ee568a6c",
+  "checkout": "ptq/codebases/Q-Palette",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/10df8641edc837ca49360d5fb1d182f0-Paper-Conference.pdf",
+  "method": "Q-Palette includes several ways to encode weights after a rotation brings their distribution closer to a Gaussian. Some versions round weights individually, others encode vectors, and a trellis version links a sequence of code choices. A code covering multiple weights can spend a fractional number of bits per weight on average.\n\nThe authors start from a total memory constraint and assign real-valued bit budgets to layers using their sizes and estimated distortion costs. To implement intermediate rates they consider codes spanning multiple entries. In the trellis version a sliding group of bits identifies the next block of reconstructed weights. Neighboring groups overlap, so the encoder has to account for which values can follow one another when choosing the sequence. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/10df8641edc837ca49360d5fb1d182f0-Paper-Conference.pdf#page=1)\n\n**Implementation.** `solve_optimal_quantizer` creates one binary decision per linear layer and candidate format. Exactly one format is selected per linear. The objective multiplies a layer’s error coefficient by the stored format error. The optional blockwise budget groups seven consecutive linears, whereas the default constrains total memory across the model. Costs therefore come from the supplied measurement tables. [Source lines](https://github.com/snu-mllab/Q-Palette/blob/025f27f311774d4618fcc0d47e4c8d33ee568a6c/solve_mem_const.py#L27-L82)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/10df8641edc837ca49360d5fb1d182f0-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/10df8641edc837ca49360d5fb1d182f0-Paper-Conference.pdf",
+    "https://github.com/snu-mllab/Q-Palette",
+    "https://github.com/snu-mllab/Q-Palette/blob/025f27f311774d4618fcc0d47e4c8d33ee568a6c/solve_mem_const.py#L27-L82"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

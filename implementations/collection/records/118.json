@@ -1,0 +1,14 @@
+{
+  "row": 118,
+  "id": "Q094",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/bai25c/bai25c.pdf",
+  "method": "SKIM measures reconstruction errors for candidate widths and greedily allocates bits to channels. It then clusters each output row at the allocated cardinality. Algorithm 2 initializes a column-scale vector shared across rows, clusters weights divided by that vector, reconstructs using their assigned centroids, and multiplies the column scales back in. The continuous learning step adjusts the shared vector with assignments held fixed before a possible new clustering pass. [Manuscript, pp. 4–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/bai25c/bai25c.pdf#page=4).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/bai25c/bai25c.pdf#page=4",
+    "data/quant_conferences/094.txt"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "row": 231,
+  "id": "mnna9LUg7P",
+  "repo": "https://github.com/enyac-group/Quamba",
+  "revision": "c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+  "checkout": "ptq/codebases/git-clones/enyac-group/Quamba/c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=mnna9LUg7P#page=1",
+  "method": "In a selective state space model, the current input both drives the recurrent update and determines parameters that control how the state changes and is read. Quamba’s authors perturb individual inputs to this computation and find that quantizing the incoming activation can strongly disturb its output. They also observe large outliers in the output itself. They use different treatments on the two sides of the recurrence.\n\nOn the input side, the static scale for signed eight-bit values is the 99.999th percentile of absolute calibration values divided by 127. Clipping at this threshold lets the bulk of the tensor use smaller rounding steps. The selective scan accepts eight-bit inputs and parameters with their scales and returns a half-precision output.\n\nBefore rounding this output, Quamba applies a Walsh–Hadamard transform to spread extreme values across coordinates. The authors calibrate the output scale in the transformed coordinates, fuse quantization into the forward transform and absorb the inverse transform into the following projection. Root-mean-square normalization stays in half precision, with residual addition and conversion to the next block’s eight-bit input fused in the same operator. [pp. 4–7](https://openreview.net/pdf?id=mnna9LUg7P#page=4)\n\n**Released implementation.** `QSScan.from_fp16` rounds the log-transition parameter, skip term and optional time-step bias to int8 independently using a per-tensor absolute maximum. It retains their scaling factors in float and attaches separate activation scales for input, time step and the B, C and gate streams. A single shared int8 scale for all of those operands would implement a different recurrence. [quamba/qSelectiveScan.py, lines 103–149](https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qSelectiveScan.py#L103-L149)",
+  "sources": [
+    "https://openreview.net/pdf?id=mnna9LUg7P",
+    "tmp/ptq_papers/mnna9LUg7P.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/enyac-group/Quamba",
+    "https://openreview.net/pdf?id=mnna9LUg7P#page=1",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qSelectiveScan.py#L103-L149",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMambaLayer.py#L871-L893",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qSelectiveScan.py#L103-L135",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMambaLayer.py#L929-L941",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMambaLayer.py#L943-L965"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "row": 110,
+  "id": "Q162",
+  "repo": "https://github.com/cyoonjun/srr",
+  "revision": "46b245d2176f6f68df031aaed2069220e39540ba",
+  "checkout": "ptq/codebases/git-clones/cyoonjun/srr/46b245d2176f6f68df031aaed2069220e39540ba",
+  "status": "local-code",
+  "evidence": "https://github.com/cyoonjun/srr/blob/46b245d2176f6f68df031aaed2069220e39540ba/README.md",
+  "method": "Divide a fixed adapter rank budget between a preserved component removed before quantization and the measured residual left after quantizing the remainder. The first allocation choice must precede rounding, so the manuscript estimates the unobserved error spectrum with a random proxy. The second fit uses the actual error and consumes the remaining rank. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/cho26e/cho26e.pdf#page=4).\n\n`srr_init` forms a scaled transposed weight and takes either a full SVD or `torch.svd_lowrank` with twice the budget and four iterations. `find_optimal_k` chooses how many leading directions to preserve. The initializer maps the chosen projector back through the scale, with distinct formulas for a vector scale and a full matrix. The return can include `k_star` for the downstream split. [Implementation](https://github.com/cyoonjun/srr/blob/46b245d2176f6f68df031aaed2069220e39540ba/src/qera/approximate_with_init.py#L29-L80).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/cho26e/cho26e.pdf#page=4",
+    "https://github.com/cyoonjun/srr/blob/46b245d2176f6f68df031aaed2069220e39540ba/src/qera/approximate_with_init.py#L29-L80",
+    "https://github.com/cyoonjun/srr",
+    "data/quant_conferences/162.txt",
+    "https://github.com/cyoonjun/srr/blob/46b245d2176f6f68df031aaed2069220e39540ba/src/qera/approximate_with_init.py#L104-L138",
+    "https://github.com/cyoonjun/srr/blob/46b245d2176f6f68df031aaed2069220e39540ba/src/qera/approximate_with_init.py#L140-L155"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

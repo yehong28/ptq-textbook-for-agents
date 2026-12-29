@@ -1,0 +1,20 @@
+{
+  "row": 224,
+  "id": "Q307",
+  "repo": "https://github.com/IST-DASLab/OBC",
+  "revision": "9b7979bfc9ee20d87db553823a32ee9890beaa99",
+  "checkout": "ptq/codebases/OBC",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 2: https://proceedings.neurips.cc/paper_files/paper/2022/file/1caf09c9f4e6b0150b06a07e77f2710c-Paper-Conference.pdf#page=2",
+  "method": "Optimal Brain Quantization treats each layer as a separate reconstruction problem. Starting from a set of calibration inputs, the method estimates how much rounding each candidate weight would change the layer’s outputs. Curvature information determines both which weight to round next and how to adjust the remaining weights to compensate. The procedure repeats as the set of adjustable weights shrinks.\n\nFor each uncommitted weight the method squares the distance to its proposed rounded value and divides by the corresponding diagonal entry of the inverse Hessian. It chooses the smallest score. The associated column of the inverse determines how to distribute the signed error across remaining coordinates. An elimination step removes the newly fixed coordinate from the inverse used for subsequent decisions. [Manuscript, pp. 1, 4–5, 7, 9](https://proceedings.neurips.cc/paper_files/paper/2022/file/1caf09c9f4e6b0150b06a07e77f2710c-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `TrueOBS.quantize` computes the squared rounding residual divided by the relevant inverse-curvature diagonal, masks previously fixed entries and ordinarily selects the lowest-cost index per row. The release also checks for a large residual relative to a quarter of the squared scale and can choose the largest-error entry. That override affects the rounding order even when the grid stays fixed. [trueobs.py, lines 111–153](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L111-L153)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/1caf09c9f4e6b0150b06a07e77f2710c-Paper-Conference.pdf",
+    "data/quant_conferences/307.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/IST-DASLab/OBC",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/1caf09c9f4e6b0150b06a07e77f2710c-Paper-Conference.pdf#page=2",
+    "https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L111-L153"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

@@ -1,0 +1,16 @@
+{
+  "row": 212,
+  "id": "XMSwLKtADv",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches. The submission points to the anonymized release at https://anonymous.4open.science/r/ReSQ-B3EF/. Its source files could not be retrieved.",
+  "method": "GPTQ forms an empirical Hessian by summing activation outer products. Changing the order of additions can alter low-order bits even when the calibration examples and their individual contributions are fixed. The authors first hold the original model’s activations constant and measure how relative differences change after damping and inversion. They then perform complete quantization runs, where differences in the inverse factor change compensation updates, later weights can cross rounding boundaries and later layers can receive different inputs.\n\nThe stabilized implementation keeps a second FP32 matrix beside the running sum. For every entry, Neumaier summation computes the rounded sum, subtracts it from the larger-magnitude operand and adds the smaller operand to recover the rounding residual. The correction matrix accumulates these residuals and is added back at the end. The authors also adapt the surrounding calculations. GPTQ multiplies each completed activation product by two, while GPTAQ delays normalization until after accumulation. [pp. 3–4](https://openreview.net/pdf?id=XMSwLKtADv#page=3) · [pp. 7–9](https://openreview.net/pdf?id=XMSwLKtADv#page=7) · [p. 23](https://openreview.net/pdf?id=XMSwLKtADv#page=23)\n\nThe manuscript links an [anonymized release](https://anonymous.4open.science/r/ReSQ-B3EF/). The method account above follows the paper. Implementation details in that release remain unverified.",
+  "sources": [
+    "https://openreview.net/pdf?id=XMSwLKtADv",
+    "tmp/ptq_papers/XMSwLKtADv.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://anonymous.4open.science/r/ReSQ-B3EF/"
+  ]
+}

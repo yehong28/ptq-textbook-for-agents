@@ -1,0 +1,21 @@
+{
+  "row": 79,
+  "id": "xw29VvOMmU",
+  "repo": "https://github.com/HanGuo97/lq-lora",
+  "revision": "c2424b3adc27197815da1ac9e1304565168d824d",
+  "checkout": "ptq/codebases/git-clones/HanGuo97/lq-lora/c2424b3adc27197815da1ac9e1304565168d824d",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=xw29VvOMmU",
+  "method": "LQ-LoRA initializes a low-rank adapter by making it part of the approximation to a pretrained matrix. The quantized component starts at zero. The authors subtract its current value from the original matrix, fit the residual by a randomized truncated singular value decomposition and absorb the square roots of the retained singular values into both low-rank factors. They then subtract the product of the factors from the original and quantize the remainder with NormalFloat. These updates alternate until the iteration limit or a rise in reconstruction error. Fine-tuning updates only the low-rank factors.\n\nIn the data-aware variant, gradients from generic text supply a diagonal empirical Fisher estimate. Its row and column averages rescale the residual before decomposition. The authors undo the scaling in the factors and score errors with parameter-level sensitivity weights. This approximates a weighted low-rank fit. [Manuscript](https://openreview.net/pdf?id=xw29VvOMmU#page=3)\n\n**Implementation.** `lowrank_quantized_sparse_decomposition` starts with a zero quantized component. It fits two low-rank factors to the current residual, optionally with an elementwise importance matrix, then requantizes the residual left by their product. It monitors the Frobenius error, weighted by the square roots of importance when supplied. Iteration count, randomized SVD and oversampling are exposed parameters. [Source lines](https://github.com/HanGuo97/lq-lora/blob/c2424b3adc27197815da1ac9e1304565168d824d/models/lq_utils.py#L42-L98)",
+  "sources": [
+    "https://openreview.net/pdf?id=xw29VvOMmU#page=3",
+    "https://openreview.net/pdf?id=xw29VvOMmU",
+    "https://github.com/HanGuo97/lq-lora",
+    "https://github.com/HanGuo97/lq-lora/blob/c2424b3adc27197815da1ac9e1304565168d824d/models/lq_utils.py#L42-L98",
+    "https://github.com/HanGuo97/lq-lora/blob/c2424b3adc27197815da1ac9e1304565168d824d/models/lq_utils.py#L69-L103",
+    "https://github.com/HanGuo97/lq-lora/blob/c2424b3adc27197815da1ac9e1304565168d824d/models/factorizations_utils.py#L47-L94",
+    "https://github.com/HanGuo97/lq-lora/blob/c2424b3adc27197815da1ac9e1304565168d824d/models/lq_utils.py#L91-L103"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

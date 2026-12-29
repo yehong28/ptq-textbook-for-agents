@@ -1,0 +1,21 @@
+{
+  "row": 19,
+  "id": "3jDSqfTSrn",
+  "repo": "https://github.com/iclr2016codeshare/microscaling",
+  "revision": "ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5",
+  "checkout": "ptq/codebases/git-clones/iclr2016codeshare/microscaling/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=3jDSqfTSrn",
+  "method": "This study asks why sharing one scale among fewer values can increase quantization error. For four-bit floating point with two exponent bits and one fraction bit, dividing the largest absolute value in a block by six gives a scale that places that value exactly on the outermost level. Rounding the scale to eight-bit floating point can change the grid for every element, including the maximum.\n\nThe authors model normally distributed weights and integrate the squared error over possible block maxima. With rounded scales they count three contributions separately. Ordinary elements round to a nearby level, the maximum itself can incur error and an entire block vanishes if its scale rounds to zero. The maximum accounts for one in every eight elements at block size eight, twice its share at size sixteen. Narrow weight distributions also put more blocks near the smallest available scale. [Manuscript](https://openreview.net/pdf?id=3jDSqfTSrn#page=3)\n\n**Implementation.** `_quantize_mx` forwards maxima, signed extremes, standard deviations and a scale-mode selector to the custom CUDA implementation. The plain tensor fallback asserts that the scale mode is zero and computes a shared exponent before elementwise rounding. A comparison involving an alternative scale format must therefore identify the implementation path. [Source lines](https://github.com/iclr2016codeshare/microscaling/blob/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5/microxcaling/mx/mx_ops.py#L272-L328)",
+  "sources": [
+    "https://openreview.net/pdf?id=3jDSqfTSrn#page=3",
+    "https://openreview.net/pdf?id=3jDSqfTSrn",
+    "https://github.com/iclr2016codeshare/microscaling",
+    "https://github.com/iclr2016codeshare/microscaling/blob/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5/microxcaling/mx/mx_ops.py#L272-L328",
+    "https://github.com/iclr2016codeshare/microscaling/blob/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5/microxcaling/mx/cpp/mx.cuh#L61-L82",
+    "https://github.com/iclr2016codeshare/microscaling/blob/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5/microxcaling/mx/cpp/mx.cuh#L91-L101",
+    "https://github.com/iclr2016codeshare/microscaling/blob/ff4346c910321ed7ac01a3c2a4d2aa5e1ef3cdc5/microxcaling/mx/mx_ops.py#L278-L303"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "row": 228,
+  "id": "6PlfDcC0PM",
+  "repo": "https://github.com/IST-DASLab/MoESQ",
+  "revision": "584d78c3d24905c24a2574c29317c985328c9fef",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/MoESQ/584d78c3d24905c24a2574c29317c985328c9fef",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/README.md",
+  "method": "MoESQ fits the routed experts of a mixture-of-experts model to Blackwell’s sparse NVFP4 format. In each group of eight weights, the hardware allows six patterns, each retaining two of four pairs. Starting from a SparseGPT mask and GPTQ values, the authors give every group six trainable scores. A temperature-controlled Gumbel–Softmax distribution combines the candidate patterns into a soft mask over latent weights.\n\nThe forward pass recomputes scales from the masked weights, rounds to the FP4 grid and quantizes activations at the input and inside the expert. Gradients pass through rounding with a straight-through estimator, while the scales are held constant during backpropagation. Each expert’s gate, up and down projections are optimized together. For each token, the authors multiply the difference from the original expert’s output by the router coefficient before squaring. The router and other non-expert weights remain fixed.\n\nAfter refinement the highest-scoring pattern wins in each group. The authors recompute scales and pack retained values, sparse metadata and one eight-bit scale per 32 logical weights. The finalized block supplies the next block’s calibration inputs. At inference a grouped matrix multiplication handles experts with different routed token counts in one launch. [pp. 3–6](https://openreview.net/pdf?id=6PlfDcC0PM#page=3)\n\n**Released implementation.** `Paired48` defines six legal patterns for every eight columns. Training can produce a weighted combination of these masks. `hard_mask` instead takes the highest-logit pattern and returns its Boolean support. The shape check rejects input widths that cannot be split into blocks of eight, an important constraint when comparing arbitrary top-four sparsification against the hardware-compatible path. [src/compression/sparsity/paired_4_8.py, lines 16–50](https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/sparsity/paired_4_8.py#L16-L50)",
+  "sources": [
+    "https://openreview.net/pdf?id=6PlfDcC0PM",
+    "tmp/ptq_papers/6PlfDcC0PM.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://github.com/IST-DASLab/MoESQ",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/README.md",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/sparsity/paired_4_8.py#L16-L50",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/sparsity/paired_4_8.py#L16-L49",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/expert_compressor.py#L94-L106",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/expert_compressor.py#L120-L144",
+    "https://github.com/IST-DASLab/MoESQ/blob/584d78c3d24905c24a2574c29317c985328c9fef/src/compression/expert_compressor.py#L152-L165"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

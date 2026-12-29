@@ -1,0 +1,20 @@
+{
+  "row": 258,
+  "id": "Q078",
+  "repo": "https://github.com/jy-yuan/KIVI",
+  "revision": "876b4d2d08e3b1d5f70d0969c299d8c7c42ddfb6",
+  "checkout": "ptq/codebases/KIVI",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v235/main/assets/liu24bz/liu24bz.pdf#page=1",
+  "method": "A transformer saves one key and one value vector per past token. The authors find that large key entries recur in particular channels. KIVI gives each channel its own scale across a group of tokens, so an extreme entry does not widen the grid for other channels. Values show no comparable pattern. Their scales apply to groups of channels within a single token.\n\nThe choice of axis determines when the cache can be compressed. Keys wait in full precision until the buffer contains a prescribed multiple of the group size. KIVI quantizes them together and clears the buffer. Values can be compressed individually as they leave a queue of recent tokens. To score past tokens, the query reads both compressed and recent keys and concatenates the resulting scores. [Manuscript, pp. 1, 3–7](https://raw.githubusercontent.com/mlresearch/v235/main/assets/liu24bz/liu24bz.pdf#page=1)\n\n**Released implementation.** `LlamaAttention_KIVI.forward` calculates the query scores for the full-precision residual keys and concatenates them with scores for older quantized keys. Only after this calculation, when the residual fills, does it transpose, quantize and pack that group for future queries. At a group boundary the current token can therefore attend to keys at a different precision from the next token. [models/llama_kivi.py, lines 125–175](https://github.com/jy-yuan/KIVI/blob/876b4d2d08e3b1d5f70d0969c299d8c7c42ddfb6/models/llama_kivi.py#L125-L175)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/liu24bz/liu24bz.pdf",
+    "data/quant_conferences/078.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/jy-yuan/KIVI",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/liu24bz/liu24bz.pdf#page=1",
+    "https://github.com/jy-yuan/KIVI/blob/876b4d2d08e3b1d5f70d0969c299d8c7c42ddfb6/models/llama_kivi.py#L125-L175"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

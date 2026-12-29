@@ -1,0 +1,23 @@
+{
+  "row": 73,
+  "id": "j8fLzLZ27h",
+  "repo": "https://github.com/jiawenGuan1/MirrorQuant",
+  "revision": "7f1e1f41870d6d099cdb13ee217da3c9facd4c24",
+  "checkout": "ptq/codebases/git-clones/jiawenGuan1/MirrorQuant/7f1e1f41870d6d099cdb13ee217da3c9facd4c24",
+  "status": "local-code",
+  "evidence": "https://github.com/jiawenGuan1/MirrorQuant",
+  "method": "MirrorQuant learns a short sequence of Householder reflections on top of a fixed orthogonal transform. For each reflection it normalizes a learned vector and subtracts twice the activation’s projection onto that direction. Each step needs one dot product and a vector update. Consecutive directions start almost identical, so pairs of reflections nearly cancel. The model starts close to the chosen base and the product stays orthogonal as the directions change.\n\nThe authors first fit a shared residual-stream rotation and layer-specific attention context rotations against full-precision examples. The loss combines representation error with the error transmitted through selected projections, including the attention output projection. They freeze those rotations, enable the corresponding activation quantizers and rerun calibration to collect the products of the feedforward gate and up branches. The second stage fits a rotation for those products. Its loss includes both full activation error and error along the leading 256 singular directions of the effective down projection, weighted by their singular values. [Manuscript](https://openreview.net/pdf?id=j8fLzLZ27h#page=4)\n\n**Implementation.** `HouseholderResidualRotation.forward` applies the optional base matrix, then repeatedly projects onto a normalized trainable vector and subtracts twice that projection. The transposed-basis path traverses the vectors in reverse, avoiding a dense matrix. `materialize_delta` separately constructs the matrix explicitly for inspection or deployment. The small denominator offset affects finite-precision normalization. [Source lines](https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/calibrater/householder_rotation.py#L41-L82)",
+  "sources": [
+    "https://openreview.net/pdf?id=j8fLzLZ27h#page=4",
+    "https://openreview.net/pdf?id=j8fLzLZ27h",
+    "https://github.com/jiawenGuan1/MirrorQuant",
+    "https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/calibrater/householder_rotation.py#L41-L82",
+    "https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/scripts/run.sh#L128-L144",
+    "https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/calibrater/build_adaptive_pd_output_basis.py#L45-L68",
+    "https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/scripts/run.sh#L63-L70",
+    "https://openreview.net/pdf?id=j8fLzLZ27h#page=15",
+    "https://github.com/jiawenGuan1/MirrorQuant/blob/7f1e1f41870d6d099cdb13ee217da3c9facd4c24/calibrater/train_adaptive_pd_output_householder.py#L25-L84"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

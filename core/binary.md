@@ -4,6 +4,8 @@ A sign selects one of two levels. A ternary code adds a third choice, often zero
 
 **First check.** Enumerate the decoded values and charge all planes, masks and scales. Two independently scaled ternary planes can represent more than three values. A count of nonzeros alone cannot establish storage.
 
+**In the code.** [BiLLM](../implementations/traces/BiLLM.md) selects masks on a salience proxy, then fits signs on the current weights. Check how a centered zero is represented, and account for the flags identifying each group.
+
 ## Evidence
 
 - [PB-LLM, §§3.2–3.2.1, PDF p. 5](https://arxiv.org/abs/2310.00034v2) — PB-LLM binarizes most weights and retains a selected salient subset at higher precision.

@@ -1,0 +1,28 @@
+{
+  "row": 192,
+  "id": "ogO6DGE6FZ",
+  "repo": "https://github.com/facebookresearch/SpinQuant",
+  "evidence": "https://openreview.net/pdf?id=ogO6DGE6FZ",
+  "method": "SpinQuant searches over equivalent floating-point representations of a transformer. The authors fold the learned scales of root mean square normalization into the weights that follow normalization, then rotate the residual stream using a common orthogonal matrix. They absorb the forward and inverse changes of basis into the matrices that write and read that stream. A second, layer-specific rotation changes the coordinates within each attention head’s values and is reversed in the output projection. Attention mixes tokens, so this change of feature coordinates can pass through the weighted sum.\n\nBoth rotations start as randomized Hadamard matrices. With pretrained weights frozen, the authors optimize calibration loss through a network with quantized activations. Each gradient update constructs a skew-symmetric matrix and applies its Cayley transform to preserve orthogonality. The learned rotations merge into the weights. For more aggressive settings the authors add fixed Hadamard operations that run during inference in attention and before the feed-forward down projection. [pp. 4–6](https://openreview.net/pdf?id=ogO6DGE6FZ#page=4)\n\n**Released implementation.** Section 3.2, Eqs. (2)–(4), fits orthogonal R1 and R2 with pretrained parameters frozen. The [GPTQ-specific README recipe](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/README.md#L70-L74) optimizes at W16A4KV4, then evaluates at W4A4KV4. The [training setup](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/main.py#L17-L40) fuses norms, prepares the online transforms and skips weight RTN at 16 bits. It [freezes the model](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L69-L79), creates one hidden-size rotation and a separate head-size matrix in every layer, then [passes only those tensors to the optimizer](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L94-L109) on WikiText-2. The [100-step launcher](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/scripts/10_optimize_rotation.sh#L10-L30) sets a cosine schedule. The [Cayley update](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/optimizer.py#L136-L171) caps each step using the skew matrix norm and applies [five fixed-point iterations](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/optimizer.py#L33-L39), a finite approximation to Eq. (3). The [saved R.bin](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L132-L143) contains rotations. The [second launcher](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/scripts/2_eval_ptq.sh#L19-L30) reloads them for [weight fusion](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/eval_utils/rotation_utils.py#L123-L147) before the [GPTQ pass](https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/eval_utils/main.py#L46-L78). This separates the quantizers seen by the rotation optimizer from the final weight grid.",
+  "sources": [
+    "https://openreview.net/pdf?id=ogO6DGE6FZ",
+    "https://github.com/facebookresearch/SpinQuant",
+    "https://openreview.net/pdf?id=ogO6DGE6FZ#page=4",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/README.md#L70-L74",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/main.py#L17-L40",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L69-L79",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L94-L109",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/scripts/10_optimize_rotation.sh#L10-L30",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/optimizer.py#L136-L171",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/train_utils/optimizer.py#L33-L39",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/optimize_rotation.py#L132-L143",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/scripts/2_eval_ptq.sh#L19-L30",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/eval_utils/rotation_utils.py#L123-L147",
+    "https://github.com/facebookresearch/SpinQuant/blob/8f47aa3f00e8662caf1a484153920a07e5281c3a/eval_utils/main.py#L46-L78"
+  ],
+  "revision": "8f47aa3f00e8662caf1a484153920a07e5281c3a",
+  "checkout": "ptq/codebases/SpinQuant",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

@@ -1,0 +1,14 @@
+{
+  "row": 83,
+  "id": "hP1yMU1rEj",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "Ternova stores each compressed linear map as two ternary factors and three scaling vectors. Before factorization the authors scale input columns by root mean square activation and output rows by root mean square gradient. A truncated singular value decomposition initializes two continuous factors in these coordinates. The optimizer alternates continuous reconstruction updates and ternary projections. An entry takes its sign when its magnitude exceeds half the product of its row and column scales. Otherwise it becomes zero. A subsequent annealing stage revisits both zero assignments and signs while least squares refits the scales.\n\nRank selection starts with a larger trial factorization. The authors remove a rank-one component and measure the increase in error after refitting the remaining coefficients. They weight that loss by the square root of a normalized sensitivity score estimated from gradients through a temporary scalar multiplier on the matrix output. Starting from a minimum rank, they allocate blocks of 16 components in order of estimated benefit per stored bit. [Manuscript](https://openreview.net/pdf?id=hP1yMU1rEj#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=hP1yMU1rEj#page=4",
+    "https://openreview.net/pdf?id=hP1yMU1rEj"
+  ]
+}

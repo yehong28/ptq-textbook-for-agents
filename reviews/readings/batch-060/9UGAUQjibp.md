@@ -1,0 +1,31 @@
+# Quantized Local Independence Discovery for Fine-Grained Causal Dynamics Learning in Reinforcement Learning
+
+Coverage | Paper: pp. 1–27 of 27 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 5/5 | Discussion: all 12 author replies and 5 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=9UGAUQjibp#page=1) · [ICLR 2024 discussion](https://openreview.net/forum?id=9UGAUQjibp) · [Chair](https://openreview.net/forum?id=9UGAUQjibp&noteId=H6ERieTFvq) · [Reject](https://openreview.net/forum?id=9UGAUQjibp&noteId=SZmC8JaS3l)
+
+## Can a code identify a cause?
+
+The authors propose grouping state-action pairs before inferring which variables matter for predicting the next state. A learned code selects a sparse graph and also enters the dynamics network as a one-hot input (§3.3, pp. 5–6 and Appendix C.2.1, pp. 21–22). A nonmagnetic box can then be ignored when predicting a ball's motion, even if the position of a magnetic box matters. In Magnetic the shifted test reward is 4.81 ± 3.01 versus 1.31 ± 0.77 for the sample-specific NCD baseline. In Chemical's full-fork task with two noisy nodes, accuracy is 66.44 versus 41.60 (Tables 1–2, p. 8). The tests use large artificial perturbations, including box positions far outside the table (pp. 20–21).
+
+## What the reviews changed
+
+[s5uf](https://openreview.net/forum?id=9UGAUQjibp&noteId=kwns33RV1y) questions whether Magnetic actually changes graph, how to measure recovery, and whether the same graph can describe different functions. The [answer](https://openreview.net/forum?id=9UGAUQjibp&noteId=qPYYwVL54e) identifies the nonmagnetic event, explains the one-hot input, expands the score derivation and points to new graph edit distances in Appendix C.3.2. [s5uf raises the score](https://openreview.net/forum?id=9UGAUQjibp&noteId=fU2XVauZgp). Graph accuracy still cannot distinguish two contexts sharing the same graph. Test contexts directly and compare the one-hot input alone against the same input plus masking.
+
+[RHPG](https://openreview.net/forum?id=9UGAUQjibp&noteId=ABvtMACFvH) asks whether the prediction objective updates event assignment through discrete lookup, whether the code can collapse, and how one penalty coefficient can work across infinitely many partitions. The [first reply](https://openreview.net/forum?id=9UGAUQjibp&noteId=qhRsKJfXvC) clarifies exploration, noise and the copied gradient. A positive lower bound across partitions becomes Assumption 5 on p. 18. The [second](https://openreview.net/forum?id=9UGAUQjibp&noteId=eGgbNy6xyo) explicitly acknowledges that Chemical has instantaneous effects and violates the assumed factorization. The reviewer [challenges the surrogate derivative](https://openreview.net/forum?id=9UGAUQjibp&noteId=eRCeZ5lBOQ), [declines to certify substantially rewritten proofs](https://openreview.net/forum?id=9UGAUQjibp&noteId=KHWZqU8hBR) and [presses the NCD distinction](https://openreview.net/forum?id=9UGAUQjibp&noteId=oninSAjsPv). The [authors](https://openreview.net/forum?id=9UGAUQjibp&noteId=RyHMIwnl75) distinguish explicit clustering from implicit partitions. A useful surrogate gradient still gives no assurance of finding the population optimum. RHPG's edited review raises the score to 5.
+
+[JfxM](https://openreview.net/forum?id=9UGAUQjibp&noteId=EiXBk6wm8Z) requests VQ attribution and asks why subgraphs and a particular code count suffice. The [reply](https://openreview.net/forum?id=9UGAUQjibp&noteId=Oeskk2gkdZ) cites Theorem 1 for K ≥ 2. [The score stays](https://openreview.net/forum?id=9UGAUQjibp&noteId=qiFwD9ghRp). [eMfR](https://openreview.net/forum?id=9UGAUQjibp&noteId=5AKKevAPHX) presses on changing mechanisms, observational identification, trivial embeddings and why a global predictor cannot ignore irrelevant inputs. The authors explain [stationary dynamics and code collapse](https://openreview.net/forum?id=9UGAUQjibp&noteId=qNqXF22rqE) and [local redundancy](https://openreview.net/forum?id=9UGAUQjibp&noteId=lYVUSSlgCE). A perfect global predictor could indeed ignore irrelevant variables. The benefit concerns generalization from finite data.
+
+[Ufsn](https://openreview.net/forum?id=9UGAUQjibp&noteId=tBWh50AwUh) asks about partial observation, neighboring states and very large K. The [authors](https://openreview.net/forum?id=9UGAUQjibp&noteId=Rv0cuwuJ0Y) speculate about overfitting. Table 3 is nonmonotone and pp. 22–25 document failure with two codes. Theorem 1 requires invariant graph structure within every qualifying subset of each of two regions. It does not promise successful training at every code count. The [chair](https://openreview.net/forum?id=9UGAUQjibp&noteId=H6ERieTFvq) recognizes [revisions](https://openreview.net/forum?id=9UGAUQjibp&noteId=OxvK0QcgK7) yet rejects over theory, reproducibility and scope despite four scores of 6.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [RHPG](https://openreview.net/forum?id=9UGAUQjibp&noteId=ABvtMACFvH) | 80 | substantive | Traces the gradient and quantifiers through multiple exchanges and obtains an explicit experimental assumption violation. Clearly marks the revised proof as unchecked. |
+| [s5uf](https://openreview.net/forum?id=9UGAUQjibp&noteId=kwns33RV1y) | 70 | substantive | Requests a direct graph metric and separates graph structure from the transition function. The initial reading of Magnetic missed the active context. |
+| [JfxM](https://openreview.net/forum?id=9UGAUQjibp&noteId=EiXBk6wm8Z) | 60 | mixed | Distinguishes representation by a code from event identification. Does not probe the optimization gap after the reply. |
+| [eMfR](https://openreview.net/forum?id=9UGAUQjibp&noteId=5AKKevAPHX) | 70 | substantive | Names an explicit degenerate solution and a rival explanation using the full graph. The description sounds sequential despite joint training. |
+| [Ufsn](https://openreview.net/forum?id=9UGAUQjibp&noteId=tBWh50AwUh) | 60 | mixed | Identifies a limiting codebook regime and asks about temporal adjacency. The presumed monotonic benefit conflicts with Table 3. |
+
+<!-- checked pages=1-27 reviews=all discussion=all -->

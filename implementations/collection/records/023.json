@@ -1,0 +1,24 @@
+{
+  "row": 23,
+  "id": "FIplmUWdm3",
+  "repo": "https://github.com/ModelTC/QLLM",
+  "revision": "653a329e4a5bf17b9296854617e093b7d45643b9",
+  "checkout": "ptq/codebases/git-clones/ModelTC/QLLM/653a329e4a5bf17b9296854617e093b7d45643b9",
+  "status": "local-code",
+  "evidence": "ptq/codebases/QLLM/README.md",
+  "method": "QLLM redistributes large activation values before quantizing a projection. It divides a channel by an integer and repeats the smaller channel that many times, duplicating its corresponding weights. Each copy now contributes a fraction of the original product, so their sum is exact before rounding. The number of copies is the channel’s calibration peak magnitude divided by a threshold and rounded up.\n\nTo restore the original width, QLLM merges other channels. For a pair, it averages the activations and sums their weights. This approximation costs little when either the two activations or the two weight vectors are close. A bipartite matching procedure searches for pairs with small predicted output error and excludes the newly split channels. Grid search sets each layer’s threshold by comparing the original response with the response after reassembly and quantization. For attention that comparison extends through softmax and value aggregation. [Manuscript](https://openreview.net/pdf?id=FIplmUWdm3#page=4)\n\n**Implementation.** `CDModule.find_threshold_uniform` lowers a candidate cutoff until the proposed number of extra channels exceeds `int(num_channels * channel_ratio)`, then backs off. Each selected channel is replicated `ceil(max_abs/threshold)` times, with reciprocal replication factors recorded in buffers. The width budget is enforced before the separate assembly stage. [Source lines](https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/disassembly/cd_module.py#L14-L58)",
+  "sources": [
+    "https://openreview.net/pdf?id=FIplmUWdm3#page=4",
+    "https://openreview.net/pdf?id=FIplmUWdm3",
+    "https://github.com/ModelTC/QLLM",
+    "ptq/codebases/QLLM/README.md",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/disassembly/cd_module.py#L14-L58",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/reassembly/cr_module.py#L102-L116",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/reassembly/cr_module.py#L179-L242",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/reassembly/cr_module.py#L468-L513",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/reassembly/cr_module.py#L64-L68",
+    "https://github.com/ModelTC/QLLM/blob/653a329e4a5bf17b9296854617e093b7d45643b9/reassembly/cr_module.py#L419-L455"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

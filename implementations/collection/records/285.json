@@ -1,0 +1,15 @@
+{
+  "row": 285,
+  "id": "cbMVbu0jAP",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "RRC-KV fits one orthogonal rotation per cache head to keys and their associated queries after rotary position encoding. Four affine levels span three grid intervals, so a wide row forces coarse rounding. The key objective averages squared maximum-minus-minimum ranges before clipping and adds a penalty for uneven query energy across rotated coordinates. For values, a single rotation shared across the layer minimizes squared ranges estimated with smooth approximations to the maximum and minimum. Both fits use Riemannian Adam for at most 8,000 steps and select checkpoints by calibration loss.\n\nOnly after fitting the rotations do the authors subtract each head’s mean rotated key. For every query, they restore the center’s dot product in logits for the compressed history alone. The first 64 and latest 256 tokens remain in BF16, so omitting this term would shift attention mass between regions. Values remain uncentered. The decoder applies the inverse value rotation after aggregation.\n\nRows are clipped symmetrically at their 96th absolute-value percentile. With one BF16 scale and zero point per group of 128, two-bit codes cost 2.25 bits per scalar in compressed history and 2.32 on average at 64K including the BF16 windows. [pp. 2–4](https://openreview.net/pdf?id=cbMVbu0jAP#page=2)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=cbMVbu0jAP",
+    "tmp/ptq_papers/cbMVbu0jAP.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

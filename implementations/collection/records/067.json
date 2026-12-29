@@ -1,0 +1,14 @@
+{
+  "row": 67,
+  "id": "Q187",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "A separately authored EXAONE implementation identifies itself as an independent reimplementation. The authors' release remains unverified.",
+  "method": "A single rotation shared by all transformer layers can be folded into their weights before inference. If adjacent layers choose different rotations, the representation passed between them also needs a change of coordinates. ReSpinQuant folds the large rotations into the weights offline and approximates the remaining change in a smaller subspace during inference.\n\nFor neighboring layers, the authors subtract the identity from the exact transition matrix. The leading left singular vectors of this difference define the subspace where the bases disagree most. Projecting the original transition into that subspace can lose orthogonality. A second decomposition replaces the projected matrix by the product of its left and transposed right singular vectors, giving an orthogonal map there. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bv/kim26bv.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bv/kim26bv.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bv/kim26bv.pdf"
+  ]
+}

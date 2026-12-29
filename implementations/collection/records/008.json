@@ -1,0 +1,22 @@
+{
+  "row": 8,
+  "id": "Q534",
+  "repo": "https://github.com/haiquanlu/AlphaPruning",
+  "revision": "5f0e9845549ec8ee6dc395f1410566f26cc9e54e",
+  "checkout": "ptq/codebases/git-clones/haiquanlu/AlphaPruning/5f0e9845549ec8ee6dc395f1410566f26cc9e54e",
+  "status": "local-code",
+  "evidence": "https://arxiv.org/abs/2410.10912",
+  "method": "AlphaPruning uses the spectrum of a trained weight matrix to decide how much compression a layer should bear. For each matrix, Lu and colleagues form the product of its transpose with itself. The eigenvalues of this product are the squared singular values of the weights. The authors fit a power law to the upper tail of their distribution, using the peak of the empirical spectral density to set the lower cutoff.\n\nTo compute the Hill estimate, they divide each tail eigenvalue by the cutoff and take the logarithm of the ratio. The fitted exponent is one plus the reciprocal of the mean of those logarithms. A smaller exponent indicates a heavier tail. Under the authors’ hypothesis, layers with heavier tails have learned features that warrant greater protection. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/10fc83943b4540a9524af6fc67a23fef-Paper-Conference.pdf#page=3)\n\n**Implementation.** `get_esd_metrics` dispatches `alpha_mid` and `alpha_peak` to different lower-cutoff rules in `net_esd_estimator`. Other options call WeightWatcher and can return entropy, stable rank or a spectral norm. Reproducing an allocation requires the chosen statistic and cutoff. This file supplies layer descriptors, while the paper supplies the mixed-precision experiment. [Source lines](https://github.com/haiquanlu/AlphaPruning/blob/5f0e9845549ec8ee6dc395f1410566f26cc9e54e/lib/esd_utils.py#L23-L62)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/10fc83943b4540a9524af6fc67a23fef-Paper-Conference.pdf#page=3",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/10fc83943b4540a9524af6fc67a23fef-Paper-Conference.pdf",
+    "https://github.com/haiquanlu/AlphaPruning",
+    "https://arxiv.org/abs/2410.10912",
+    "https://github.com/haiquanlu/AlphaPruning/blob/5f0e9845549ec8ee6dc395f1410566f26cc9e54e/lib/esd_utils.py#L23-L62",
+    "https://github.com/haiquanlu/AlphaPruning/blob/5f0e9845549ec8ee6dc395f1410566f26cc9e54e/main.py#L40-L56",
+    "https://github.com/haiquanlu/AlphaPruning/blob/5f0e9845549ec8ee6dc395f1410566f26cc9e54e/lib/prune.py#L152-L187",
+    "https://github.com/haiquanlu/AlphaPruning/blob/5f0e9845549ec8ee6dc395f1410566f26cc9e54e/lib/prune.py#L406-L429"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

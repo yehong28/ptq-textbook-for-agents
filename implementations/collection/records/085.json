@@ -1,0 +1,21 @@
+{
+  "row": 85,
+  "id": "Q322",
+  "repo": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+  "revision": "43bbf8bdef94f0120dba1a7180fd4baa9e077f04",
+  "checkout": "ptq/codebases/git-clones/bitsandbytes-foundation/bitsandbytes/43bbf8bdef94f0120dba1a7180fd4baa9e077f04",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2022/file/c3ba4962c05c49636d4c6206a97e9c8a-Paper-Conference.pdf",
+  "method": "The authors measure the largest hidden activations across increasing model sizes and identify feature dimensions that repeatedly contain extreme values across many tokens. LLM.int8 separates those columns of the hidden state and the corresponding rows of the weight matrix. It computes their contribution in higher precision and adds it to a vector-wise eight-bit product over the remaining dimensions.\n\nIn the eight-bit product each row of the hidden state and each output column of the weight matrix receives a normalization constant. The two sets of constants form an outer product used to rescale the integer accumulations. For mixed precision the authors first check each hidden dimension across the sequence. Any dimension with a magnitude exceeding six enters the separate 16-bit product. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2022/file/c3ba4962c05c49636d4c6206a97e9c8a-Paper-Conference.pdf#page=1)\n\n**Implementation.** `MatMul8bitLt.forward` flattens token axes and quantizes activations rowwise, or in two directions when weight gradients are needed. It caches quantized weights and scales. A positive threshold selects `int8_mixed_scaled_mm` and passes the original activations together with detected feature columns. The outlier threshold thus changes the operation actually dispatched. [Source lines](https://github.com/bitsandbytes-foundation/bitsandbytes/blob/43bbf8bdef94f0120dba1a7180fd4baa9e077f04/bitsandbytes/autograd/_functions.py#L120-L180)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/c3ba4962c05c49636d4c6206a97e9c8a-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/c3ba4962c05c49636d4c6206a97e9c8a-Paper-Conference.pdf",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes/blob/43bbf8bdef94f0120dba1a7180fd4baa9e077f04/bitsandbytes/autograd/_functions.py#L120-L180",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes/blob/43bbf8bdef94f0120dba1a7180fd4baa9e077f04/bitsandbytes/autograd/_functions.py#L138-L184",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes/blob/43bbf8bdef94f0120dba1a7180fd4baa9e077f04/bitsandbytes/backends/cuda/ops.py#L221-L263",
+    "https://github.com/bitsandbytes-foundation/bitsandbytes/blob/43bbf8bdef94f0120dba1a7180fd4baa9e077f04/bitsandbytes/backends/default/ops.py#L64-L100"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

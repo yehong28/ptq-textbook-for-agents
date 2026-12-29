@@ -1,0 +1,22 @@
+{
+  "row": 187,
+  "id": "B9klVS7Ddk",
+  "repo": "https://github.com/VITA-Group/llm-kick",
+  "evidence": "https://openreview.net/pdf?id=B9klVS7Ddk",
+  "method": "LLM-KICK evaluates what changes when a compressed model answers questions, reads documents or follows instructions. The authors start from a dense checkpoint and evaluate copies compressed without subsequent fine-tuning. They vary GPTQ weight precision, compare magnitude pruning, SparseGPT and Wanda, and test both independent weight removal and fixed counts of survivors in contiguous groups. For each task the authors call a model a match when its score drops by at most 5% relative to the dense model.\n\nThe benchmark changes how a model can obtain and express an answer. On FreebaseQA it generates the fact itself. On MMLU it sees four choices and returns a letter. On TriviaQA it gets the same question with or without supporting text prepended. For summarization it must condense a CNN/DailyMail article to under 150 words. GPT-4 judges coherence, consistency, fluency and relevance across three article-length groups of 100 stories each. For MT-Bench, GPT-4 grades responses to 80 multi-turn questions against answers from text-davinci-003. [pp. 3–9](https://openreview.net/pdf?id=B9klVS7Ddk#page=3) · [pp. 16–17](https://openreview.net/pdf?id=B9klVS7Ddk#page=16)\n\n**Released implementation.** In LLM-KICK’s [multiple-choice example](https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/README.md#L85-L93), the [driver](https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L157-L181) prunes the model and checks the resulting sparsity before evaluation. The [MMLU evaluator](https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L67-L98) removes demonstrations until the prompt fits 2,048 tokens, requests one new token and compares the last decoded character with the answer label. A formatting change can therefore count as a wrong answer even when the correct option outranks the other option letters. The [overall score](https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L202-L233) pools question-level correctness across subjects, giving larger subjects more weight.",
+  "sources": [
+    "https://openreview.net/pdf?id=B9klVS7Ddk",
+    "https://github.com/VITA-Group/llm-kick",
+    "https://openreview.net/pdf?id=B9klVS7Ddk#page=3",
+    "https://openreview.net/pdf?id=B9klVS7Ddk#page=16",
+    "https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/README.md#L85-L93",
+    "https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L157-L181",
+    "https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L67-L98",
+    "https://github.com/VITA-Group/llm-kick/blob/70f98d7552ec7ac593f269bda50617c9e42d8b4e/multiple_choice_qa/main_mmlu.py#L202-L233"
+  ],
+  "revision": "70f98d7552ec7ac593f269bda50617c9e42d8b4e",
+  "checkout": "ptq/codebases/git-clones/VITA-Group/llm-kick/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

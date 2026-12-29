@@ -1,0 +1,35 @@
+# Same Rankings, Different Semantic IDs — Optimization Non-Invariance in Tokenization
+
+Coverage | Paper: pp. 1–32, all extracted text including references, through Appendix F.4. Rebuttal tables R1–R12 are separate | Reviews: 3/3 | Discussion: 16/16 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · 0lsa7teWtR](https://openreview.net/pdf?id=0lsa7teWtR) · [Reject](https://openreview.net/forum?id=0lsa7teWtR&noteId=N5LaJQLciG)
+
+## What can change while all preferences stay fixed?
+
+The authors study quantization in generative recommendation. [Table 13, p. 22](https://openreview.net/pdf?id=0lsa7teWtR#page=22) shows the puzzle. A higher-dimensional recommender predicts better, yet its discretized item identifiers yield a worse downstream system. [Equations 1–2, pp. 2–3](https://openreview.net/pdf?id=0lsa7teWtR#page=2) scale centered item vectors while inversely scaling exported history vectors. Every pairwise teacher score difference stays fixed. This makes the same teacher a control for itself.
+
+[Proposition 1, p. 5](https://openreview.net/pdf?id=0lsa7teWtR#page=5) maps the tokenizer's first encoder and final decoder affine layers to preserve latents and assignments. [Table 14, p. 23](https://openreview.net/pdf?id=0lsa7teWtR#page=23) verifies agreement in float64 and reports two near-tie assignment changes in float32. A good partition is expressible at native scale. Under this implementation's straight-through gradient paths, [Appendix A.2–4, pp. 13–15](https://openreview.net/pdf?id=0lsa7teWtR#page=13) show that mapping from 8× scale to native divides reconstruction loss and its latent gradient by 64, leaving the latent loss unchanged. Weight 64 matches the local balance to a pilot-selected reference, without guaranteeing identical AdamW trajectories.
+
+[Table 16, p. 24](https://openreview.net/pdf?id=0lsa7teWtR#page=24) shows a 1.74-fold difference in the first input-layer update from the same mapped checkpoint, with identical codebook updates. In a separate shared-initialization test, [Table 19, p. 26](https://openreview.net/pdf?id=0lsa7teWtR#page=26) shows both arms collapse initially and only the calibrated one recovers. [Tables 6–8, pp. 19–20](https://openreview.net/pdf?id=0lsa7teWtR#page=19) show improved Hit@10 and NDCG@10 in all nine pairs. The raw arm has one base identifier, with all discrimination supplied by the suffix. [Table 5, p. 18](https://openreview.net/pdf?id=0lsa7teWtR#page=18) documents the resulting change in generator size. The main experiment measures the whole pipeline.
+
+## How a successful rebuttal weakened the remedy
+
+- [bKXe](https://openreview.net/forum?id=0lsa7teWtR&noteId=jhWB3sTxJE) praised the causal chain but asked about downstream architecture, vocabulary, remedies, loss reductions and practical effects beyond total collapse. [Decoder-only and fixed-suffix tests](https://openreview.net/forum?id=0lsa7teWtR&noteId=YdT6BOIIjg) support transfer, though decoder-only Games Hit@10 improves just 0.00011. [Shuffling prefixes within frequency groups](https://openreview.net/forum?id=0lsa7teWtR&noteId=BzNQGbwHzW) preserves tree, vocabulary, fifth-token identity and training-target prefix frequencies, yet costs 0.0096–0.0327 Hit@10. Learned assignment carries information. [Matched remedies](https://openreview.net/forum?id=0lsa7teWtR&noteId=NQHICA2HNk) show normalization achieves similar scores, whitening fails after restoring native RMS, and summing both coordinate losses implicitly multiplies relative reconstruction weight by 16. [Beyond collapse](https://openreview.net/forum?id=0lsa7teWtR&noteId=Mk3fynvLkI), fixed-vocabulary gains on SASRec-32 are just 0.00084–0.00277 at one seed. Fixed-grid quantization gives mixed directions. Larger catalogs remain untested.
+- [RRVj](https://openreview.net/forum?id=0lsa7teWtR&noteId=FG89B5VJnh) questioned novelty, clarity and the absence of 64 among directly comparable weights in [Table 21, p. 27](https://openreview.net/pdf?id=0lsa7teWtR#page=27). The [81-run comparison](https://openreview.net/forum?id=0lsa7teWtR&noteId=z65o6kBTgg) shows all 45 runs at tested weights 16 through 256 recover, with little downstream separation. The sweep's absolute scores differ from Table 1, so use within-sweep contrasts. The [authors](https://openreview.net/forum?id=0lsa7teWtR&noteId=78MWuhKtD9) defended the conditional derivation. The [reviewer](https://openreview.net/forum?id=0lsa7teWtR&noteId=dhFVzgJM8i) accepted most experimental answers and still questioned novelty. The [closing response](https://openreview.net/forum?id=0lsa7teWtR&noteId=sQMWKg9g2f) emphasizes identifying a confound.
+- [crYF](https://openreview.net/forum?id=0lsa7teWtR&noteId=zz7UFlLyAZ) asked for residual K-means, a clearer rationale, comparable tables and code. The [reply](https://openreview.net/forum?id=0lsa7teWtR&noteId=5vR73I3L3g) reports unchanged assignments and metrics for all nine scale pairs with controlled initialization and announces code and revisions. The [reviewer retained a positive rating](https://openreview.net/forum?id=0lsa7teWtR&noteId=UTdpiZnMA6), [acknowledged by authors](https://openreview.net/forum?id=0lsa7teWtR&noteId=8fcvTKqA2x).
+
+## What survives rejection
+
+The [revision notice](https://openreview.net/forum?id=0lsa7teWtR&noteId=Vy4AqGQVQY) and [summary](https://openreview.net/forum?id=0lsa7teWtR&noteId=aM7W67gFh6) document substantial new experiments. The [chair](https://openreview.net/forum?id=0lsa7teWtR&noteId=XmMIu2HADz) saw limited distinct value once ordinary alternatives also recovered. Keep the invariance test and the matched shuffle. To claim a new remedy, examine *functioning* comparators, report the width of the recovery region and show which decision the derivation improves. A repeatable collapse diagnosis and an optimal setting require different evidence.
+
+Additional thread records · [Authors 13](https://openreview.net/forum?id=0lsa7teWtR&noteId=jQm0bWTOuW) · [Authors 14](https://openreview.net/forum?id=0lsa7teWtR&noteId=J00Pf9tRSe) · [Authors 15](https://openreview.net/forum?id=0lsa7teWtR&noteId=o06ud4nl58)
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer bKXe](https://openreview.net/forum?id=0lsa7teWtR&noteId=jhWB3sTxJE) | 70 | substantive | Traces the changed generator parameter count to suffix vocabulary and proposes a fixed-size control and a matched loss reduction. No follow-up shows how the new controls affected judgment. |
+| [Reviewer RRVj](https://openreview.net/forum?id=0lsa7teWtR&noteId=FG89B5VJnh) | 60 | substantive | Spots the separate initialization in Appendix E.2, then distinguishes the resolved experimental concern from novelty. Gives little detail about what additional insight would count. |
+| [Reviewer crYF](https://openreview.net/forum?id=0lsa7teWtR&noteId=zz7UFlLyAZ) | 60 | substantive | Asks for a quantizer that should preserve assignments under rescaling. Confirms support after that contrast, with limited explanation of the result. |
+
+<!-- checked pages=1-32 reviews=all discussion=all -->

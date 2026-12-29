@@ -1,0 +1,23 @@
+{
+  "row": 186,
+  "id": "Q068",
+  "repo": "https://github.com/uanu2002/JSQ",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf",
+  "method": "JSQ scores each candidate for pruning partly by asking how wide the range of output activations would be if that weight were zero. The method combines this quantity with the importance of the weight to the original computation, then searches for adjustments to the activations before quantization.\n\nFor each candidate weight the range term uses the difference between the largest and smallest output observed in the affected channel over calibration inputs. Activation editing has a separate setting for each layer. The authors encode these choices in a vector and use simulated annealing to search over it, evaluating the compressed model after applying a candidate set of edits. [p. 1](https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf#page=1) · [pp. 4–7](https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf#page=4)\n\n**Released implementation.** JSQ [accumulates clipped inputs](https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L60-L78) and uses their [position-wise sums and channel energies](https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/layerwrapper.py#L25-L41) for two different parts of the score. The [range calculation](https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/utils.py#L129-L141) zeroes one input column at a time and measures the resulting span of each output on the averaged inputs. The [pruning rule](https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L82-L104) adds that span times `rho` to the product of weight magnitude and input norm, then removes entries with the smallest scores. The [next layer](https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L106-L122) receives outputs recomputed after pruning but before smoothing and quantization, so this calibration pass carries pruning error forward without propagating the new rounding error.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf",
+    "https://github.com/uanu2002/JSQ",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf#page=4",
+    "https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L60-L78",
+    "https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/layerwrapper.py#L25-L41",
+    "https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/utils.py#L129-L141",
+    "https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L82-L104",
+    "https://github.com/uanu2002/JSQ/blob/ed50ece38c516e9e2b80dab021280f74c25b7e8f/jsq/prune.py#L106-L122"
+  ],
+  "revision": "ed50ece38c516e9e2b80dab021280f74c25b7e8f",
+  "checkout": "ptq/codebases/git-clones/uanu2002/JSQ/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

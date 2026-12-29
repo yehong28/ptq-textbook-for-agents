@@ -1,0 +1,24 @@
+{
+  "row": 262,
+  "id": "Q464",
+  "repo": "https://github.com/snu-mllab/KVzip",
+  "revision": "5d8472975d286e3da6b52178af39d18904330c0d",
+  "checkout": "ptq/codebases/git-clones/snu-mllab/KVzip/5d8472975d286e3da6b52178af39d18904330c0d",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/f4eaa4b8f2d08edb3f0af990d56134ea-Paper-Conference.pdf#page=1",
+  "method": "KVzip compresses the attention cache for a document before any question about it is available. The authors ask the model to reconstruct the document. They use the attention paid to individual key-value entries during reconstruction to decide which entries will remain available for subsequent queries.\n\nAfter processing the document, the authors append an instruction to repeat it and supply the original text as the expected continuation. With all the target tokens known, the model can process the reconstruction positions in parallel. For each cached pair, KVzip records the largest attention score it receives across the reconstruction positions. The temporary prompt and reconstruction can then be discarded along with the low-scoring document entries. [Manuscript, pp. 1, 4–7, 9](https://proceedings.neurips.cc/paper_files/paper/2025/file/f4eaa4b8f2d08edb3f0af990d56134ea-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `KVScore._get_score` builds a scoring sequence from sink keys, the original cache chunk and the repeated chunk. It applies the causal mask and softmax, keeps weights on the original positions, and takes a maximum over grouped query heads and query positions. A token can survive when a single reconstruction query depends strongly on it, even if its average attention is small. [attention/score.py, lines 35–66](https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/attention/score.py#L35-L66)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/f4eaa4b8f2d08edb3f0af990d56134ea-Paper-Conference.pdf",
+    "data/quant_conferences/464.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/snu-mllab/KVzip",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/f4eaa4b8f2d08edb3f0af990d56134ea-Paper-Conference.pdf#page=1",
+    "https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/attention/score.py#L35-L66",
+    "https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/model/wrapper.py#L201-L247",
+    "https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/attention/score.py#L36-L65",
+    "https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/attention/score.py#L88-L120",
+    "https://github.com/snu-mllab/KVzip/blob/5d8472975d286e3da6b52178af39d18904330c0d/attention/kvcache.py#L123-L171"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

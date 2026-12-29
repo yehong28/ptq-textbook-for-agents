@@ -1,0 +1,34 @@
+# TurboQuantConv: Channel-Isolated Incoherence Processing for 3D Convolutions in Video Generative AI
+Coverage | Paper: archived extracted text pp. 1–19 of 19 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 3 author responses, 3 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=T0dqmS8KZ3) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=bW6KtptixQ)
+
+## Which improvement should be credited to the quantizer?
+
+TurboQuantConv tackles W4A4 Conv3D in video VAEs. Overlapping patches reuse the same channel vectors many times. [Section 3.1](https://openreview.net/pdf?id=T0dqmS8KZ3#page=4) and [Appendix A.1](https://openreview.net/pdf?id=T0dqmS8KZ3#page=14) exploit a block-diagonal orthogonal map with the same channel rotation on every tap. Rotate each voxel once before gathering patches and rotate each corresponding filter slice offline. The inner products are unchanged before rounding. This permits reuse. The actual cost then depends on fusion, padding, scaling and how long transformed tensors stay live.
+
+There are two important specification problems. [Algorithm 1 and Eq. 5](https://openreview.net/pdf?id=T0dqmS8KZ3#page=5) read as one point selected from sixteen *vectors* for a whole direction, while the [hardware table](https://openreview.net/pdf?id=T0dqmS8KZ3#page=9) requires sixteen *scalar levels* per coordinate. The distinction changes four bits per vector to four times the padded dimension. [Appendix A.3](https://openreview.net/pdf?id=T0dqmS8KZ3#page=15) changes units of rate between Eqs. 20 and 21. Also, a high-probability bound on the largest rotated coordinate does not establish a joint isotropic Gaussian distribution. For example, rotating a single nonzero input channel gives equal absolute values at all coordinates. This is excellent peak suppression and a poor Gaussian example.
+
+## How the reviews changed the comparison
+
+- [FnAL](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=RQJ2XNqiLp) traced the codebook mismatch through the distortion exponents and asked for the actual bitstream, scale precision, padding, contraction, matched baselines and measured costs. [The authors](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=X1YeaQw1nM) clarify scalar Lloyd–Max indices and one radius per voxel or weight tap/output pair, withdraw the vector-rate calculation, and narrow optimality. They retain padded coordinates for contraction. Decoder widths need no padding, while padding 160 to 256 already costs **6.4 index bits per original channel**. Tables use FP32 radii. The cited 0.4–1.6% overhead matches 16-bit radii at widths 1024–256, with 33.40/33.39 dB for BF16/FP16 versus 33.41 for FP32. Account for the actual radius format when quoting storage.
+- [HuEf](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=vKeRrHXRbI) asks how much comes from per-voxel scaling, which baselines receive it, what ran on hardware and how many videos support FVD. The [reply](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=tr1lOVKS8u) revises the uniform entries of [Tables 3–4](https://openreview.net/pdf?id=T0dqmS8KZ3#page=8). On WAN TokenBench, the rotated baseline with coarse scales scores 29.49 dB. With finer activation **and weight** scales it reaches **33.09**, correcting 32.82. The codebook reaches 33.41. Thus +3.60 of the advertised +3.92 comes from scale granularity, leaving +0.32 for the codebook. Uniform groups of 32 score **35.13**, correcting 35.53, with more scale metadata. The original [Table 2](https://openreview.net/pdf?id=T0dqmS8KZ3#page=7) FVD of 152.6 used just six videos. The replacement uses 256 VBench-I2V inputs, a different resolution and a different-seed BF16 comparison, yielding 125.4 versus 221.0 for QuaRot and 98.5 for BF16 against BF16. Only the VAE is quantized here.
+- [n1tr](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=UzgEfP7cw7) wanted separate effects on detail, color and temporal consistency plus longer or higher-resolution reconstructions and more VAE families. [The authors](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=FQ0Utqe8Pz) report 19.70 to 33.09 dB for adding rotation at fixed fine uniform scaling. Color error falls 4.82 → 2.76 → 2.42 across coarse rotated, fine rotated and codebook treatments. LPIPS tracks color. Longer generation and 720p timing broaden the evidence while leaving the 17-frame reconstruction regime and temporal diagnosis open. [The reviewer](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=gIHnIjEvSu) considered this partial and held the score.
+
+## Hardware and decision
+
+The A100 measurements in the [detailed rebuttal](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=X1YeaQw1nM) distinguish 480p, 81-frame **decoding** times of 5.66 s cuDNN BF16, 4.38 s same-path BF16, 2.01 s INT4 uniform and 3.35 s Lloyd–Max using INT8 codes. The XLA peak estimate falls only 7.7 to 6.9 GiB against same-path BF16 because activations between layers and persistent causal state stay floating. The 512-byte lookup design remains hypothetical. Following [the chair's invitation](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=4El5RxXci8), [FnAL](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=ixC5fqCxJl) raised the score but retained that concern and the small independent gain. [The chair](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=JO3G6RHNyB) credits implementation and corrections while finding the advance beyond rotation PTQ limited.
+
+Teach the substantial benefit of rotation at matched scale separately from the incremental codebook benefit. The next comparison should hold total packed bytes and sampling inputs fixed across activation-only, weight-only and joint refinement. Time each actual implementation alongside reconstruction and temporal drift. The best precision allocation could differ for weights, transient inputs and persistent video state.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [FnAL](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=RQJ2XNqiLp) | 80 | substantive | Tracks the codebook mismatch through the distortion exponents and revisits representation and packing after the response. |
+| [HuEf](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=vKeRrHXRbI) | 70 | substantive | Identifies scaling as a possible hidden advantage and checks which baselines receive it, along with the video denominator. |
+| [n1tr](https://openreview.net/forum?id=T0dqmS8KZ3&noteId=UzgEfP7cw7) | 60 | substantive | Separates color, detail and temporal consistency and acknowledges partial progress after the reply. Limited independent checks. |
+
+<!-- checked pages=1-19 reviews=all discussion=all -->

@@ -1,0 +1,23 @@
+{
+  "row": 151,
+  "id": "Q252",
+  "repo": "https://github.com/hao-ai-lab/flash-attention-fp4",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf",
+  "method": "FlashAttention saves memory by recomputing attention probabilities during backpropagation. When the forward pass uses four-bit arithmetic, higher-precision recomputation can give different probabilities. The gradient calculation also uses an identity that assumes consistent precision across passes. Attn-QAT reproduces the forward pass’s rounding during recomputation and modifies the affected gradient calculation.\n\nFor each attention row, the derivative of softmax requires a scalar formed from probabilities and their gradients. The usual shortcut computes this scalar using the saved output. That output here used rounded probabilities. The authors compute an additional output tile from the unrounded FP32 softmax and the reduced-precision values. They use this tile in the shortcut to keep the scalar consistent with the softmax derivative. [pp. 1–2](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=1) · [pp. 4–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=4) · [pp. 7–8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=7)\n\n**Released implementation.** The Attn-QAT fork [dispatches to a Blackwell forward kernel](https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/interface.py#L875-L900) with separate scale settings for query–key and probability–value products. Supplying value scales [requires scaled query–key computation](https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/flash_fwd_sm100_fp4.py#L608-L619). In the [non-logarithmic probability path](https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/flash_fwd_sm100_fp4.py#L3951-L4010), the softmax row sum is updated before the probabilities are quantized for multiplication by the values. The [backward interface examined here](https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/interface.py#L1183-L1194) requires matching FP16 or BF16 inputs and gradients. These paths leave the paper’s precision-matched recomputation and gradient correction unverified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf",
+    "https://github.com/hao-ai-lab/flash-attention-fp4",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26eq/zhang26eq.pdf#page=7",
+    "https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/interface.py#L875-L900",
+    "https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/flash_fwd_sm100_fp4.py#L608-L619",
+    "https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/flash_fwd_sm100_fp4.py#L3951-L4010",
+    "https://github.com/hao-ai-lab/flash-attention-fp4/blob/c206aa7e34e93a06c73d94c710ed87cde13f21f0/flash_attn/cute/interface.py#L1183-L1194"
+  ],
+  "revision": "c206aa7e34e93a06c73d94c710ed87cde13f21f0",
+  "checkout": "ptq/codebases/git-clones/hao-ai-lab/flash-attention-fp4/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

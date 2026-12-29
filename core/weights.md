@@ -4,6 +4,8 @@ Choose codes in output space. For a row error `e` the loss `e H eᵀ` includes `
 
 **First check.** Compare with nearest rounding on the **same grid**. If GPTQ loses, freeze its chosen prefix and independently solve for the remaining continuous weights. If the two disagree before the next rounding decision, check the update, permutation and damping.
 
+**In the code.** In [GPTQ](../implementations/traces/gptq.md) evaluation can precede packing. Compare a grouped projection after reload as well as before saving it. The [worked order reversal](../implementations/rounding.md) isolates feedback with fixed grids.
+
 ## Evidence
 
 - [AdaRound, Eqs. 21–24](https://arxiv.org/abs/2004.10568v2) — AdaRound learns a continuous choice between adjacent levels and anneals a penalty favoring binary rounding decisions.

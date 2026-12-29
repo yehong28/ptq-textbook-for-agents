@@ -1,0 +1,25 @@
+{
+  "row": 199,
+  "id": "HD7tuVakmR",
+  "repo": "https://github.com/ZTA2785/Quant-dLLM",
+  "revision": "c16d2deec26644e68f52a94aa77685c9f418bc5c",
+  "checkout": "ptq/codebases/git-clones/ZTA2785/Quant-dLLM/c16d2deec26644e68f52a94aa77685c9f418bc5c",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=HD7tuVakmR#page=1",
+  "method": "Quant-dLLM constructs inputs that resemble intermediate stages of diffusion decoding. It keeps the first quarter of each calibration sequence visible. At each sampled timestep it independently retains each remaining token with the scheduled visibility probability and replaces the others with masks. The authors aggregate uncentered activation second moments across these partially visible sequences.\n\nTo score a weight, the method divides it by its input channel’s diagonal entry of the inverse damped second-moment matrix and squares the result. Entries more than three standard deviations from the block mean receive extra weight in the reconstruction objective. Summing scores within each block gives a second use for the same statistic. By default, the highest-scoring 5% of blocks in each layer get three binary components, the lowest 5% get one, and the rest get two.\n\nEach component is a sign matrix scaled by a row vector and a column vector. The encoder fits successive components to the residual, then alternates weighted least-squares updates of row and column scales while holding the other components fixed. For each entry it searches sign combinations to approximate the original weight with those scales. [pp. 4–7](https://openreview.net/pdf?id=HD7tuVakmR#page=4)\n\n**Released implementation.** `allocate_block_orders` initializes each block at `base_order`, sorts block indices by salience, then moves equal counts at opposite ends down and up one component. Flooring the count means small layers can receive no changes. The code checks that the requested transfer covers at most half the blocks and that the base order is at least two. [utils/abmp.py, lines 6–28](https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/utils/abmp.py#L6-L28)",
+  "sources": [
+    "https://openreview.net/pdf?id=HD7tuVakmR",
+    "tmp/ptq_papers/HD7tuVakmR.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/ZTA2785/Quant-dLLM",
+    "https://openreview.net/pdf?id=HD7tuVakmR#page=1",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/utils/abmp.py#L6-L28",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/run_arb_llada.py#L100-L120",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/utils/mcs.py#L6-L58",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/bigptq_arb.py#L86-L102",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/bigptq_arb.py#L175-L193",
+    "https://github.com/ZTA2785/Quant-dLLM/blob/c16d2deec26644e68f52a94aa77685c9f418bc5c/utils/abmp.py#L17-L28"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

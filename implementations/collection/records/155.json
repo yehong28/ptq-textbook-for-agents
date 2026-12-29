@@ -1,0 +1,24 @@
+{
+  "row": 155,
+  "id": "Q059",
+  "repo": "https://github.com/mit-han-lab/smoothquant",
+  "evidence": "https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf",
+  "method": "SmoothQuant identifies activation channels that repeatedly take unusually large values. Before eight-bit conversion it divides each channel by a scale factor and multiplies the corresponding weights by the same factor. This preserves the full-precision matrix product while moving part of the numerical range from activations to weights.\n\nThe smoothing rule uses the maximum activation magnitude seen on calibration inputs and the maximum magnitude of the associated weights. An exponent controls the division of range between them. With an exponent of one half, the channel scale is the square root of the ratio of these two maxima. The transformed channel and its weights then have the same maximum magnitude on the calibration data. [p. 1](https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=1) · [pp. 4–6](https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=4)\n\n**Released implementation.** [§4, Eq. 3, p. 3](https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=3) preserves the linear output by dividing input channels by $s$ and multiplying corresponding weight channels by $s$. [Eq. 4, p. 4](https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=4) uses $s_j=\\max|X_j|^\\alpha/\\max|W_j|^{1-\\alpha}$. The OPT-13B export path loads cached maxima and calls `smooth_lm(model, act_scales, 0.5)` before fitting static decoder scales. [examples/export_int8_model.py, L16–44](https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/examples/export_int8_model.py#L16-L44) The calibration helper flattens token positions and accumulates per-feature absolute maxima. [smoothquant/calibration.py, L18–37](https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/calibration.py#L18-L37) For Q/K/V the OPT branch shares the input statistic taken from Q and pools weight maxima over all three projections. FC1 has its own pair. [smoothquant/smooth.py, L77–90](https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/smooth.py#L77-L90) PyTorch stores input channels in columns, hence `fc.weight.mul_(scales.view(1, -1))` while both LayerNorm gain and bias are divided. [smoothquant/smooth.py, L28–45](https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/smooth.py#L28-L45) The default branch converts and saves an INT8 OPT model. The FT branch instead saves smoothed weights and raw scales separately. [examples/export_int8_model.py, L45–56](https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/examples/export_int8_model.py#L45-L56) The calibration files and runtime kernels were not exercised.",
+  "sources": [
+    "https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf",
+    "https://github.com/mit-han-lab/smoothquant",
+    "https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=1",
+    "https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=4",
+    "https://proceedings.mlr.press/v202/xiao23c/xiao23c.pdf#page=3",
+    "https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/examples/export_int8_model.py#L16-L44",
+    "https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/calibration.py#L18-L37",
+    "https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/smooth.py#L77-L90",
+    "https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/smoothquant/smooth.py#L28-L45",
+    "https://github.com/mit-han-lab/smoothquant/blob/c61476d728e42ae0d8a35e7e78494edcac3237b5/examples/export_int8_model.py#L45-L56"
+  ],
+  "revision": "c61476d728e42ae0d8a35e7e78494edcac3237b5",
+  "checkout": "ptq/codebases/smoothquant",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

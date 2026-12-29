@@ -1,0 +1,32 @@
+# BENFORD-QUANT: A BENFORD'S LAW-INSPIRED NON-UNIFORM QUANTIZER FOR EFFICIENT LANGUAGE MODELS
+Coverage | Paper: archived extracted text pp. 1–16 of 16 including appendices. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 0 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=4txVmLyDub) · ICLR 2026 · [Rejected](https://openreview.net/forum?id=4txVmLyDub&noteId=sn6AjJasCB)
+
+## A direct test of whether the digits matter
+
+[Sections 2–4, pp. 3–5](https://openreview.net/pdf?id=4txVmLyDub#page=3) give two distinct claims. Many attention and feed-forward tensors have approximate Benford leading-digit frequencies. Those frequencies supposedly motivate a data-free, signed logarithmic quantizer for linear weights, leaving embeddings and normalization parameters in FP16. [Algorithm 1](https://openreview.net/pdf?id=4txVmLyDub#page=5) divides each group by its maximum absolute weight, looks up the nearest level and stores the index and group scale. With fixed endpoints ε and 1, Eq. 7 produces the same geometric progression in any consistent logarithm base. It never consumes the digit histogram. The authors themselves acknowledge that a nearly uniform fractional logarithm leaves the distribution across decades unspecified.
+
+A decisive test suggested by the reviews uses two interventions. Multiply every value within a group by a common positive factor. The normalized grid inputs remain identical, even when finite-sample digit counts change. Separately multiply selected weights by powers of ten. Their leading digits are preserved, yet their normalized locations can change radically. Compare **relative** group distortion and the log-grid advantage over a matched linear grid under both interventions. Use these as synthetic controls. For actual checkpoints, ask if digit deviation predicts held-out layer output error reduction after controlling for normalized magnitude, outliers and group size.
+
+The exact ε deserves reporting. At the example ε = 10⁻⁷ and four bits, the eight positive levels are powers of ten from 10⁻⁷ to 1. There is no exact zero, and the gap between .1 and 1 covers most of the normalized interval. That is a consequential design choice, independent of whether the empirical first digits fit.
+
+## Review arguments checked against the tables
+
+- [QJSq](https://openreview.net/forum?id=4txVmLyDub&noteId=3YIp9slovH) asks to compare grids inside a common quantization algorithm. NF4, FP4 and HIGGS are suggested comparators. Comparing a grid change under nearest rounding to a different optimizer bundles two interventions. The reviewer’s alternative-base question motivates the invariance check above. [Table 5](https://openreview.net/pdf?id=4txVmLyDub#page=9) times offline conversion. Runtime lookup cost and inference throughput remain unknown.
+- [d1Rz](https://openreview.net/forum?id=4txVmLyDub&noteId=ezgrVlOzyk) challenges extending independent-product arguments to correlated trained weights, asks about storage format and layer scales and questions whether activation smoothing changes the premise. [Appendix A.3–5](https://openreview.net/pdf?id=4txVmLyDub#page=12) does cover several families, and [Table 3](https://openreview.net/pdf?id=4txVmLyDub#page=8) does include zero-shot LAMBADA despite the report’s contrary wording. Measure compliance again after smoothing and test whether its change predicts benefit. Overparameterization remains speculation.
+- [CdGX](https://openreview.net/forum?id=4txVmLyDub&noteId=C3wzP3DXOv) counts scale bits. With one 16-bit scale per eight values a nominal four-bit representation costs six bits per quantized weight before exceptions. Table 2 explicitly uses group eight for **both** local RTN and BenQ. Its literature rows require separate reconciliation. [Table 6](https://openreview.net/pdf?id=4txVmLyDub#page=15) reports Llama-2-7B WikiText perplexity of 5.9186 versus 5.9465 at group 128 but 6.7802 versus 6.0631 at 256, BenQ first. Qwen-7B LAMBADA falls from 38.75 to 32.56. The reviewer’s speed praise conflicts with Table 5, where converting Qwen-7B costs .92 versus .60 seconds. Compatibility with native four-bit formats is open.
+- [8AUi](https://openreview.net/forum?id=4txVmLyDub&noteId=naBV9EhkaA) questions novelty given existing logarithmic grids and common exclusions, the applicability of Hill, and the tiny differences in the [group-128 spacing ablation](https://openreview.net/pdf?id=4txVmLyDub#page=7). Qwen-7B-Chat changes from 9.15 to 9.12 while Llama-2-7B worsens from 5.71 to 5.76. Use paired uncertainty over text segments and a matched NF4 control.
+
+[Table 2](https://openreview.net/pdf?id=4txVmLyDub#page=8) does show a substantial Gemma-270M gain, 38.91 to 32.28 (the takeaway gives a conflicting 39.49 baseline). [Table 8](https://openreview.net/pdf?id=4txVmLyDub#page=16) shows BLOOM-560M at 44,689.24 versus RTN’s 306.04 at four bits. Group sizes are missing there. This is reason to investigate failure modes before inferring a small-model rule. The [chair](https://openreview.net/forum?id=4txVmLyDub&noteId=P2D92Osnem) notes four scores of two and no rebuttal. Retain a falsifiable predictor question and the conditional Gemma result. [Page 11](https://openreview.net/pdf?id=4txVmLyDub#page=11) discloses author LLM assistance in proofreading and code documentation or refactoring.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [QJSq](https://openreview.net/forum?id=4txVmLyDub&noteId=3YIp9slovH) | 70 | substantive | Separates codebook geometry from the optimizer and names alternative formats. Changing logarithm base alone leaves this grid unchanged. |
+| [d1Rz](https://openreview.net/forum?id=4txVmLyDub&noteId=ezgrVlOzyk) | 60 | mixed | Challenges the independence premise and asks how rescaling changes digit statistics. Overlooks the zero-shot table and broader family analysis. |
+| [CdGX](https://openreview.net/forum?id=4txVmLyDub&noteId=C3wzP3DXOv) | 70 | substantive | Computes conditional scale overhead and checks reported quality across tables. Misreads conversion timing and assumes an external group size. |
+| [8AUi](https://openreview.net/forum?id=4txVmLyDub&noteId=naBV9EhkaA) | 60 | substantive | Connects the missing NF4 control to the data-free prior claim and questions specific training assumptions. No estimate of statistical variability is supplied. |
+
+<!-- checked pages=1-16 reviews=all discussion=all -->

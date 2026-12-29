@@ -1,0 +1,14 @@
+{
+  "row": 35,
+  "id": "Q149",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "LowRA combines a compressed weight matrix with a trainable correction represented by two thin matrices. Their product has limited rank, which restricts how many independent directions it can change. The method chooses quantization thresholds, mappings and bit widths for the compressed weights. The initialization study also varies which part of the original matrix the correction represents before fine-tuning.\n\nAt initialization, the matrix supplied to the quantizer is the original weight minus any component already assigned to the adapter. After this matrix is rounded, subtracting the rounded weights from the original defines a new target for the adapter. Its leading singular directions provide the low-rank approximation. The methods differ in whether an adapter is already present when rounding occurs for the first time. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhou25ak/zhou25ak.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhou25ak/zhou25ak.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhou25ak/zhou25ak.pdf"
+  ]
+}

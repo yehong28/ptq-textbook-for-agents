@@ -1,0 +1,34 @@
+# Learning a PRECISE language for small-molecule binding
+Coverage | Paper: archived extracted text pp. 1–24 of 24 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 3 author responses, 1 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=SvvZIdo941) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=SvvZIdo941&noteId=M82ZuE9suB)
+
+## The representation claim and the evaluation claim
+
+The quantization here is a fixed index for inputs. [Section 2.3](https://openreview.net/pdf?id=SvvZIdo941#page=4) reuses 32,768 frozen CoNCISE codes learned with sequence-based interaction labels, then learns a projection into a geometry-based representation. This asks whether an index learned in one modality retains useful information when the query changes. A whole-object logistic head in [Appendix A](https://openreview.net/pdf?id=SvvZIdo941#page=14) serves a different endpoint from the local compatibility scores. [Section 2.6](https://openreview.net/pdf?id=SvvZIdo941#page=5) adds adaptive search in a separate embedding space. The retrieved pool depends on the code scores, whereas the later ranking depends on a downstream scorer. That distinction makes the experiment relevant to compression research even though it does not test weight PTQ.
+
+[Table 1](https://openreview.net/pdf?id=SvvZIdo941#page=6) reports PLINDER AUPR 0.663 versus CoNCISE 0.641 and AUROC 0.908 versus 0.892 using randomly paired negatives. [Table 2](https://openreview.net/pdf?id=SvvZIdo941#page=18) is a closer test of representation loss. Mean localization error changes from 4.18 to 4.27 on PLINDER and from 4.77 to 3.40 on Recent with codes. Variation is substantial, and [Appendix E](https://openreview.net/pdf?id=SvvZIdo941#page=19) says Recent lacked homology filtering. Near agreement on localization says little about ranking members that share a code. [Appendix B.3](https://openreview.net/pdf?id=SvvZIdo941#page=17) explicitly acknowledges ties.
+
+[Figure 4](https://openreview.net/pdf?id=SvvZIdo941#page=9) compares top-ten means under the same scorer that drove selection. Its 29/30 wins describe optimization of those particular scores. [Appendix F.2](https://openreview.net/pdf?id=SvvZIdo941#page=21) selects ten difficult examples by a competing method's weakest results. [Appendix H](https://openreview.net/pdf?id=SvvZIdo941#page=23) conditions its optimality argument on depth-dependent within-cluster score ranges and unrestricted expansion. A finite call budget lacks that guarantee. Neither proxy optimization nor this theorem validates the target outcome independently.
+
+## What changed during review
+
+- [xz52](https://openreview.net/forum?id=SvvZIdo941&noteId=85Ahw3yx27) recognizes the scaling result but catches that DrugCLIP's AUROC 0.771 and five-percent enrichment 8.69 match an ablation, whereas the full published model reports 0.8093 and 10.66. The [authors](https://openreview.net/forum?id=SvvZIdo941&noteId=MzaZtud2r1) say they used public weights and switch to published numbers, dropping the questionable Table 1 comparison in a revision. That addresses model identity while leaving mismatched information and execution conditions. They emphasize new input types relative to ConGLUDe and CoNCISE. Their RAD comparison changes the candidate pool, so it cannot establish an advantage for the search rule at fixed input.
+- [GvH2](https://openreview.net/forum?id=SvvZIdo941&noteId=viGZfUnHFi) distinguishes improving a chosen oracle from enrichment against independent activity labels. The [reply](https://openreview.net/forum?id=SvvZIdo941&noteId=X5T5rb04xg) discloses a batch-training update error. DUD-E AUROC changes from 0.766 in the submitted version to 0.884 after correction. Keep those estimates separate. On newly supplied LIT-PCBA, PRECISE trails ConGLUDe by little in AUROC, 64.50 versus 66.25 percent, yet by almost half in one-percent enrichment, 6.30 versus 12.25. The reviewer also caught two clustering baselines described on page 19 but missing in Table 6. The authors acknowledge that neither this control nor seed sensitivity was addressed.
+- [2ja3](https://openreview.net/forum?id=SvvZIdo941&noteId=WYCIjMPs2M) credits the two stages while asking about training-split alignment, component ablations, quantized space, direct continuous ConPLex embeddings, clearer exposition and enrichment. The [reply](https://openreview.net/forum?id=SvvZIdo941&noteId=roxDC0iNkl) points to the updated benchmarks and the no-code comparison. Those data do not establish a PLINDER retraining comparison. Table 2 uses full fingerprints for localization, so it cannot settle the proposed replacement. The [follow-up](https://openreview.net/forum?id=SvvZIdo941&noteId=u9SdBfTd1t) acknowledges the corrected comparisons but maintains the score over novelty and the harder benchmark.
+
+The [chair](https://openreview.net/forum?id=SvvZIdo941&noteId=0pcVhvOXev) also finds the evidence for new target classes inadequate. [Figure 3](https://openreview.net/pdf?id=SvvZIdo941#page=8) shows changes in the model's own scores under altered inputs, without independent evidence of successful ranking for those classes. The rebuttal's roughly 30-minute runtime lacks a reconciliation with page 8's 135-minute median on the 7B collection. [Page 10](https://openreview.net/pdf?id=SvvZIdo941#page=10) discloses author AI assistance for sentence polishing and shortening.
+
+## What survives for PTQ
+
+Frozen codes can support reuse across query types. Test that claim separately from any later search gain. For a compressed model ranking alternatives, report collisions at the decision boundary, early precision, and average ranking quality. Compare ranking on identical candidates before changing the retrieval pool. This paper illustrates how a corrected average metric can still conceal a consequential early-ranking deficit.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [2ja3](https://openreview.net/forum?id=SvvZIdo941&noteId=WYCIjMPs2M) | 60 | mixed | Proposes a specific continuous representation control and follows up on early enrichment. Leaves the requested analysis of code space underspecified. |
+| [GvH2](https://openreview.net/forum?id=SvvZIdo941&noteId=viGZfUnHFi) | 70 | substantive | Matches missing appendix baselines to the attribution question and asks for a harder benchmark with early enrichment. Search variability remains unmeasured. |
+| [xz52](https://openreview.net/forum?id=SvvZIdo941&noteId=85Ahw3yx27) | 70 | substantive | Identifies two exact ablation values and asks for a common-pool search comparison. Published replacements still differ in input assumptions. |
+
+<!-- checked pages=1-24 reviews=all discussion=all -->

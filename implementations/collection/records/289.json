@@ -1,0 +1,21 @@
+{
+  "row": 289,
+  "id": "Q238",
+  "repo": "https://github.com/sustech-nlp/PrinMix",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xiong26k/xiong26k.pdf",
+  "method": "Several specialist models can share the same underlying checkpoint. PRINMIX stores each specialist as an update to that checkpoint. A singular value decomposition writes the update as a sum of matrices, each formed from a pair of vectors and a scalar that determines its contribution. The method estimates rounding error at several precisions for each component and solves an integer allocation problem under a storage budget.\n\nFor each component the authors build a list of estimated reconstruction costs, one for each candidate width. The decision variables select exactly one entry from every list. One constraint limits total bits and another limits how many distinct widths can be active. The selected assignments minimize the sum of the estimated costs. The quantization step uses a reconstruction procedure based on GPTQ. [pp. 1–6](https://raw.githubusercontent.com/mlresearch/v306/main/assets/xiong26k/xiong26k.pdf#page=1)\n\n**Released implementation.** PRINMIX [computes one loss per rank and candidate width](https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/gptq.py#L396-L427) by summing the curvature-weighted reconstruction error and applying rank weights. In the [shared-width allocation](https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/quant.py#L545-L575), the storage charge counts both singular vectors and normalizes by the original matrix size. The [integer program](https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/find_bits.py#L10-L23) forces one choice per rank and caps the number of distinct choices through binary flags. When zero bits is offered and selected, it consumes one of those flags even though the [grouping pass](https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/find_bits.py#L30-L48) omits that rank from the represented factors.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xiong26k/xiong26k.pdf",
+    "https://github.com/sustech-nlp/PrinMix",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/xiong26k/xiong26k.pdf#page=1",
+    "https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/gptq.py#L396-L427",
+    "https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/quant.py#L545-L575",
+    "https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/find_bits.py#L10-L23",
+    "https://github.com/sustech-nlp/PrinMix/blob/9aea342d4b55d75bf5928941b051d00428f99a9c/find_bits.py#L30-L48"
+  ],
+  "revision": "9aea342d4b55d75bf5928941b051d00428f99a9c",
+  "checkout": "ptq/codebases/git-clones/sustech-nlp/PrinMix/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

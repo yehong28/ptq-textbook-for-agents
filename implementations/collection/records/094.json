@@ -1,0 +1,15 @@
+{
+  "row": 94,
+  "id": "IjduZQK8gM",
+  "repo": "https://github.com/prannaykaul/OrthoAdam",
+  "revision": "",
+  "checkout": "",
+  "status": "repo-only",
+  "evidence": "https://openreview.net/pdf?id=IjduZQK8gM",
+  "method": "The authors study two training changes and quantize the resulting checkpoints afterward. The first change concerns attention heads with little relevant information to retrieve. Standard softmax distributes one unit of probability over available keys, and the first key is visible to every query under causal masking. The proposed softmax-1 adds one to the denominator while keeping each numerator unchanged. Real keys can now receive very little total mass, as if the head also had a zero-logit key with zero value.\n\nThe second change concerns the coordinate system in which Adam tracks gradient moments. OrthoAdam samples a fixed random orthogonal matrix for each parameter vector. At each step it rotates the gradient, updates exponential averages of the gradient and its elementwise square, and applies bias correction. It divides the corrected first moment by the square root of the corrected second moment plus a small stabilizing constant in that rotated basis, then rotates the update back before changing the parameters. [Manuscript](https://openreview.net/pdf?id=IjduZQK8gM#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=IjduZQK8gM#page=4",
+    "https://openreview.net/pdf?id=IjduZQK8gM",
+    "https://github.com/prannaykaul/OrthoAdam"
+  ]
+}

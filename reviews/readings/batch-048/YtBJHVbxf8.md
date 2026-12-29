@@ -1,0 +1,22 @@
+# HEX | A guarantee about the mask has to reach the computation
+
+[Submission](https://openreview.net/pdf?id=YtBJHVbxf8#page=1) · [Rejected](https://openreview.net/forum?id=YtBJHVbxf8&noteId=LjwjHYtJ5b) · 15 extracted pages. Figures available as text and captions only.
+
+A [biregular token × channel graph](https://openreview.net/pdf?id=YtBJHVbxf8#page=4) spreads FP16 exceptions evenly. Union its entries with whole recent and high cumulative attention tokens, then [quantize the complement](https://openreview.net/pdf?id=YtBJHVbxf8#page=5). This preserves dense logical attention. [Append mode](https://openreview.net/pdf?id=YtBJHVbxf8#page=6) compresses every 96 tokens, leaving the unfinished block in FP16. Full mode revisits history. Ask where recovered precision comes from if an earlier low-bit coordinate becomes a protected exception. Retaining the original costs storage, promoting the rounded value preserves the earlier error.
+
+[4vS3](https://openreview.net/forum?id=YtBJHVbxf8&noteId=lqftNf9R07) locates the main gain in the older selector. From [Table 4](https://openreview.net/pdf?id=YtBJHVbxf8#page=9), expander alone adds 34.95 − 32.60 = 2.35 points at 3 bits. Added after H2O it gives 55.42 − 53.82 = 1.60. The [authors](https://openreview.net/forum?id=YtBJHVbxf8&noteId=pInObly6Cc) reasonably value those last points, which take the result past FP16. But the additive interaction is **−0.75**, and the 3-bit table lacks the 4-bit budget controls. At 4 bits expander alone scores 50.76, below quantization alone at 51.78 despite the prose. Neither sign settles usefulness. Hold the actual union size, row and column counts and selected tokens fixed. Rewire just the remaining exceptions, varying spectral gap across seeds. Measure the paired errors and margins.
+
+[Ph7w](https://openreview.net/forum?id=YtBJHVbxf8&noteId=orX8w37mLS) wants that missing connection. The [reply](https://openreview.net/forum?id=YtBJHVbxf8&noteId=qdNw3MYjA6) gives spectral gaps for changing shapes and confirms one run. [Table 5](https://openreview.net/pdf?id=YtBJHVbxf8#page=14) has no corresponding task column. More fundamentally, a mixing operation on the binary graph never appears in the forward pass. Take unchanged keys, an unprotected value with rounding error δ and a later query attending to that token with probability approaching one. With other values exact, the output error approaches δ regardless of the gap. The mask can diversify exposure without guaranteeing attenuation on every query.
+
+[LongBench](https://openreview.net/pdf?id=YtBJHVbxf8#page=8) gives 24.88 append and 24.97 full versus 24.90 FP16. Resolve the Llama-2 7B prose vs Llama-3 8B caption before interpreting hundredths. [5afY's long outputs](https://openreview.net/forum?id=YtBJHVbxf8&noteId=WwYARNCOQD) would stress repeated updates even at fixed prompt length. [Authors](https://openreview.net/forum?id=YtBJHVbxf8&noteId=f75QVF4FOj) lack that and wall time. [Mask generation](https://openreview.net/pdf?id=YtBJHVbxf8#page=14) is only one cost. Separate cache hit and miss, sparse gathering, dynamic selection, dequantization and periodic recompression. [Summary](https://openreview.net/forum?id=YtBJHVbxf8&noteId=Rj9g1421cc) describes planned fusion. [Chair](https://openreview.net/forum?id=YtBJHVbxf8&noteId=ldcprZil5j) keeps both attribution and measured speed open. [Table repair](https://openreview.net/forum?id=YtBJHVbxf8&noteId=PTitnlag0l) elicited no archived technical reassessment.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [xdPS](https://openreview.net/forum?id=YtBJHVbxf8&noteId=0Z3ist2oMI) | 50 | superficial | Identifies the three layout problems, acknowledged by authors. No technical evaluation or basis to attribute drafting. |
+| [Ph7w](https://openreview.net/forum?id=YtBJHVbxf8&noteId=orX8w37mLS) | 60 | substantive | Requests a gap-to-quality relationship and uncertainty, but overstates consistent gains and hardware support. |
+| [4vS3](https://openreview.net/forum?id=YtBJHVbxf8&noteId=lqftNf9R07) | 70 | substantive | Checks the conditional gain, cache miss path and shape in the drawing. N:M support is only one possible implementation. |
+| [5afY](https://openreview.net/forum?id=YtBJHVbxf8&noteId=WwYARNCOQD) | 60 | substantive | Distinguishes long outputs from prompts. Accepts the synergy interpretation with little further checking. |
+
+<!-- checked pages=1-15 reviews=all discussion=all -->

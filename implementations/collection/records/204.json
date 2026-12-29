@@ -1,0 +1,25 @@
+{
+  "row": 204,
+  "id": "Q101",
+  "repo": "https://github.com/cat538/MxMoE",
+  "revision": "a2b034d276acb1371c3b41954b7c538d4cafa09b",
+  "checkout": "ptq/codebases/git-clones/cat538/MxMoE/a2b034d276acb1371c3b41954b7c538d4cafa09b",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v267/main/assets/duanmu25a/duanmu25a.pdf#page=1",
+  "method": "MxMoE assigns different precisions to the linear operations inside a mixture of experts. It uses the sensitivity of the parameters, the number of tokens routed to each expert and the capabilities of the hardware to select weight and activation formats. It generates kernels that can run matrix products of different precisions in parallel.\n\nThe allocator estimates intermediate output error for each expert block and execution time from previously profiled costs of individual matrix tiles. An integer program chooses supported formats and tile configurations under a memory limit on the weights. The objective combines the error and time estimates with adjustable exponents. Once the formats are assigned, the authors apply randomized Hadamard transformations and use GPTQ on the weights. [Manuscript, pp. 1, 3–8](https://raw.githubusercontent.com/mlresearch/v267/main/assets/duanmu25a/duanmu25a.pdf#page=1)\n\n**Released implementation.** MxMoE dispatches to distinct model and layer solvers. The model-wide objective sums calibration losses, while the layer solver can combine loss and runtime [solver selection](https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L627-L633) [model objective](https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L146-L169). In the per-matrix branch of the layer solver, an interior trade-off weight gives a weighted sum of logarithms of total loss and predicted time. The memory bound uses weight bits and expert sizes, and the gate and up projections must select the same strategy [joint objective and constraints](https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L318-L379). Runtime estimates multiply a profiled cost by the tile count, and setting the loss weight to one bypasses the profile entirely [time estimator](https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L518-L542) [loss-only branch](https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L252-L259).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/duanmu25a/duanmu25a.pdf",
+    "data/quant_conferences/101.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/cat538/MxMoE",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/duanmu25a/duanmu25a.pdf#page=1",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L119-L166",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L627-L633",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L146-L169",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L318-L379",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L518-L542",
+    "https://github.com/cat538/MxMoE/blob/a2b034d276acb1371c3b41954b7c538d4cafa09b/mxmoe/quant/bits_solver.py#L252-L259"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

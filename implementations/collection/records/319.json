@@ -1,0 +1,21 @@
+{
+  "row": 319,
+  "id": "OL44KtasKc",
+  "repo": "https://github.com/thu-ml/SageAttention",
+  "evidence": "https://openreview.net/pdf?id=OL44KtasKc",
+  "method": "SageAttention computes an attention tile in two stages. Before forming query–key scores, it subtracts the mean key vector across tokens from every key. For any query this subtracts the same scalar from every logit, so softmax gives the same probabilities in exact arithmetic. Centering removes a large shared component that would otherwise consume much of the quantizer’s range.\n\nThe kernel scales queries by the inverse square root of the head dimension and converts queries and centered keys to INT8. A scale for each token or block comes from its absolute maximum divided by 127. The kernel multiplies the integer tiles, restores the two scales and updates the online softmax in full precision.\n\nFor the second product, one implementation multiplies the unnormalized attention weights by the values in FP16 with FP16 accumulation. A faster variant converts the exponentials to INT8 using a fixed step of 1/127 and quantizes values by channel. The adaptive scheme tests output cosine similarity on example inputs and assigns the latter variant to layers exceeding 99.8% similarity, keeping the FP16 product elsewhere. [pp. 4–7](https://openreview.net/pdf?id=OL44KtasKc#page=4)\n\n**Released implementation.** In the original SageAttention [INT8 query–key and FP16 value path](https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L282-L317), smoothing computes one mean key per KV head across sequence positions. The [Triton quantizer](https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_block.py#L39-L54) subtracts this mean and uses an absolute maximum divided by 127, with default blocks of 128 queries and 64 keys. The [query scale](https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_block.py#L75-L99) incorporates the attention scale and a conversion to base-two exponentials. Centering shifts every score for a given query equally, which preserves exact softmax probabilities but changes their log normalizer. The [return path](https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L332-L335) compensates for that shift when the caller requests log-sum-exp.",
+  "sources": [
+    "https://openreview.net/pdf?id=OL44KtasKc",
+    "https://github.com/thu-ml/SageAttention",
+    "https://openreview.net/pdf?id=OL44KtasKc#page=4",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L282-L317",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_block.py#L39-L54",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_block.py#L75-L99",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L332-L335"
+  ],
+  "revision": "eed55afe8c3213a2e32a7d6aec150fd79d6e49f5",
+  "checkout": "ptq/codebases/git-clones/thu-ml/SageAttention/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

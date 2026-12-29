@@ -1,0 +1,15 @@
+{
+  "row": 208,
+  "id": "Q127",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "MatQuant stores several precisions in one integer. Keeping only the leading bits gives a coarser version of the same weight, so an update to those bits changes several models simultaneously. In the distillation variant, the model using all eight bits supplies a target distribution over next tokens for the lower-precision versions of itself.\n\nThe lower-precision view is computed by scaling down the widest integer by a power of two, rounding and clipping it to the smaller integer range, then restoring the scale. Losses for several such views can be evaluated against the same underlying weights. With OmniQuant the learned variables include auxiliary scaling and shifting parameters fitted to the reconstruction error in each layer. Quantization-aware training updates the model weights themselves. [Manuscript, pp. 1, 4, 8](https://raw.githubusercontent.com/mlresearch/v267/main/assets/nair25a/nair25a.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nair25a/nair25a.pdf",
+    "data/quant_conferences/127.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

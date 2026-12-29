@@ -1,0 +1,22 @@
+{
+  "row": 135,
+  "id": "7QZanjCD6M",
+  "repo": "https://github.com/XIANGLONGYAN/PT2-LLM",
+  "evidence": "https://openreview.net/pdf?id=7QZanjCD6M",
+  "method": "PT²-LLM fits three equally spaced weight values whose middle value can move away from zero. Within each row of a block it begins at the row mean, subtracts that mean and sets a threshold at 0.75 times the mean absolute centered weight. Entries inside the threshold take the middle code. The others take the outer code of the corresponding sign.\n\nThe method alternates two operations. With codes fixed, it regresses the original weights on their ternary labels and a constant, giving a scale and shift from a two-variable least-squares system. With those parameters fixed, it assigns each weight to its nearest level. Once the codes stabilize, it freezes them and solves once more for scale and shift, this time minimizing squared output error on calibration activations. The input second moments now enter the equations.\n\nGPTQ error compensation changes the columns awaiting quantization. To form the next block the authors average the remaining columns and select those with the highest cosine similarity to that mean. The corresponding input features follow the same permutation. [pp. 4–6](https://openreview.net/pdf?id=7QZanjCD6M#page=4)\n\n**Released implementation.** When structural reordering is enabled, [PT²-LLM skips down projections](https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/quantize.py#L204-L230) named with `fc2` or `mlp.down_proj`. Other projections [select each new block](https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/gptq_ssr.py#L293-L329) by ranking remaining [normalized columns against their mean](https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/gptq_ssr.py#L104-L125) and permute the input statistics consistently. The full ATQ routine [alternates a closed-form scale and offset fit with ternary reassignment](https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/quantizer.py#L72-L95) until the codes stabilize or 100 rounds elapse. It then [holds the codes fixed and refits against the block input Gram matrix](https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/quantizer.py#L107-L161) in double precision. A NaN in either proposed parameter vector makes the whole call fall back to its preceding fit.",
+  "sources": [
+    "https://openreview.net/pdf?id=7QZanjCD6M",
+    "https://github.com/XIANGLONGYAN/PT2-LLM",
+    "https://openreview.net/pdf?id=7QZanjCD6M#page=4",
+    "https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/quantize.py#L204-L230",
+    "https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/gptq_ssr.py#L293-L329",
+    "https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/gptq_ssr.py#L104-L125",
+    "https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/quantizer.py#L72-L95",
+    "https://github.com/XIANGLONGYAN/PT2-LLM/blob/9e943e68bdb27469929a4fe7e5720926b9d952d7/pt2_llm/quantizer.py#L107-L161"
+  ],
+  "revision": "9e943e68bdb27469929a4fe7e5720926b9d952d7",
+  "checkout": "ptq/codebases/git-clones/XIANGLONGYAN/PT2-LLM/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

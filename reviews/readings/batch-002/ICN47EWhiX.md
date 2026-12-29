@@ -1,0 +1,35 @@
+# RetryPrec — Precision as a Retry-Time Resource under an External Verifier
+
+Coverage | Paper: pp. 1–42, all extracted text including references and appendices through Table 35. Later tables are reported via discussion | Reviews: 3/3 | Discussion: 2/2 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · ICN47EWhiX](https://openreview.net/pdf?id=ICN47EWhiX) · [Reject](https://openreview.net/forum?id=ICN47EWhiX&noteId=5gBYCkMqLl)
+
+## What can a failure tell us?
+
+A quantized model L and its BF16 original H have different probabilities of passing a verifier on each problem. After two failures of L, deployment faces a different population. [Table 18, p. 31](https://openreview.net/pdf?id=ICN47EWhiX#page=31) estimates that on Qwen2.5-32B GPTQ-W4 code, L's pass probability drops from 0.514 overall to 0.129 among survivors. H drops from 0.554 to 0.237. Even after paying for the switch, H now has a higher conditional pass probability per second, 0.0328 versus 0.0295.
+
+[Equations 1–3](https://openreview.net/pdf?id=ICN47EWhiX#page=3) assume independent restarts given a problem and perfect verification. Exchanging L for H changes coverage by the average of the probability of reaching that attempt times the per-problem advantage of H. The covariance between these factors explains what two population means miss. A policy seeing only failures follows the same sequence until success. Reordering identical counts leaves solve probability unchanged and blocking minimizes scheduled switches. [Proposition 4 and Appendix B](https://openreview.net/pdf?id=ICN47EWhiX#page=20) concern a cap on scheduled cost. Expected early-stop time depends on order. RetryPrec enumerates integer counts on held-out data using the fraction of subsets of attempts containing only failures, unbiased for a fixed block size up to the sample count. The first crossing in marginal yield need not give the best feasible counts.
+
+[Appendix C, Table 6](https://openreview.net/pdf?id=ICN47EWhiX#page=24) is the cleanest intuition. Half the problems favor L by 0.9 to 0.1 and half reverse those probabilities. With two equal-cost attempts, repeating either solves 59%, switching solves 91%, and choosing the right pure model per problem solves 99%. Mixing adds **zero** to that oracle. The authors' reported criterion for additional mixing value passes only 3 of 12 settings, below the required eight. The distinct twelve settings in [Table 8](https://openreview.net/pdf?id=ICN47EWhiX#page=25) show an average 2.49-point gain over the better fixed schedule per setting, versus 6.06 points available with perfect information.
+
+## Why the most useful comparison was in the appendix
+
+* [GURd](https://openreview.net/forum?id=ICN47EWhiX&noteId=e7B7WNeICT) found that [Table 31](https://openreview.net/pdf?id=ICN47EWhiX#page=39) already shows low precision alone at temperature 1.3 beating the proposed 0.7 schedule across all four 32B families with lower expected stopping time. Code goes from 75.55 to 77.51 and math from 76.72 to 81.36. [Table 1](https://openreview.net/pdf?id=ICN47EWhiX#page=7) uses 1.0 as the temperature comparator. The reviewer also asked why OSCA could allocate only within a precision, how extra switches changed scores at identical counts and prices, why speculative decoding saved time only in the combined experiment, and where problems and verifiers came from. [Their follow-up](https://openreview.net/forum?id=ICN47EWhiX&noteId=D9yGDaB2pd) accepts most accounting clarifications and reports corrected 1.3 results of 82.62 versus 80.54 fixed low and 81.52 strongest comparator. Giving OSCA the same choices leaves a 1.31–1.79 point edge under limited calibration, shrinking to 0.08 with an interval spanning zero at 64 samples. The plausible contribution shifts to estimation with little data. The reviewer retained concerns about deliberately balanced difficulty, memory and novelty. The underlying revised tables are outside this manuscript copy.
+* [ts2E](https://openreview.net/forum?id=ICN47EWhiX&noteId=QlooUlfm8e) questioned randomness, longer quantized reasoning traces, temperatures and parallel candidates. [Section 5](https://openreview.net/pdf?id=ICN47EWhiX#page=6) uses disjoint calibration and evaluation problems, 64 attempts per configuration and paired problem bootstraps. [Table 26](https://openreview.net/pdf?id=ICN47EWhiX#page=36) has 33 of 36 intervals covering zero against the best alternative per setting. These comparisons and the temperature rerun address only part of the concern. Neither a fixed price per attempt nor matching the number of calls establishes tail latency under parallel generation. No dedicated reply is archived.
+* [unom](https://openreview.net/forum?id=ICN47EWhiX&noteId=6D8cuWTyFd) wanted plain definitions, a policy under a memory charge and calibration in the budget. [Table 22](https://openreview.net/pdf?id=ICN47EWhiX#page=34) affords 19 low attempts alone versus two low and one high with both checkpoints resident. Keeping L wins, and varying its temperature does better still. The [authors' response](https://openreview.net/forum?id=ICN47EWhiX&noteId=uQDOKvVePA) rewrites the definitions, reports 0.44–0.54 points with staged or separate residency and 0.61–0.81 for an entropy-based adaptive variant under memory-time. Entropy introduces information beyond the theorem's policy class. The authors also report retaining the average advantage after spreading a smaller calibration over 25,000 problems. [Table 11](https://openreview.net/pdf?id=ICN47EWhiX#page=27) puts its code cost at 11,796 seconds, or 2.36 seconds per request at 5,000. The [chair](https://openreview.net/forum?id=ICN47EWhiX&noteId=FrlQzLl3ad) still sees evaluation and novelty gaps.
+
+## Reusable test
+
+Give the closest existing allocator **the same actions, temperature grid, data and prices**. Vary the calibration count while holding evaluation attempts independent. If the gain disappears as data grow, measure the sample savings needed to reach a fixed accuracy. Then replay actual variable-length requests under the intended memory and concurrency limits. This keeps the selection insight useful even if switching is economically unattractive.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [GURd](https://openreview.net/forum?id=ICN47EWhiX&noteId=e7B7WNeICT) | 80 | substantive | Recovers a cheaper winning temperature from Table 31 across all four families and reconsiders the remaining contribution after discussion. |
+| [ts2E](https://openreview.net/forum?id=ICN47EWhiX&noteId=QlooUlfm8e) | 60 | substantive | Relates sampling variability and longer reasoning to the retry comparison. Some safeguards are already documented. |
+| [unom](https://openreview.net/forum?id=ICN47EWhiX&noteId=6D8cuWTyFd) | 70 | substantive | Charges for memory and calibration and asks what policy would survive the resulting change in affordable attempts. |
+
+<!-- checked pages=1-42 reviews=all discussion=all -->

@@ -1,0 +1,23 @@
+{
+  "row": 222,
+  "id": "rAcgDBdKnP",
+  "repo": "https://github.com/BrotherHappy/OSTQuant",
+  "revision": "ab64362da147291612d077accaab5d3ed7b508b6",
+  "checkout": "ptq/codebases/git-clones/BrotherHappy/OSTQuant/ab64362da147291612d077accaab5d3ed7b508b6",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=rAcgDBdKnP#page=1",
+  "method": "OSTQuant starts from a geometric description of quantization difficulty. The authors approximate a distribution by a covariance ellipsoid and compare its volume with that of a cube whose side spans the largest quantization range. Rotating the ellipsoid can reduce extreme coordinates while preserving its volume. Channel scaling can also change the relative lengths of its axes.\n\nFor two consecutive linear maps, the authors multiply the first by an orthogonal matrix and a diagonal scale. They premultiply the second by the inverse product, a reciprocal scale followed by the transposed rotation. The factors cancel in full precision, but separately rounding the transformed operands changes their product. A shared rotation follows the residual stream from the embeddings. The authors initialize it from the covariance eigenvectors of weights receiving residual inputs and a normalized Hadamard matrix. Scales start at one.\n\nWithin attention, each head has a paired transformation on its value and output projections. Queries and keys also receive a common Hadamard transform after rotary position encoding. The authors freeze the original network and optimize transformations end to end using RiemannAdam. Their KL-Top loss keeps only the Kullback–Leibler divergence terms for the tokens assigned highest probability by the original model. [pp. 4–8](https://openreview.net/pdf?id=rAcgDBdKnP#page=4)\n\n**Released implementation.** `rotate_smooth_train` disables the generation cache for fitting, builds tokenized train/evaluation data, invokes `MyTrainer` and filters the exported state dictionary to the transform parameters. Separate switches enable smoothing at the Q/K, output/value and feed-forward interfaces. A result reported with one placement need not represent every supported placement. [quant/ost_train.py, lines 25–73](https://github.com/BrotherHappy/OSTQuant/blob/ab64362da147291612d077accaab5d3ed7b508b6/quant/ost_train.py#L25-L73)",
+  "sources": [
+    "https://openreview.net/pdf?id=rAcgDBdKnP",
+    "tmp/ptq_papers/rAcgDBdKnP.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/BrotherHappy/OSTQuant",
+    "https://openreview.net/pdf?id=rAcgDBdKnP#page=1",
+    "https://github.com/BrotherHappy/OSTQuant/blob/ab64362da147291612d077accaab5d3ed7b508b6/quant/ost_train.py#L25-L73",
+    "https://github.com/BrotherHappy/OSTQuant/blob/ab64362da147291612d077accaab5d3ed7b508b6/quant/ost_train.py#L39-L60",
+    "https://github.com/BrotherHappy/OSTQuant/blob/ab64362da147291612d077accaab5d3ed7b508b6/quant/trainer.py#L76-L97",
+    "https://github.com/BrotherHappy/OSTQuant/blob/ab64362da147291612d077accaab5d3ed7b508b6/quant/trainer.py#L56-L74"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

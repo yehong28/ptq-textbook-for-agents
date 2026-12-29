@@ -1,0 +1,23 @@
+{
+  "row": 156,
+  "id": "Q503",
+  "repo": "https://github.com/lems-svd/lems",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf",
+  "method": "A low-rank replacement for a linear projection uses two smaller matrices. The choice of rank determines how many parameters the pair costs, and the choice of directions determines what information survives. Thoma and colleagues estimate two matrices of second moments, one from the input vectors and one from the loss gradients at the projection output. Each token contributes an outer product to each estimate. The Kronecker product of these two estimates approximates the layer’s Fisher information matrix.\n\nKFAC-SVD multiplies the weights on the left and right by square roots of the gradient and input factors, respectively. It truncates the singular value decomposition in these coordinates, reverses the transformations and splits the retained singular values evenly between the two factors using their square roots. The bias stays fixed.\n\nLayer-Wise Error Model Search (LEMS) scores ranks by the discarded share of the sum of squared singular values. For each layer, the authors compress it alone at one reference setting and rescale its entire curve using the resulting Kullback–Leibler divergence between model outputs. A depth penalty raises the cost of errors in earlier blocks. An integer program picks one option per layer to minimize summed cost under a parameter budget. The authors then apply activation-aware weight quantization (AWQ) to the decomposition in their BitStack comparison. [pp. 3–6](https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf#page=3) · [pp. 23–24](https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf#page=23)\n\n**Released implementation.** LEMS [weights each candidate’s sensitivity by depth](https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/search/lems.py#L176-L203) and adds a full-size, zero-error option for each layer. The [integer program](https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/search/lems.py#L456-L482) selects exactly one option per layer under a total size ceiling, with an optional lower bound of 97% of the target. KFAC-SVD [forms separate input and output-gradient Gram matrices](https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/factorization/kfac_svd.py#L69-L89). With the [whitening correction enabled](https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/factorization/kfac_svd.py#L256-L277), the left transform and its inverse are transposed before factorization. The [authors’ revision note](https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/README.md#L30-L32) attributes the paper’s original 15% average perplexity improvement to the earlier convention and reports 19% after rerunning with the fix.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf",
+    "https://github.com/lems-svd/lems",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/thoma26a/thoma26a.pdf#page=23",
+    "https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/search/lems.py#L176-L203",
+    "https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/search/lems.py#L456-L482",
+    "https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/factorization/kfac_svd.py#L69-L89",
+    "https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/compression/factorization/kfac_svd.py#L256-L277",
+    "https://github.com/lems-svd/lems/blob/6374320ce4b7ae697d975264b778b82940abc163/README.md#L30-L32"
+  ],
+  "revision": "6374320ce4b7ae697d975264b778b82940abc163",
+  "checkout": "ptq/codebases/git-clones/lems-svd/lems/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

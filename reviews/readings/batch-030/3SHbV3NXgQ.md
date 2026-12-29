@@ -1,0 +1,35 @@
+# Invariant Geodesic Trajectory for Neural Machine Translation — Flow Matching on Sequence Manifolds
+
+Coverage | Paper: pp. 1–19, all extracted text including references, through Appendix G. The revised manuscript v9 and code are described in the thread or submission, outside this extracted text | Reviews: 3/3 | Discussion: 11/11 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · 3SHbV3NXgQ](https://openreview.net/pdf?id=3SHbV3NXgQ) · [Reject](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=D33J1zxHx0)
+
+## What projects into the vocabulary?
+
+This is neural translation. The projective quantizer produces vocabulary logits, so the transferable lesson concerns attribution. [Sections 3.1–3.3](https://openreview.net/pdf?id=3SHbV3NXgQ#page=4) and [Appendix A.2–3](https://openreview.net/pdf?id=3SHbV3NXgQ#page=13) trace a piecewise geodesic through ordered encoder states, integrate an ODE to get a fixed-width vector Ψ and gate each decoder layer with it. Training aligns source and target by normalized progress and fits a velocity field and auxiliary token predictors. [Algorithm 5](https://openreview.net/pdf?id=3SHbV3NXgQ#page=16) decodes with cross-attention and Ψ alone. [Appendix F](https://openreview.net/pdf?id=3SHbV3NXgQ#page=18) reports that uncapped auxiliary logits reach absolute magnitude 51 by step 120, and even capped fusion can collapse by epoch three. This is evidence against the tested fusion rule. Leave-one-loss-out training with the auxiliary head always absent at inference cannot by itself establish why fusion fails.
+
+The [abstract](https://openreview.net/pdf?id=3SHbV3NXgQ#page=1) and [conclusion](https://openreview.net/pdf?id=3SHbV3NXgQ#page=9) overstate superiority. [Table 5](https://openreview.net/pdf?id=3SHbV3NXgQ#page=18) gives 23.4 versus 20.3 on News Commentary, yet on full WMT16 the deep Transformer scores 28.4 versus 27.2 here. [Table 3](https://openreview.net/pdf?id=3SHbV3NXgQ#page=7) shows higher scores for FastDiSS on all three listed datasets. [Table 4](https://openreview.net/pdf?id=3SHbV3NXgQ#page=8) tests the smaller 238k News Commentary split, despite referring back to a 4.5M full-split table. Removing Phase B sets two coefficients to zero, and dropping both B and C costs less than dropping B alone across all three panels. Components can interact.
+
+## What the reviews changed
+
+[Tgmj](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=f2bncOU5sd) liked avoiding parsers but separated three questions. Does the whole pipeline translate better, does changing geometry matter, and does a curve through consecutive tokens actually represent hierarchical relations? The [authors' revised explanation](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=iT6D2kAa1J) invokes how trees **can** be embedded. Their [matched flat version](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=uezOiZj5JZ) is stronger evidence. Keeping the ODE, gate, heads, weights, seed and protocol while replacing geometric operations costs 0.96, 1.46 and 0.73 SacreBLEU on three benchmarks. It also beats the plain model where compared. The [additive attribution](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=RZjC2o2x0h) overreaches. Comparing flat full training with curved CE-only changes both geometry and objectives. Run both training objectives in both spaces and estimate the interaction.
+
+The [fitted syntax probe](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=zeKKyDgHd2) recovers dependency edges at 61.6 versus 59.1 for flat and 57.9 for vanilla, with untrained and positional controls below. The [sentiment probe](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=uXLijBCoH7) also improves. A learned 64-dimensional map can decode structure from waypoint states without the untransformed curve's radial dips matching parse depth. Test raw distances and dips against gold structure after conditioning on token distance. Then perturb the hypothesized feature while preserving context and measure translation on reordering examples.
+
+[Br8Y](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=mt8qPpNnWM) explicitly limits their expertise and focuses on missing definitions, architecture walkthrough, implementation details and highlighting. The [response](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=9fYUnVgtsh) describes moving definitions up front and linking equations to blocks. [Another reply](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=OWJSaNS0zn) fixes bolding while keeping settings in the appendix. The original has substantive ambiguities. [Eq. 9](https://openreview.net/pdf?id=3SHbV3NXgQ#page=5) describes gradients via Ψ, while [Algorithm 1](https://openreview.net/pdf?id=3SHbV3NXgQ#page=15) labels Ψ detached. Algorithm 3 computes velocity loss before detachment. [Page 4](https://openreview.net/pdf?id=3SHbV3NXgQ#page=4) describes integration at inference despite Algorithm 5 omitting it. A gradient trace and an inference trace would clarify both.
+
+[EXaC](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=lRNManfqC1) proposed the flat counterpart and a language with stronger word-order divergence. The [authors cite new probes](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=phStIrRsgl), [existing German and Vietnamese reorderings](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=Rqejk2UD75) and [unrestricted decoder attention](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=o8xf82mhOO). English–Japanese remained planned. [EXaC accepted the flat control](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=bILGTfz7Ok), retained the other concerns and kept the score. The [chair](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=gJySerriq1) credited the controls but still sought mechanism, stress testing and clarity. No revised Br8Y note is archived.
+
+## Transfer
+
+For PTQ, retain the solver, tuning, loss and parameter count in a replacement control. If performance moves, test whether the proposed feature is recoverable, actually used, and helpful on examples where the explanation predicts a large effect. Each requires different evidence. [The manuscript discloses AI assistance](https://openreview.net/pdf?id=3SHbV3NXgQ#page=10) with mathematical claims, proofs, literature, methods feedback and drafting, and excludes translation.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer Tgmj](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=f2bncOU5sd) | 60 | substantive | Separates module additions from the geometry and the hierarchy claim. No archived reaction to the new probes. |
+| [Reviewer Br8Y](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=mt8qPpNnWM) | 60 | mixed | Self-limits the technical assessment and identifies misplaced essentials and table emphasis. Does not resolve the conflicting algorithm descriptions. |
+| [Reviewer EXaC](https://openreview.net/forum?id=3SHbV3NXgQ&noteId=lRNManfqC1) | 70 | substantive | Requests a flat counterpart, credits it specifically, and maintains a separate concern about strong reordering. No independent replication. |
+
+<!-- checked pages=1-19 reviews=all discussion=all -->

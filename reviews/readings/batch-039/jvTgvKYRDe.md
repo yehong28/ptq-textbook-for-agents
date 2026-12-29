@@ -1,0 +1,34 @@
+# Counterfactual Fragility Certificates for Tabular Classifications: Guarantees and Limits
+Coverage | Paper: archived extracted text pp. 1–12 of 12 through references. Cited separate supplement unavailable. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 0 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=jvTgvKYRDe) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=jvTgvKYRDe&noteId=rRbtGEgQCZ)
+
+## Which guarantee does the certificate buy?
+
+The authors separate three questions that are easy to conflate. Was a finite stress test faithfully executed? Does it predict fragility on fresh draws? Does allocating a scarce repair to the highest-scoring cases help? Here quantization means replacing tabular fields with training-decile midpoints in a withheld failure mechanism. This paper offers an experimental analogy to PTQ.
+
+[Sections 3.1–3.2](https://openreview.net/pdf?id=jvTgvKYRDe#page=3) fix field groups, baseline, budget, perturbations and tie policy. The log margin stays anchored to the original class even after a confident flip. Each greedy removal recomputes the remaining marginal losses. Separately, each group receives five levels each of attenuation, dropout and noise. [Eq. 7](https://openreview.net/pdf?id=jvTgvKYRDe#page=4) equally weights running maximum collapse averaged along the path, worst declared collapse and a term rewarding low-cost flips. The [verifier](https://openreview.net/pdf?id=jvTgvKYRDe#page=5) recomputes all required tests and candidate comparisons, catching omissions at full cost. The hash names metadata and cannot establish authenticity or precommitment. For known affine scores and fixed replacements, sorting positive lost margins separately for each rival gives the exact minimum flip depth. That result does not extend to nonlinear models or arbitrary degradations.
+
+[Sections 4–5](https://openreview.net/pdf?id=jvTgvKYRDe#page=6) audit up to 500 high-confidence rows per unit across seven datasets, eight classifiers and three seeds. The comparator spends the same removal queries on random subsets, keeping the graded branch and three-term summary. In-family brittleness means any flip or at least 50% collapse in 30 fresh draws. The paired adaptive-minus-random AUROC difference is +0.0001 [−0.0054, 0.0063], and −0.0040 [−0.0089, 0.0004] for withheld donor and quantization failures. Similar performance here cannot establish equivalence.
+
+## Review and record check
+
+- [DRcT](https://openreview.net/forum?id=jvTgvKYRDe&noteId=JM6cSmcAMA) questions technical distinctness, the usefulness of held-out patterns, and how the opening stress test could establish the value of checking the input. The latter needs [§5.1](https://openreview.net/pdf?id=jvTgvKYRDe#page=9). Reconstructing required tests can catch a producer reporting only favorable ones, though the reviewer is right to ask what this adds to a reproducible complete pipeline. Held-out draws from a known family and withheld mechanisms answer different questions.
+- [eXq5](https://openreview.net/forum?id=jvTgvKYRDe&noteId=HdylZCwOOB) values prespecification and transparent nulls but sees little practical justification given the comparisons. The criticism of reused notation for groups and signed benefit and abrupt caveats matters here. Replaying a mathematical affine solver with rational arithmetic is different from guaranteeing every deployed floating-point decision. A useful benchmark can expose that boundary even while its ranker loses.
+- [T4AB](https://openreview.net/forum?id=jvTgvKYRDe&noteId=TrWHQNTDQA) praises the falsifiable comparator and inclusion of harmful reviews, asks for interacting failures, sensitivity to budget, weights and baseline, explanation rankers, newer models, restricted prevalence, charged probes and a verifier threat model. [Page 7](https://openreview.net/pdf?id=jvTgvKYRDe#page=7) charges both methods the same coordinate and direction probes. [Table 1](https://openreview.net/pdf?id=jvTgvKYRDe#page=8) supports skepticism about extra score terms. Path area alone reaches 0.7758 versus full 0.7743, with the difference unresolved. Maximum-only adaptive loses to random by 0.0368 [−0.0774, −0.0022]. The review calls this the only significant contrast, yet adaptive versus fixed order also excludes zero, +0.0073 [0.0019, 0.0131]. Both are exploratory without multiplicity adjustment. Six missed Covertype flips within budget implicate the search path even when a feasible subset exists.
+
+[The chair](https://openreview.net/forum?id=jvTgvKYRDe&noteId=qNBa61J397) describes a rebuttal with sensitivity studies, explanation comparisons, TabNet and more ablations, but still finds limited incremental value over reproducible audits and established affine reasoning. The archive contains no corresponding responses. The submitted text ends at references and cites a separate supplement S1–S7, including proofs and evaluation details. Its contents and the later additions cannot be independently checked here. [Page 10](https://openreview.net/pdf?id=jvTgvKYRDe#page=10) discloses author use of Codex for formatting.
+
+## Apply this to precision restoration
+
+On [observed errors](https://openreview.net/pdf?id=jvTgvKYRDe#page=8) the fragility score yields 0.5605 versus confidence deficit 0.6903 AUROC. In the separate [five-dataset restoration study](https://openreview.net/pdf?id=jvTgvKYRDe#page=9) at 10% review, learned CFC-U averts 2.359 net errors per hundred versus matched MC-U 2.329 and raw confidence 2.607. Both prespecified adjusted comparisons include zero. For a PTQ rescue policy, log the actual change in correctness from restoring precision, including harms and no-ops. Compare a conditional search to a fixed ranking **and** equal-cost random subsets. A win over the first can coexist with a tie against the second.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [DRcT](https://openreview.net/forum?id=jvTgvKYRDe&noteId=JM6cSmcAMA) | 50 | mixed | Identifies a real gap between the opening review question and the later intervention. Largely leaves held-out draws and withheld mechanisms conflated. |
+| [eXq5](https://openreview.net/forum?id=jvTgvKYRDe&noteId=HdylZCwOOB) | 60 | mixed | Checks the reused notation and the lack of a ranking gain against the stated conclusion. Gives little analysis of the separate audit guarantee. |
+| [T4AB](https://openreview.net/forum?id=jvTgvKYRDe&noteId=TrWHQNTDQA) | 70 | substantive | Cross-checks multiple component effects and query charges and proposes a prevalence restriction. Misses the fixed-order interval excluding zero and overreads a small unresolved score gap. |
+
+<!-- checked pages=1-12 reviews=all discussion=all -->

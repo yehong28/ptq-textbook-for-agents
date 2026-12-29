@@ -1,0 +1,99 @@
+you have a file from a colleague who has gone home for the weekend you have the eight weights she intended to send so you run an easy test feed the layer eight ones the expected answer is your decoder gives
+monday morning she tells you that you read every group of four weights backwards
+how could your test have passed
+here is the whole file each pair of characters represents a byte written in hexadecimal each digit counts from to with a through f standing for through
+the first byte a is in binary it is we know how to read four weights from a byte in chapter we started at the left end this writer started at the right
+the writer uses three symbols and subtract from each code to recover the symbol code is reserved if you find it stop and check the file
+reading from the right gives reading from the left gives either way the sum is an input of all ones asks for a sum it has no way to ask about order
+the first two bytes contain eight symbols the next two contain another eight the writer calls each of these lists a plane to get one weight read the corresponding symbol from each plane multiply each by its own scale and add
+the last four bytes store the two scales each is a bit floating point number with the low byte first the pairs c and give and the companion program uses an ordinary binary reader to recover them
+the first weight is work down the two lists in parallel
+now you can catch the mistake with a single new test feed a into the first position and zeros everywhere else the correct result is the backward reader puts the fourth weight first and returns
+testing with each of the eight single position inputs would recover the entire row we learned the reason in chapter for an arbitrary real valued row our inputs have to span every direction if we want to detect every possible change
+two three way choices give nine possible pairs does a weight cost four bits a little over three bits or eight bits
+try counting the strings we could store three bits can distinguish eight possibilities four bits can distinguish sixteen for a single pair to have its own fixed slot we need four bits that is what the writer used
+now put five pairs together they have possible settings a bit number has settings we could number the five pair blocks and spend bits per weight on symbols the decoder would have to pull a requested pair out of a larger number
+as the blocks get longer the smallest fixed cost per pair approaches log about bits this counts possibilities our file still spends four bits on symbols it spends another four per weight on scales since it splits their bits across only eight weights
+what happens if we change the two scales to and we can still write all nine pairs but their sums can only be or three different pairs now mean zero
+count the choices the writer can make the values the reader can recover and the bits the file occupies they answer three different questions
+let s keep the same layout and use it for a projection a layer that takes inputs and produces outputs it holds weights at two bytes apiece the original weights occupy bytes
+this time a group contains consecutive weights in one row each plane needs bits or bytes both scales together need four more bytes
+to check the group count divide by there are groups per row and rows every group is full the reader already knows the dimensions we have included no file header bias or gaps between groups
+the cost per weight is now
+there is a useful reversal here the file still uses two symbols per weight their share of the file grew from half to nearly all of it when we changed just the group size
+larger groups get to share the bill for a scale they also have to live with somebody else s choice of scale chapter showed why that can hurt
+give the same projection and the same byte budget to two more writers
+the first stores one four bit code per weight she puts a bit step and a bit offset in each group of multiply the code by the step and add the offset the codes cost bytes per group and the instructions cost four an exact tie
+the second writer stores one byte per pair of weights he has room for pairs in a dictionary with two bit coordinates per entry each dictionary occupies bytes how many can he afford
+the leftover bytes buy dictionaries give one to every eight consecutive rows the reader can tell which dictionary to use from the row number alone no extra index or scale is needed
+all three files spend four bits per weight on codes one allows sixteen equally spaced values within a group one gives at most nine sums one can select any of learned pairs a file size alone tells us surprisingly little about the mistakes a layer can make
+the projection fits the budget now the device insists that every group of the two plane layout begin at a multiple of bytes what should the loader do
+a straightforward implementation puts twelve empty bytes after each byte group each record now occupies bytes the loaded array takes bytes that is bytes more than the file
+another implementation separates the symbols from the scales it stores all byte symbol blocks in one array and all four byte scale pairs in another if the device only requires aligned starts for symbol blocks and accepts four byte alignment for the pairs no gaps are needed
+both readers can recover exactly the same weights one might still be faster if it brings the right scales and symbols together with less work we will follow those reads in chapter
+for now leave the loaded weights alone start a conversation with the model type a sentence then a paragraph then a page you have changed none of the weights why does the model keep asking for more memory
+at tokens a small attention cache holds bytes one token later it holds check the log again the new token is there every old token is there too
+how did adding a token free up bytes
+imagine a model reading the spare key is in the blue bowl much later you ask where the key is to predict the next word the model can use numbers it saved when it first read blue and bowl
+consider one attention head one of the units that combines information across positions it produces three vectors at each position
+when the next token arrives the head has a new query it can reuse all the old keys and values the memory holding them is the key and value cache usually called the kv cache
+give our head numbers in each key and in each value at two bytes per number it stores bytes per token at tokens we get bytes so far the books balance
+before we account for token we need to see how using a shorter representation for a key differs from using one for a value
+simplify the whole history to two positions for the moment each value has just one number or suppose the query gives the two keys exactly the same score the head gives them equal weight and returns
+to get a score take the dot product of the query and the key and divide by the square root of their width to turn the scores into shares exponentiate each score and divide by the sum this rule is called softmax
+in the second line the score of the second key went up by the natural logarithm of its share tripled relative to the first both shares changed even though the first score stayed at zero
+try a different mistake leave the scores tied and round the second value from to the shares stay put the output falls by half a unit
+so when a key changes look for a redistribution of attention when a value changes while the keys stay fixed ask how much attention that value received if the values happen to be identical even a spectacular redistribution can leave the answer untouched
+write a short history on graph paper each row is a token and each column is a coordinate of its vector we could give a scale to a row or to a column
+try two bit codes with zero point set the top level to the largest value in the group for the first row we get levels and the row comes back as
+group down the columns and the first third and fourth coordinates each have step all three small entries survive in every row we paid for this by letting the large entries share one coarse step
+there s a practical catch when token arrives we know its whole row we can only guess what numbers will follow it down a column
+we will follow the choice made in kivi group the keys down columns across tokens group the values across coordinates within each token the little table shows why a column group can help to decide whether it helps a particular head we would have to inspect its actual vectors and score its outputs
+return to width keep a new key in full precision until keys have arrived then compress each column of the block for values keep the most recent in full precision when a new value pushes an old one out of that window compress the old one across its coordinates
+now decode each code as minimum step code give every group of numbers a two bit code per number a bit step and a bit minimum each compressed group costs bits or bytes a full precision group takes bytes
+at token we added a key and a value worth bytes we also compressed groups of keys saving bytes there are our missing bytes
+we counted the data we keep after each step a program might reserve a much larger buffer in advance free space inside it need never appear as a drop in the device s reported allocation
+two programs can end the step with exactly the cache we just counted and still give different answers on token
+in one program the head scores the keys and then compresses the completed block in the other it compresses first and scores the reconstructed keys how could we tell them apart
+choose a query that reads only the first key coordinate with the factor for the head width already canceled let the first thirty scores be zero the next score and the last score give the last position value in the output coordinate we watch give all the others zero
+the output in that coordinate is just the final position s attention share if its score is t we get
+the first key column spans to a two bit grid with endpoints and rounds to use real arithmetic for the step here
+suppose the conversation reaches tokens that is a multiple of so every key is compressed the last values are still in the window
+we spend three bits per compressed number including the step and minimum each number still in the window costs thirteen extra bits out of vectors we have expensive ones every vector has the same width so the average is
+for a conversation of length l the number of uncompressed keys is the remainder when we divide l by the number of uncompressed values is the smaller of l and both stay bounded as the conversation grows the compressed history grows with every block
+now imagine layers each storing eight key and value heads of width a single conversation with tokens needs
+at bits per number a gibibyte written gib is bytes count the heads that actually store keys and values several queries can share one of those heads
+once the cache fits we still have to read it if the same data gets read many times is reducing its size enough to make the whole model faster
+the projection from chapter has shrunk from mib to mib a colleague divides the two numbers and predicts a speedup of at your desk the model feels faster once the rest of the class joins you the advantage nearly disappears
+there is a way to predict this even on a machine that can decode the weights for free
+start with a single token the projection reads its input numbers and produces outputs each output takes a dot product with a different row of weights
+a program on the device called a kernel can do this a little at a time read a packed group turn its codes into weights close to where the arithmetic happens and add the products to a running sum discard the unpacked weights as soon as their products are in the sum
+another kernel could first unpack the entire matrix into device memory then a familiar matrix multiplication program could read it back write down how much weight data crosses the boundary to that memory assuming each array crosses once in each stated direction
+a mebibyte or mib is bytes the last path moves more weight data than we started with we will use the middle path in the rest of the calculation
+could we skip decoding each weight take two groups of integer codes give the weights step and zero point give the inputs step and zero point
+the ordinary dot product gives multiply the two middle entries in each position and add that also gives the steps happen to multiply to
+what if the machine multiplies the raw codes their dot product gives write the codes as c and d at each position expand one term
+add this over all three positions the weight codes sum to and the input codes sum to we get
+that last appears once per position adding it only once would have given the weight sum can be saved in advance the input sum depends on the arriving token
+the product of the two steps can be applied to the complete sum whenever that product is constant across positions if it changes between groups rescale each group s partial sum before adding across groups problem gives you a case where the individual steps change and their product stays put
+return to the packed projection for the timing exercise we will unpack the weights as we go and multiply in the same precision as the original layer we can work out how long two jobs take on an imaginary machine
+the first job is moving data suppose the device moves a million bytes per microsecond across the memory boundary we just used a microsecond is a millionth of a second
+the second job is arithmetic suppose the device carries out million arithmetic operations per microsecond count a multiplication followed by an addition as two operations
+one input row and its output take bytes at two bytes per number the packed weights cost bytes for one token we have
+imagine perfect overlap the arithmetic starts as soon as the first numbers arrive and we ignore the small delay at either end the slower job sets the time our estimate is microseconds
+this calculation is called a roofline model it asks how fast a calculation could run under assumed limits on data movement and arithmetic we have yet to pay for decoding address calculations or starting the kernel all the times in this chapter are modeled
+if two tokens need the same projection a single read can supply a weight to both calculations the second token adds arithmetic and brings its own input and output in our ideal case it adds no weight traffic
+earlier we wrote each input as a column here we transpose each input into a row so the batch reads like a list of tokens let m count these rows we read the packed matrix once for the whole batch
+at our chosen rates operations take as long as moving one byte set the operation count equal to times the byte count and solve for m
+the two times meet at about rows at the arithmetic takes longer with the original mib of weights they meet at about
+the smaller matrix runs out of opportunities to save time on memory traffic first beyond the second crossing both versions wait on exactly the same number of multiplications and additions
+let s put actual numbers from our model next to the prediction of for each path take the longer of its two times divide the original time by the packed time
+when you were alone generating the next token could send just one row through this projection when the whole class arrived the server could group many sequences together each used the same weights
+the same thing can happen with one person and a long prompt during prefill the model processes the tokens already supplied many positions are available together during decoding a single sequence has to wait for the next token before it can use that token as input
+can we work backwards from the last line and say the packed kernel must tie the original one at rows no suppose unpacking consumes some of the same execution resources as the multiplication then the effective arithmetic rate for the packed path could be lower the grant of free decoding mattered most in exactly the case where it looked least useful to compress
+suppose a measurement at rows gives a speedup of the table predicts which assumption would you check first
+one useful test is to look for a temporary matrix the packed path in our calculation needs about mib of total traffic at rows the extra write and read in the first table would add mib inspect the actual allocations and memory counters at the same boundary a kernel name alone won t settle it
+next keep the file and kernel fixed and vary only the number of rows record the input and output shapes warm the program up wait for device work to finish before stopping the timer and repeat keep the spread of timings try at least one shape on either side of each predicted crossing
+finally measure a whole request suppose this projection takes a quarter of the original time and you make it three times as fast even if everything else stays fixed the new request takes
+of the old time that is a speedup of only for the request here the same number would be entirely unsurprising it matters where you placed the timer
+we have assumed that faster versions are equally useful how do we check that start with an experiment so small that we can keep every input to the layer fixed and change only how often it counts

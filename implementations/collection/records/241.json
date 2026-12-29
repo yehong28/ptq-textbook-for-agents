@@ -1,0 +1,20 @@
+{
+  "row": 241,
+  "id": "Q123",
+  "repo": "https://github.com/UMass-Embodied-AGI/CommVQ",
+  "revision": "d1f0377429b30ff8933fd0debcbc9c0d4efd06a3",
+  "checkout": "ptq/codebases/CommVQ",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf#page=1",
+  "method": "CommVQ stores a cached state as a sum of learned code vectors. Its codebook has a special constraint that allows decoding and the rotation that encodes a token’s position to exchange order. This lets the authors incorporate decoding into attention. They fit the codebook by alternating between assigning examples to centers and updating the centers under the rotation constraint.\n\nRotary position encoding operates on pairs of coordinates. CommVQ builds the key codebook within those two-dimensional subspaces, imposing the condition that applying the position rotation and decoding in either order yields the same result. For the constrained fit, each training vector contributes to the center statistics with a weight determined by its distance from that center. This gives even an initially unpopular center a share of the observations. [Manuscript, pp. 1, 5–6, 8, 13](https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf#page=1)\n\n**Released implementation.** `ValueCompressor.encode` divides by a learned scale, saves the vector norm and normalizes before the encoder. Training uses hard Gumbel-softmax choices, which are mapped into a two-component indicator representation. `decode` multiplies that representation by the learned embedding, normalizes again and restores both the saved norm and the learned scale. Payload accounting therefore includes more than the binary choices. [commvq/compress_training.py, lines 28–73](https://github.com/UMass-Embodied-AGI/CommVQ/blob/d1f0377429b30ff8933fd0debcbc9c0d4efd06a3/commvq/compress_training.py#L28-L73)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf",
+    "data/quant_conferences/123.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/UMass-Embodied-AGI/CommVQ",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25du/li25du.pdf#page=1",
+    "https://github.com/UMass-Embodied-AGI/CommVQ/blob/d1f0377429b30ff8933fd0debcbc9c0d4efd06a3/commvq/compress_training.py#L28-L73"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

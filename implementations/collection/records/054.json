@@ -1,0 +1,23 @@
+{
+  "row": 54,
+  "id": "Q439",
+  "repo": "https://github.com/xzhang9308/GLVQ",
+  "revision": "4814e8a4152bcc50c3ad421ac12757e8b45a62e3",
+  "checkout": "ptq/codebases/git-clones/xzhang9308/GLVQ/4814e8a4152bcc50c3ad421ac12757e8b45a62e3",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/a0183ad2088503d707669e1d222bc8c4-Paper-Conference.pdf",
+  "method": "GLVQ groups weight vectors and fits a separate lattice to each group. Its decoder uses integer coordinates and a small matrix to generate the representative vector for a group of weights. The comparison includes a one-dimensional GPTVQ configuration and AQLM, which adds vectors selected from several tables.\n\nThe encoder searches for integer coordinates whose image under a learned basis lies close to a weight vector. The authors discuss approximate nearest-point search and how the basis enters the reconstruction error. A basis shared over a group of vectors is stored once. The decoder combines that basis with each vector’s integer coordinates. The paper implements versions that represent different numbers of weights together. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/a0183ad2088503d707669e1d222bc8c4-Paper-Conference.pdf#page=1)\n\n**Implementation.** `GLVQWeight.storage_nbits` adds code bytes, generator matrices, offsets, optional RMS scales, Hadamard signs and any companding logits. It accepts an explicit generator precision instead of silently charging the training dtype. Logical code rate alone therefore understates this measured footprint, especially when groups share few vectors. [Source lines](https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L295-L334)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/a0183ad2088503d707669e1d222bc8c4-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/a0183ad2088503d707669e1d222bc8c4-Paper-Conference.pdf",
+    "https://github.com/xzhang9308/GLVQ",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L295-L334",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/README.md#L31-L39",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L24-L62",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L621-L665",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L665-L683",
+    "https://github.com/xzhang9308/GLVQ/blob/4814e8a4152bcc50c3ad421ac12757e8b45a62e3/src/glvq.py#L725-L747"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

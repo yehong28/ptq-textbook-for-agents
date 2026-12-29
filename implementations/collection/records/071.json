@@ -1,0 +1,24 @@
+{
+  "row": 71,
+  "id": "Q103",
+  "repo": "https://github.com/facebookresearch/any4",
+  "revision": "02a6011279bf691844e245917b18244040b4ead2",
+  "checkout": "ptq/codebases/git-clones/facebookresearch/any4/02a6011279bf691844e245917b18244040b4ead2",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/elhoushi25a/elhoushi25a.pdf",
+  "method": "ANY4 treats a four-bit weight as an index into a table of sixteen numbers. After scaling the weights in groups, it fits a separate table for each row of a weight matrix. Calibration inputs guide the choice of representatives by measuring the error in the resulting output activation.\n\nThe fitting procedure alternates between assigning each scaled weight to a table entry and updating the values in the table. The group offsets cancel when taking the difference between the original and reconstructed weights. Each centroid update averages its assigned values with weights proportional to the group scale times the mean absolute activation of the corresponding input channel. The updates continue until the table values converge. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/elhoushi25a/elhoushi25a.pdf#page=1)\n\n**Implementation.** `build_sample_weight` accepts either explicit per-sample weights or a named policy. Its outlier policy computes each sample’s mean, identifies the requested number of distinct largest and smallest values and upweights their occurrences. An unweighted fit passes `None`; it will not give the same learned numerical levels as this weighted clustering configuration. [Source lines](https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/kmeans.py#L70-L125)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/elhoushi25a/elhoushi25a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/elhoushi25a/elhoushi25a.pdf",
+    "https://github.com/facebookresearch/any4",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/kmeans.py#L70-L125",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/quantize.py#L49-L74",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/quantize.py#L538-L551",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/quantize.py#L406-L416",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/calibrate.py#L41-L54",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/calibrate.py#L91-L110",
+    "https://github.com/facebookresearch/any4/blob/02a6011279bf691844e245917b18244040b4ead2/kmeans.py#L130-L133"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

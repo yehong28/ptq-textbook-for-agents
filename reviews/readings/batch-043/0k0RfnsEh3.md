@@ -1,0 +1,35 @@
+# PointLAM: Local Attentive Mamba for Efficient Point-based 3D Object Detection
+Coverage | Paper: archived extracted text pp. 1–18 of 18 including appendices. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 9 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=0k0RfnsEh3) · ICLR 2026 · [Rejected](https://openreview.net/forum?id=0k0RfnsEh3&noteId=scNdWq8Wi8)
+
+## What is being quantized
+
+This is LiDAR detection. The quantized object is a spatial index, so use this as a study of measurement and representation, outside evidence for weight PTQ. [Sections 3.2–3.3](https://openreview.net/pdf?id=0k0RfnsEh3#page=5) append a learned point feature's deviation from its regional mean to that feature. DSS ranks by the norm of the concatenation, stably groups by region and keeps the top two locally. [Algorithm A](https://openreview.net/pdf?id=0k0RfnsEh3#page=16) gives the trick. After sorting, comparing each region ID to the one k slots earlier is enough to recognize membership in the first k. Later downsampling can still be random. The global path scans by X and Y coordinates. The local path uses quantized offsets for kernel weighting while retaining point-specific gates and residuals.
+
+[Tables 1–3](https://openreview.net/pdf?id=0k0RfnsEh3#page=7) report 72.2 nuScenes NDS and 73.6 Waymo L2 mAPH versus LION's 72.1 and 74.0, with 104.9 versus 195.3 ms latency at batch one. DSVT-Pillar is faster at 73.2 ms and has fewer parameters. The abstract's efficiency comparison depends on the variant and metric. The archived text incorporates changes identified in the [general response](https://openreview.net/forum?id=0k0RfnsEh3&noteId=nSLiYTlZiR) and [revision summary](https://openreview.net/forum?id=0k0RfnsEh3&noteId=XV3x9riHaO), including Tables 9–13 and test splits.
+
+## Four different tests
+
+[1dDG](https://openreview.net/forum?id=0k0RfnsEh3&noteId=fw3jN8zyWH) questions fundamental novelty, accuracy parity, qualitative evidence and validation-only results. [The design defense](https://openreview.net/forum?id=0k0RfnsEh3&noteId=6tRvU43Ltz) emphasizes separating local structure from global sequence modeling. [The added results](https://openreview.net/forum?id=0k0RfnsEh3&noteId=9EahVftoxV) and [Tables A–B](https://openreview.net/pdf?id=0k0RfnsEh3#page=17) report 73.0 test NDS versus 73.0 Voxel Mamba and 73.9 LION, and 74.4 Waymo L2 versus 74.3 Voxel Mamba and 74.6 SAFDNet. The activation illustration describes which points survive. It cannot tell how much signal was lost.
+
+[T4SB](https://openreview.net/forum?id=0k0RfnsEh3&noteId=5VcQQDkVZ6) presses the more difficult issue that both pipelines discard information. [Authors](https://openreview.net/forum?id=0k0RfnsEh3&noteId=nHuTK3xvdb) point to mean subtraction and a dense gradient path. Local centering does remove constant signals, but equal upstream gradients cancel under centering and the full architecture still drops points. [Table 4](https://openreview.net/pdf?id=0k0RfnsEh3#page=8) gives 71.42 NDS with PFN and pooling, 71.59 with deviation alone, 71.56 with selection alone and 71.82 combined. The extra interaction is 0.09 point beyond additive gains, without uncertainty. [The complexity reply](https://openreview.net/forum?id=0k0RfnsEh3&noteId=1SNpCDJSl1) distinguishes static ranking from iterative farthest-point sampling and window attention from the global scan. The added grid query takes 2.7 ms versus PTv3's 11.2 and KNN's 44.5. That measures a component, separate from full latency.
+
+[2xSG](https://openreview.net/forum?id=0k0RfnsEh3&noteId=oKuKkAGSuF) asks about deviation form, density heterogeneity, temporary-grid costs, scan order and kernel size. [Authors](https://openreview.net/forum?id=0k0RfnsEh3&noteId=0uuA5JnKDW) note that k and scan order were already tested. [Tables 7–12](https://openreview.net/pdf?id=0k0RfnsEh3#page=9) show only 0.09 L1 mAPH between subtraction and addition, and 71.23 NDS with axis order versus 71.08 random and 71.26 Hilbert. Increasing kernel size raises latency from 90.7 to 118.9 ms in that ablation. Global interval thinning leaves the question of mixed dense and sparse regions partly open. Fractional k settings also need an implementation rule for the integer indexing algorithm.
+
+[zq3Q](https://openreview.net/forum?id=0k0RfnsEh3&noteId=6SDQkGpHkh) asks whether the temporary grid reintroduces the very effect the authors criticize and proposes testing thin or small objects against KNN. [The answer](https://openreview.net/forum?id=0k0RfnsEh3&noteId=JoceYU9gjk) distinguishes assigning indices from pooling and clarifies Figure 3. [Table 13](https://openreview.net/pdf?id=0k0RfnsEh3#page=10) shows a 3.75 versus 2.51 L1 result at size 1.0. The absolute gap is actually larger at size 3.0, 47.12 versus 43.72. Grid boundaries still affect membership and kernel weights. A fixed radius and fixed neighbor count change spatial support simultaneously. [The second reply](https://openreview.net/forum?id=0k0RfnsEh3&noteId=qhhmNEzHAP) motivates the shift from small-object classification to large outdoor scenes and describes selective foreground activation.
+
+## What survives
+
+[The chair](https://openreview.net/forum?id=0k0RfnsEh3&noteId=NoA25kKXxQ) reports no reviewer follow-up and sees a large new body of results needing another review cycle. The transferable insight is to hold the local quota fixed before crediting the ranking function. [Table C](https://openreview.net/pdf?id=0k0RfnsEh3#page=18) shows a 14.50-point L1 advantage over global random sampling. [Table 7](https://openreview.net/pdf?id=0k0RfnsEh3#page=9) at k = 2 shows only 0.55 over random selection *within* the same local quota. Reproduce both contrasts on identical splits and point counts before attributing the gap. In mixed precision the analogue is a global random baseline alongside random choices within each layer's chosen bit budget.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [1dDG](https://openreview.net/forum?id=0k0RfnsEh3&noteId=fw3jN8zyWH) | 50 | mixed | Requests test splits and qualitative evidence that appear in the revision. The broad DSVT efficiency endorsement misses a faster pillar baseline. |
+| [T4SB](https://openreview.net/forum?id=0k0RfnsEh3&noteId=5VcQQDkVZ6) | 70 | substantive | Distinguishes aggregation loss from subsampling and specifies component replacements, selection complexity and a concrete neighbor comparator. No reaction to the new data is recorded. |
+| [2xSG](https://openreview.net/forum?id=0k0RfnsEh3&noteId=oKuKkAGSuF) | 50 | mixed | Raises density heterogeneity and grid overhead, but treats some already available sensitivity tests as missing. |
+| [zq3Q](https://openreview.net/forum?id=0k0RfnsEh3&noteId=6SDQkGpHkh) | 60 | substantive | Turns the apparent grid contradiction into a size-stratified KNN test. The proposed control also changes neighborhood extent. |
+
+<!-- checked pages=1-18 reviews=all discussion=all -->

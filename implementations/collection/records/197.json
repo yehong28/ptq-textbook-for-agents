@@ -1,0 +1,20 @@
+{
+  "row": 197,
+  "id": "iOGu4wtDTF",
+  "repo": "https://github.com/enyac-group/UniQL",
+  "revision": "92f8670504924c8384ec4b378857496f767c2416",
+  "checkout": "ptq/codebases/collection/enyac-group/UniQL/92f8670504924c8384ec4b378857496f767c2416",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=iOGu4wtDTF#page=1",
+  "method": "UniQL prepares one checkpoint that a device can shrink to several sizes. It orders channels in coupled matrices together so truncating them preserves their correspondence. For a feed-forward block, ridge leverage scores from the intermediate activations rank the shared channels of the gate, up and down projections. For queries and keys, both members of a rotary embedding pair move together. A fused kernel retrieves their original sine and cosine entries.\n\nThe authors jointly factor the value and output projections using an activation-weighted singular value decomposition. Folding the singular values into the value projection scales entire columns together so the corresponding quantization groups can absorb that scale. In Mamba blocks, statistics of the recurrent states guide channel ranking.\n\nThe full adaptive procedure uses input-output cosine similarity to allocate more pruning to layers that change their inputs less. During five epochs on Alpaca the authors train rank-eight adapters, randomly choosing a pruning mask at each step. They quantize the sorted model with four-bit GPTQ in groups of 128. The device can then unpack, truncate and repack selected dimensions while keeping the residual width fixed. [pp. 4–7](https://openreview.net/pdf?id=iOGu4wtDTF#page=4) · [pp. 22–23](https://openreview.net/pdf?id=iOGu4wtDTF#page=22)\n\n**Released implementation.** `mlp_compression` accumulates the intermediate activation Gram matrix in float32, solves with a ridge term and ranks channels by the diagonal of the regularized projection. A single top-k selection matrix slices the upstream weights and preserves the downstream channel correspondence. The input rank and the ridge coefficient control different parts of the compression. [compress/compress_helpers.py, lines 15–67](https://github.com/enyac-group/UniQL/blob/92f8670504924c8384ec4b378857496f767c2416/compress/compress_helpers.py#L15-L67)",
+  "sources": [
+    "https://openreview.net/pdf?id=iOGu4wtDTF",
+    "tmp/ptq_papers/iOGu4wtDTF.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://github.com/enyac-group/UniQL",
+    "https://openreview.net/pdf?id=iOGu4wtDTF#page=1",
+    "https://github.com/enyac-group/UniQL/blob/92f8670504924c8384ec4b378857496f767c2416/compress/compress_helpers.py#L15-L67"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

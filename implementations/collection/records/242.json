@@ -1,0 +1,15 @@
+{
+  "row": 242,
+  "id": "fQjddUg3tg",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "A sparse attention selector ordinarily gives each query tile a list of key tiles to evaluate in BF16 and skips the rest. The authors keep the selector’s scores but let it spend time on additional tiles by computing some interactions in FP8 or FP4. For FlexPrefill, XAttention and SeerAttention they reserve half the budget per head for a BF16 core including the sink and causal diagonal. The best remaining key tile for each query tile must also survive.\n\nEach tile starts at its cheapest permitted precision. The authors estimate the cost of a precision from measured tile time and its error penalty from relative attention-output error. They rank upgrades by the selector score times the reduction in penalty divided by the extra cost. A tile can enter at FP4 and subsequently move to FP8 or BF16. Upgrades stop at the original sparse budget.\n\nThe same precision applies to the query–key and probability–value products. A fused kernel walks separate index lists by precision, reusing shared memory between phases. Keeping the running maximum, denominator and output accumulator across all three phases makes the extra tiles participate in the same softmax as the original ones. [pp. 4–6](https://openreview.net/pdf?id=fQjddUg3tg#page=4)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=fQjddUg3tg",
+    "tmp/ptq_papers/fQjddUg3tg.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

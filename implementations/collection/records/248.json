@@ -1,0 +1,15 @@
+{
+  "row": 248,
+  "id": "iFMhFS2r1E",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "DeepSeek-V4-Flash uses multi-head latent attention. A single 512-dimensional vector per token supplies both keys and values. Query–key multiplication sums over channels, whereas the probability–value product sums over tokens. A scale per token and group of 16 channels suits the first contraction. In the second, scales would have to remain constant over 16 consecutive tokens or move into the probabilities, which have no channel index. Under the authors’ assumption that each token independently fixes its scales when written, a token factor times a static channel factor works for both.\n\nNibbleMLA uses just the token factor. A normalized Walsh–Hadamard transform mixes the 64 rotary and 448 other coordinates, and the query receives the same transform. At write time the encoder tests clipping at 100%, 85% and 70% of the maximum magnitude. It stores 512 four-bit floating-point codes and one byte of scale, totaling 257 bytes per token per layer.\n\nThe score calculation broadcasts that scale across channel blocks. In the value product the scale multiplies the probability before rounding, leaving unit scales on the cache. Both transient operands use a first FP4 approximation plus an FP4 approximation to its residual. Accumulation and softmax use FP32, and the output rotates back. [p. 1](https://openreview.net/pdf?id=iFMhFS2r1E#page=1) · [pp. 3–5](https://openreview.net/pdf?id=iFMhFS2r1E#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=iFMhFS2r1E",
+    "tmp/ptq_papers/iFMhFS2r1E.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

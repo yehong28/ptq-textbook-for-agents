@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantization of language models</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1080px;padding:0 clamp(18px,5vw,64px) 48px;background:#faf9f4;color:#192d30;font:16px/1.55 system-ui,sans-serif}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+header,footer{padding:20px 0;font-size:.9rem;border-block:1px solid #acb9b5}
+header{border-top:none}header b,small{font:600 .76rem/1.4 system-ui;letter-spacing:.13em;text-transform:uppercase}
+a{color:#10625d;text-decoration-thickness:1px;text-underline-offset:.22em}
+a:hover,a:focus-visible{color:#a13c1c}
+section{padding:clamp(32px,6vw,74px) 0;display:grid;grid-template-columns:3fr 2fr;align-items:center;gap:5%}
+h1,h2{font:normal clamp(2.6rem,6vw,4.6rem)/1.04 Georgia,serif;letter-spacing:-.045em;margin:0}
+h2{font-size:clamp(1.45rem,3vw,1.9rem);letter-spacing:-.02em}
+p{max-width:51ch;color:#435555;margin:16px 0 24px}
+section a{display:inline-block;background:#125954;color:white;border-radius:4px;padding:12px 20px;text-decoration:none}
+section a:hover,section a:focus-visible{background:#874024;color:white}
+svg{width:100%;height:auto}
+article{border-top:1px solid #adbbb7;display:grid;grid-template-columns:5em 1fr 1fr;align-items:baseline;gap:1.2em;padding:23px 0}
+article p{margin:0;font-size:.95rem}small{color:#a13c1c}
+@media(max-width:690px){section{display:block}svg{display:none}article{grid-template-columns:3em 1fr;gap:10px}article p{grid-column:2}}
+</style>
+</head>
+<body>
+<header><b>Quantization &nbsp; / &nbsp; Field notes</b><nav><a href="paper-index.html">Search papers</a><a href="output/pdf/quantization-workbook.pdf">Workbook PDF</a></nav></header>
+<main>
+<section>
+<div><h1>Quantization of language models</h1>
+<p>When can rounding a weight farther from its original value give a better answer? Follow four worked examples from individual weights to mixtures of experts.</p>
+<a href="output/ptq-chapters.html">Read the illustrated chapters &nbsp; →</a></div>
+<svg viewBox="0 0 340 260" role="img" aria-label="A continuous line approximated by a four-level staircase">
+<g fill="none" stroke="#cbd2c9"><path d="M20 40H320M20 100H320M20 160H320M20 220H320M50 16V240M110 16V240M170 16V240M230 16V240M290 16V240"/></g>
+<path d="M20 250L320 10" stroke="#bc542c" stroke-width="2"/>
+<path d="M20 220H95V160H170V100H245V40H320" stroke="#125954" stroke-width="5" fill="none"/>
+<g fill="#125954"><circle cx="57.5" cy="220" r="6"/><circle cx="132.5" cy="160" r="6"/><circle cx="207.5" cy="100" r="6"/><circle cx="282.5" cy="40" r="6"/></g>
+</svg>
+</section>
+<article><small>I</small><h2><a href="output/post-training.html">Post-training quantization</a></h2><p>Explore the 14-chapter outline, from choosing weight grids to measuring inference cost.</p></article>
+<article><small>II</small><h2><a href="output/qat-finetuning.html">Training and fine-tuning</a></h2><p>Browse nine chapter plans on learning with limited precision and recovering model quality.</p></article>
+<article><small>Lab</small><h2><a href="ptq/textbook/edition/one-byte.html">Which byte should we keep?</a></h2><p>Try the interactive example, then <a href="output/quantization-labs.zip" download>download the Python labs</a>.</p></article>
+<article><small>01</small><h2><a href="output/main-conference.html">Conference papers</a></h2><p>Read 469 ICML and NeurIPS studies by chapter or <a href="data/quant_conferences/index.html">look up a paper by number</a>.</p></article>
+<article><small>02</small><h2><a href="output/negative-results.html">Negative results</a></h2><p>Compare reported limitations, reviewer objections and the experiments that could resolve them.</p></article>
+<article><small>03</small><h2><a href="paper-index.html">Search the paper index</a></h2><p>Filter by chapter, venue, year or method. The full index opens separately and includes implementation walkthroughs.</p></article>
+</main>
+<footer>Download editions<nav><a href="output/pdf/ptq-chapters.pdf">Chapters PDF</a><a href="output/epub/quantization-workbook.epub">Workbook EPUB</a><a href="output/pdf/main-conference.pdf">Conference PDF</a><a href="output/pdf/iclr-reviews.pdf">ICLR cases PDF</a></nav></footer>
+</body>
+</html>

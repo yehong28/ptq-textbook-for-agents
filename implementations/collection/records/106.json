@@ -1,0 +1,14 @@
+{
+  "row": 106,
+  "id": "iMKJmbumOJ",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://openreview.net/pdf?id=iMKJmbumOJ",
+  "method": "RateQuant tests adjacent bit changes against the current K/V allocation. A move that changes projected attention error from r to r+d costs `2⟨r,d⟩ + ||d||²`. An equally large move can help or hurt depending on its alignment with existing error. Dynamic programming chooses balanced transfers using these measured local costs, then the algorithm repeats measurements with the new prefix. Separate held-out calibration windows select the final table by language-model loss. Exactness applies to each local additive allocation problem. [Manuscript, pp. 3–5](https://openreview.net/pdf?id=iMKJmbumOJ#page=3).",
+  "sources": [
+    "https://openreview.net/pdf?id=iMKJmbumOJ#page=3",
+    "tmp/ptq_papers/iMKJmbumOJ.txt"
+  ]
+}

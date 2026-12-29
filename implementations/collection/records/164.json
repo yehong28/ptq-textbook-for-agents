@@ -1,0 +1,27 @@
+{
+  "row": 164,
+  "id": "Q075",
+  "repo": "https://github.com/thu-nics/qllm-eval",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf",
+  "method": "The evaluation separates three changes to a language model. Weight-only conversion gives each group of weights a shared scale and offset. Joint weight and activation conversion also scales the activations of each token. A third experiment compresses the keys and values saved during generation, fitting a separate range to each group.\n\nIn the weight conversion, equal-sized groups receive an asymmetric uniform grid fitted to the values in that group. The activation conversion uses a symmetric range across the features of one token. Each cache conversion applies the asymmetric rule to both key and value tensors. The paper runs these tests on already trained checkpoints and keeps a floating-point reference for each model. [pp. 1–5](https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=1) · [p. 7](https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=7) · [p. 17](https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=17)\n\n**Released implementation.** [§2.1, pp. 3–4](https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=3) specifies asymmetric weight groups, symmetric per-token activations and asymmetric key/value groups. The driver defaults to 16 bits and group sizes of 128. It selects quantization before the optional checkpoint save. [main.py, L8–36](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/main.py#L8-L36) Weight-only mode overwrites eligible linear weights. With both weight and activation bits below 16, the wrapper instead builds `WALinear` with `act_quant='per_token'` and `quantize_output=False`. The CLI activation group size is not passed through this call. [qllm_eval/quantization/quant_wrapper.py, L174–200](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_wrapper.py#L174-L200) The forward rounds inputs and uses a floating linear operation with reconstructed weight groups. [qllm_eval/quantization/qlinear/sqwa.py, L47–66](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/qlinear/sqwa.py#L47-L66) Despite the activation helper's `absmax` name it passes `zero_point=True`, selecting a min–max range and a clipped integer zero point. This differs from the paper's symmetric activation rule. [qllm_eval/quantization/quant_funcs.py, L56–61](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_funcs.py#L56-L61) [qllm_eval/quantization/quant_funcs.py, L9–37](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_funcs.py#L9-L37) The optional Llama cache path applies pseudo-quantization to keys after RoPE and to values before cache update and head repetition. [qllm_eval/quantization/quant_wrapper.py, L44–58](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_wrapper.py#L44-L58) [qllm_eval/quantization/qattn/sw/llama_attn.py, L101–118](https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/qattn/sw/llama_attn.py#L101-L118) These operations reconstruct floating tensors. They do not establish a packed memory footprint.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf",
+    "https://github.com/thu-nics/qllm-eval",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=7",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=17",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/li24bb/li24bb.pdf#page=3",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/main.py#L8-L36",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_wrapper.py#L174-L200",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/qlinear/sqwa.py#L47-L66",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_funcs.py#L56-L61",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_funcs.py#L9-L37",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/quant_wrapper.py#L44-L58",
+    "https://github.com/thu-nics/qllm-eval/blob/6d047af23fed4299241a5bd2fc92f85022248949/qllm_eval/quantization/qattn/sw/llama_attn.py#L101-L118"
+  ],
+  "revision": "6d047af23fed4299241a5bd2fc92f85022248949",
+  "checkout": "ptq/codebases/qllm-eval",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

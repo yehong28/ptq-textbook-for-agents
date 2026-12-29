@@ -1,0 +1,20 @@
+{
+  "row": 325,
+  "id": "OVxmpus9NA",
+  "repo": "https://github.com/SamsungLabs/PMPD",
+  "evidence": "https://openreview.net/pdf?id=OVxmpus9NA",
+  "method": "Progressive Mixed-Precision Decoding (PMPD) assigns weight precision by inference phase and output position. The authors use Any-Precision LLM to obtain nested weight representations, then evaluate pairs of prefill and decoding bit widths on calibration data. The search favors the lowest precisions that stay within a specified tolerance of a reference task score. Decoding can begin at higher precision and switch down as the answer grows, reusing the cache built so far.\n\nA static scheduler evaluates candidate switch points on task-specific validation prompts and minimizes the number of higher-precision decoding steps subject to the quality requirement. A learned scheduler predicts the switch point once after prefill. A trainable query attends to the cached keys and values, and a small feed-forward classifier maps the resulting summary to a schedule.\n\nTraining starts with 256 C4 samples truncated to create completion tasks. For each input the authors generate a completion at every candidate switch point. They label the input with the shortest higher-precision prefix whose completion meets the FP16 model’s ROUGE-L score, then train the scheduler by cross-entropy. [pp. 4–8](https://openreview.net/pdf?id=OVxmpus9NA#page=4) · [p. 14](https://openreview.net/pdf?id=OVxmpus9NA#page=14)\n\n**Released implementation.** The [streaming generator](https://github.com/SamsungLabs/PMPD/blob/909cdf9fa648c9dcb964bf883fffba0d8cd48fae/pmpd/modules/model.py#L131-L173) prefills at the model’s highest available precision, starts decoding at the scheduler’s highest precision and passes the same evolving cache between calls. The [confidence scheduler](https://github.com/SamsungLabs/PMPD/blob/909cdf9fa648c9dcb964bf883fffba0d8cd48fae/pmpd/modules/scheduler/confidence_scheduler.py#L7-L44) collects ten maximum next-token probabilities at the current width. Subsequent steps drop one bit when the score reaches the initial mean plus one sample standard deviation. This threshold stays fixed for that width, and a missing intermediate precision prevents a transition even when lower widths are available.",
+  "sources": [
+    "https://openreview.net/pdf?id=OVxmpus9NA",
+    "https://github.com/SamsungLabs/PMPD",
+    "https://openreview.net/pdf?id=OVxmpus9NA#page=4",
+    "https://openreview.net/pdf?id=OVxmpus9NA#page=14",
+    "https://github.com/SamsungLabs/PMPD/blob/909cdf9fa648c9dcb964bf883fffba0d8cd48fae/pmpd/modules/model.py#L131-L173",
+    "https://github.com/SamsungLabs/PMPD/blob/909cdf9fa648c9dcb964bf883fffba0d8cd48fae/pmpd/modules/scheduler/confidence_scheduler.py#L7-L44"
+  ],
+  "revision": "909cdf9fa648c9dcb964bf883fffba0d8cd48fae",
+  "checkout": "ptq/codebases/git-clones/SamsungLabs/PMPD/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

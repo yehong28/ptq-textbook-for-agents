@@ -1,0 +1,18 @@
+{
+  "row": 1,
+  "id": "Q116",
+  "repo": "https://github.com/SamsungLabs/BoA",
+  "revision": "1d80d2c91d2b414469072e0fe6eb86ee111eee6c",
+  "checkout": "ptq/codebases/collection/SamsungLabs/BoA/1d80d2c91d2b414469072e0fe6eb86ee111eee6c",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25j/kim25j.pdf",
+  "method": "BoA chooses how to round weights by estimating the sensitivity of an attention module as a whole. It builds curvature matrices that account for interactions among the projections used to form attention, including the query and key projections. The procedure uses calibration data without running backpropagation.\n\nBoA factors the curvature approximation into row and column terms and uses separate Cholesky factors to propagate each rounding error. Within an attention head, rounding one row can therefore alter the still unrounded entries of other rows. The implementation assumes independence between heads. It stacks the corresponding rows across heads so that it can quantize them together before moving to the next row. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25j/kim25j.pdf#page=1)\n\n**Implementation.** `BoA.boa` calls GPTQ on one head-row at a time. Its returned rounding error is propagated into the remaining rows using triangular factors of both the row and column curvatures. `preprocess` reshapes the matrix by head and damps the row factor when present, so switching to a column-only objective changes which weights can compensate. [Source lines](https://github.com/SamsungLabs/BoA/blob/1d80d2c91d2b414469072e0fe6eb86ee111eee6c/quantizers/boa.py#L93-L130)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25j/kim25j.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25j/kim25j.pdf",
+    "https://github.com/SamsungLabs/BoA",
+    "https://github.com/SamsungLabs/BoA/blob/1d80d2c91d2b414469072e0fe6eb86ee111eee6c/quantizers/boa.py#L93-L130"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

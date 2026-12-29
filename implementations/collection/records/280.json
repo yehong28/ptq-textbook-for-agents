@@ -1,0 +1,15 @@
+{
+  "row": 280,
+  "id": "ReOTai8HD3",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "DynamicKV divides past user messages, assistant outputs and tool results into regions aligned with cache blocks. At event endings and checkpoints inside long events it chooses which regions will receive extra precision until the next boundary. The standard region cap in the Qwen3-8B mathematics study is 128 tokens.\n\nA gated recurrent unit with 64 hidden coordinates predicts whether next-interval attention to a region will exceed a training threshold. Its inputs include previous attention, age, length, block count and an indicator for missing observations. A separate feedforward network predicts damage from demoting that region. To label damage, the authors replay identical reference tokens twice, first with approximately eight-bit history and then with only the target region reduced to four bits. They threshold the largest positive increase in token negative log-likelihood. Both predictors train offline with the language model frozen.\n\nEvery region keeps a four-bit base on the GPU. Host memory holds a four-bit approximation to the difference between the eight-bit reconstruction and that base. The allocator ranks regions by the product of predicted demand and risk divided by the incremental GPU bytes. It loads residuals that fit, releasing previous GPU copies as needed. The host copy permits repeated upgrades. [pp. 4–7](https://openreview.net/pdf?id=ReOTai8HD3#page=4) · [p. 13](https://openreview.net/pdf?id=ReOTai8HD3#page=13)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=ReOTai8HD3",
+    "tmp/ptq_papers/ReOTai8HD3.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

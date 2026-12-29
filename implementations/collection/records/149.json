@@ -1,0 +1,24 @@
+{
+  "row": 149,
+  "id": "Q176",
+  "repo": "https://github.com/arm-research/AAIR-LATMiX",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf",
+  "method": "In MXFP4 a group of values shares a scale, so moving one large entry can change the rounding of its neighbors. LATMiX learns an invertible affine change of coordinates for the activations and a corresponding adjustment to the weights. Several training signals can guide the same transformation, depending on whether calibration targets reconstruction, agreement with a teacher or observed text.\n\nLATMiX uses a factorized parameterization so that the reverse change of coordinates can be computed during optimization. In its LU version a fixed permutation precedes two triangular factors. The lower factor has a unit diagonal and the upper factor has a separately parameterized diagonal. The paper also describes a QR version that combines an orthogonal and a triangular factor. [p. 1](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=1) · [p. 5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=5) · [p. 22](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=22) · [p. 26](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=26)\n\n**Released implementation.** LATMiX’s [LU parameterization](https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/transforms/matrix.py#L143-L195) holds the permutation and diagonal signs fixed while learning the triangular entries and log magnitudes of the upper diagonal. The code [inverts the composed matrix](https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/transforms/matrix.py#L197-L215) in FP32 and caches the result after casting it to the forward dtype. The [training loop](https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/transform_optimization/train_transform.py#L197-L229) clears the cache before each model pass and optionally penalizes squared deviations of the exponentiated scales from one. The [linear layer](https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/qlinear.py#L88-L113) compensates an input shift by subtracting the transformed weight times that shift from the bias, so reproducing just the matrix factors would miss part of the affine correction.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf",
+    "https://github.com/arm-research/AAIR-LATMiX",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=22",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gordon26b/gordon26b.pdf#page=26",
+    "https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/transforms/matrix.py#L143-L195",
+    "https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/transforms/matrix.py#L197-L215",
+    "https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/transform_optimization/train_transform.py#L197-L229",
+    "https://github.com/arm-research/AAIR-LATMiX/blob/9706ef347756d59da76939ab9052f4a0360233e4/quantization/qlinear.py#L88-L113"
+  ],
+  "revision": "9706ef347756d59da76939ab9052f4a0360233e4",
+  "checkout": "ptq/codebases/git-clones/arm-research/AAIR-LATMiX/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

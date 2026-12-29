@@ -1,0 +1,26 @@
+{
+  "row": 245,
+  "id": "Q561",
+  "repo": "https://github.com/tenghuilee/LRQK",
+  "revision": "caf16293db2e4423a84ab2e895bacf64479f1eb7",
+  "checkout": "ptq/codebases/git-clones/tenghuilee/LRQK/caf16293db2e4423a84ab2e895bacf64479f1eb7",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf#page=1",
+  "method": "Low Rank Query and Key attention (LRQK) uses a compact representation of the prompt to decide which cached positions a new query should attend to. During prefill the authors jointly factor the query and key matrices for each head. The objective penalizes error in their matrix of pairwise dot products as well as error in reconstructing each matrix individually. The same low-dimensional token coordinates serve both purposes.\n\nStarting from random coordinates, LRQK alternates least-squares updates of the two reconstruction matrices and the key and query coordinates. Multiplying the transposed key matrix by the low-rank key coordinates first lets the algorithm update the query factors without forming a square matrix over prompt positions.\n\nDuring decoding it fits coordinates for the incoming token, penalizing errors in its self-score and its scores against keys already on the GPU. It updates the reconstruction matrices by a gradient step, ranks cached positions by approximate scores and keeps recent tokens in a separate buffer. Missing selected entries are retrieved from host memory. The final attention operation uses the selected keys and values. Appendix B.5 combines this selection process with KVQuant compression of the key and value cache. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf#page=1) · [pp. 4–8](https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf#page=4) · [pp. 23–24](https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf#page=23)\n\n**Released implementation.** `_lrqk_prefill_inv` accepts separate query/key factors with independently configurable regularization, iteration count and stopping tolerance. Each iteration forms their two Gram matrices and solves for the corresponding feature factors, then uses key data to update the query side. The estimator is fitted to the current prefill Q/K tensors rather than supplied as a fixed projection shared by all prompts. [lrqk_attention.py, lines 219–268](https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L219-L268)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf",
+    "tmp/combined/561.txt",
+    "ptq-textbook-for-agents/conference-readings/other-papers.jsonl",
+    "https://github.com/tenghuilee/LRQK",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/36db9d16a9f80ede9e69d5d174cfd6ea-Paper-Conference.pdf#page=1",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L219-L268",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/demo_kvquant.py#L12-L27",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/demo_kvquant.py#L87-L99",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L1955-L2017",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L1643-L1681",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L1261-L1274",
+    "https://github.com/tenghuilee/LRQK/blob/caf16293db2e4423a84ab2e895bacf64479f1eb7/lrqk_attention.py#L1563-L1614"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

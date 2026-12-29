@@ -1,0 +1,27 @@
+# DyMPQ — Dynamic Mixed-Precision Quantization for Efficient Diffusion Transformers
+
+Coverage | Paper: pp. 1–20, all extracted text including references, through Appendix C.2. Image panels assessed through extracted captions and prompts only. Additional revision tables are available in the replies | Reviews: 3/3 | Discussion: 7/7 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · LLnTvYzOq0](https://openreview.net/pdf?id=LLnTvYzOq0) · [Accept](https://openreview.net/forum?id=LLnTvYzOq0&noteId=WbXQLEBlwF)
+
+## Two correct ways of matching the baseline give different answers
+
+A fixed int4 matrix serves all denoising steps. In each stage, move 128 high-RMS activation channels and corresponding weights to an int8 branch. The shared matrix keeps its full width with zeros in the corresponding inputs. Sort channels once by trajectory RMS [Eqs. 2–5](https://openreview.net/pdf?id=LLnTvYzOq0#page=5), choose contiguous stages by activation reconstruction [Appendix B.3](https://openreview.net/pdf?id=LLnTvYzOq0#page=16), then compensate W4 errors using all stage branches in one augmented GPTQ problem [Eqs. 6–7](https://openreview.net/pdf?id=LLnTvYzOq0#page=6). Equation 6 targets floating weights acting on already quantized inputs. Better weight compensation can therefore leave substantial activation distortion.
+
+[Table 3](https://openreview.net/pdf?id=LLnTvYzOq0#page=9) on PixArt is a good beginning. Reordering by itself lowers ImageReward from −2.010 to −2.264. With dynamic exceptions it improves −0.029 to 0.881. Given reordering, replacing static with dynamic exceptions helps by 0.036. Adding joint calibration then gives 0.915. The reviews ask what happens on the other path through this table.
+
+- [unkX](https://openreview.net/forum?id=LLnTvYzOq0&noteId=psDDHRkhK1) recognizes compensation in OWQ, proposes the missing static calibrated arm, and asks how closely offline assignments approach sample-specific ones. [The added results](https://openreview.net/forum?id=LLnTvYzOq0&noteId=ia8y2VpBCL) shrink the PixArt difference to 0.017 and show Base GenEval increasing from 73.14 to 75.40. On 32 held-out prompts the first Base stage gives activation NMSE of .004381 offline versus .004256 with reselection. Ten stages buy 0.10 points over six. The [reviewer explicitly credits the static control](https://openreview.net/forum?id=LLnTvYzOq0&noteId=qnjQA3xdnr), retaining the one-seed and storage caveats. The reviewer refers to FP8, whereas the implementation describes integer accumulation.
+- [8pWN](https://openreview.net/forum?id=LLnTvYzOq0&noteId=q5jhhjmQQ8) notices the close competitor has Base timings but no Base quality, asks for storage matching and wants offline costs. [The authors disclose](https://openreview.net/forum?id=LLnTvYzOq0&noteId=tMuJ9IxPrO) that SVDQuant’s Base performance estimate used Turbo weights. Their Base adaptation did not generate valid images. For DyMPQ on Base the measured calibration job is 13.22 hours on four 4090s, 12.55 hours in joint calibration. The [reviewer holds 3](https://openreview.net/forum?id=LLnTvYzOq0&noteId=ekzGlazf5B).
+- [bC7k](https://openreview.net/forum?id=LLnTvYzOq0&noteId=Iy6d3NvdQd) asks about semantic quality, uncertainty, total cost and a two-bit main branch. [The first reply](https://openreview.net/forum?id=LLnTvYzOq0&noteId=UuHFw5GrnW) times text encoding through output processing on Base at 51.913 versus 23.391 s, excluding loading and file I/O. W4A2 wins over ConvRot 21.37 to 4.36 on Base GenEval but trails BF16 at 75.53. This covers two-bit activations. Uncertainty on the small margins is still missing. The [storage reply](https://openreview.net/forum?id=LLnTvYzOq0&noteId=3J2Du0Fho2) gives one static branch all 768 stored channels versus six of 128 each. Base’s lead shrinks from **2.26 to 0.52** points. Static linear layers now take 22% longer. On Turbo, static edges dynamic 76.34 to 76.28 at 9% higher linear latency.
+
+The [author summary](https://openreview.net/forum?id=LLnTvYzOq0&noteId=cH4FAyXL05) and [chair](https://openreview.net/forum?id=LLnTvYzOq0&noteId=B9xCMjVoyC) credit both comparisons. At fixed work, ask if storing more choices helps. At fixed stored capacity, ask if executing only one subset saves time. To test why the larger gain appears on the longer trajectory, vary step count within a checkpoint. [Appendix A](https://openreview.net/pdf?id=LLnTvYzOq0#page=15) changes distillation and guidance too. [Page 10](https://openreview.net/pdf?id=LLnTvYzOq0#page=10) discloses author use of Codex and other tools for implementation, writing, feedback and presentation.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer 8pWN](https://openreview.net/forum?id=LLnTvYzOq0&noteId=q5jhhjmQQ8) | 70 | substantive | Pairs the missing quality row with precise memory and timing figures. The brief follow-up gives no independent check of the simulation. |
+| [Reviewer unkX](https://openreview.net/forum?id=LLnTvYzOq0&noteId=psDDHRkhK1) | 70 | substantive | Identifies the compensated static control, then explains why it mattered and what the small generalization test still leaves open. |
+| [Reviewer bC7k](https://openreview.net/forum?id=LLnTvYzOq0&noteId=Iy6d3NvdQd) | 60 | substantive | Calls for equal stored weights and semantic ablations alongside full runtime. No reassessment of the gains or missing intervals follows. |
+
+<!-- checked pages=1-20 reviews=all discussion=all -->

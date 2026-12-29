@@ -1,0 +1,15 @@
+{
+  "row": 264,
+  "id": "1mmsBjYOlx",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "IDEAL-KV divides each key and value into groups of 512 coordinates. A stage selects the nearest codeword to the current residual, stores a 12-bit index and subtracts the codeword. Decoding sums a prefix of these codewords and restores the scale. Truncating the prefix reduces storage without changing earlier selections.\n\nStarting from codebooks trained to reconstruct cached vectors, the authors freeze the language model and update selected codewords on FineWeb-Edu. Index choices receive no gradient. At sampled uniform and mixed stage counts, a student follows the same continuation as a dense teacher. Training matches the next-token distributions at temperature two, the attention maps and the attention outputs. Additional losses penalize reconstruction error across depths and movement from the original codebooks.\n\nThe authors then freeze the codebooks. They compress one layer’s keys or values at a time and measure the mean Kullback–Leibler divergence from the dense next-token distribution. A search over the price of storage followed by local adjustments selects one depth per component and layer to minimize the sum of these measured costs within budget. The decoder uses the resulting fixed layout to attend directly to codes. [pp. 3–5](https://openreview.net/pdf?id=1mmsBjYOlx#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=1mmsBjYOlx",
+    "tmp/ptq_papers/1mmsBjYOlx.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

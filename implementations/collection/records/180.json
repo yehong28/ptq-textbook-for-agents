@@ -1,0 +1,22 @@
+{
+  "row": 180,
+  "id": "ISqx8giekS",
+  "repo": "https://github.com/LeanModels/LeanQuant",
+  "evidence": "https://openreview.net/pdf?id=ISqx8giekS",
+  "method": "LeanQuant uses the cost of rounding a weight after neighboring weights have been allowed to compensate for the error. In the layer output reconstruction problem, this cost scales with squared rounding error divided by the corresponding diagonal entry of the inverse Hessian. LeanQuant uses that dependence twice, first to choose the representable weight values and then to propagate errors during sequential rounding.\n\nFor each row the grid search weights squared errors by the reciprocal diagonal raised to a power, set to four in the experiments. The nonuniform version starts with evenly spaced points spanning the weight range, then applies weighted k-means to move the points. The affine version partitions the range into 2,048 intervals and searches over inward adjustments to the two endpoints. Each candidate induces a scale and zero point. A fused GPU kernel evaluates the weighted losses across candidates.\n\nWith the grid fixed, the algorithm follows GPTQ. It rounds a column across rows, scales the resulting errors using a Cholesky factor derived from the damped Hessian inverse, and corrects the remaining columns. It accumulates corrections outside the current block until that block is complete. [pp. 4–7](https://openreview.net/pdf?id=ISqx8giekS#page=4)\n\n**Released implementation.** LeanQuant’s [exponent option](https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/llama.py#L304-L312) defaults to `None`. A numeric exponent enables a [weighted grid fit](https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L113-L146) for every output row, using the diagonal of the upper Cholesky factor of the damped inverse curvature raised to the negative exponent. The [K-means initializer](https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L22-L32) spaces at most eight centers uniformly between the row extrema and uses K-means++ for larger grids. During [column rounding](https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L162-L190), each corrected weight takes its nearest fitted center, and the residual propagates both within and beyond the block. When saving, the [packer](https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L202-L210) restores column order and gives each index four bits even for a two- or three-bit grid.",
+  "sources": [
+    "https://openreview.net/pdf?id=ISqx8giekS",
+    "https://github.com/LeanModels/LeanQuant",
+    "https://openreview.net/pdf?id=ISqx8giekS#page=4",
+    "https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/llama.py#L304-L312",
+    "https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L113-L146",
+    "https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L22-L32",
+    "https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L162-L190",
+    "https://github.com/LeanModels/LeanQuant/blob/bc8c8ee62044a0df75ae7f85a7434b379f90e31c/lean_quantizer.py#L202-L210"
+  ],
+  "revision": "bc8c8ee62044a0df75ae7f85a7434b379f90e31c",
+  "checkout": "ptq/codebases/git-clones/LeanModels/LeanQuant/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

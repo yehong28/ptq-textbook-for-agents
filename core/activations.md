@@ -4,6 +4,8 @@ A shared step set by one large activation can erase small values on other channe
 
 **First check.** Hold the tokens fixed. Measure output error with only W rounded, only X rounded, then both. If a smoother helps only the second run, inspect the weight groups before increasing its strength.
 
+**In the code.** The [SmoothQuant path](../implementations/traces/smoothquant.md) measures channel peaks and operator scales in separate passes. Keep both sets of statistics tied to their checkpoint. Check the [activation controls](../implementations/calibration.md) before changing the clipping rule.
+
 ## Evidence
 
 - [ZeroQuant, §4.1](https://arxiv.org/abs/2206.01861v1) — ZeroQuant computes activation ranges dynamically per token and shares weight quantization parameters within groups.

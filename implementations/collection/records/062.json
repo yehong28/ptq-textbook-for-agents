@@ -1,0 +1,18 @@
+{
+  "row": 62,
+  "id": "Q517",
+  "repo": "https://github.com/IST-DASLab/sparsegpt",
+  "revision": "147d2159dc4f3e9f73e47b32c04d7b3708f44436",
+  "checkout": "ptq/codebases/collection/IST-DASLab/sparsegpt/147d2159dc4f3e9f73e47b32c04d7b3708f44436",
+  "status": "local-code",
+  "evidence": "https://github.com/IST-DASLab/sparsegpt",
+  "method": "SparseGPT treats pruning and rounding as two ways to fix a weight permanently during layer reconstruction. Frantar and Alistarh collect the layer inputs on calibration text and form their Gram matrix. They add damping, invert the result and take a Cholesky factor. This supplies the information needed to compensate for each newly fixed column using the columns still available for adjustment.\n\nFor unstructured sparsity the authors choose a mask for 128 columns at a time. They rank weights by the square of the current weight divided by the square of the corresponding diagonal entry of the inverse matrix’s Cholesky factor. The highest scores survive. The quota applies to the block, so a sensitive input feature can retain more connections than its neighbors. [Manuscript](https://proceedings.mlr.press/v202/frantar23a/frantar23a.pdf#page=3)\n\n**Implementation.** `SparseGPT.fasterprune` factors a damped inverse input Gram matrix. It selects low-salience weights by squared value divided by the squared triangular diagonal, using either a block threshold or N-of-M groups. For each column it applies the zero mask, optionally quantizes the survivors, then propagates the combined error to later columns. Pruning and rounding thus share the same compensation step. [Source lines](https://github.com/IST-DASLab/sparsegpt/blob/147d2159dc4f3e9f73e47b32c04d7b3708f44436/sparsegpt.py#L73-L129)",
+  "sources": [
+    "https://proceedings.mlr.press/v202/frantar23a/frantar23a.pdf#page=3",
+    "https://proceedings.mlr.press/v202/frantar23a/frantar23a.pdf",
+    "https://github.com/IST-DASLab/sparsegpt",
+    "https://github.com/IST-DASLab/sparsegpt/blob/147d2159dc4f3e9f73e47b32c04d7b3708f44436/sparsegpt.py#L73-L129"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

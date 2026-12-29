@@ -1,0 +1,22 @@
+{
+  "row": 86,
+  "id": "ATpchFiBQi",
+  "repo": "https://github.com/SAI-Lab-NYU/CodeQuant",
+  "revision": "c149bc94997faa383bdada43fca6a620c2b12a42",
+  "checkout": "ptq/codebases/git-clones/SAI-Lab-NYU/CodeQuant/c149bc94997faa383bdada43fca6a620c2b12a42",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=ATpchFiBQi",
+  "method": "CodeQuant learns a shared orthogonal rotation for the router and experts in a mixture-of-experts model. A Cayley transform maps the skew-symmetric part of a trainable matrix to an orthogonal matrix. The authors optimize it against the error of integer quantization on rotated activations. The inverse rotation enters the weights, which can use unevenly spaced values learned separately for each row.\n\nWhen rows are split into clustering groups, the authors measure the variance of smaller subgroups and permute whole subgroups to spread difficult weights across the available codebooks. They fold paired permutations into adjoining projections to preserve the computation. Within each group they alternate between fitting centroids by gradient descent with assignments fixed and reassigning weights. The assignment score uses diagonal estimates of the input second moment and the cross-moment with clean inputs. [Manuscript](https://openreview.net/pdf?id=ATpchFiBQi#page=4)\n\n**Implementation.** `ClusterLinear._cluster` groups weights, runs masked k-means, and stores centroids and reconstructed weights as trainable parameters. It detaches assignments to CPU uint8 and initializes SGD on centroids. Calibration can retain a floating-point linear output as a target. The retained assignment buffer and dense training tensor are distinct from the compressed inference representation. [Source lines](https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L77-L134)",
+  "sources": [
+    "https://openreview.net/pdf?id=ATpchFiBQi#page=4",
+    "https://openreview.net/pdf?id=ATpchFiBQi",
+    "https://github.com/SAI-Lab-NYU/CodeQuant",
+    "https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L77-L134",
+    "https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L77-L88",
+    "https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L103-L134",
+    "https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L137-L172",
+    "https://github.com/SAI-Lab-NYU/CodeQuant/blob/c149bc94997faa383bdada43fca6a620c2b12a42/cluster/ClusterLinear.py#L175-L193"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

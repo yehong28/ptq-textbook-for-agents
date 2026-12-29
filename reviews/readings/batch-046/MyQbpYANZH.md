@@ -1,0 +1,37 @@
+# Error Propagation Mechanisms and Compensation Strategies for Quantized Diffusion
+
+Coverage | Paper: pp. 1–20, all extracted text including references, through Appendix K. The archived revision includes several analyses discussed in the responses | Reviews: 4/4 | Discussion: 18/18 archived responses and comments, chair report and decision
+
+[ICLR 2026 manuscript · MyQbpYANZH](https://openreview.net/pdf?id=MyQbpYANZH) · [Reject](https://openreview.net/forum?id=MyQbpYANZH&noteId=OgsSfNs2kB)
+
+## Separate the correction rule from its justification
+
+Quantization changes the denoiser at the current input and changes which input will reach the next step. TCEC fits the former by ridge regression of the full-versus-quantized difference on the quantized output, separately by channel and time. It applies a scheduler-weighted correction with the current and previous denoiser outputs [Eqs. 14–18, pp. 6–7](https://openreview.net/pdf?id=MyQbpYANZH#page=7). The practical attraction is a small cache and no model retraining. On SDXL W4A4 sDCI PSNR goes from 20.7 to 21.9 over SVDQuant [Table 1](https://openreview.net/pdf?id=MyQbpYANZH#page=8). On OpenSora, ViDiT-Q plus correction raises imaging quality from 61.07 to 64.97 at **W4A8** [Table 2](https://openreview.net/pdf?id=MyQbpYANZH#page=9). Appendix K and several replies mislabel that gain W4A4.
+
+The theorem is much less secure. A two-step substitution into [Eq. 7](https://openreview.net/pdf?id=MyQbpYANZH#page=5) gives δ(T−2) = A(T−1) B(T) ε(T) + B(T−1) ε(T−1) when δ(T) = 0. Eq. 8 uses inverse matrices and already gives a current-step term at t = T. Clarify the index and propagation direction first. Comparing two upper bounds in [Appendix C, Eqs. 30–34](https://openreview.net/pdf?id=MyQbpYANZH#page=15) cannot order the observed errors. Even the proposed sufficient condition at m = 1 requires a relation between adjacent B magnitudes. [Table 5](https://openreview.net/pdf?id=MyQbpYANZH#page=16) supports a short window over the particular full-history variant. It leaves the decisive current-only control open.
+
+## Which concerns changed with the evidence
+
+- [eQpu, 2](https://openreview.net/forum?id=MyQbpYANZH&noteId=COysT7i69r) challenges treatment of TAC and QNCD, the need for the derivation, and timing a flow model for a diffusion claim. [The novelty reply](https://openreview.net/forum?id=MyQbpYANZH&noteId=Br17MsxeLT) distinguishes explicit propagation from local suppression while conceding earlier Stable Diffusion work. [The cost reply](https://openreview.net/forum?id=MyQbpYANZH&noteId=MvVSr2Pa2d) separates engineering overhead from quality. The archive has both video timings in Table 3 and Flux timing [Table 8](https://openreview.net/pdf?id=MyQbpYANZH#page=19). Appendix Table 6 here concerns regularization. A paired image quality and latency row for the same solver would settle the narrower concern.
+- [Vs8Z, 6](https://openreview.net/forum?id=MyQbpYANZH&noteId=2Ed4THThvP) questions uniform noise, unchanged inputs, image gains, history length, error-aware controls and latency visibility. [Channel-specific fits](https://openreview.net/forum?id=MyQbpYANZH&noteId=hkE3v6ZO1I) and [a common perturbed input for the local difference](https://openreview.net/forum?id=MyQbpYANZH&noteId=GV5cka6UnB) settle two misunderstandings. [PixArt-alpha with ViDiT-Q](https://openreview.net/forum?id=MyQbpYANZH&noteId=qEAHAz7CzS) gains 1.31 FID points at W4A8. [The reviewer](https://openreview.net/forum?id=MyQbpYANZH&noteId=mViXT3qCRT) acknowledges clarification, retains concerns about effect size and keeps the score.
+- [Sxw7, 4](https://openreview.net/forum?id=MyQbpYANZH&noteId=7s2viHJyb9) requests a low-rank Jacobian test, minimum useful length and calibration robustness. [Three local ratios](https://openreview.net/forum?id=MyQbpYANZH&noteId=aGKs5nbS9x) below 0.5% leave sensitivity along real accumulated perturbations open. Even the reported dominant ratios below one conflict with the decreasing alpha schedule in [Eq. 3](https://openreview.net/pdf?id=MyQbpYANZH#page=4). [The step sweep](https://openreview.net/forum?id=MyQbpYANZH&noteId=Vn1MLqpOFl) and [sample sweep](https://openreview.net/forum?id=MyQbpYANZH&noteId=rnZ13dNt4L) show limited gains with two steps and diminishing returns above 1,024 samples. At three steps the supposed 0.5 threshold adds 0.2 FID to 0.3 dB. Those units have no shared scale.
+- [iFz6, 6](https://openreview.net/forum?id=MyQbpYANZH&noteId=bdAHfDA1FN) also asks about domain, regularization, QAT, window length and short schedules. [Cross-domain transfer and the ridge heuristic](https://openreview.net/forum?id=MyQbpYANZH&noteId=bc4NtikZiM) support feasibility. Vary calibration domains at fixed test prompts to estimate sensitivity. [The PTQ rationale and window comparison](https://openreview.net/forum?id=MyQbpYANZH&noteId=myI6vOsN1c) leave QAT speculative. [The short-run response](https://openreview.net/forum?id=MyQbpYANZH&noteId=f2ijHIKKCq) also shows four-step FID worsening despite stronger PSNR.
+
+## Audit the adjudication too
+
+After the [general defense](https://openreview.net/forum?id=MyQbpYANZH&noteId=mNokKj4SwF), a [further reply to Vs8Z](https://openreview.net/forum?id=MyQbpYANZH&noteId=JWnSgLJydB), [general comparison](https://openreview.net/forum?id=MyQbpYANZH&noteId=3xp4jftfnI) and [message to eQpu](https://openreview.net/forum?id=MyQbpYANZH&noteId=9R1JmHWPCu) report the **same** QNCD experiment. On CIFAR-10 DDIM-100 the FID margin grows from 0.06 at W4A8 to 1.50 at W4A6. The [chair](https://openreview.net/forum?id=MyQbpYANZH&noteId=UgUB52n5nY) still lists QNCD as missing while crediting the window proof. Correct both conclusions. TAC remains untested and the CIFAR result needs a modern matched replication. Compare no correction, current-only, real history and shuffled history on paired seeds. If real history ties current-only, preserve the cheap calibrated output fix and drop the claim that its gains establish cumulative compensation.
+
+[Appendix A](https://openreview.net/pdf?id=MyQbpYANZH#page=13) discloses manuscript language polishing by an LLM. This concerns the authors’ writing.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer eQpu](https://openreview.net/forum?id=MyQbpYANZH&noteId=COysT7i69r) | 70 | substantive | Checks the prior-work characterization against named datasets and identifies the solver mismatch. The additional timing runs narrow the latter concern. |
+| [Reviewer Vs8Z](https://openreview.net/forum?id=MyQbpYANZH&noteId=2Ed4THThvP) | 70 | substantive | Revisits specific misunderstandings while separating remaining practical reservations. The initial uniformity premise is unsupported. |
+| [Reviewer Sxw7](https://openreview.net/forum?id=MyQbpYANZH&noteId=7s2viHJyb9) | 60 | substantive | Proposes a low-rank relaxation and identifies a possible high-frequency failure regime. No independent propagation check. |
+| [Reviewer iFz6](https://openreview.net/forum?id=MyQbpYANZH&noteId=bdAHfDA1FN) | 50 | mixed | Identifies plausible domain and window controls. The QAT extension is peripheral and some short schedules already appear in the archive. |
+
+Additional thread records · [Authors 20](https://openreview.net/forum?id=MyQbpYANZH&noteId=Xg42iBqEhv) · [Authors 21](https://openreview.net/forum?id=MyQbpYANZH&noteId=Cq0LkceU1n)
+
+<!-- checked pages=1-20 reviews=all discussion=all -->

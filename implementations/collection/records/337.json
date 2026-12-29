@@ -1,0 +1,22 @@
+{
+  "row": 337,
+  "id": "Q353",
+  "repo": "https://github.com/Qualcomm-AI-research/pruning-vs-quantization",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf",
+  "method": "The authors start with a trained model and reduce its size in two ways. Magnitude pruning removes weights with small absolute values. Quantization-aware training keeps all the connections but evaluates the network with rounded weights during fine-tuning.\n\nThe quantization arm learns a step size for rounding along with the weights. The pruning arm increases the fraction of weights removed gradually as fine-tuning proceeds. Where the model has batch normalization, the authors re-estimate its running statistics after training in both arms. They also run a separate comparison on parts of individual layers before fine-tuning, measuring approximation error under a storage constraint. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=1) · [pp. 7–8](https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=7) · [p. 10](https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=10)\n\n**Released implementation.** The [weight experiment](https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/quant_pruning_weights_sqnr.py#L30-L55) compares a b-bit quantizer with magnitude pruning that retains a fraction b/16 of each flattened tensor. The [quantization estimator](https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/utils/moment_estimators.py#L75-L99) searches 100 range candidates, measures squared error and records the fraction of weights that round to zero. The [pruning estimator](https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/utils/moment_estimators.py#L41-L66) reports a second comparison that multiplies the original retained fraction by the nonzero fraction after quantization. This correction makes the pruning target stricter whenever the quantizer creates zeros. Both estimates concern weight error under an assumed payload budget that omits sparse index storage.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf",
+    "https://github.com/Qualcomm-AI-research/pruning-vs-quantization",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=7",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/c48bc80aa5d3cbbdd712d1cc107b8319-Paper-Conference.pdf#page=10",
+    "https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/quant_pruning_weights_sqnr.py#L30-L55",
+    "https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/utils/moment_estimators.py#L75-L99",
+    "https://github.com/Qualcomm-AI-research/pruning-vs-quantization/blob/15c3c5eb75e0183f6149333fcdab3378b353fce2/utils/moment_estimators.py#L41-L66"
+  ],
+  "revision": "15c3c5eb75e0183f6149333fcdab3378b353fce2",
+  "checkout": "ptq/codebases/git-clones/Qualcomm-AI-research/pruning-vs-quantization/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

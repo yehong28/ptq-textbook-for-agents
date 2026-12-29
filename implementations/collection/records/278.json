@@ -1,0 +1,20 @@
+{
+  "row": 278,
+  "id": "Q121",
+  "repo": "https://github.com/cmd2001/KVTuner",
+  "revision": "96dd05eb2fe350c72c1a3dfdca04e878506f7c17",
+  "checkout": "ptq/codebases/KVTuner",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dd/li25dd.pdf#page=1",
+  "method": "Attention uses a key to determine how much a past token matters and its value to supply the information carried forward. These quantities occupy separate arrays in every layer. KVTuner searches offline for a pair of bit widths for each layer, grouping layers with similar sensitivity to compression. The chosen widths are then fixed during generation.\n\nAt each layer the candidate set starts with all nine combinations of two, four and eight bits for keys and values. The search first removes pairs based on their layerwise errors and then clusters layers using their remaining candidates and relative attention-output errors. Each cluster receives one setting. The two search objectives are arithmetic accuracy and the equivalent precision needed to store the cache. [Manuscript, pp. 1, 5–8, 17](https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dd/li25dd.pdf#page=1)\n\n**Released implementation.** `FlexibleQuantizedCache.update` resolves key and value widths separately for each layer when `per_layer_quant` is active. It measures the first cached sequence against the configured residual length and, with forced quantization enabled, splits the quantized prefix from the unquantized remainder. The same nominal average width can yield different cache behavior as prompts grow. [flexible_quant/flexible_quant/flexible_quantized_cache.py, lines 156–211](https://github.com/cmd2001/KVTuner/blob/96dd05eb2fe350c72c1a3dfdca04e878506f7c17/flexible_quant/flexible_quant/flexible_quantized_cache.py#L156-L211)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dd/li25dd.pdf",
+    "data/quant_conferences/121.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/cmd2001/KVTuner",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dd/li25dd.pdf#page=1",
+    "https://github.com/cmd2001/KVTuner/blob/96dd05eb2fe350c72c1a3dfdca04e878506f7c17/flexible_quant/flexible_quant/flexible_quantized_cache.py#L156-L211"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

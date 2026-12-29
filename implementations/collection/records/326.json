@@ -1,0 +1,27 @@
+{
+  "row": 326,
+  "id": "Q140",
+  "repo": "https://github.com/SqueezeAILab/QuantSpec",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf",
+  "method": "QuantSpec uses a cheaper version of the target architecture with four-bit weights and a hierarchical four-bit cache to draft several tokens in succession. The target model checks those proposals together in one pass. Accepted tokens advance the output without separate full-model passes. The cost of each attempt includes all the work spent drafting, including proposed tokens that are eventually discarded.\n\nThe cache stores two four-bit pieces for each eight-bit target entry. During prompt processing the system converts the full-precision keys and values into upper and lower portions. Drafting reads the upper portion, while verification can use both portions to recover the eight-bit representation. The draft and verifier therefore share the high-order bits of each cached entry without requiring an additional copy of the draft cache. [p. 1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=1) · [p. 5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=5) · [p. 8](https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=8) · [p. 16](https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=16)\n\n**Released implementation.** QuantSpec’s [default cache](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L125-L136) sets both the residual length and the quantization group size to 128. [Prefill](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L160-L183) compresses a prefix only for prompts longer than 256 tokens, retaining 128 positions plus the incomplete group in dense form. The [draft](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L492-L518) and [verifier](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L414-L441) both receive upper and lower cache arrays, but request four and eight bits respectively. The [four-bit arithmetic](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_upperlower/int8kv_upperlower_flash_decoding_stage1.py#L114-L151) uses the upper code alone. Verification adds a lower-code correction centered on eight for [keys](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_verify_upperlower/int8kv_verify_upperlower_flash_decoding_stage1.py#L173-L180) and [values](https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_verify_upperlower/int8kv_verify_upperlower_flash_decoding_stage1.py#L228-L232).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf",
+    "https://github.com/SqueezeAILab/QuantSpec",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=8",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/tiwari25b/tiwari25b.pdf#page=16",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L125-L136",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L160-L183",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L492-L518",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/Engine/model_quantspec.py#L414-L441",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_upperlower/int8kv_upperlower_flash_decoding_stage1.py#L114-L151",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_verify_upperlower/int8kv_verify_upperlower_flash_decoding_stage1.py#L173-L180",
+    "https://github.com/SqueezeAILab/QuantSpec/blob/661366739d89c14269c6204dddcb164727e8be7b/kernels/flashdecoding/int8_verify_upperlower/int8kv_verify_upperlower_flash_decoding_stage1.py#L228-L232"
+  ],
+  "revision": "661366739d89c14269c6204dddcb164727e8be7b",
+  "checkout": "ptq/codebases/git-clones/SqueezeAILab/QuantSpec/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

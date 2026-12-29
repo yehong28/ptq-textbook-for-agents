@@ -1,0 +1,33 @@
+# Watt Does a Benchmark Point Cost? Measuring the Energy Efficiency of LLM Capability under Production Serving
+
+Coverage | Paper: pp. 1–27, all extracted text including references, through Appendix D | Reviews: 3/3 | Discussion: 14/14 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · NDLxJ6yqt1](https://openreview.net/pdf?id=NDLxJ6yqt1) · [Reject](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=46rtQ3KLr1)
+
+## Which choice would a direct measurement reverse?
+
+The authors meter accelerator energy on the very requests used to compute capability. One attempt means a pass through a benchmark. [Tables 1–2 and §4, pp. 4–5](https://openreview.net/pdf?id=NDLxJ6yqt1#page=4) fix output caps by task and let serving concurrency respond to each configuration. [Appendix A.4](https://openreview.net/pdf?id=NDLxJ6yqt1#page=19) combines seven component scores arithmetically and energies geometrically. The 136 roster entries in [Tables 3–5](https://openreview.net/pdf?id=NDLxJ6yqt1#page=14) and [conclusion](https://openreview.net/pdf?id=NDLxJ6yqt1#page=9) become 134 complete reference results. The [main fronts](https://openreview.net/pdf?id=NDLxJ6yqt1#page=5) fix a majority format per tier, leaving 21 of 82 configurations efficient. Across formats [Fig. 2](https://openreview.net/pdf?id=NDLxJ6yqt1#page=6) gives a more pointed result. Using token count as the cost would retain only 10 of 25 members of the energy fronts.
+
+[Fig. 5](https://openreview.net/pdf?id=NDLxJ6yqt1#page=8) pairs vendor BF16 and FP8 at fixed model, reasoning mode and machine. Energy falls for 27 of 28 pairs, with a geometric mean ratio of 0.73. The mean score difference of −0.16 points has a 95% interval of −0.37 to +0.05. Whether that qualifies as equivalent depends on the tolerable loss. The [AI disclosure](https://openreview.net/pdf?id=NDLxJ6yqt1#page=10) concerns author literature search, code and editing.
+
+## What the reply changed
+
+- [bmJN](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=sXOgCfCHVI) asks what this adds to vision and quantized LLM studies, whether the same samples supply both axes, and why trim costly long answers while scoring them. [The first reply](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=nTBNiESS82) confirms paired attempts, explains recommended sampling and leaves common decoding untested. [The second](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=BjeQsYuTBf) contradicts [p. 5](https://openreview.net/pdf?id=NDLxJ6yqt1#page=5). The authors say every reported value integrates from launch through scoring, including startup and drain. A cropped alternative changes suite energies by median 3–11% per platform but keeps rank correlations at least 0.99. Reweighting tasks gives median front Jaccard 0.75–0.83. More importantly, bmJN predicted that small benchmarks cannot fill the server. [The load audit](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=IV7U1Xukge) puts the eight-H100 node at capacity just 11% of the time. No evidence establishes equal-latency rankings.
+- [3zYp](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=MGAfAvTnqI) connects admission limits to precision and smaller H100 savings, points out omitted GB10 memory and distinguishes familiar reasoning trends from new evidence. [The reply](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=0PZLPwKR1W) finds FP8 increases concurrency 1.33× on RTX PRO 6000 versus 1.04× on eight H100s. GH200 gains 1.32× yet saves less than RTX PRO, limiting a concurrency-only explanation. [Further details](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=Sdzhj5b4AZ) give a 25% memory reserve, rule-based grading, text scope, task splits, price assumptions and missing discrete host power. [Constant host sensitivity](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=w1B8KcnWsz) cannot measure load-dependent CPU work.
+- [8f9v](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=X15QLQxmjB) asks whether repeated modes and families drive dominance and distinguishes cross-platform configuration order from absolute hardware efficiency. [Removing Qwen](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=69EPqA4mqT) cuts the largest tier’s median dominance gap from 2.6× to 1.5×. [Widening GB10 accounting](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=BMZ4LvQhcm) moves its ratio against RTX PRO from 0.61 to 1.03. [After a second challenge](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=hdK3oZBjeO), [the authors](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=ZHqojs6dMW) explain that every dominated large-tier entry had a Qwen as its cheapest qualifying alternative and specify the full integration window. [8f9v explicitly considers the main concerns addressed](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=ThmlWswwUQ). The [closing commitments](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=3Nbxo6qzVX) to rename and narrow the work are revisions.
+
+## What survives
+
+The [chair](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=Gk2rJg2wLb) still finds insufficient new insight. A strong test of value would select a configuration under a fixed score floor using tokens, then measure the excess joules paid on held-out traffic versus the metered choice. Repeat at equal arrivals and a latency target, leaving one family out. [Appendix C.1](https://openreview.net/pdf?id=NDLxJ6yqt1#page=25) reports a 6.6× per-token penalty at one request in flight. That establishes load sensitivity, leaving the ordering question open. Preserve the useful matched finding while correcting the paper’s claims of saturation and trimming.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer 8f9v](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=X15QLQxmjB) | 80 | substantive | Follows the revised load claim back to the integration rule, isolates a Qwen-dependent result, then explicitly updates on both. No meter audit of their own. |
+| [Reviewer bmJN](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=sXOgCfCHVI) | 70 | substantive | Predicts the AIME utilization failure and identifies precisely where the scoring interval conflicts with the energy interval. The thread lacks a later assessment. |
+| [Reviewer 3zYp](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=MGAfAvTnqI) | 70 | substantive | Predicts a tier-specific concurrency change from the memory budget and flags the missing LPDDR boundary. The proposed cause only partly explains the platform gap. |
+
+Additional thread records · [Authors 14](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=JMKgef0owH) · [Authors 16](https://openreview.net/forum?id=NDLxJ6yqt1&noteId=YxDXmhI69a)
+
+<!-- checked pages=1-27 reviews=all discussion=all -->

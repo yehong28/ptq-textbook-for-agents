@@ -1,0 +1,20 @@
+{
+  "row": 259,
+  "id": "Q419",
+  "repo": "https://github.com/ericshwu/PolarQuant",
+  "revision": "7fc65d8fc0d83e2fd4790d2bc610ac4bd0f132d5",
+  "checkout": "ptq/codebases/PolarQuant",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/48aa1c882f99f5cdd3c76f7c0ede44a7-Paper-Conference.pdf#page=1",
+  "method": "Rotary position embeddings rotate pairs of key coordinates together. PolarQuant describes each pair by its radius and angle in that plane and quantizes those two quantities. The authors implement the contribution of a pair to a query-key inner product using a table lookup.\n\nFor each pair of key coordinates, the vector’s length gives its radius and its orientation gives its polar angle. The positional operation adds an angle while leaving the radius unchanged. The authors encode the possible angles as discrete indices. When a query arrives the decoder prepares terms for the allowed angles and looks up the one identified by each code, scaling by the radius to form that pair’s contribution to the attention score. [Manuscript, pp. 1, 5–9](https://proceedings.neurips.cc/paper_files/paper/2025/file/48aa1c882f99f5cdd3c76f7c0ede44a7-Paper-Conference.pdf#page=1)\n\n**Released implementation.** The Triton `_kernel` reads packed radius and angle indices plus two separate sets of scales and minimum values. It forms the inner product of the query with candidate sine/cosine directions, gathers the selected angles, multiplies by the selected radii and reduces over pairs. The key need not be written out in Cartesian float coordinates before computing its score. [models/kernel4group.py, lines 29–79](https://github.com/ericshwu/PolarQuant/blob/7fc65d8fc0d83e2fd4790d2bc610ac4bd0f132d5/models/kernel4group.py#L29-L79)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/48aa1c882f99f5cdd3c76f7c0ede44a7-Paper-Conference.pdf",
+    "data/quant_conferences/419.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/ericshwu/PolarQuant",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/48aa1c882f99f5cdd3c76f7c0ede44a7-Paper-Conference.pdf#page=1",
+    "https://github.com/ericshwu/PolarQuant/blob/7fc65d8fc0d83e2fd4790d2bc610ac4bd0f132d5/models/kernel4group.py#L29-L79"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

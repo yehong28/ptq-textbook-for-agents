@@ -1,0 +1,15 @@
+{
+  "row": 271,
+  "id": "Q475",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "SpeCache keeps a low-precision copy of all historical keys and values on the GPU and the original 16-bit pairs in CPU memory. During prompt processing, each attention layer quantizes and offloads its cache as soon as it finishes. The GPU copy uses KIVI. In the one-bit variant, each half of a group’s min-to-max interval is represented by its midpoint, avoiding the large magnitudes produced by decoding every element to an endpoint.\n\nAn extra pass over the first output token uses the compressed cache to propose a token and identify the highest-scoring past positions. Transfers of their 16-bit entries begin while later layers run. Each subsequent step processes the actual token and a speculative successor together. Attention substitutes the prefetched entries at their original positions, leaving all other positions available at low precision.\n\nOnly the actual token’s prediction enters the output stream. The speculative branch supplies a fresh proposal and ranks positions to prefetch for the next step. Entries that lose their place in this ranking can return later from host memory. [pp. 3–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/jie25a/jie25a.pdf#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/jie25a/jie25a.pdf",
+    "tmp/combined/475.txt",
+    "ptq-textbook-for-agents/conference-readings/other-papers.jsonl"
+  ]
+}

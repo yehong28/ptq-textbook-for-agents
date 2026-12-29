@@ -1,0 +1,18 @@
+{
+  "row": 26,
+  "id": "8Wuvhh0LYW",
+  "repo": "https://github.com/OpenGVLab/OmniQuant",
+  "revision": "feffe8ea87d80f7bb57b6e25e7cff9dc950fcc14",
+  "checkout": "ptq/codebases/OmniQuant",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=8Wuvhh0LYW",
+  "method": "OmniQuant freezes pretrained weights and calibrates one transformer block at a time. It matches a simulated low-precision block’s output to its full-precision counterpart. The first set of fitted variables controls weight clipping. Two sigmoid outputs between zero and one multiply the observed maximum and minimum separately. These adjusted endpoints determine the step size and integer zero point. They can contract one tail more than the other as the block loss requires.\n\nFor joint weight and activation quantization the authors also fit channel transformations. Subtracting a shift from an input and dividing by a scale is compensated by multiplying the matching weights by the scale and adding the original shift times the weights to the bias. The linear response is unchanged before rounding. The transformed activations and weights can have quite different quantization errors. [Manuscript](https://openreview.net/pdf?id=8Wuvhh0LYW#page=4)\n\n**Implementation.** `omniquant` first obtains calibration targets with weight and activation quantization disabled. An optional second target feeds the compressed-prefix inputs through this same block. When learned equivalent transformations are enabled, Llama and 16-bit activation runs disable the channel shift. The Mixtral conversion in this path also excludes gate linears. [Source lines](https://github.com/OpenGVLab/OmniQuant/blob/feffe8ea87d80f7bb57b6e25e7cff9dc950fcc14/quantize/omniquant.py#L194-L247)",
+  "sources": [
+    "https://openreview.net/pdf?id=8Wuvhh0LYW#page=4",
+    "https://openreview.net/pdf?id=8Wuvhh0LYW",
+    "https://github.com/OpenGVLab/OmniQuant",
+    "https://github.com/OpenGVLab/OmniQuant/blob/feffe8ea87d80f7bb57b6e25e7cff9dc950fcc14/quantize/omniquant.py#L194-L247"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

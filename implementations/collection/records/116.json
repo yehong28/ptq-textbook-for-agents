@@ -1,0 +1,21 @@
+{
+  "row": 116,
+  "id": "Q545",
+  "repo": "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT",
+  "revision": "8aaaec8e04efebd5e0c55a13377e671b84748589",
+  "checkout": "ptq/codebases/git-clones/Intelligent-Computing-Lab-Panda/DuoGPT/8aaaec8e04efebd5e0c55a13377e671b84748589",
+  "status": "local-code",
+  "evidence": "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/README.md",
+  "method": "DuoGPT considers both the weight removed by pruning and the activation change caused by sparsifying inputs. Its error target compares the full layer with the layer acting on those modified activations. A weight that appears cheap to prune on the original inputs can become more important after the activation mask changes. [Manuscript, pp. 3–5](https://proceedings.neurips.cc/paper_files/paper/2025/file/d7e7ab160ebcece4f80d1315f957a5ce-Paper-Conference.pdf#page=3).\n\n`fasterprune` damps its input Gram and factors its inverse. It combines the SparseGPT-style squared-weight score with an `alpha`-scaled correction built from input perturbation moments. The unstructured path thresholds flattened scores in the current block. The N:M path selects the smallest N scores per row within each group of M. [Implementation](https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/fake_prune/duogpt_utils.py#L96-L150).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/d7e7ab160ebcece4f80d1315f957a5ce-Paper-Conference.pdf#page=3",
+    "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/fake_prune/duogpt_utils.py#L96-L150",
+    "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT",
+    "tmp/combined/545.txt",
+    "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/fake_prune/duogpt_utils.py#L31-L52",
+    "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/fake_prune/duogpt_utils.py#L96-L108",
+    "https://github.com/Intelligent-Computing-Lab-Panda/DuoGPT/blob/8aaaec8e04efebd5e0c55a13377e671b84748589/fake_prune/duogpt_utils.py#L129-L167"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

@@ -1,0 +1,18 @@
+{
+  "row": 6,
+  "id": "Q066",
+  "repo": "https://github.com/Vahe1994/AQLM",
+  "revision": "e79a896ed6656fe4ed06193d42d004e7d0bbdbb2",
+  "checkout": "ptq/codebases/AQLM",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/egiazarian24a/egiazarian24a.pdf",
+  "method": "AQLM replaces a group of weights with several small indices. Each index selects a vector from a different learned dictionary, and their sum approximates the original group. A beam search keeps several promising combinations of indices while minimizing the error in the layer’s output.\n\nThe authors alternate discrete code selection with updates to the dictionary entries and scales. Once the linear layers in a transformer block have been converted, they use the original block outputs as targets and optimize the remaining continuous parameters with Adam. The converted block then produces the input for the next block. This local calibration stage precedes any additional optimization of the entire network. [Manuscript](https://raw.githubusercontent.com/mlresearch/v235/main/assets/egiazarian24a/egiazarian24a.pdf#page=1)\n\n**Implementation.** `AQEngine.add_batch` flattens batch and sequence into token rows and updates `XTX` as a token-count-weighted mean of the input outer products. A longer incoming batch therefore has more influence on codeword fitting. The entry point hands this correlation matrix to `quantize` rather than retaining all layer outputs. [Source lines](https://github.com/Vahe1994/AQLM/blob/e79a896ed6656fe4ed06193d42d004e7d0bbdbb2/aq_engine.py#L31-L47)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/egiazarian24a/egiazarian24a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/egiazarian24a/egiazarian24a.pdf",
+    "https://github.com/Vahe1994/AQLM",
+    "https://github.com/Vahe1994/AQLM/blob/e79a896ed6656fe4ed06193d42d004e7d0bbdbb2/aq_engine.py#L31-L47"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

@@ -1,0 +1,43 @@
+# Evidence about review preparation and reuse
+
+[How to read these estimates](../reviewer-evidence.md) · [All individual estimates](reviewers.md) · [Source table](provenance.tsv)
+
+These are leads from a separate search of the archived reports and discussion, checked against the named notes, including [literal overlap](overlap.tsv). Identical passages establish repetition only. A row can appear before the full manuscript reading is finished. The paper log determines reading coverage. A declaration is a statement by its speaker, a flag is a reason to look more closely, and silence is uninformative. Different years expose different portions of the discussion. The list is unsuitable for estimating prevalence.
+
+**Reviewer** identifies the subject of a statement. **Unassigned** means there is a forum-level concern and no safe individual attribution. **Chair only** concerns how the chair prepared the report. No percentage is inferred from these tags. A report can have both a high engagement estimate and disclosed assistance.
+
+| Paper | Year | Reviewer | Source | What the record establishes |
+|---|---:|---|---|---|
+| [33](b/LoTA2X1BKF.md) | 2027 | Laje | [chair](https://openreview.net/forum?id=LoTA2X1BKF&noteId=LVz0m2k5o8) | Chair reports a flag without a response. |
+| [351](batch-014/qUpUiOSDpP.md) | 2027 | unJ7 | [chair](https://openreview.net/forum?id=qUpUiOSDpP&noteId=GN5Bj8ftck) | Chair reports a declaration of translation after an independent judgment. |
+| [351](batch-014/qUpUiOSDpP.md) | 2027 | aihT | [chair](https://openreview.net/forum?id=qUpUiOSDpP&noteId=GN5Bj8ftck) | Chair reports a flag and no reply. |
+| [363](batch-015/vTzM83OUJn.md) | 2027 | Chair only | [chair](https://openreview.net/forum?id=vTzM83OUJn&noteId=0W1C76cwLv) | Chair discloses assistance in producing the assessment. This concerns the chair. |
+| [364](batch-015/vy1szamWxJ.md) | 2027 | Chair only | [chair](https://openreview.net/forum?id=vy1szamWxJ&noteId=7LSioGI73O) | Chair discloses assistance in producing the assessment. This concerns the chair. |
+| [372](batch-015/yY5TDfUS8V.md) | 2027 | SCUv | [chair](https://openreview.net/forum?id=yY5TDfUS8V&noteId=0uZ5xfdyyt) | Chair accepts an explanation of AI use after reading the discussion. Scope uncertain. |
+| [470](batch-020/Jx6ZFrztDl.md) | 2027 | aNgh | [follow-up](https://openreview.net/forum?id=Jx6ZFrztDl&noteId=23N536r7az) | Reviewer reports a system flag and plans a rewrite. Follow-up ZPbpSRN5M5 reports completion. The process used to form the original judgment remains unclear. |
+| [489](batch-021/VseZJ6MGKd.md) | 2027 | 3RCm | [review](https://openreview.net/forum?id=VseZJ6MGKd&noteId=lYfMTSp6oz) | Reviewer reports tool-assisted analysis and polishing and says the concerns are their own. |
+| [501](batch-022/b6NjjIgfsT.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=b6NjjIgfsT&noteId=Dx8nVc2jcT) | Chair refers to one reminder about reviewer AI use without identifying the reviewer in the statement. |
+| [534](batch-023/ylk9tGGim0.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=ylk9tGGim0&noteId=z7mwPvT7tb) | Chair notes two documentation notices and reports checking the underlying evidence directly. |
+| [619](batch-028/RhoXdIJKzZ.md) | 2027 | FGw6 | [review](https://openreview.net/forum?id=RhoXdIJKzZ&noteId=EKWeRYnb0m) | All four prose fields match VmUZ on row 1359. This report describes that other paper. Origin unknown. |
+| [699](batch-032/BF2ySBHQJP.md) | 2027 | 6RxM | [chair](https://openreview.net/forum?id=BF2ySBHQJP&noteId=wqTIs30P3F) | Chair reports a flag and states that excluding this report leaves the decision intact. |
+| [726](batch-033/I9sF2v1sOi.md) | 2027 | Unassigned | [follow-up](https://openreview.net/forum?id=I9sF2v1sOi&noteId=JqbrZjs97s) | A reviewer mentions notifications without attributing them to specific individuals. |
+| [745](batch-034/LeP7I1JSPm.md) | 2027 | fKdZ, F6FS, QRdK | [chair](https://openreview.net/forum?id=LeP7I1JSPm&noteId=kBVxPaUdpY) | Chair reports notices under every review. Agreement among two reviewers is the chair's decision rule, with no unaffected report to use as a control. |
+| [776](batch-036/RSvBc8XlqY.md) | 2027 | h3ER | [review](https://openreview.net/forum?id=RSvBc8XlqY&noteId=YTYamReVDZ) | Reviewer disclaims using AI to generate reviews. This statement concerns generation. |
+| [787](batch-036/UCSm45sWOk.md) | 2027 | vfgt | [chair](https://openreview.net/forum?id=UCSm45sWOk&noteId=a81DKg2lSS) | Chair discounts a flagged report while expressing uncertainty about its origin. |
+| [790](batch-036/W8MNmj29ws.md) | 2027 | 8BLf | [review](https://openreview.net/forum?id=W8MNmj29ws&noteId=XXGxZliSdO) | Reviewer states they do not use AI tools to review. |
+| [812](batch-037/aJHDXSNKV8.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=aJHDXSNKV8&noteId=tAQ18xGrhK) | Chair reports some flags without identifying the affected reviewers. |
+| [818](batch-038/bgjT8XlYOl.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=bgjT8XlYOl&noteId=xU53GturPZ) | Chair raises a possibility and independently checks the papers and replies. No reviewer is identified as using a tool. |
+| [843](batch-039/h67v30Z5SL.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=h67v30Z5SL&noteId=FpfvPnfCO4) | Chair describes assistance and a personal reread. Individual scope is unclear. |
+| [859](batch-040/lqqXe3gsxg.md) | 2027 | dfgS | [review](https://openreview.net/forum?id=lqqXe3gsxg&noteId=rRx7pdy6SG) | The entire summary matches JCz5. Different criticisms and subsequent discussion. No evidence identifying the source of the summary. |
+| [859](batch-040/lqqXe3gsxg.md) | 2027 | JCz5 | [review](https://openreview.net/forum?id=lqqXe3gsxg&noteId=QZKbv7sQr0) | The entire summary matches dfgS. Differences elsewhere leave the origin of the judgments unresolved. |
+| [894](batch-041/twWzyI8ALZ.md) | 2027 | Chair only | [chair](https://openreview.net/forum?id=twWzyI8ALZ&noteId=xrq75ez51O) | Chair explicitly reports assistance in preparing the synthesis. |
+| [939](batch-044/9gqNsQeW8F.md) | 2026 | z2EB | [authors](https://openreview.net/forum?id=9gqNsQeW8F&noteId=0xbogHJxMb) | Authors report a detector flag and explicitly decline to infer AI use from it. No verified outcome appears in this thread. |
+| [1034](batch-048/cEkVJeMwSd.md) | 2026 | 7EhT | [chair](https://openreview.net/forum?id=cEkVJeMwSd&noteId=ljavLlH5Bz) | Chair and authors report not locating suggested papers. The authors suspect AI involvement. A bibliographic error is another possibility. |
+| [1090](batch-051/pKKtSi88fH.md) | 2026 | Gy5v | [review](https://openreview.net/forum?id=pKKtSi88fH&noteId=0NCAitZomJ) | The summary ends with Korean interface text naming Claude, offering a retry and warning to check the response. The trace concerns the summary. It does not reveal who selected the objections. |
+| [1312](batch-062/4D9gkWAVWM.md) | 2027 | jhDp, Mk5Q | [chair](https://openreview.net/forum?id=4D9gkWAVWM&noteId=96QF3gLHGU) | Chair says two positive reports were flagged. One reviewer denied use and the other revised the disclosure. The statement does not map the responses to individuals. |
+| [1353](batch-064/Rl0Ur3UcoU.md) | 2027 | Unassigned | [chair](https://openreview.net/forum?id=Rl0Ur3UcoU&noteId=oWcOWGoOZI) | Chair discounts potential overlap from assisted reviews. No process evidence identifies an individual. |
+| [1359](batch-065/TlO7NHkqAg.md) | 2027 | VmUZ | [review](https://openreview.net/forum?id=TlO7NHkqAg&noteId=VDSttlUyYb) | All four prose fields match FGw6 on row 619. They describe this paper. This is one argument across two records, and the process is unknown. |
+| [1377](batch-066/bXrCVJ6zzg.md) | 2027 | 5xQh | [review](https://openreview.net/forum?id=bXrCVJ6zzg&noteId=7ne8PpqK6J) | Reviewer states that evaluation and writing were independent and disclaims AI assistance through polishing. |
+| [1736](batch-084/ax56hvx2w2.md) | 2027 | bfhs | [review](https://openreview.net/forum?id=ax56hvx2w2&noteId=SWUUsWK6Jm) | Reviewer reports help with analysis and phrasing while claiming ownership of the concerns. |
+| [1780](batch-086/03MfCNn3pF.md) | 2026 | cBSy | [review](https://openreview.net/forum?id=03MfCNn3pF&noteId=P8eaiMc2Y0) | Reviewer reports grammar and clarity assistance and claims independent analysis and judgment. |
+| [1787](batch-086/1jXc6SHcUV.md) | 2026 | Unassigned | [authors](https://openreview.net/forum?id=1jXc6SHcUV&noteId=gxMJ1iLQfF) | Authors suspect some reviews used automated generation. Two specific omissions are real reviewer misses. Other criticisms withstand comparison with the paper. No reviewer is individually identified in the allegation. |

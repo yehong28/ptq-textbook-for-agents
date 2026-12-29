@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@TITLE@ · Contents</title>
+<style>
+:root{--ink:#173139;--accent:#006855;--dim:#526669;--rust:#984121;--line:#d0d8d2;--tint:#eff5f0;--page:#fffefa;--body:Cambria,Georgia,serif;--ui:"Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+body{background:var(--page);color:var(--ink);margin:0;font:16px/1.52 var(--ui)}
+body.second{--ink:#262743;--accent:#434693;--dim:#5a5d76;--line:#d8d8e6;--tint:#f0f1f9;--page:#fffefd}
+#head, main,.inner,footer{width:min(1140px,92vw);margin:auto}
+#head{padding:26px 0 15px}
+a,button{color:var(--accent);cursor:pointer}
+a{ text-decoration-thickness:.06em;text-decoration-color:color-mix(in srgb,var(--accent) 46%, transparent);text-underline-offset:.18em}
+button,input,select{font:inherit;background:transparent;line-height:1.45;color:inherit}
+a:hover,button:hover{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:3px solid #d19b40;outline-offset:2px}
+.topline,.meta,.theme,.kicker{font:600 12px/1.5 var(--ui);letter-spacing:.105em;text-transform:uppercase;color:var(--accent)}
+.topline{display:flex;justify-content:space-between;align-items:center;padding:0 0 12px;border-bottom:1.5px solid var(--accent)}
+.topline a{text-transform:none;letter-spacing:0;font-weight:500;font-size:14px}
+h1,h2,h3,h4{font-family:var(--body);font-weight:400;line-height:1.15;margin:0}
+h1{font-size:clamp(34px,4.2vw,55px);letter-spacing:-.033em; margin:20px 0 7px}
+h2{font-size:clamp(26px,3vw,34px);letter-spacing:-.018em}
+h3{font-size:23px}
+p{margin:.45em 0 .9em}
+#info{font-size:15px;color:var(--dim)}
+nav{position:sticky;top:0;z-index:3;background:var(--page);border-bottom:1px solid var(--line)}
+.inner{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+#tabs{display:flex;flex-wrap:wrap;align-items:center;gap:0 21px}
+button{border:none;padding:0}
+.tab{padding:13px 0 11px;border-bottom:3px solid transparent;font-size:15px;font-weight:500;color:var(--dim)}
+.tab[aria-pressed=true]{color:var(--accent);font-weight:650;border-color:var(--accent)}
+input,select{font-size:15px;border:1px solid var(--line);border-radius:5px;padding:8px 11px;color:var(--ink);max-width:100%;min-width:0}
+input{margin-left:auto;width:clamp(240px,27vw,318px)}
+main{min-height:65vh}
+#browse{display:flex;gap:1em;align-items:center;justify-content:space-between;padding:20px 0 6px;flex-wrap:wrap}
+#desc{font-size:15px;color:var(--dim);flex:1 1 48%;margin:0}
+#section{max-width:min(425px,100%);text-overflow:ellipsis}
+#section[hidden]{display:none}
+.part{margin:26px 0 3px;display:flex;align-items:baseline;gap:.8em}
+.part span,.num{color:var(--rust);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:32px 33fr 42fr minmax(76px,8fr) minmax(94px,10fr);gap:15px;align-items:center;border-bottom:1px solid var(--line);padding:11px 8px;line-height:1.32}
+.grid.headings{color:var(--dim);font:600 11px/1.4 var(--ui);letter-spacing:.11em;text-transform:uppercase;padding-top:15px;border-bottom:1.3px solid var(--accent)}
+.grid:not(.headings):hover{background:var(--tint)}
+.grid a{text-decoration:none}
+.grid a:hover{text-decoration:underline}
+.sub{font:600 18px/1.28 var(--body);color:var(--ink)}
+.num{font-size:14px}
+.names{font-size:14px;color:var(--accent);line-height:1.46}
+.qty{text-align:center;font-variant-numeric:tabular-nums;font-size:15px}
+.small{display:none}
+#result{padding:8px 0;color:var(--dim);font-size:14px}
+.paperlist{max-width:880px;margin:24px auto 42px}
+.paperlist section{margin-bottom:43px;scroll-margin-top:100px}
+.kicker{color:var(--rust);margin-bottom:6px}
+.paperlist h2{padding-bottom:11px;border-bottom:1.5px solid var(--accent)}
+.paperlist h2 a{color:inherit;text-decoration:none}
+.theme{margin:21px 0 2px;font-size:13px;letter-spacing:.06em}
+.entry{padding:13px 0 12px;border-bottom:1px solid var(--line)}
+.entry p,details p{font:18px/1.5 var(--body);margin:.36em 0 .08em}
+.entry h3{font-size:20px}
+.entry h3 a{text-decoration:none}
+.entry h3 a:hover{text-decoration:underline}
+summary{cursor:pointer;line-height:1.38}
+.question{border-bottom:1px solid var(--line)}
+.question>summary{padding:13px 4px 13px 0;font:20px/1.35 var(--body);color:var(--ink)}
+summary::marker{color:var(--accent)}
+.question[open]>summary{color:var(--accent);padding-bottom:3px}
+.question p{padding:0 4px 13px 21px}
+.shared{font:14px/1.5 var(--ui);margin:9px 0 0;color:var(--rust)}
+.shared>p{font:16px/1.45 var(--body);color:var(--ink);border-left:2px solid var(--line);padding:0 14px;margin:10px 0}
+.shared strong{display:block;font:600 14px/1.4 var(--ui);color:var(--dim)}
+footer{border-top:1px solid var(--line);color:var(--dim);padding:16px 0 35px;display:flex;justify-content:space-between;align-items:start;gap:20px;font-size:14px}
+footer span{max-width:780px}
+footer a{white-space:nowrap}
+#expand{color:var(--accent);font-size:14px;text-decoration:underline;text-underline-offset:.18em}
+[hidden]{display:none!important}
+@media(max-width:990px){.inner{padding-top:4px;gap:2px 16px;justify-content:space-between}#tabs{gap:0 14px}.tab{font-size:14px}input{width:205px}.grid{gap:11px}.headings .qty{letter-spacing:.02em}.names{font-size:13px}}
+@media(max-width:800px){.inner{padding:4px 0 9px}input{width:100%;margin:2px 0 0}#tabs{gap:0 15px}.tab{padding:7px 0 6px}.topline a{font-size:12px}.topline{font-size:10px}.grid{grid-template-columns:25px 1fr 1fr;gap:7px 8px;padding:15px 3px}.grid.headings{display:none}.sub{grid-column:2/4;font-size:19px}.part{padding-bottom:10px;border-bottom:1px solid var(--accent)}.names{grid-column:2/4;font-size:14px}.qty{text-align:left;font-size:14px}.small{display:inline}.grid .qty:nth-child(4){grid-column:2}#section{width:100%;font-size:14px}.meta{display:none}#head{padding-top:15px}#info{font-size:13px}.part{gap:7px}.part h2{font-size:24px}.entry h3{font-size:20px}.entry p,.question p{font-size:17px}.question>summary{font-size:19px}.paperlist{margin-top:18px}#browse{padding-top:13px;gap:10px}footer{flex-wrap:wrap}}
+@media(max-width:450px){#tabs{gap:0 12px}.tab{font-size:13px}.topline{gap:12px}.topline a{text-align:right}.topline span{letter-spacing:.07em}nav{position:static}.tab[aria-pressed=true]{font-weight:600}.entry p{font-size:17px}.names{font-size:14px}.paperlist section{margin-bottom:25px}.part h2{font-size:22px}#desc{font-size:14px}#tabs .tab{padding:7px 0 5px}#head{padding-bottom:8px}}
+@media print{nav,.topline a,#expand,#section,footer,.shared{display:none!important}.grid,.entry,.question,.part{break-inside:avoid}.part,.paperlist h2,.theme{break-after:avoid}.paperlist,.entry p,.question p{font-size:11pt}.grid{padding:7px 0}a{text-decoration:none;color:inherit}}
+@CASE_STYLE@
+.study{border-top:1px solid var(--line);margin:20px 0 32px;padding-top:20px}
+.study .folio,.study footer{font:600 14px/1.5 var(--ui);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.study{overflow-wrap:anywhere}
+.study footer{width:100%;padding:12px 0 0;justify-content:flex-start;gap:8px 16px}
+.study .folio{color:var(--rust)}
+.study h4{font:normal 27px/1.25 var(--body);margin:8px 0}
+.study .author{color:var(--dim);font-size:15px}
+.study h5{font:600 16px/1.45 var(--ui);color:var(--accent);margin:20px 0 4px}
+.study h5 small{margin-left:6px;font-weight:400}
+.study p{font:19px/1.54 var(--body);margin:.45em 0}
+.study blockquote{margin:15px 0;padding:0 15px;color:var(--accent);border-left:3px solid var(--accent)}
+.study .interpretation{background:var(--tint);padding:14px 20px 8px;border-left:3px solid var(--rust);margin:20px 0}
+.study .interpretation h5{color:var(--rust);margin-top:0}
+.study .offline{display:none}
+</style>
+<body>
+<header id="head">
+  <div class="topline"><span id="book"></span><a href="main-conference.html">All 469 conference papers</a><a id="other"></a></div>
+  <h1>@TITLE@</h1><div id="info"></div>
+</header>
+<nav aria-label="Contents views"><div class="inner">
+   <div id="tabs"></div>
+   <input type="search" placeholder="Search this book" id="query" aria-label="Search this book">
+</div></nav>
+<main>
+  <div id="browse"><p id="desc"></p><select id="section" aria-label="Select a chapter" hidden></select><button id="expand" hidden>Expand all</button></div>
+  <div id="result" role="status"></div><div id="content"></div>
+</main>
+<footer><span>Years on the reading lists generally follow the first preprint. Research questions suggest tests. <a href="negative-results.html#iclr">ICLR review excerpts</a> appear with added emphasis under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span><a href="#contents">Contents ↑</a></footer>
+<script>
+const data=@BOOK@;
+const $=s=>document.getElementById(s), esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const inline=s=>esc(s).replace(/\[([^\]]+)\]\((https:\/\/[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>');
+const labels={contents:'Contents',core:'Core papers',methods:'Methods',studies:'Conference papers',negatives:'Negative results',questions:'Future work',both:'Both books'};
+const desc={
+  contents:"Choose a chapter title to see the whole chapter plan, or select a reading list or question count.",
+  core:"Proposed seminal papers and the ideas each chapter builds on.",
+  methods:"Later methods and comparisons, grouped by the problem each addresses.",
+  studies:"Published ICML and NeurIPS papers by chapter. Page references follow the manuscript PDF. Each shaded passage gives our interpretation.",
+  negatives:"Where a promising idea fell short. The highlighted words come from ICLR reviewers. We added emphasis and linked each excerpt to the original note.",
+  questions:"Select a question to see the proposed experiment, competing explanations and limits.",
+  both:Object.keys(data.shared).length+" sources have a place in both books. Expand any entry to compare the two treatments.",
+  chapter:"Chapter plan with core papers, methods, negative results and future work.",
+  search:"Search results across all readings, negative results and research questions."
+};
+let mode="contents",chapter=0,expanded=false;
+const first=data.volume==="I";
+document.body.classList.toggle('second',!first);
+$('book').textContent='LLM quantization   /   Book '+data.volume;
+$('info').textContent=data.info;
+$('other').textContent=first?'Book II · QAT and fine-tuning →':'← Book I · PTQ';
+$('other').href=data.other+'.html';
+$('other').title=data.otherTitle;
+$('section').innerHTML='<option value="0">All chapters</option>'+data.chapters.map(c=>'<option value="'+c.n+'">'+c.n+'. '+esc(c.title)+'</option>').join('');
+$('tabs').innerHTML=Object.entries(labels).map(([key,title])=>'<button class="tab" data-v="'+key+'">'+title+'</button>').join('');
+const normal=s=>s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f]/g,'').replace(/[\u2010-\u2015]/g,'-');
+const link=(href,cls,body,title)=>'<a class="'+cls+'" href="#'+href+'" aria-label="'+esc(title)+'">'+body+'</a>';
+function overview(){
+  let s='',pn=0;
+  for(const c of data.chapters){
+    if(data.parts[c.n]){
+      s+='<div class="part"><span class="meta">Part '+(++pn)+'</span><h2>'+esc(c.part)+'</h2></div><div class="grid headings"><span></span><span>Chapter</span><span>Core papers</span><span class="qty">Methods</span><span class="qty">Future work</span></div>';
+    }
+    s+='<div class="grid"><span class="num">'+String(c.n).padStart(2,'0')+'</span>';
+    s+='<div class="sub">'+link('chapter/'+c.n,'sub',esc(c.title),'Chapter '+c.n+' · '+c.title)+'<br>'+link('studies/'+c.n,'names',c.studies.length+(c.studies.length===1?' conference paper':' conference papers'),'Read conference papers for '+c.title)+'</div>';
+    s+=link('core/'+c.n,'names','<span class="small">Core · </span>'+c.core.map(x=>esc(x.short)).join(', '),'Core papers for '+c.title);
+    s+=link('methods/'+c.n,'qty',c.methods.length+'<span class="small"> methods</span>','Methods for '+c.title);
+    s+=link('questions/'+c.n,'qty',c.questions.length+'<span class="small"> questions</span>','Future work for '+c.title)+'</div>';
+  }
+  return s;
+}
+@CASE_RENDERER@
+function card(x){
+  if(x.kind==='Conference paper')return '<div class="study">'+x.content.replace('href="#paper-','href="main-conference.html#paper-')+'</div>';
+  if(x.kind==='Negative result')return '<div class="entry case"><h3>'+esc(x.label)+'</h3>'+caseBody(x.body)+'</div>';
+  if(x.kind==='Future work')return '<details class="question" '+(expanded?'open':'')+'><summary>'+esc(x.label)+'</summary><p>'+inline(x.body)+'</p></details>';
+  const extra=data.shared[x.pid];
+  return '<div class="entry"><h3><a href="'+esc(x.link)+'" target="_blank" rel="noopener">'+esc(x.label)+' ↗</a></h3><p>'+inline(x.body)+'</p>'+
+    (extra?'<details class="shared" '+(mode==='both'&&expanded?'open':'')+'><summary>Also in Book '+(first?'II':'I')+' · '+extra.map(z=>esc(z.name)).join(' · ')+'</summary>'+extra.map(z=>'<p><strong>'+z.n+'. '+esc(z.name)+' · '+z.kind+'</strong>'+inline(z.body)+'</p>').join('')+'</details>':'')+'</div>';
+}
+function render(){
+  const q=normal($('query').value.trim()), terms=q.split(/\s+/);
+  const view=mode==='contents'&&q?'search':mode;
+  for(const tab of document.querySelectorAll('.tab'))tab.setAttribute('aria-pressed',tab.dataset.v===mode);
+  $('section').hidden=view==='contents';$('section').value=chapter;
+  $('desc').textContent=desc[view];
+  $('result').textContent='';$('expand').hidden=true;
+  if(view==='contents'){$('content').innerHTML=overview();return;}
+  let s='',count=0,unique=new Set();
+  for(const c of data.chapters){
+    if(chapter&&c.n!==chapter)continue;
+    let items='';
+    const groups=['chapter','both','search'].includes(view)?['core','methods','studies','negatives','questions']:[view];
+    for(const g of groups){
+      const matches=c[g].filter(x=>{
+        if(view==='both'&&!data.shared[x.pid])return false;
+        return !q||terms.every(word=>normal([c.title,x.label,x.body,x.pid||'',x.topic,x.short||''].join(' ')).includes(word));
+      });
+      if(!matches.length)continue;
+      count+=matches.length;
+      if(groups.length>1)items+='<div class="theme">'+labels[g]+'</div>';
+      let prev='';
+      for(const x of matches){
+        if(x.pid)unique.add(x.pid);
+        if(x.topic&&prev!==x.topic){items+='<h3 class="theme">'+esc(x.topic)+'</h3>';prev=x.topic;}
+        items+=card(x);
+      }
+    }
+    if(items)s+='<section><div class="kicker">'+esc(c.part)+' &nbsp; / &nbsp; Chapter '+c.n+'</div><h2>'+link('chapter/'+c.n,'',esc(c.title),c.title)+'</h2>'+items+'</section>';
+  }
+  $('result').textContent=count?(count+' '+(count===1?'entry':'entries')+(unique.size&&unique.size!==count?' · '+unique.size+' distinct core and methods sources':'')):'No matches. Try a shorter term or select all chapters.';
+  $('content').innerHTML='<div class="paperlist">'+s+'</div>';
+  const expclass=view==='both'?'.shared':'.question';
+  $('expand').hidden=!document.querySelector(expclass);
+  $('expand').textContent=expanded?'Collapse all':'Expand all';
+}
+function jump(hash){
+  $('query').value='';expanded=false;
+  if(location.hash==='#'+hash){readHash();return}
+  location.hash=hash;
+}
+function readHash(){
+  const [key,n]=location.hash.slice(1).split('/');
+  mode=Object.hasOwn(desc,key)&&key!=='search'?key:'contents';
+  chapter=data.chapters.some(c=>c.n===Number(n))&&mode!=='contents'?Number(n):0;
+  if(mode==='chapter'&&!chapter)mode='contents';
+  $('query').value='';expanded=false;render();window.scrollTo(0,0);
+}
+$('tabs').addEventListener('click',e=>{
+  const v=e.target.dataset.v;
+  if(v)jump(v+(chapter&&v!=='contents'&&v!=='both'?'/'+chapter:''));
+});
+$('section').addEventListener('change',e=>{
+  const n=Number(e.target.value);
+  if($('query').value){chapter=n;render();return}
+  jump(mode==='chapter'&&!n?'contents':mode+(n?'/'+n:''));
+});
+$('query').addEventListener('input',()=>{render();window.scrollTo(0,0)});
+$('expand').addEventListener('click',()=>{
+  expanded=!expanded;for(const d of document.querySelectorAll(mode==='both'?'.shared':'.question'))d.open=expanded;
+  $('expand').textContent=expanded?'Collapse all':'Expand all';
+});
+addEventListener('hashchange',readHash);readHash();
+</script>
+</body></html>

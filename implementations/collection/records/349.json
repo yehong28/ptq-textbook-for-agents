@@ -1,0 +1,22 @@
+{
+  "row": 349,
+  "id": "Q473",
+  "repo": "https://github.com/pprp/ACBench",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf",
+  "method": "This benchmark separates the ability to describe a workflow from the ability to complete one. WorfBench represents a workflow as a graph and scores generated plans across function calls, embodied interaction, problem solving and open-grounded tasks. T-Eval isolates planning, reasoning, retrieval, understanding, instruction following and review. AgentBoard tracks progress toward intermediate goals as well as final success in interactive environments.\n\nThe authors apply existing post-training methods, including GPTQ, activation-aware weight quantization (AWQ), SmoothQuant, SparseGPT and Wanda. They also compare long-context comprehension and examine changes in model outputs. For a given input, Equation 5 measures overlap between the original and compressed models’ top token sets by dividing the size of their intersection by the size of their union. A separate statistic measures the absolute change in a temperature-scaled log-sum-exp of logits. [pp. 2–5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=2) · [p. 7](https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=7) · [p. 26](https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=26)\n\n**Released implementation.** ACBench’s [workflow parser](https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L29-L75) adds start and end nodes, extracts numbered steps and requires a recognizable edge list. The [evaluator](https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L168-L204) matches predictions to references by position after checking equal list lengths. Even the node-only evaluation passes the prediction through the graph parser, so a valid sequence of steps with no parseable edges can be skipped. The [final averages](https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L206-L218) still divide by the entire reference count. A formatting failure therefore contributes zero to precision, recall and F1, which can make a formatting regression look like a loss of planning ability.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf",
+    "https://github.com/pprp/ACBench",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=2",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=7",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/dong25k/dong25k.pdf#page=26",
+    "https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L29-L75",
+    "https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L168-L204",
+    "https://github.com/pprp/ACBench/blob/5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3/acbench/node_eval.py#L206-L218"
+  ],
+  "revision": "5f7b4be1c0ce440a6a14ded4ed03ff1b272f3bb3",
+  "checkout": "ptq/codebases/git-clones/pprp/ACBench/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

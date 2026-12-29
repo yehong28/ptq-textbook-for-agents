@@ -1,0 +1,20 @@
+{
+  "row": 105,
+  "id": "VXb6iC5X71",
+  "repo": "https://github.com/ForeverBlue816/PrismQuant",
+  "revision": "dd66a12f5c15b769d57a84f7393310b776bcea71",
+  "checkout": "ptq/codebases/git-clones/ForeverBlue816/PrismQuant/dd66a12f5c15b769d57a84f7393310b776bcea71",
+  "status": "local-code",
+  "evidence": "https://github.com/ForeverBlue816/PrismQuant/blob/dd66a12f5c15b769d57a84f7393310b776bcea71/README.md",
+  "method": "For asymmetric INT4, adding a common value to all coordinates within a group changes its offset while leaving its width unchanged. PrismQuant rotates the leading activation eigenspace into the span of these group-constant directions. This maximizes aligned covariance energy; it does not make an arbitrary downstream accuracy metric the optimized objective. [Manuscript, pp. 3–5](https://openreview.net/pdf?id=VXb6iC5X71#page=3).\n\n`_householders_to_anchors` reflects eigenvector i toward coordinate `i*b`, updating the unprocessed columns after each reflection. It skips a reflector when the difference norm is below 1e-7. The returned mapping error checks both the intended unit anchor values and leakage into other entries. A later within-group transform can spread each anchor into a group-constant direction. [Implementation](https://github.com/ForeverBlue816/PrismQuant/blob/dd66a12f5c15b769d57a84f7393310b776bcea71/prismquant/rotations.py#L61-L83).",
+  "sources": [
+    "https://openreview.net/pdf?id=VXb6iC5X71#page=3",
+    "https://github.com/ForeverBlue816/PrismQuant/blob/dd66a12f5c15b769d57a84f7393310b776bcea71/prismquant/rotations.py#L61-L83",
+    "https://github.com/ForeverBlue816/PrismQuant",
+    "tmp/ptq_papers/VXb6iC5X71.txt",
+    "https://github.com/ForeverBlue816/PrismQuant/blob/dd66a12f5c15b769d57a84f7393310b776bcea71/prismquant/rotations.py#L294-L311",
+    "https://github.com/ForeverBlue816/PrismQuant/blob/dd66a12f5c15b769d57a84f7393310b776bcea71/prismquant/quantization.py#L21-L47"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

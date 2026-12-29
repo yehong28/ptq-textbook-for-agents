@@ -1,0 +1,22 @@
+{
+  "row": 292,
+  "id": "pBIUl16cPA",
+  "repo": "https://github.com/IST-DASLab/disaggregated-quantization",
+  "evidence": "https://openreview.net/pdf?id=pBIUl16cPA",
+  "method": "During prefill the model processes a prompt in parallel and writes keys and values to the attention cache. During decoding it repeatedly reads weights to produce one new token. Disaggregated Quantization gives these phases separate arithmetic choices. In the simplest version the same four-bit weights serve both phases. Prompt processing uses NVFP4 weights and activations, while decoding keeps activations at 16 bits. With two- or three-bit lookup tables, prefill can temporarily convert the compressed weights to NVFP4 for computation.\n\nFull disaggregation gives prefill its own NVFP4 weights. The decoder reads the resulting prompt cache through the usual attention interface. Both sets of weights can learn together by minimizing the divergence from a frozen teacher’s response distribution. For an existing quantized decoder the authors also train just the prefiller, propagating gradients through the fixed decoder.\n\nA separate prefiller adds a checkpoint. The authors stream its blocks from solid-state storage, alternating two buffers so one block can load during another’s computation. They temporarily borrow device space from idle decoder weights and restore those weights before generation. [pp. 4–6](https://openreview.net/pdf?id=pBIUl16cPA#page=4)\n\n**Released implementation.** Disaggregated Quantization [identifies prefill positions](https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L37-L51) from labels equal to `-100`, falling back to sequence length when no explicit phase mask is supplied. The [shared layer](https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L54-L80) measures activation maxima on prefill positions and leaves decode activations at their incoming precision. In mixed batches the [split layer](https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L138-L153) computes both projections and selects the output by position. With separate output heads, the [training loop](https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/training/qad.py#L820-L840) chooses the head using the current token’s phase and scores the next token’s label. The last prompt position thus predicts the first response token with the prefill head, and the [loss reducer](https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/training/qad.py#L179-L199) weights the two phase means by their valid token counts.",
+  "sources": [
+    "https://openreview.net/pdf?id=pBIUl16cPA",
+    "https://github.com/IST-DASLab/disaggregated-quantization",
+    "https://openreview.net/pdf?id=pBIUl16cPA#page=4",
+    "https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L37-L51",
+    "https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L54-L80",
+    "https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/quantizers/dual.py#L138-L153",
+    "https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/training/qad.py#L820-L840",
+    "https://github.com/IST-DASLab/disaggregated-quantization/blob/4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba/qad/training/qad.py#L179-L199"
+  ],
+  "revision": "4a99d6e02817a796bfe3f3d7a5edbf75aeb9f4ba",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/disaggregated-quantization/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

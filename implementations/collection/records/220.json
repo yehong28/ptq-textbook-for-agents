@@ -1,0 +1,23 @@
+{
+  "row": 220,
+  "id": "XPIEkFdEDi",
+  "repo": "https://github.com/naver-aics/anybcq",
+  "revision": "c316a4d06fc7714aa6b500b4d607a08ec6fe0b24",
+  "checkout": "ptq/codebases/git-clones/naver-aics/anybcq/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=XPIEkFdEDi#page=1",
+  "method": "AnyBCQ represents each weight as a sum of signed scales. Each binary plane contributes one sign per weight, and a group shares a scale for that plane. The two-, three- and four-bit models share their first two planes. Each width keeps its own set of scale values, so the coefficient of even the first plane can change when a request switches precision.\n\nThe authors initialize the lowest precision greedily. Each new plane takes the sign of the remaining weight residual. They then alternate least-squares fitting of the scales with a search over binary assignments. To extend the model by one bit, they freeze the existing signs, introduce a new plane and alternate updating its signs from the residual with refitting all scales for the new width. With signs fixed, they further optimize the current scales to reproduce full-precision decoder-layer outputs on calibration examples.\n\nAt inference the kernel reads only the requested planes. It adds or subtracts input activations according to the signs, reuses precomputed partial sums for repeated patterns and accumulates the scaled contributions of successive planes. [pp. 3–7](https://openreview.net/pdf?id=XPIEkFdEDi#page=3)\n\n**Released implementation.** `AnyBCQ.blockReconstruction` selects a learning rate according to how many bits have been added. It collects each `BCQLinear` bit-plane coefficient `alpha` and optionally `beta` into an Adam optimizer and anneals the learning rate. The stored binary planes and the fitted real coefficients play different roles in the resulting approximation. [anybcq/quantization/anybcq.py, lines 192–241](https://github.com/naver-aics/anybcq/blob/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24/anybcq/quantization/anybcq.py#L192-L241)",
+  "sources": [
+    "https://openreview.net/pdf?id=XPIEkFdEDi",
+    "tmp/ptq_papers/XPIEkFdEDi.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://github.com/naver-aics/anybcq",
+    "https://openreview.net/pdf?id=XPIEkFdEDi#page=1",
+    "https://github.com/naver-aics/anybcq/blob/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24/anybcq/quantization/anybcq.py#L192-L241",
+    "https://github.com/naver-aics/anybcq/blob/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24/anybcq/quantization/anybcq.py#L119-L153",
+    "https://github.com/naver-aics/anybcq/blob/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24/anybcq/quantization/cached_loader.py#L131-L151",
+    "https://github.com/naver-aics/anybcq/blob/c316a4d06fc7714aa6b500b4d607a08ec6fe0b24/anybcq/inference/AnyBCQLinear.py#L80-L134"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

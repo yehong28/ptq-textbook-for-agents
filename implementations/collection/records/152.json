@@ -1,0 +1,22 @@
+{
+  "row": 152,
+  "id": "Q535",
+  "repo": "https://github.com/FasterDecoding/BitDelta",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf",
+  "method": "BitDelta stores a shared pretrained model and a separate correction for each fine-tuned descendant. For each linear projection in a transformer block, the authors subtract the base weights from the fine-tuned weights. They encode positive differences as +1 and all others as −1. A single high-precision scale multiplies the sign matrix. Its initial value is the mean absolute difference, which minimizes squared error in that matrix.\n\nThe authors then freeze the signs and base weights and optimize only the scales. For the same input, the teacher is the uncompressed fine-tuned model and the student uses the base plus scaled signs. The objective is the expected squared distance between their output logits. The authors use 800 C4 samples of 128 tokens each and Adam with a learning rate of 0.0001. At batch size four this takes 200 updates.\n\nWhen serving multiple descendants together, the system batches their shared base projections. A second kernel multiplies the inputs by the appropriate binary corrections and the outputs are added. Embeddings and the language modeling head remain outside the one-bit scheme. [p. 2](https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf#page=2) · [pp. 4–7](https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf#page=4)\n\n**Released implementation.** BitDelta [replaces projection modules](https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L41-L64) under MLP and self-attention paths. Each [binary correction](https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L8-L39) stores the base and packed signs as buffers and initializes one trainable coefficient to the mean absolute weight change, with exact zero changes assigned the positive sign. The [distillation loop](https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/train.py#L57-L86) minimizes logit mean squared error and passes all compressed-model parameters to AdamW. The [exporter](https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L66-L79) includes all remaining trainable parameters alongside the masks and coefficients, so counting only projection bits and scales can underestimate the saved artifact.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf",
+    "https://github.com/FasterDecoding/BitDelta",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf#page=2",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/187d94b3c93343f0e925b5cf729eadd5-Paper-Conference.pdf#page=4",
+    "https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L41-L64",
+    "https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L8-L39",
+    "https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/train.py#L57-L86",
+    "https://github.com/FasterDecoding/BitDelta/blob/ecbee1e28f6b02444d535e0a165b48cba3fe217a/bitdelta/diff.py#L66-L79"
+  ],
+  "revision": "ecbee1e28f6b02444d535e0a165b48cba3fe217a",
+  "checkout": "ptq/codebases/git-clones/FasterDecoding/BitDelta/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

@@ -1,0 +1,18 @@
+{
+  "row": 117,
+  "id": "Q109",
+  "repo": "https://github.com/Aaronhuang-778/SliM-LLM",
+  "revision": "cfdf5ff9a1785ba93197761e47ea66b8786790f2",
+  "checkout": "ptq/codebases/SliM-LLM",
+  "status": "local-code",
+  "evidence": "https://github.com/Aaronhuang-778/SliM-LLM/blob/cfdf5ff9a1785ba93197761e47ea66b8786790f2/README.md",
+  "method": "SliM-LLM spends extra bits on salient groups of contiguous input columns and takes bits back from less sensitive groups to preserve the target average. Each selected group receives one bit width across output rows, while its quantization parameters can still vary by row. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/huang25aa/huang25aa.pdf#page=4).\n\n`get_salience` handles dead input directions, adds 0.01 to the Gram diagonal, and takes an upper Cholesky factor of its inverse. It sums `W² / diag(U)²` over a block of columns. Using the diagonal of the inverse Gram itself would change the ranking. A previously saved allocation can bypass this ranking stage. [Implementation](https://github.com/Aaronhuang-778/SliM-LLM/blob/cfdf5ff9a1785ba93197761e47ea66b8786790f2/slim-llm/slim_gptq.py#L62-L79).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/huang25aa/huang25aa.pdf#page=4",
+    "https://github.com/Aaronhuang-778/SliM-LLM/blob/cfdf5ff9a1785ba93197761e47ea66b8786790f2/slim-llm/slim_gptq.py#L62-L79",
+    "https://github.com/Aaronhuang-778/SliM-LLM",
+    "data/quant_conferences/109.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

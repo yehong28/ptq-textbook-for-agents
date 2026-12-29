@@ -1,0 +1,23 @@
+{
+  "row": 312,
+  "id": "Q097",
+  "repo": "https://github.com/Thecommonirin/Qresafe",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf",
+  "method": "The safety correction uses the full-precision assistant as its reference. Q-resafe constructs preference examples guided by that assistant and applies direct preference optimization to a selected subset of weights in the quantized model. The remaining weights stay fixed during the correction.\n\nA preference example contains a prompt and two responses, one preferred over the other. The training objective measures how the log odds of the preferred response change relative to the unpatched quantized assistant. The correction comes from a low-rank update restricted to selected entries and converted to the original low-precision format. The comparison model in the loss stays fixed during this update. [pp. 1–2](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=1) · [p. 5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=5) · [p. 8](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=8)\n\n**Released implementation.** The [Llama configuration](https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/configs/llama7b.yaml#L9-L21) requests a four-bit base model and rank-128 adapters on seven projection types. The [preference-data pipeline](https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L96-L125) sets left truncation to preserve the final turn, formats comparisons for direct preference optimization and filters benchmark overlaps using the chosen response. The [trainer setup](https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L184-L208) uses separate train and test splits and leaves reference handling to the trainer when parameter-efficient fine-tuning is enabled. The [optional evaluation](https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L247-L255) records trainer metrics on the test split. This path alone leaves the paper’s selected-weight patch, its conversion back to low precision and the deployed model’s safety performance unverified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf",
+    "https://github.com/Thecommonirin/Qresafe",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25ci/chen25ci.pdf#page=8",
+    "https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/configs/llama7b.yaml#L9-L21",
+    "https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L96-L125",
+    "https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L184-L208",
+    "https://github.com/Thecommonirin/Qresafe/blob/fc46653e6a77c831d0c3c11e20595f50aee6200d/quant-with-ft/quant.py#L247-L255"
+  ],
+  "revision": "fc46653e6a77c831d0c3c11e20595f50aee6200d",
+  "checkout": "ptq/codebases/git-clones/Thecommonirin/Qresafe/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

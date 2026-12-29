@@ -1,0 +1,23 @@
+{
+  "row": 284,
+  "id": "2za3iNkwXn",
+  "repo": "https://github.com/psunlpgroup/Compression-Effects",
+  "revision": "92c6fb45380c178ff198368631eabb76d3e6328c",
+  "checkout": "ptq/codebases/git-clones/psunlpgroup/Compression-Effects/92c6fb45380c178ff198368631eabb76d3e6328c",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 2: https://openreview.net/pdf?id=2za3iNkwXn#page=2",
+  "method": "The authors compare distillation, pruning and weight quantization in the DeepSeek-R1 family, then investigate where compression changes the activations associated with reasoning. GPT-4o marks passages of backtracking, uncertainty estimation, example testing and adding knowledge in outputs for 120 examples, 30 from each benchmark.\n\nFor each behavior and linear module, the authors average activations on marked spans including five preceding tokens, subtract a background average over complete prompts and outputs, then scale the resulting direction to the norm of the background mean. They take its inner product with the gradient of the marked sequence’s cross-entropy loss with respect to the activation. Averaging this quantity gives a first-order estimate of the effect of moving along the direction.\n\nThey normalize module scores by their sum and plot decreases in each module’s share after compression. In the four-bit activation-aware weight quantization (AWQ) comparison for R1-Distill-Llama-8B, the maps highlight middle-layer gate projections and the final layer. The authors test the latter observation by restoring the original 16-bit weights of the final feedforward network in a simulated three-bit AWQ model. This retains approximately 2% of weights in high precision. [pp. 3–5](https://openreview.net/pdf?id=2za3iNkwXn#page=3) · [p. 10](https://openreview.net/pdf?id=2za3iNkwXn#page=10) · [p. 18](https://openreview.net/pdf?id=2za3iNkwXn#page=18)\n\n**Released implementation.** `compute_attpatching.py` instruments the Q, K, V and output projections plus all three MLP projections in each block. Each hook retains the projection’s output and gradient for later attribution. The script explicitly initializes totals for 32 layers of the named compressed reasoning checkpoint. It provides an analysis workflow, not a general-purpose model compressor. [compute_attpatching.py, lines 50–106](https://github.com/psunlpgroup/Compression-Effects/blob/92c6fb45380c178ff198368631eabb76d3e6328c/compute_attpatching.py#L50-L106)",
+  "sources": [
+    "https://openreview.net/pdf?id=2za3iNkwXn",
+    "tmp/ptq_papers/2za3iNkwXn.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/psunlpgroup/Compression-Effects",
+    "https://openreview.net/pdf?id=2za3iNkwXn#page=2",
+    "https://github.com/psunlpgroup/Compression-Effects/blob/92c6fb45380c178ff198368631eabb76d3e6328c/compute_attpatching.py#L50-L106",
+    "https://github.com/psunlpgroup/Compression-Effects/blob/92c6fb45380c178ff198368631eabb76d3e6328c/compute_u.py#L169-L193",
+    "https://github.com/psunlpgroup/Compression-Effects/blob/92c6fb45380c178ff198368631eabb76d3e6328c/compute_attpatching.py#L95-L143",
+    "https://github.com/psunlpgroup/Compression-Effects/blob/92c6fb45380c178ff198368631eabb76d3e6328c/compute_attpatching.py#L144-L174"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

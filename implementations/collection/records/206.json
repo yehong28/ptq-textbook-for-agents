@@ -1,0 +1,15 @@
+{
+  "row": 206,
+  "id": "mGHHGkYKLK",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "PRISM compares a reference language model with a modified checkpoint on the same token positions. The authors collect the final hidden vectors that feed each vocabulary projection. They introduce an intermediate predictor that feeds the modified features, after an orthogonal alignment, through the original head. This splits the change in cross-entropy into a change of features under a common head and a change of head on common features.\n\nThe mean squared distance between aligned features splits exactly into a squared difference of root-mean-square feature norms and a shape term. The authors subtract the normalized inner product of the feature matrices from one, then multiply by twice the product of the norms to obtain the shape term. The authors bound the change in loss by multiplying the root-mean-square distance by the maximum distance between two vocabulary vectors in the reference head. They add a bound on the head contribution that weights the projection difference by the modified features’ second moments.\n\nThe default alignment is the identity. It preserves the coordinates inherited from the original checkpoint and gives a zero head contribution whenever the vocabulary projection is frozen. An alternative fits an orthogonal map to minimize feature distance. [pp. 3–5](https://openreview.net/pdf?id=mGHHGkYKLK#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=mGHHGkYKLK",
+    "tmp/ptq_papers/mGHHGkYKLK.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

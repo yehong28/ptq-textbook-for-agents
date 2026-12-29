@@ -1,0 +1,16 @@
+{
+  "row": 243,
+  "id": "9anJkPeyEc",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches. The submission points to the anonymized release at https://anonymous.4open.science/r/PiCoKV-BFC1/. Its source files could not be retrieved.",
+  "method": "PiCoKV represents each head’s older keys and values with separate binary matrices and real-valued decoding matrices. It first zeros the highest-frequency rotary pairs in global keys. Those components have a slowly decaying spectrum after positional rotation, and nearby tokens remain available in dense form. For each coding stage the authors use a sample of residual rows and one randomized subspace iteration to estimate leading directions. Projecting the residual onto these directions and taking signs supplies a block of codes. Ridge regression fits its decoder. Subtracting the reconstruction gives the next residual.\n\nAt decoding, the key decoder acts on the query once. The projected query becomes signed integer bit planes. For each magnitude plane the kernel counts active bits and subtracts twice the count whose signs disagree with the key code. The value path instead packs across tokens, multiplies unsigned weight planes by binary value signs using population counts, then applies the value decoder to the accumulated vector.\n\nThe dense region supplies a log normalizer for the global weights. Adding the global numerator to the dense output and dividing by one plus the global mass combines the regions under one softmax. Generated tokens join the dense region. [pp. 3–7](https://openreview.net/pdf?id=9anJkPeyEc#page=3)\n\nThe manuscript links an [anonymized release](https://anonymous.4open.science/r/PiCoKV-BFC1/). The method account above follows the paper. Implementation details in that release remain unverified.",
+  "sources": [
+    "https://openreview.net/pdf?id=9anJkPeyEc",
+    "tmp/ptq_papers/9anJkPeyEc.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://anonymous.4open.science/r/PiCoKV-BFC1/"
+  ]
+}

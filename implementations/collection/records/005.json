@@ -1,0 +1,14 @@
+{
+  "row": 5,
+  "id": "Q262",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "A repository named mixfp4 describes experiment orchestration. Its attribution to the published authors remains unresolved.",
+  "method": "MixFP4 divides values into blocks and chooses one of two four-bit formats for each block. After the sign bit, E2M1 uses two bits for the exponent and one for the fraction. E1M2 reverses those allocations. MixFP4 records the choice in the sign bit of the shared block scale so the decoder can recover both the scale and the format.\n\nFor each block the method computes a candidate scale for each layout and runs quantization followed by reconstruction under both choices. It measures mean squared error against the input block and selects the layout with the smaller error. The implementation retains the two levels of scaling used by NVFP4, with an eight-bit floating-point scale per block and a 32-bit scale for the tensor. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zou26d/zou26d.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zou26d/zou26d.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zou26d/zou26d.pdf"
+  ]
+}

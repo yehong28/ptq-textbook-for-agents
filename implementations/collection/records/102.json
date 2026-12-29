@@ -1,0 +1,14 @@
+{
+  "row": 102,
+  "id": "Q357",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/05b69cc4c8ff6e24c5de1ecd27223d37-Paper-Conference.pdf",
+  "method": "QBB approximates a weight matrix by a sum of signed binary basis matrices and scale vectors. An additional basis can encode the previous reconstruction residual. The initialization updates scales even while selected binary entries are frozen. The later teacher-student pass freezes every basis, generates candidate sequences, ranks them by teacher-student discrepancy and refits the scales on the selected examples. The scale-calibration stage therefore cannot change which signs any weight receives. [Manuscript, pp. 4–5](https://proceedings.neurips.cc/paper_files/paper/2024/file/05b69cc4c8ff6e24c5de1ecd27223d37-Paper-Conference.pdf#page=4).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/05b69cc4c8ff6e24c5de1ecd27223d37-Paper-Conference.pdf#page=4",
+    "data/quant_conferences/357.txt"
+  ]
+}

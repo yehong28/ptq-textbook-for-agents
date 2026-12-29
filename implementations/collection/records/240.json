@@ -1,0 +1,15 @@
+{
+  "row": 240,
+  "id": "RiqkjlPZhc",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "Rank and Precision allocation with Independent per-layer Distillation (RAPID) builds a reusable cache before seeing the question. It takes queries from the document prefill. RAPID++ adds queries from processing the document a second time against its complete cache. In each layer the authors normalize keys and values to equal Frobenius norm and factor their concatenation across all heads with one singular value decomposition. Each token keeps a prefix of the resulting coordinates. A zero-length prefix evicts it.\n\nA single price per bit governs the allocation across layers. The estimated loss weights coordinate error by the token’s largest received attention, the coordinate’s energy and its measured influence on attention output. With widths fixed, each token chooses a prefix. With prefixes fixed, each coordinate chooses a width for its scalar codebook. The authors alternate these updates and adjust the price by bisection to fit a budget including projections, codebooks and layout data.\n\nAfter a least-squares projection fit, each layer independently takes 50 Adam steps on continuous latent values and the projection. The loss measures normalized squared differences from the original model’s attention outputs on the reference queries. Rounding stays active in the forward pass, while the prefix mask and codebooks remain fixed. [p. 3](https://openreview.net/pdf?id=RiqkjlPZhc#page=3) · [pp. 5–7](https://openreview.net/pdf?id=RiqkjlPZhc#page=5)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=RiqkjlPZhc",
+    "tmp/ptq_papers/RiqkjlPZhc.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

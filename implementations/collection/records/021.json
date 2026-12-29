@@ -1,0 +1,21 @@
+{
+  "row": 21,
+  "id": "VpZ8YYdBmT",
+  "repo": "https://github.com/ifnspaml/bof4",
+  "revision": "a447ef1af854d3fc0163b6f09001720e1add0654",
+  "checkout": "ptq/codebases/git-clones/ifnspaml/bof4/a447ef1af854d3fc0163b6f09001720e1add0654",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=VpZ8YYdBmT",
+  "method": "In blockwise four-bit quantization, a shared table supplies 16 possible normalized values. Multiplying the selected entry by the block scale restores the units of the original weight. A given normalized error therefore costs more in a block with a large scale. Block-wise Optimal Float (BOF4) accounts for that dependence when fitting the table offline for a chosen block size and assumed weight distribution.\n\nThe authors alternate nearest-level assignment and centroid updates. For mean squared error, each free centroid is the mean of its assigned normalized values weighted by the square of each corresponding block maximum. For mean absolute error it becomes a weighted median with the absolute maximum as weight. Ordinary normalization fixes −1, 0 and 1. BOF4-S divides by the signed weight with largest magnitude, so that weight always maps to 1. Fixing only 0 and 1 leaves an additional level free. [Manuscript](https://openreview.net/pdf?id=VpZ8YYdBmT#page=3)\n\n**Implementation.** The quantizer builds decision boundaries from neighboring codebook midpoints. `quantize` normalizes fixed-size blocks, assigns symbols with `searchsorted`, then packs two four-bit indices per byte. `dequantize` extracts the high and low nibbles and multiplies their table entries by the saved block constants. This path assumes the flattened shape can be divided into blocks and its alternating index slices can be paired. [Source lines](https://github.com/ifnspaml/bof4/blob/a447ef1af854d3fc0163b6f09001720e1add0654/bof4/quantization/quantization.py#L171-L225)",
+  "sources": [
+    "https://openreview.net/pdf?id=VpZ8YYdBmT#page=3",
+    "https://openreview.net/pdf?id=VpZ8YYdBmT",
+    "https://github.com/ifnspaml/bof4",
+    "https://github.com/ifnspaml/bof4/blob/a447ef1af854d3fc0163b6f09001720e1add0654/bof4/quantization/quantization.py#L171-L225",
+    "https://github.com/ifnspaml/bof4/blob/a447ef1af854d3fc0163b6f09001720e1add0654/bof4/quantization/quantization.py#L49-L65",
+    "https://github.com/ifnspaml/bof4/blob/a447ef1af854d3fc0163b6f09001720e1add0654/bof4/quantization/quantization.py#L179-L209",
+    "https://github.com/ifnspaml/bof4/blob/a447ef1af854d3fc0163b6f09001720e1add0654/bof4/quantization/quantization.py#L213-L224"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

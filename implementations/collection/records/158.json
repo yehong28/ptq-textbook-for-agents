@@ -1,0 +1,21 @@
+{
+  "row": 158,
+  "id": "Q412",
+  "repo": "https://github.com/naver-aics/codegemm",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf",
+  "method": "A codebook replaces a group of weights with a short index. AQLM can use one 16-bit index to choose a vector from 65,536 entries. It can also add two vectors, each selected by an eight-bit index from 256 entries. CodeGEMM computes products with representative vectors once and then looks up partial sums.\n\nFor a given input the product of an input segment and a representative weight vector is the same wherever that vector occurs at that position. CodeGEMM builds a table of these products for each input tile. The weight indices then select the partial sums needed for each output coordinate. Changing the number of indices changes both the number of lookups and the number of candidate entries for which products can be prepared. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf#page=1) · [pp. 5–8](https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf#page=5)\n\n**Released implementation.** The [linear wrapper](https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/codegemm_linear.py#L82-L115) selects the lookup kernel only when batch size times sequence length equals one. The [CUDA dispatcher](https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/custom_kernel/gemv.cu#L101-L117) accepts one 256-entry codebook of length-four vectors or two of length-eight vectors. The [kernel](https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/custom_kernel/codegemm.cu#L40-L90) tabulates input–codeword dot products in shared memory, extracts byte indices from packed words and applies group scales before accumulating the output. A batch of two single-token requests takes the other path, which reconstructs weights and calls a dense matrix multiplication.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf",
+    "https://github.com/naver-aics/codegemm",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/3151e460c41ba67dc55412861184ef35-Paper-Conference.pdf#page=5",
+    "https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/codegemm_linear.py#L82-L115",
+    "https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/custom_kernel/gemv.cu#L101-L117",
+    "https://github.com/naver-aics/codegemm/blob/8e9f34f5bec121793b3d19178470f3f036ac6702/codegemm/inference/custom_kernel/codegemm.cu#L40-L90"
+  ],
+  "revision": "8e9f34f5bec121793b3d19178470f3f036ac6702",
+  "checkout": "ptq/codebases/git-clones/naver-aics/codegemm/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

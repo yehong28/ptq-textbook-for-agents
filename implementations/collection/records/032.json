@@ -1,0 +1,14 @@
+{
+  "row": 32,
+  "id": "qNTM1tmIOT",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The manuscript links https://anonymous.4open.science/r/CSQUANT for its submission artifact. A public author GitHub identity remains unresolved.",
+  "method": "CSQuant applies a fixed SmoothQuant rescaling and then builds an orthogonal change of coordinates from calibration activations. The channels are divided into a power-of-two number of blocks with widths near 128. One rotation acts inside every block. To build it, the authors repeatedly find the local vector with the largest peak and rotate it toward a smoother vector of the same length, composing 16 such updates.\n\nA normalized Hadamard transform then mixes entries at the same position across blocks. The authors fit a second local rotation on these mixed activations. Since one transform acts across blocks and the others act identically inside each block, their order can be exchanged. The two local matrices multiply into one for inference. The matching weight transformation is done offline. The activation path uses a batched matrix multiplication and fuses the Hadamard operation with nearby work such as quantization and packing. [Manuscript](https://openreview.net/pdf?id=qNTM1tmIOT#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=qNTM1tmIOT#page=4",
+    "https://openreview.net/pdf?id=qNTM1tmIOT"
+  ]
+}

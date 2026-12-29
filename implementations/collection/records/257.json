@@ -1,0 +1,15 @@
+{
+  "row": 257,
+  "id": "tO3ASKZlok",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "TurboQuant starts with a unit vector and a random orthogonal matrix obtained by factoring a Gaussian matrix. The rotation makes any fixed input uniformly distributed over the sphere under the random draw. Each coordinate then has a known marginal density determined by dimension. For a given bit width the authors solve a one-dimensional squared-error clustering problem for that density once. Boundaries lie halfway between successive centroids. Encoding stores the nearest centroid index per rotated coordinate, and decoding looks up the centroids and applies the transpose rotation.\n\nOptimizing the scalar grid for mean squared error can still shrink estimated inner products. The second algorithm reserves one bit per coordinate for the error. It decodes a first approximation made with one fewer bit, subtracts that approximation from the original vector, and stores the residual norm and signs of Gaussian projections of the residual. The Quantized Johnson–Lindenstrauss correction projects the signs back and rescales using the norm and dimension. Adding it makes the inner product unbiased in expectation over the randomization.\n\nFor the key and value cache, the authors describe decoding these row codes inside a matrix multiplication kernel, using the reconstructed entries immediately on chip. [p. 2](https://openreview.net/pdf?id=tO3ASKZlok#page=2) · [pp. 5–7](https://openreview.net/pdf?id=tO3ASKZlok#page=5) · [p. 22](https://openreview.net/pdf?id=tO3ASKZlok#page=22)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=tO3ASKZlok",
+    "tmp/ptq_papers/tO3ASKZlok.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

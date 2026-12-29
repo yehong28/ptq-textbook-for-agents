@@ -1,0 +1,18 @@
+{
+  "row": 109,
+  "id": "Q134",
+  "repo": "https://github.com/utkarsh-dmx/project-resq",
+  "revision": "cb87d0d059455858daaa66f7410da4afebee978a",
+  "checkout": "ptq/codebases/project-resq",
+  "status": "local-code",
+  "evidence": "https://github.com/utkarsh-dmx/project-resq/blob/cb87d0d059455858daaa66f7410da4afebee978a/README.md",
+  "method": "ResQ chooses the high-precision subspace using the leading eigenvectors of the calibration activation covariance. A fixed number of these coordinates captures the greatest possible calibration energy. Independent rotations within the high- and low-precision subspaces can redistribute extremes without moving energy across that boundary. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/saxena25b/saxena25b.pdf#page=4).\n\nThe basis code adds 1% of the mean diagonal to each covariance diagonal and calls `torch.linalg.eigh` in float64. It sorts the eigenvalues in ascending order in both the per-head and whole-matrix branches. Retrieving the leading directions from this saved basis means taking columns at the high end of that ordering. [Implementation](https://github.com/utkarsh-dmx/project-resq/blob/cb87d0d059455858daaa66f7410da4afebee978a/fake_quant/get_basis.py#L833-L857).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/saxena25b/saxena25b.pdf#page=4",
+    "https://github.com/utkarsh-dmx/project-resq/blob/cb87d0d059455858daaa66f7410da4afebee978a/fake_quant/get_basis.py#L833-L857",
+    "https://github.com/utkarsh-dmx/project-resq",
+    "data/quant_conferences/134.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

@@ -1,0 +1,22 @@
+{
+  "row": 70,
+  "id": "Q232",
+  "repo": "https://github.com/AI9Stars/UniSVQ",
+  "revision": "eaa14a5a6b978924ea3809782dab140f2af42c82",
+  "checkout": "ptq/codebases/git-clones/AI9Stars/UniSVQ/eaa14a5a6b978924ea3809782dab140f2af42c82",
+  "status": "local-code",
+  "evidence": "https://github.com/AI9Stars/UniSVQ",
+  "method": "Vector quantization represents a group of weights with one of several possible vectors. Selecting a codebook entry is a discrete operation that complicates gradient updates. LC-QAT constructs its vectors through a learned affine transformation of discrete coordinates. This lets the authors initialize the two-bit representation after pretraining and adjust its parameters during end-to-end training without an explicit lookup in the forward pass.\n\nThe forward pass rounds a matrix of continuous proxy weights and clips its entries to the representable integers, zero through three for two bits. Adjacent columns supply a group of integer coordinates. The learned map converts the group to the weights used in the matrix multiplication. Backpropagation uses an approximate derivative through the rounding operation to update the continuous proxies. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26kc/wang26kc.pdf#page=1)\n\n**Implementation.** `CodeBookGenerator.quant_weight` passes the current continuous weights, a discrete upper bound, a dimension-dependent weight scale, and codebook scale/zero to `quant_with_max_var`. The constructor stores the upper bound as a persistent buffer only in mixed-precision mode. The companion repository describes later changes to its deployment codebook, so the revision matters when comparing it to the original paper. [Source lines](https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/model/lc_qat_linear.py#L68-L114)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26kc/wang26kc.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26kc/wang26kc.pdf",
+    "https://github.com/AI9Stars/UniSVQ",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/model/lc_qat_linear.py#L68-L114",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/README.md#L1-L10",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/model/lc_qat_linear.py#L139-L172",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/model/lc_qat_linear.py#L74-L109",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/model/lc_qat_linear.py#L12-L58"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

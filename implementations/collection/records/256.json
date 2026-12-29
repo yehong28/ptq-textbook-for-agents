@@ -1,0 +1,25 @@
+{
+  "row": 256,
+  "id": "Q150",
+  "repo": "https://github.com/PriyanshBhatnagar/STAR-KV",
+  "revision": "7ac7611534ff611d303d1fc790027aecb2205177",
+  "checkout": "ptq/codebases/git-clones/PriyanshBhatnagar/STAR-KV/7ac7611534ff611d303d1fc790027aecb2205177",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/bhatnagar26a/bhatnagar26a.pdf#page=1",
+  "method": "STAR-KV projects each attention head’s cached vectors into fewer dimensions. It learns thresholds for keeping directions and can assign different ranks to keys and values. A second step reduces the precision of the surviving coordinates. The authors use a Hadamard transform within blocks to redistribute large entries and retain an extra bit for selected high-magnitude channels.\n\nThe decomposition operates on each key or value projection matrix. Its singular values order the directions, and a separate scalar threshold in each block determines which directions survive. A smooth gate allows gradients to change the threshold during fitting. When a direction is removed, the corresponding column of the left factor and row of the right factor are both discarded. [Manuscript, pp. 1, 4, 6, 16](https://raw.githubusercontent.com/mlresearch/v306/main/assets/bhatnagar26a/bhatnagar26a.pdf#page=1)\n\n**Released implementation.** `soft_thres_func` uses a tanh centered at the learned threshold `alpha`. Above the threshold its coefficient is the input itself, below it the coefficient is `-c`. Its custom backward propagates separate piecewise derivatives for the input and for the threshold. Treating this training gate as a hard singular-value cutoff would remove the gradient used to learn the effective rank. [soft_thres_layer.py, lines 14–43](https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/soft_thres_layer.py#L14-L43)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/bhatnagar26a/bhatnagar26a.pdf",
+    "data/quant_conferences/150.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/PriyanshBhatnagar/STAR-KV",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/bhatnagar26a/bhatnagar26a.pdf#page=1",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/soft_thres_layer.py#L14-L43",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/model.py#L1624-L1651",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/kv_quant.py#L70-L77",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/kv_quant.py#L140-L151",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/model.py#L1475-L1483",
+    "https://github.com/PriyanshBhatnagar/STAR-KV/blob/7ac7611534ff611d303d1fc790027aecb2205177/model.py#L1706-L1733"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

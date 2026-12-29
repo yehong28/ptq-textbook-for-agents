@@ -1,0 +1,24 @@
+{
+  "row": 76,
+  "id": "Q254",
+  "repo": "https://github.com/AI2C-Lab/STLA",
+  "revision": "9413c67e504dd04905e8a86bc89c1c09b63e992f",
+  "checkout": "ptq/codebases/git-clones/AI2C-Lab/STLA/9413c67e504dd04905e8a86bc89c1c09b63e992f",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26fg/zhang26fg.pdf",
+  "method": "Rounding a group of weights changes how much the unrounded weights must move to compensate. STLA uses curvature information to cluster interacting weights and interleaves learned rounding decisions with error compensation. Its reconstruction objective estimates how much of a candidate group’s error can be canceled by weights still available for adjustment.\n\nThe authors set the compensation cluster and quantization group to the same size. Once the rounding parameters for a cluster are selected, the method forms one vector of differences from the current weights. Blocks of the inverse curvature matrix encode relationships within that cluster and between it and the unprocessed weights. Multiplying by these blocks transfers the accumulated error in a single update to the remaining weights. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26fg/zhang26fg.pdf#page=1)\n\n**Implementation.** `spin_greedy_optimized` normalizes the input Hessian by its diagonal and removes diagonal self-interactions. Each group starts from the largest remaining diagonal entry. New columns maximize absolute accumulated interaction times their diagonal energy, and the sign of the interaction updates the running potential. The result is a column permutation, with a default group size of 128, used by the subsequent rounding procedure. [Source lines](https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/aespa.py#L792-L834)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26fg/zhang26fg.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26fg/zhang26fg.pdf",
+    "https://github.com/AI2C-Lab/STLA",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/aespa.py#L792-L834",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/run_opt.sh#L6-L19",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/aespa.py#L214-L247",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/aespa.py#L397-L423",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/utils.py#L42-L46",
+    "https://github.com/AI2C-Lab/STLA/blob/9413c67e504dd04905e8a86bc89c1c09b63e992f/aespa.py#L360-L395",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhang26fg/zhang26fg.pdf#page=5"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

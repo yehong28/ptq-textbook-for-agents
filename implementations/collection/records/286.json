@@ -1,0 +1,15 @@
+{
+  "row": 286,
+  "id": "hsO0iX5XH3",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "Huginn repeatedly feeds a latent state through shared weights. A linear adapter combines the state with the prompt embedding before the residual blocks. No identity path bypasses the adapter. The authors test the adapter and recurrent core separately with per-channel four-bit quantization. They then vary how much of the previous step’s state error reaches the quantized adapter, feeding it the BF16 state plus a chosen fraction of the difference between the intervened and reference trajectories.\n\nA second experiment changes the information used to round the shared weights. GPTQ uses an input Gram matrix to estimate how errors in one column can be compensated by later columns. The authors measure how many eigenvalues exceed one thousandth of the largest. A matrix built only on the initial state can assign little weight to directions used later, even when the number of calibration prompts is large.\n\nTrajectory calibration follows the frozen BF16 model through the deployed recurrence depth and sums the input Gram matrices across steps for each shared projection. GPTQ uses this sum to minimize total squared reconstruction error on those reference states, producing one set of weights reused throughout inference. [pp. 3–7](https://openreview.net/pdf?id=hsO0iX5XH3#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=hsO0iX5XH3",
+    "tmp/ptq_papers/hsO0iX5XH3.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

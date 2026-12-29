@@ -1,0 +1,18 @@
+{
+  "row": 69,
+  "id": "Q139",
+  "repo": "https://github.com/ruikangliu/FlatQuant",
+  "revision": "9d88ffcb7d2c6bda59fb5c44dad36adc101aadb1",
+  "checkout": "ptq/codebases/FlatQuant",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/sun25l/sun25l.pdf",
+  "method": "FlatQuant changes the coordinates of a layer’s inputs and applies the compensating change to its weights. The original product is preserved before rounding. To reduce the cost of the transformation, FlatQuant builds it from two smaller matrices. The method learns these matrices and clipping thresholds to reduce extremes on both sides. Once the coordinates are set, nearest rounding assigns each weight independently. GPTQ uses calibration inputs to adjust the unrounded weights as it goes, offsetting the effect of earlier choices.\n\nThe smaller matrices act along different axes. For a vector of length equal to the product of their dimensions, the implementation reshapes the vector into a rectangle, multiplies along its rows and columns, then flattens it again. This computes the action of a Kronecker product without forming the full square matrix. Each factor must be invertible to construct the paired transformation for the weights. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/sun25l/sun25l.pdf#page=1)\n\n**Implementation.** `kronecker_matmul` reshapes token rows into a two-dimensional feature grid, transposes the left factor and dispatches `kron_matmul` with two inverse factors and clipping coefficients. A separate one-factor path handles head-shaped input via `block_matmul`. Both return quantized activations and one reshaped scale per token. This is a deployment path for the learned transforms. [Source lines](https://github.com/ruikangliu/FlatQuant/blob/9d88ffcb7d2c6bda59fb5c44dad36adc101aadb1/deploy/functional/online_trans.py#L113-L147)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/sun25l/sun25l.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/sun25l/sun25l.pdf",
+    "https://github.com/ruikangliu/FlatQuant",
+    "https://github.com/ruikangliu/FlatQuant/blob/9d88ffcb7d2c6bda59fb5c44dad36adc101aadb1/deploy/functional/online_trans.py#L113-L147"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

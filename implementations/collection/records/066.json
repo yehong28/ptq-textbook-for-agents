@@ -1,0 +1,14 @@
+{
+  "row": 66,
+  "id": "khyAiOYkPl",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The submission's reproducibility statement promises future publication of code. A publicly attributable repository remains unverified.",
+  "method": "WaterKron gives both rows and columns of a weight matrix a role in deciding where rounding error is costly. It approximates curvature by a Kronecker product of an input factor and an output factor. WaterSIC, the input-only comparison, uses the identity on the output side. WaterKron uses a triangular factorization on each side and sets row and column scales inversely proportional to the corresponding triangular diagonals. Their product determines each weight’s rounding step. As weights are rounded column by column, both factors govern how the error changes later weights.\n\nFlipFlop estimates those two matrices from paired layer inputs and output gradients. Starting with an identity input factor, it averages gradient outer products weighted by the squared size of each input under the inverse input factor. It then reverses the roles, updating the input factor with the new inverse output factor. This targets a distortion criterion derived for high coding rates. The Frobenius comparison weights examples using the factors directly and minimizes squared matrix approximation error. [Manuscript](https://openreview.net/pdf?id=khyAiOYkPl#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=khyAiOYkPl#page=3",
+    "https://openreview.net/pdf?id=khyAiOYkPl"
+  ]
+}

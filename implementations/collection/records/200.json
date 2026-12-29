@@ -1,0 +1,15 @@
+{
+  "row": 200,
+  "id": "Q392",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "The authors run the original and compressed versions of a model on the same questions. On tasks with a known correct answer, they record how often a correct answer becomes incorrect after compression and how often a previously incorrect answer becomes correct. Both counts contribute to the change in aggregate accuracy.\n\nThe paper identifies changed outcomes by pairing the model responses for each example. A loss of one previously correct response and a gain on a previously missed example both contribute to the flip count. In the difference between aggregate accuracies their contributions have opposite signs. The authors also perturb weights with small amounts of noise and measure the two quantities again, using the unperturbed model to establish the original answers. [Manuscript, pp. 1, 3–5, 8–9](https://proceedings.neurips.cc/paper_files/paper/2024/file/e0e956681b04ac126679e8c7dd706b2e-Paper-Conference.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/e0e956681b04ac126679e8c7dd706b2e-Paper-Conference.pdf",
+    "data/quant_conferences/392.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

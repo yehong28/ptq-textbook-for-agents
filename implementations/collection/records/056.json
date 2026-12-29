@@ -1,0 +1,18 @@
+{
+  "row": 56,
+  "id": "Q115",
+  "repo": "https://github.com/snu-mllab/GuidedQuant",
+  "revision": "62bf3b8d6b54693ecccca6c7bbb32b3fcaded953",
+  "checkout": "ptq/codebases/GuidedQuant",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25d/kim25d.pdf",
+  "method": "GuidedQuant uses gradients of the final model loss to estimate how much different output features matter when rounding a layer’s weights. The authors apply the objective to scalar codes that represent individual weights and vector codes that use one dictionary index for a group of weights.\n\nThe procedure partitions consecutive output channels into groups. For each calibration position it averages the squared loss gradients over the channels in a group. These averages become diagonal weights in a matrix of input feature products, so a position with a high gradient contributes more to the reconstruction objective. The chosen layer quantizer receives a separate matrix for each group and uses it to encode the associated weights. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25d/kim25d.pdf#page=1)\n\n**Implementation.** `compute_kl_divergence_loss_values` aligns teacher and student hidden states by batch and token, flattens the token axes, and evaluates the language-model heads in chunks, with a default of 256 tokens per chunk. This keeps the terminal KL objective available to the calibration code without materializing all vocabulary logits simultaneously. Teacher gradients are controlled by the caller. [Source lines](https://github.com/snu-mllab/GuidedQuant/blob/62bf3b8d6b54693ecccca6c7bbb32b3fcaded953/any_precision/quantization/full_utils_v1.py#L24-L68)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25d/kim25d.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25d/kim25d.pdf",
+    "https://github.com/snu-mllab/GuidedQuant",
+    "https://github.com/snu-mllab/GuidedQuant/blob/62bf3b8d6b54693ecccca6c7bbb32b3fcaded953/any_precision/quantization/full_utils_v1.py#L24-L68"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

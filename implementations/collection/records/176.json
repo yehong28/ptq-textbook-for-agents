@@ -1,0 +1,27 @@
+{
+  "row": 176,
+  "id": "Q313",
+  "repo": "https://github.com/Qualcomm-AI-research/FP8-quantization",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf",
+  "method": "With eight bits available, increasing the exponent width extends the range of magnitudes at the expense of the bits used to distinguish neighboring values. The exponent bias determines where that range falls. The authors test fixed layouts, layouts with adjustable bias and formats that also allow the division of bits to vary.\n\nFor a chosen division of the bits, the authors examine how the quantization error changes as the bias moves the grid across the observed values. They distinguish biases constrained to integers from continuously adjustable values. A finite upper endpoint clips large inputs, while the position of the smallest available levels determines which small magnitudes round to zero. The adaptive procedure chooses settings for individual channels. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=1) · [p. 5](https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=5) · [pp. 7–9](https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=7)\n\n**Released implementation.** Sections 4.1 and 5.1–5.2 distinguish an FP8 grid with adjustable bias from a learned mantissa split. The [ImageNet PTQ example](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/README.md#L61-L71) fixes five mantissa bits, uses per-channel weights, current min/max weight ranges and running activation extrema. The [unsigned and learning flags](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/utils/click_options.py#L443-L457) default off, leaving one sign bit and two exponent bits. [Range calibration](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/image_net.py#L52-L70) takes one training batch, then freezes the ranges. The [range setter](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L222-L240) uses the larger endpoint magnitude. The [forward calculation](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L105-L113) recovers the bias from that maximum, clips the input and [rounds on a magnitude-dependent grid](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L128-L133), including the lower exponent bound in Eqs. (8)–(9). This produces reconstructed floating values. The [enabled batch-normalization option](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/utils/click_options.py#L184-L190) also triggers a [separate statistics pass](https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/image_net.py#L88-L95) over 2% of the loader length before validation. The one-batch setting therefore limits range estimation only.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=5",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/5e07476b6bd2497e1fbd11b8f0b2de3c-Paper-Conference.pdf#page=7",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/README.md#L61-L71",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/utils/click_options.py#L443-L457",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/image_net.py#L52-L70",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L222-L240",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L105-L113",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/quantization/quantizers/fp8_quantizer.py#L128-L133",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/utils/click_options.py#L184-L190",
+    "https://github.com/Qualcomm-AI-research/FP8-quantization/blob/ede19a9bbe603edf9ec106af7545d9691b3a350c/image_net.py#L88-L95"
+  ],
+  "revision": "ede19a9bbe603edf9ec106af7545d9691b3a350c",
+  "checkout": "ptq/codebases/collection/Qualcomm-AI-research/FP8-quantization/ede19a9bbe603edf9ec106af7545d9691b3a350c",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

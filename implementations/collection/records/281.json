@@ -1,0 +1,23 @@
+{
+  "row": 281,
+  "id": "zw8zxMJJlm",
+  "repo": "https://github.com/NVlabs/QeRL",
+  "revision": "534fdec83808240a4094dd4037816068d2ae8600",
+  "checkout": "ptq/codebases/git-clones/NVlabs/QeRL/534fdec83808240a4094dd4037816068d2ae8600",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=zw8zxMJJlm#page=1",
+  "method": "QeRL trains low-rank adapters by reinforcement learning on top of a frozen four-bit language model. The authors use activation-aware weight quantization with 256 OpenThoughts-114k sequences of 2,048 tokens. NVFP4 reconstructs each weight using a blockwise eight-bit floating-point scale and a tensor-wide 32-bit scale. The difference from the original weight stays fixed throughout training.\n\nThe authors investigate whether perturbing the policy during sampling encourages exploration. Adaptive Quantization Noise adds Gaussian perturbations to the channel scales of root mean square normalization during rollout. Query, key and value projections share one perturbed input. The gate and up projections share another. This changes the effective input weighting while leaving the packed matrices intact. The schedule starts with the quantized model alone, then introduces noise whose scale decays exponentially in stages.\n\nFor Group Relative Policy Optimization, the policy samples several answers to a problem. Rule-based rewards are standardized within that group, and every token of a response receives its response’s advantage. The adapter update uses clipped policy probability ratios and a penalty for divergence from the reference policy. [pp. 4–7](https://openreview.net/pdf?id=zw8zxMJJlm#page=4) · [p. 19](https://openreview.net/pdf?id=zw8zxMJJlm#page=19)\n\n**Released implementation.** `AdaptiveQuantizationNoise.apply` finds RMSNorm modules in the rollout model, restores or refreshes a clean copy of each weight, then draws Gaussian noise using a seed that depends on the training step and the scheduled sigma. The injected perturbation is applied to rollout normalization weights. It does not accumulate across rollout steps as a random walk. [trl_trainer/noise_scheduler.py, lines 58–94](https://github.com/NVlabs/QeRL/blob/534fdec83808240a4094dd4037816068d2ae8600/trl_trainer/noise_scheduler.py#L58-L94)",
+  "sources": [
+    "https://openreview.net/pdf?id=zw8zxMJJlm",
+    "tmp/ptq_papers/zw8zxMJJlm.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/NVlabs/QeRL",
+    "https://openreview.net/pdf?id=zw8zxMJJlm#page=1",
+    "https://github.com/NVlabs/QeRL/blob/534fdec83808240a4094dd4037816068d2ae8600/trl_trainer/noise_scheduler.py#L58-L94",
+    "https://github.com/NVlabs/QeRL/blob/534fdec83808240a4094dd4037816068d2ae8600/trl_trainer/grpo_trainer.py#L1361-L1388",
+    "https://github.com/NVlabs/QeRL/blob/534fdec83808240a4094dd4037816068d2ae8600/trl_trainer/noise_scheduler.py#L14-L38",
+    "https://github.com/NVlabs/QeRL/blob/534fdec83808240a4094dd4037816068d2ae8600/trl_trainer/noise_scheduler.py#L70-L95"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "row": 282,
+  "id": "QMN4ERDdp4",
+  "repo": "https://github.com/vantaa89/qwha",
+  "revision": "fc8d2884698737619fbfb13eb939c2ab5da53676",
+  "checkout": "ptq/codebases/git-clones/vantaa89/qwha/fc8d2884698737619fbfb13eb939c2ab5da53676",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=QMN4ERDdp4#page=1",
+  "method": "Quantization-Aware Walsh–Hadamard Adaptation (QWHA) adds a correction to a frozen quantized weight matrix. Each output row has a sparse set of trainable coefficients. Applying the inverse Walsh–Hadamard transform along the input dimension turns these coefficients into a weight update. Its rank depends on how the sparse entries cover rows and columns. The transform is fixed, and the adapter stores selected locations and their values.\n\nFor initialization the authors compute the difference between the original and decoded weights, then apply it to calibration activations. AdaAlloc divides a layer’s coefficient budget among output channels in proportion to a power of the resulting row error norms. The default exponent is one. AdaAlloc rounds each count down and assigns any remaining coefficients to channels with the smallest allocations. Each row keeps its largest absolute coefficients from the Walsh–Hadamard transform of the weight error.\n\nThe selected locations stay fixed. To initialize their values, the authors factor the calibration input Gram matrix and multiply both the target error row and the inverse transform basis by that factor. Projecting the target onto the selected basis rows by least squares minimizes output error for that support. Task training then updates the coefficients. [pp. 4–7](https://openreview.net/pdf?id=QMN4ERDdp4#page=4)\n\n**Released implementation.** `QWHALayer` registers the selected spectral coordinates as a buffer and initializes their trainable coefficients to zero. `get_delta_weight` constructs a sparse COO matrix over output and input dimensions, scaling the stored coefficients by the adapter scale and the inverse square root of the output width. This represents the sparse update in its spectral coordinates, before evaluating the transformed layer. [peft/src/peft/tuners/qwha/layer.py, lines 99–127](https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/peft/src/peft/tuners/qwha/layer.py#L99-L127)",
+  "sources": [
+    "https://openreview.net/pdf?id=QMN4ERDdp4",
+    "tmp/ptq_papers/QMN4ERDdp4.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/vantaa89/qwha",
+    "https://openreview.net/pdf?id=QMN4ERDdp4#page=1",
+    "https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/peft/src/peft/tuners/qwha/layer.py#L99-L127",
+    "https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/src/init/initialize.py#L282-L318",
+    "https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/src/init/initialize.py#L320-L335",
+    "https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/peft/src/peft/tuners/qwha/layer.py#L231-L250",
+    "https://github.com/vantaa89/qwha/blob/fc8d2884698737619fbfb13eb939c2ab5da53676/peft/src/peft/tuners/qwha/layer.py#L119-L124"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

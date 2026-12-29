@@ -1,0 +1,22 @@
+{
+  "row": 87,
+  "id": "Q198",
+  "repo": "https://github.com/efsotr/NeUQI",
+  "revision": "2331daf630daba35faff3df5f984ab6959b213b8",
+  "checkout": "ptq/codebases/git-clones/efsotr/NeUQI/2331daf630daba35faff3df5f984ab6959b213b8",
+  "status": "local-code",
+  "evidence": "https://github.com/efsotr/NeUQI",
+  "method": "A uniform quantizer is specified by the distance between adjacent levels and the offset that places the grid relative to zero. The usual minimum and maximum rule fits the grid to the extremes of each group. NeUQI derives an offset for each candidate spacing, allowing it to search for an initialization by varying only one quantity.\n\nFor a linear layer the objective is the squared change in output, averaged over inputs. The resulting quadratic form weights errors within a row by the second moments of the input features. The search takes the min–max spacing as an upper bound and samples positive fractions of it at uniform intervals. Each candidate spacing is evaluated with its corresponding offset. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26l/lin26l.pdf#page=1)\n\n**Implementation.** `find_zp_matrix_fast` generates events at offsets where a sample enters or leaves the clipped integer range, sorts them, and accumulates coefficients of a piecewise quadratic weighted error. It clamps the stationary point to each interval, selects the lowest objective, then refines around that candidate. Optional weight normalization acts along the input axis. [Source lines](https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/find_zeropoint.py#L6-L72)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26l/lin26l.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lin26l/lin26l.pdf",
+    "https://github.com/efsotr/NeUQI",
+    "https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/find_zeropoint.py#L6-L72",
+    "https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/quant.py#L68-L81",
+    "https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/quant.py#L108-L131",
+    "https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/find_zeropoint.py#L16-L47",
+    "https://github.com/efsotr/NeUQI/blob/2331daf630daba35faff3df5f984ab6959b213b8/find_zeropoint.py#L49-L90"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

@@ -1,0 +1,21 @@
+{
+  "row": 163,
+  "id": "Q483",
+  "repo": "https://github.com/AboveParadise/LLMCBench",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/9f4cc62d0632911c63163ea3d9ec19bd-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "method": "LLMCBench runs existing compression methods through six evaluations. The first measures task performance relative to each original model. The benchmark groups MMLU and the two ARC splits under knowledge and puts HellaSwag, PIQA, WinoGrande, QNLI, MNLI and WikiText-2 under inference. The second evaluation measures how well performance carries across model families and sizes. The authors use quadratic means of normalized results to summarize tracks, setting the original model’s performance score to 100.\n\nThe authors next measure the time and peak GPU memory needed for compression. A separate track records model size, multiply-accumulate count and inference memory. A fifth track measures generation speed. For speed, the authors group methods by sparsity pattern or precision and evaluate TensorRT-LLM, vLLM and MLC-LLM. A final evaluation checks robustness on AdvGLUE and truthfulness on TruthfulQA. [pp. 4–6](https://proceedings.neurips.cc/paper_files/paper/2024/file/9f4cc62d0632911c63163ea3d9ec19bd-Paper-Datasets_and_Benchmarks_Track.pdf#page=4)\n\n**Released implementation.** For WikiText-2, LLMCBench [joins test articles with double newlines](https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_ppl.py#L32-L53) and [scores complete nonoverlapping windows](https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_ppl.py#L8-L27). Each window loses its first token as a prediction target, and any final incomplete window drops out. The common sequence-length factor cancels when the script averages the losses, so the exponent uses the mean over scored transitions. For MMLU it [takes the final token ID of each separately tokenized answer letter](https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_mmlu.py#L45-L79) and [pools per-question correctness across subjects](https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_mmlu.py#L110-L130), giving more weight to subjects with more test questions.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/9f4cc62d0632911c63163ea3d9ec19bd-Paper-Datasets_and_Benchmarks_Track.pdf",
+    "https://github.com/AboveParadise/LLMCBench",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/9f4cc62d0632911c63163ea3d9ec19bd-Paper-Datasets_and_Benchmarks_Track.pdf#page=4",
+    "https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_ppl.py#L32-L53",
+    "https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_ppl.py#L8-L27",
+    "https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_mmlu.py#L45-L79",
+    "https://github.com/AboveParadise/LLMCBench/blob/69331951808c5e97899cb04f4b879431d7b6f739/evaluate_mmlu.py#L110-L130"
+  ],
+  "revision": "69331951808c5e97899cb04f4b879431d7b6f739",
+  "checkout": "ptq/codebases/git-clones/AboveParadise/LLMCBench/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

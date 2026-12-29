@@ -1,0 +1,14 @@
+{
+  "row": 92,
+  "id": "rwRyrGOG1L",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The similarly named repository xp2001-coder/NormSub returned an empty-repository response. Source code and authorship remain unverified.",
+  "method": "NormSub adjusts normalization parameters in an otherwise fixed quantized language model. In root mean square normalization each learned scale multiplies one channel across all tokens. Changing that scale changes the signal delivered to downstream projections. The objective combines next-token negative log likelihood with a temperature-scaled Kullback–Leibler divergence from the frozen floating-point teacher. Weight codes, persistent quantizer settings, rotations and router parameters stay fixed during these updates. The inputs reaching the router can still change.\n\nFor dense models the authors first quantize a disposable copy with the target backend and learn its normalization scales. They discard its quantized weights and optimizer state, restore the source checkpoint and transfer the scales into a freshly prepared model. The transfer depends on the backend. With unfused GPTQ the original scales are accessible. In the rotated implementation the original scales have already entered the projections, so adaptation uses residual normalization scales initialized to one. [Manuscript](https://openreview.net/pdf?id=rwRyrGOG1L#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=rwRyrGOG1L#page=4",
+    "https://openreview.net/pdf?id=rwRyrGOG1L"
+  ]
+}

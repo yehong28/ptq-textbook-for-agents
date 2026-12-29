@@ -1,0 +1,15 @@
+{
+  "row": 236,
+  "id": "KI45uDnmzv",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "A Hadamard rotation spreads an isolated large coordinate evenly across its outputs. Correlated inputs can still add constructively in some output channels and cancel in others. MambaQuant uses calibration data to center the channels, estimate their covariance and find its eigenvectors. The Karhunen–Loève transform first expresses the data in this basis. A normalized Hadamard matrix then gives every output an equal squared loading on every principal component. Each rotated channel has the same variance on the calibration sample.\n\nThe authors fold this composite rotation into weights around inter-block connections and the low-rank module. At the output projection and the matrix product involving the scan state they instead smooth channels before an online Hadamard transform. The gate illustrates the difficulty. Dividing the gate weights by a channel scale changes both the multiplier and the sigmoid argument inside the sigmoid linear unit (SiLU). Smooth SiLU multiplies the argument inside the sigmoid back by that scale. The outer multiplier stays divided, and multiplying the corresponding output weights by the scale restores the original function before rounding.\n\nFor the scan product the authors distribute complementary scales through the C and B projections and account for the exponential decay by subtracting a log scale from the first step’s exponent. [pp. 5–7](https://openreview.net/pdf?id=KI45uDnmzv#page=5)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=KI45uDnmzv",
+    "tmp/ptq_papers/KI45uDnmzv.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "row": 82,
+  "id": "Q384",
+  "repo": "https://github.com/pilancilab/caldera",
+  "revision": "d3bb3a468e7a4ee7f6bb59342bdecb6397808d51",
+  "checkout": "ptq/codebases/git-clones/pilancilab/caldera/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/a20e8451ffb07ad25282c21945ad4f19-Paper-Conference.pdf",
+  "method": "CALDERA approximates a layer by adding a correction to a two-bit weight matrix. The correction is the product of two narrower matrices. The authors fit the main matrix and correction to reproduce the layer’s outputs on calibration inputs and quantize both factors of the correction.\n\nThe authors minimize the difference between the original and compressed linear layer on sample activations. With the correction fixed, the main quantizer approximates the weights left after subtracting that correction. With the main matrix fixed, the factors approximate its residual. Their product has the same shape as the original weight matrix, but each factor has only as many columns or rows as the chosen rank. Both factors have their own precision setting. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/a20e8451ffb07ad25282c21945ad4f19-Paper-Conference.pdf#page=1)\n\n**Implementation.** `caldera` can normalize the weight by its RMS and uses an identity input metric when no Hessian is supplied. Activation-aware paths construct a square root by eigendecomposition. Optional Hadamard preprocessing changes both the weight and Hessian and saves the associated signs and scaling. The initial full-rank and two low-rank matrices are allocated separately with the configured rank. [Source lines](https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L32-L93)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/a20e8451ffb07ad25282c21945ad4f19-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/a20e8451ffb07ad25282c21945ad4f19-Paper-Conference.pdf",
+    "https://github.com/pilancilab/caldera",
+    "https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L32-L93",
+    "https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L201-L216",
+    "https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L397-L445",
+    "https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L90-L121",
+    "https://github.com/pilancilab/caldera/blob/d3bb3a468e7a4ee7f6bb59342bdecb6397808d51/src/caldera/decomposition/alg.py#L136-L142"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

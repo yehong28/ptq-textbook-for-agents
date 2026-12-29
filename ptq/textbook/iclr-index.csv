@@ -1,0 +1,16 @@
+forum,method,model,finding
+klXcnEEMjl,TTQ,Qwen3-4B,The four-bit method kept the original weights during fitting. Peak memory reached 10.40 GiB versus 7.73 GiB for BF16.
+dbB7Ni8kVL,PPCC,Llama-3.1-8B,"With HIGGS, perplexity improved from 18.94 to 15.82 while the four-task average fell 7.73 points."
+m6tf9gModK,TReQ,Qwen3-8B,"Compared with WUSH, the repair reduced prediction error on new conversations by 36.53% in INT4 and increased it by 12.97% in MXFP4."
+Loi7z1kAY2,DRQ,Llama-3.2-3B and Llama-3.1-8B,Refining the codes for layer error alone lowered accuracy in all three comparisons. Accounting for changes in the input reversed the result.
+KzeQR3Rqgi,ResCom,Llama-3-8B,Showing the repair only the rounded input made perplexity worse. Showing it what rounding removed brought perplexity down to 7.147.
+M33a4XnrZE,SIEVE,Llama-3.1-8B,"At 128K, the method with the smallest attention error scored 0.442 on retrieval. A denser alternative scored 0.942."
+2j2PCoIKdi,Ternary recovery,Qwen3-1.7B,The model closest to the teacher scored 41.02% on GSM8K. The least similar scored 47.81%.
+qSAFcuWbeQ,TraceKV,Qwen3-4B and DeepSeek 8B,The benefit of a 32-token preview faded by tokens 65–128. Both models still solved more MATH-500 problems.
+DIQey66k9W,IncMoE,Mixtral-8×7B,"At four bits read per weight on average, a fixed GPTQ model decoded faster and had lower perplexity. IncMoE led the task average by 0.24 points."
+ICN47EWhiX,RetryPrec,Qwen2.5-32B,"Counting the memory of both models changed the best retry policy. On code, four-bit retries alone solved 86.78% versus 69.97% with a switch."
+Dhg6TEC1WG,QUASAR,Qwen3-4B-Thinking,"Clipping search alone accounted for about 97% of the two-bit loss reduction. At four bits, weighting alone beat search alone."
+eEicXkAWDk,FP4 pretraining,"60M, 130M and 1B",Protecting the last block reduced the training-loss gap in the two smaller models. At 1B the gap more than doubled.
+FYmK6zNgGt,KVLoRA,TinyLlama-1.1B,"Perplexity recovered to 11.40, close to the original 10.40. The best adapter found 12 codes where the original found 170."
+QsD8PLNCMA,RoleQ,Qwen3-8B,The initial 6.11-point perplexity advantage shrank to 0.15 after both methods trained their scales.
+J09wbKGDLf,Self-training,Gemma 4 12B,"On the selected problems, the same four-bit student gained 21.4 points from BF16 solutions and 2.5 from four-bit solutions."

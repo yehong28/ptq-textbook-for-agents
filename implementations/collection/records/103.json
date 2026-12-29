@@ -1,0 +1,21 @@
+{
+  "row": 103,
+  "id": "Q060",
+  "repo": "https://github.com/vsingh-group/FrameQuant",
+  "revision": "a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37",
+  "checkout": "ptq/codebases/git-clones/vsingh-group/FrameQuant/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37",
+  "status": "local-code",
+  "evidence": "https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/README.md",
+  "method": "FrameQuant represents a layer through a redundant tight fusion frame. Weights and incoming calibration activations are transformed into frame coordinates, weights are clipped around the transformed mean, and GPTQ rounds in that coordinate system. The layer projects back to output coordinates. Increasing frame redundancy trades more coefficients for lower required precision per coefficient. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v235/main/assets/adepu24a/adepu24a.pdf#page=4).\n\n`construct_real_tff` calls the complex frame constructor, views its coefficients as real and imaginary components, and builds two real rows per complex row using alternating signs and a component roll. The resulting shape is `(k, 2*l, 2*n)` and the block indices are doubled. Feeding the original complex-block indices into the real transform would address different coordinates. [Implementation](https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/utils/construct_tff.py#L72-L83).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/adepu24a/adepu24a.pdf#page=4",
+    "https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/utils/construct_tff.py#L72-L83",
+    "https://github.com/vsingh-group/FrameQuant",
+    "data/quant_conferences/060.txt",
+    "https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/gptq.py#L65-L83",
+    "https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/gptq.py#L85-L95",
+    "https://github.com/vsingh-group/FrameQuant/blob/a6fece79c082b12dec7b4fd0c8ed76bb8a6ecc37/gptq.py#L108-L115"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

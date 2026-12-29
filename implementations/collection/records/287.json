@@ -1,0 +1,24 @@
+{
+  "row": 287,
+  "id": "Azsd2qyK6C",
+  "repo": "https://github.com/yasu0001/ReasoningQAT",
+  "revision": "c36060fefb05aa8c29dcad47b52feacf95201d37",
+  "checkout": "ptq/codebases/git-clones/yasu0001/ReasoningQAT/c36060fefb05aa8c29dcad47b52feacf95201d37",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=Azsd2qyK6C#page=1",
+  "method": "The authors adapt two-stage quantization-aware training to instruction-tuned Qwen3 models. A group of weights shares an affine scale and zero point. The forward calculation rounds scaled weights, adds the zero point and clamps the integer codes, then reconstructs the weights for use with 16-bit activations. During blockwise calibration both weights and quantizer parameters can change. The authors use 4,096 sequences of 2,048 tokens, drawing 80% from OpenThoughts-1.2M and 20% from FineWeb-Edu to include both reasoning examples and general text.\n\nIn the second stage only the scales are fine-tuned. The reference model assigns a probability to each labeled response token given its prefix. That probability multiplies the student’s supervised loss with gradients stopped through the multiplier. Tokens the teacher finds unlikely therefore exert less influence on the supervised term. A separate forward Kullback–Leibler divergence compares the teacher and student predictions. The default loss weights are 0.2 for the reweighted supervised term and 1.0 for divergence.\n\nTraining uses 32,768 OpenThoughts examples, AdamW, a cosine learning-rate schedule and batches of 64. The two-bit Qwen3-1.7B run uses three epochs with a learning rate of 0.000005. [pp. 3–5](https://openreview.net/pdf?id=Azsd2qyK6C#page=3)\n\n**Released implementation.** `train_module` uses a mean-squared block loss and constructs optimizer groups from the configured rates. With a positive quantizer learning rate it enables the quantizer parameters and gives them their own schedule. Effective batch size includes gradient accumulation. This is the local reconstruction stage and differs from the subsequent end-to-end distillation objective. [quantize/block_qat.py, lines 115–169](https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/quantize/block_qat.py#L115-L169)",
+  "sources": [
+    "https://openreview.net/pdf?id=Azsd2qyK6C",
+    "tmp/ptq_papers/Azsd2qyK6C.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/yasu0001/ReasoningQAT",
+    "https://openreview.net/pdf?id=Azsd2qyK6C#page=1",
+    "https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/quantize/block_qat.py#L115-L169",
+    "https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/main_e2e_distill.py#L289-L305",
+    "https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/main_e2e_distill.py#L50-L84",
+    "https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/main_e2e_distill.py#L266-L287",
+    "https://github.com/yasu0001/ReasoningQAT/blob/c36060fefb05aa8c29dcad47b52feacf95201d37/main_e2e_distill.py#L176-L216"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

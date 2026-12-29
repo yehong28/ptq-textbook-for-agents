@@ -1,0 +1,23 @@
+{
+  "row": 189,
+  "id": "Q025",
+  "repo": "https://github.com/papers-submission/CalibTIP",
+  "evidence": "https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf",
+  "method": "AdaQuant fits individual quantized layers on calibration examples. An integer program then chooses a precision for each layer to maximize savings subject to a limit on the estimated increase in loss.\n\nThe layer fit compares outputs before and after conversion and can adjust offsets and biases as well as weights. In the sequential version the input to each fit already contains error from earlier layers. The allocation solver records a loss increment and a resource saving for each permitted choice of weight and input precision, then combines those quantities across selected layers. [p. 1](https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=1) · [pp. 3–4](https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=3) · [pp. 6–8](https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=6)\n\n**Released implementation.** [Page 1 of the paper](https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=1) names `papers-submission/CalibTIP` directly, despite the [different title on the repository](https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/README.md#L1-L11). Its [advanced ResNet-50 pipeline](https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/scripts/advanced_pipeline.sh#L1-L12) fits four- and eight-bit configurations before integer programming, then tunes batch normalization and bias for each of twelve allocations. In the [weight-optimization branch](https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/utils/adaquant.py#L93-L123), [separate Adam optimizers](https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/utils/adaquant.py#L43-L90) fit the weight, optional bias and both sets of quantizer ranges and zero points to cached output MSE. The before-and-after check samples up to 100 examples from the same cache that supplies training batches, so its error estimate can include examples used for fitting.",
+  "sources": [
+    "https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf",
+    "https://github.com/papers-submission/CalibTIP",
+    "https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=1",
+    "https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=3",
+    "https://proceedings.mlr.press/v139/hubara21a/hubara21a.pdf#page=6",
+    "https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/README.md#L1-L11",
+    "https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/scripts/advanced_pipeline.sh#L1-L12",
+    "https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/utils/adaquant.py#L93-L123",
+    "https://github.com/papers-submission/CalibTIP/blob/05354a94feec1c1fe5b642289b45784599d9a0b0/utils/adaquant.py#L43-L90"
+  ],
+  "revision": "05354a94feec1c1fe5b642289b45784599d9a0b0",
+  "checkout": "ptq/codebases/git-clones/papers-submission/CalibTIP/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

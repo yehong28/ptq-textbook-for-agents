@@ -1,0 +1,21 @@
+# VQMoE | Does the guarantee distinguish the proposed policy?
+
+[Submission](https://openreview.net/pdf?id=RVPZJpmyGU#page=1) · [Rejected](https://openreview.net/forum?id=RVPZJpmyGU&noteId=92yOKvcjSv) · 17 extracted pages
+
+[Pretraining](https://openreview.net/pdf?id=RVPZJpmyGU#page=3) gates a conventional sparse branch and a nearest-code branch. Transfer drops the first and freezes the quantizer. The abstract’s 28% is recoverable as 1 − 5.6145/7.7620 ≈ 27.7% fewer [downstream FLOPs](https://openreview.net/pdf?id=RVPZJpmyGU#page=8). Robustness, runtime, and pretraining cost require separate measurements. [gqJv](https://openreview.net/forum?id=RVPZJpmyGU&noteId=0jtDvrui6p) compares against larger runs, eliciting a [from-scratch vision clarification](https://openreview.net/forum?id=RVPZJpmyGU&noteId=HrCBeQepCb). Added [ImageNet](https://openreview.net/forum?id=RVPZJpmyGU&noteId=BBFcRwUJmW) large accuracy is 71.3 vs 71.1 dense. [aPBa](https://openreview.net/forum?id=RVPZJpmyGU&noteId=vMJBowtmBD) follows up on [similar-token collisions](https://openreview.net/forum?id=RVPZJpmyGU&noteId=authm0rm6d) and gets [segmentation](https://openreview.net/forum?id=RVPZJpmyGU&noteId=UHMQVYNbmd) gains in mIoU but lower pixel accuracy than StableMoE.
+
+[WyD6](https://openreview.net/forum?id=RVPZJpmyGU&noteId=BaqARgUazb) [presses on convergence](https://openreview.net/forum?id=RVPZJpmyGU&noteId=c0IaOm5v9B). A counterexample to the implication in [Theorem 4.1](https://openreview.net/pdf?id=RVPZJpmyGU#page=5) is two fixed centers at ±1 and points drifting for arbitrarily long within 0.1 of their own centers. Every assignment stays consistent by [B.1](https://openreview.net/pdf?id=RVPZJpmyGU#page=14). [ckSP](https://openreview.net/forum?id=RVPZJpmyGU&noteId=VxV23eUWZI) [asks which rival policies the proof excludes](https://openreview.net/forum?id=RVPZJpmyGU&noteId=Xs9FstsbRx). [Training a specialist](https://openreview.net/forum?id=RVPZJpmyGU&noteId=UMQ64LalEZ) can itself favor its prior assignments. Compare total losses after training under each rule from matched initializations. [Discrete-only from scratch](https://openreview.net/forum?id=RVPZJpmyGU&noteId=byrGGHo6iK) beats top-2 in base BPC 1.18 vs 1.20 but loses in large 1.14 vs 1.09. This boundary is more informative than a blanket optimality claim.
+
+[YzaE](https://openreview.net/forum?id=RVPZJpmyGU&noteId=W2vuPQlwYf) [traces the constant 1.25](https://openreview.net/forum?id=RVPZJpmyGU&noteId=6LHebHDqbM) in the [comparison](https://openreview.net/forum?id=RVPZJpmyGU&noteId=b6Nt6WRM1y) to a [50k-step base run that always uses one code](https://openreview.net/forum?id=RVPZJpmyGU&noteId=4Z6Gq2mWPo). The same figures are labeled tiny elsewhere. Varying only the rival’s top-k gives no replication for the fixed method. Load imbalance remains open. The [chair](https://openreview.net/forum?id=RVPZJpmyGU&noteId=ELRYBVFWHe) credits the idea but questions the proof and empirical scale.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [ckSP](https://openreview.net/forum?id=RVPZJpmyGU&noteId=VxV23eUWZI) | 80 | substantive | Identifies circular optimality and asks for both branch removals, then reformulates the residual objection. Does not prove all strategies equal. |
+| [gqJv](https://openreview.net/forum?id=RVPZJpmyGU&noteId=0jtDvrui6p) | 60 | mixed | Identifies stage ambiguity and external numbers. Scale and pretraining mismatch, and 67.2 is below 67.3. |
+| [YzaE](https://openreview.net/forum?id=RVPZJpmyGU&noteId=W2vuPQlwYf) | 80 | substantive | Follows a new table back to a missing configuration and asks why top-k has no effect. No imbalance test obtained. |
+| [aPBa](https://openreview.net/forum?id=RVPZJpmyGU&noteId=vMJBowtmBD) | 70 | substantive | Clarifies collision versus information loss after the codebook correction and elicits a new task. Some doubts explicitly shared with WyD6. |
+| [WyD6](https://openreview.net/forum?id=RVPZJpmyGU&noteId=BaqARgUazb) | 80 | substantive | Returns to the cited support for the rate assumption and distinguishes tuning from a new routing contribution. Overstates the authors’ tuning claim. |
+
+<!-- checked pages=1-17 reviews=all discussion=all -->

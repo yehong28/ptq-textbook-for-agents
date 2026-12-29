@@ -1,0 +1,21 @@
+{
+  "row": 300,
+  "id": "b6qQmQ2F13",
+  "repo": "https://github.com/krafton-ai/not-all-bits-are-equal",
+  "evidence": "https://openreview.net/pdf?id=b6qQmQ2F13",
+  "method": "The authors compare inference configurations under a common memory budget. They add the weight footprint to the key and value cache required by the chosen generation length and number of simultaneous samples. A larger model can change both terms. Increasing weight precision changes the first term, while raising the number of parallel answers multiplies the cache cost with weights shared.\n\nFor serial generation, the authors control length by replacing an early stop with a continuation cue and requesting a final answer at the target budget. For parallel generation, they apply the same control to each sample and select the most frequent answer. They trace the accuracy–memory frontier by retaining configurations for which no cheaper option delivers equal or better accuracy.\n\nA separate sweep changes the cache policy. R-KV eviction caps retained history at 2K, 4K or 8K tokens. Symmetric per-channel quantization keeps history at two, four or eight bits, using groups of 64 and a 128-token full-precision buffer. These choices change how cache memory grows as reasoning continues. [pp. 4–5](https://openreview.net/pdf?id=b6qQmQ2F13#page=4) · [pp. 7–9](https://openreview.net/pdf?id=b6qQmQ2F13#page=7)\n\n**Released implementation.** The [memory calculation](https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/calculate_memory.py#L178-L232) counts model weights once and multiplies cache bytes per token by the effective length and parallel group size. It [caps the average token count](https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/calculate_memory.py#L90-L111) for recognized eviction policies, so the estimate can differ from peak allocation for a long answer. A process reward model adds a constant cost when configured. The [best-of scorer](https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/score_prm_bestof.py#L511-L544) samples candidate subsets without replacement, scores the highest-rated answer for correctness and averages trial success equally across problems. Asking for more candidates than available simply selects the full set each time.",
+  "sources": [
+    "https://openreview.net/pdf?id=b6qQmQ2F13",
+    "https://github.com/krafton-ai/not-all-bits-are-equal",
+    "https://openreview.net/pdf?id=b6qQmQ2F13#page=4",
+    "https://openreview.net/pdf?id=b6qQmQ2F13#page=7",
+    "https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/calculate_memory.py#L178-L232",
+    "https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/calculate_memory.py#L90-L111",
+    "https://github.com/krafton-ai/not-all-bits-are-equal/blob/1c01319ad4d4069c8c0704ad965f25e079c4926f/score_prm_bestof.py#L511-L544"
+  ],
+  "revision": "1c01319ad4d4069c8c0704ad965f25e079c4926f",
+  "checkout": "ptq/codebases/git-clones/krafton-ai/not-all-bits-are-equal/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

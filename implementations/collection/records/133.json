@@ -1,0 +1,22 @@
+{
+  "row": 133,
+  "id": "Q481",
+  "repo": "https://github.com/qualcomm-ai-research/outlier-free-transformers",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/edbcb7583fd8921dad78adecfe06a99b-Paper-Conference.pdf",
+  "method": "The authors investigate why an attention head might concentrate on a delimiter with a small value vector. Such a head can leave the residual stream almost unchanged. Ordinary softmax assigns positive probability to every unmasked position at finite scores, so suppressing all other values this way can require large score differences. The authors hypothesize that this pressure contributes to extreme activations in preceding layers.\n\nThey train two variants. Clipped softmax linearly stretches the probabilities beyond their usual range and clips them back to the unit interval. With a negative lower endpoint, sufficiently small probabilities become exactly zero and cease to transmit gradients through the clipped region. A second variant keeps the ordinary attention probabilities and scales the resulting head output. Each head applies a learned linear function to its slice of the input at each token, then a sigmoid produces one multiplier for the entire head vector. The same gate parameters serve all positions within that head. [pp. 4–6](https://proceedings.neurips.cc/paper_files/paper/2023/file/edbcb7583fd8921dad78adecfe06a99b-Paper-Conference.pdf#page=4)\n\n**Released implementation.** The [OPT driver](https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/run_clm.py#L214-L232) exposes clipping and gating as separate controls. Supplying alpha [sets the lower stretch endpoint](https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L67-L73) to minus alpha divided by the configured maximum length, so a shorter batch still uses the configured length. The [clipping function](https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/softmax.py#L8-L11) stretches each softmax probability and clamps it to the unit interval without renormalizing the row. The [conditional gate](https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L257-L318) instead rescales each head after its value aggregation, before the output projection. In the head-specific route, per-head gating [averages logits over positions before the sigmoid](https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L85-L97), whereas per-token gating retains position-specific scores.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/edbcb7583fd8921dad78adecfe06a99b-Paper-Conference.pdf",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/edbcb7583fd8921dad78adecfe06a99b-Paper-Conference.pdf#page=4",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/run_clm.py#L214-L232",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L67-L73",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/softmax.py#L8-L11",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L257-L318",
+    "https://github.com/qualcomm-ai-research/outlier-free-transformers/blob/1e59744972da808a90d9996027bfc274689594b8/transformers_language/models/opt_attention.py#L85-L97"
+  ],
+  "revision": "1e59744972da808a90d9996027bfc274689594b8",
+  "checkout": "ptq/codebases/git-clones/Qualcomm-AI-research/outlier-free-transformers/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

@@ -1,0 +1,15 @@
+{
+  "row": 219,
+  "id": "Q344",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "REx expands a weight approximation into a sum of terms that can each use the device’s low-precision arithmetic. After the first quantization, it subtracts the approximation from the original weights, quantizes the difference and adds the resulting correction to the computation. The authors restrict corrections to selected groups to vary the additional work.\n\nThe general algorithm keeps an accumulated reconstruction for each layer. At each order it quantizes the difference still outstanding, masks the selected neurons and adds the decoded contribution to the running reconstruction. A later order can revisit a previously omitted neuron. For OPT the authors specialize this procedure to weight outliers, encoding their correction with binary weights and 16-bit activations. They report over 99.8% sparsity for this correction. [Manuscript, pp. 1, 5, 7–9](https://proceedings.neurips.cc/paper_files/paper/2023/file/8c96b559340daa7bb29f56ccfbbc9c2f-Paper-Conference.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/8c96b559340daa7bb29f56ccfbbc9c2f-Paper-Conference.pdf",
+    "data/quant_conferences/344.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

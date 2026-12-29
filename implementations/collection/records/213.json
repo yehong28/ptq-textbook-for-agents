@@ -1,0 +1,15 @@
+{
+  "row": 213,
+  "id": "mVldAuDAn5",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "The authors investigate how the optimizer used during pretraining affects tolerance to a fixed quantizer. They train OLMo2 variants with tied input and output weights and squared ReLU activations on ClimbMix. They tune optimizer settings on a 50M model and sweep learning rates by size. For the post-training comparison, they select checkpoints at the lowest validation loss all tested optimizers can reach within a budget of about 20 training tokens per parameter.\n\nTo study where accuracy is lost, the authors run each module in its original and quantized forms on both original and quantized inputs. Averaging the effect of switching inputs across the two module versions measures inherited error. Averaging the effect of switching versions across the two inputs measures error introduced locally. The two vectors sum to the observed activation change.\n\nSquaring the norm of that change and dividing by the squared norm of the original activation gives a relative error. It splits into contributions from the two squared vector norms and a signed interaction. Opposing errors can offset one another, while aligned errors reinforce one another. [pp. 3–7](https://openreview.net/pdf?id=mVldAuDAn5#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=mVldAuDAn5",
+    "tmp/ptq_papers/mVldAuDAn5.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

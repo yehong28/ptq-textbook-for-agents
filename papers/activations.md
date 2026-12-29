@@ -42,3 +42,4 @@ The phrases below are search cues. Verify claims in the indicated source.
 
 - [LLM-FP4](https://arxiv.org/abs/2310.16836) · 2023 — FP4 format and activation scale migration
 - [QQQ](https://arxiv.org/abs/2406.09904) · 2024 — W4A8 smoothing plus compensation
+- [QServe](https://arxiv.org/abs/2405.04532v3) · 2024 · DeepCompressor / OmniServe / QoQ — Convert grouped four-bit codes to eight-bit operands for serving and verify the offset convention across both repositories

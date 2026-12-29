@@ -1,0 +1,22 @@
+{
+  "row": 57,
+  "id": "Q082",
+  "repo": "https://github.com/Cornell-RelaxML/quip-sharp",
+  "revision": "1d8f873e9a2a8b86b12bb1064c312c5689b77d98",
+  "checkout": "ptq/codebases/git-clones/Cornell-RelaxML/quip-sharp/1d8f873e9a2a8b86b12bb1064c312c5689b77d98",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tseng24a/tseng24a.pdf",
+  "method": "QuIP# applies a randomized Hadamard transform to spread the contribution of large weight entries across coordinates. It rounds groups of transformed weights to vectors from a dictionary and stores one index per group. The E8P dictionary takes its representatives from a structured lattice in eight dimensions.\n\nEight weights at two bits apiece provide a sixteen-bit index. The lattice construction lets many vectors share the same list of absolute magnitudes. The decoder retrieves those magnitudes and applies a pattern of signs. A parity constraint determines the eighth sign from the other seven and the selected pattern, reducing how many distinct vectors must appear explicitly in the lookup table. [Manuscript](https://raw.githubusercontent.com/mlresearch/v235/main/assets/tseng24a/tseng24a.pdf#page=1)\n\n**Implementation.** `LDLQ` visits groups in reverse column order. It adds the error already incurred in later groups, weighted by the appropriate triangular-factor block, before `cb.quantize` selects the next vector and its code. Optional refinement passes use the full Hessian block and current reconstructed matrix. The codebook’s vector width therefore determines the unit of feedback. [Source lines](https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/algo/quip.py#L141-L171)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tseng24a/tseng24a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/tseng24a/tseng24a.pdf",
+    "https://github.com/Cornell-RelaxML/quip-sharp",
+    "https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/algo/quip.py#L141-L171",
+    "https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/algo/quip.py#L417-L442",
+    "https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/algo/quip.py#L195-L219",
+    "https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/codebook/latticee8_padded12.py#L161-L196",
+    "https://github.com/Cornell-RelaxML/quip-sharp/blob/1d8f873e9a2a8b86b12bb1064c312c5689b77d98/lib/codebook/latticee8_padded12.py#L198-L219"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

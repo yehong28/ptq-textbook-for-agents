@@ -1,0 +1,20 @@
+{
+  "row": 293,
+  "id": "Vem6FQvRvq",
+  "repo": "https://github.com/thu-nics/PM-KVQ",
+  "evidence": "https://openreview.net/pdf?id=Vem6FQvRvq",
+  "method": "PM-KVQ sets a memory budget for the key and value cache of each transformer block at the maximum context length. The assigned bit width describes the cache at that limit. For example, space for 32K tokens at two bits initially holds 4K at 16 bits. When space runs out, the method reduces the existing cache to eight bits, then four and finally two as the sequence grows. The implementation protects the first and most recent 128 tokens at high precision.\n\nTo shrink integer codes, the authors adjust the scale and use integer arithmetic that reproduces decoding and rounding to the coarser grid. Simply discarding low bits would put the decision boundaries in different places. Before generation an integer program chooses each block’s final width under the total memory bound. It minimizes a sum of absolute cache errors weighted by the magnitude of each entry’s loss gradient for both keys and values.\n\nCalibration also rescales key channels and applies reciprocal compensation to queries. To capture slow changes from rotary position embeddings, the authors multiply calibration positions by four. They select the scaling strength by minimizing attention reconstruction error on 512 RedPajama arXiv sequences of 2,048 tokens. [pp. 4–7](https://openreview.net/pdf?id=Vem6FQvRvq#page=4)\n\n**Released implementation.** The PM-KVQ [cache update](https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L75-L85) dequantizes previous entries and concatenates incoming states before quantizing the new cache. A reduction triggered during this call affects later reads. The [budget check](https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L207-L228) counts two bytes per packed tensor element across the sink, middle and recent regions, excluding the scale and zero-point arrays. Each overrun can halve the middle region’s width once per call, with an error if already at two bits. The [shrinking routine](https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L255-L267) unpacks the integers, rescales and rounds them with shifts, multiplies the scale by 17 for an eight-to-four-bit transition and leaves the zero parameter unchanged.",
+  "sources": [
+    "https://openreview.net/pdf?id=Vem6FQvRvq",
+    "https://github.com/thu-nics/PM-KVQ",
+    "https://openreview.net/pdf?id=Vem6FQvRvq#page=4",
+    "https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L75-L85",
+    "https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L207-L228",
+    "https://github.com/thu-nics/PM-KVQ/blob/c8a2bff80628a3c476c057aa42e13d5e5c55196f/pm_kvq/quantization/methods/pm_kvq/progressive/progressive_quantized_cache.py#L255-L267"
+  ],
+  "revision": "c8a2bff80628a3c476c057aa42e13d5e5c55196f",
+  "checkout": "ptq/codebases/git-clones/thu-nics/PM-KVQ/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

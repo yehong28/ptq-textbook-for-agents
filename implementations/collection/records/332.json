@@ -1,0 +1,25 @@
+{
+  "row": 332,
+  "id": "HA0TnV8r7x",
+  "repo": "https://github.com/SamsungLabs/TurboBoA",
+  "evidence": "https://openreview.net/pdf?id=HA0TnV8r7x",
+  "method": "BoA uses an attention reconstruction loss when rounding the query, key and value projections. For example, the key vectors multiply the change in query outputs, so two query channels can offset one another’s errors in the attention scores. This couples the rows of the projection matrix. BoA rounds one output row at a time and adjusts later rows before rounding them.\n\nTurboBoA rounds a block of rows in parallel. Given their integer assignments, it solves a constrained least-squares problem for the remaining rows. A triangular factor of the inverse output curvature transfers the block’s joint error to those rows. With 16 rows per block, a head of width 128 takes eight such steps. Rows within the same block lose the opportunity to compensate for one another before rounding.\n\nA second correction uses the difference between calibration inputs from the partly quantized network and the full-precision network. The authors scale its cross-product with the current inputs to control the correction. They choose scales immediately before rounding each block, then freeze all integer codes and use one sweep of coordinate descent to refit the scales against the attention loss. [pp. 3–7](https://openreview.net/pdf?id=HA0TnV8r7x#page=3)\n\n**Released implementation.** The [OPT example](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/README.md#L27-L33) enables input correction, adaptive grids and scale refinement. [Defaults](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/utils/process_args.py#L18-L37) give 128 WikiText-2 sequences of 2,048 tokens, a single weight group per row, a 0.25 multiplier on the input correction and one refinement sweep. The [driver](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantize.py#L47-L60) fits each projection before replaying the fitted block. For queries and keys the [opposite projection supplies row curvature](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantize.py#L195-L206). The [solver dispatch](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L50-L64) uses plain GPTQ when that factor is absent. The [coupled branch](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L142-L162) calls GPTQ on a copy of up to 16 current rows and propagates their joint correction to the remaining rows. [Scale refinement](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L198-L234) fixes the zero-centered codes and reconstructs the decoded matrix after each coordinate update, as in Eq. (9). That branch returns unchanged scales for multiple input groups. The [layer receives](https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L78-L81) decoded weights.",
+  "sources": [
+    "https://openreview.net/pdf?id=HA0TnV8r7x",
+    "https://github.com/SamsungLabs/TurboBoA",
+    "https://openreview.net/pdf?id=HA0TnV8r7x#page=3",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/README.md#L27-L33",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/utils/process_args.py#L18-L37",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantize.py#L47-L60",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantize.py#L195-L206",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L50-L64",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L142-L162",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L198-L234",
+    "https://github.com/SamsungLabs/TurboBoA/blob/ea88f93cd4b3730a4731d2dce7bc49971896bb18/quantizers/turboboa.py#L78-L81"
+  ],
+  "revision": "ea88f93cd4b3730a4731d2dce7bc49971896bb18",
+  "checkout": "ptq/codebases/collection/SamsungLabs/TurboBoA/ea88f93cd4b3730a4731d2dce7bc49971896bb18",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

@@ -1,0 +1,23 @@
+{
+  "row": 124,
+  "id": "Q233",
+  "repo": "https://github.com/AI9Stars/UniSVQ",
+  "revision": "eaa14a5a6b978924ea3809782dab140f2af42c82",
+  "checkout": "ptq/codebases/git-clones/AI9Stars/UniSVQ/eaa14a5a6b978924ea3809782dab140f2af42c82",
+  "status": "local-code",
+  "evidence": "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/README.md",
+  "method": "UniSVQ generates vector codewords through an affine transform of a finite grid of low-bit integers. A shared transform allows the codebook to mix coordinates, while the underlying integer vector can retain scalar-friendly structure. Changing the affine map moves many codewords together. [Manuscript, pp. 3–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lg/wang26lg.pdf#page=3).\n\n`Index_codebook` explicitly enumerates the Cartesian product of the integer coordinates and constructs its initial bfloat16 grid by centering and scaling an identity projection. `quantize` maximizes `2*w@grid.T - ||grid||²`, which selects the nearest codeword without including the candidate-independent `||w||²` term. `by_idxs` reconstructs vectors by gathering grid rows. [Implementation](https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/codebook/index_codebook.py#L40-L76).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lg/wang26lg.pdf#page=3",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/codebook/index_codebook.py#L40-L76",
+    "https://github.com/AI9Stars/UniSVQ",
+    "data/quant_conferences/233.txt",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/unisvq_qwen3_1.7B.sh#L47-L61",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/codebook/__init__.py#L6-L19",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/codebook/index_codebook.py#L11-L57",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/codebook/index_codebook.py#L62-L77",
+    "https://github.com/AI9Stars/UniSVQ/blob/eaa14a5a6b978924ea3809782dab140f2af42c82/lib/algo/quip.py#L400-L437"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

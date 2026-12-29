@@ -1,0 +1,25 @@
+{
+  "row": 136,
+  "id": "Q258",
+  "repo": "https://github.com/Kishon-zzx/TWLA",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf",
+  "method": "TWLA converts a language model to weights with three possible values. It rotates weights and activations together to concentrate the weight distribution around three regions and spread unusually large activation values across coordinates. The authors fit the ternary weights to minimize layer output error and choose activation widths using estimated interactions between adjacent layers.\n\nEach output channel has a learned center and a scale. Its three reconstruction levels are the center and one scale step on either side. Given an initial ternary assignment, the authors hold its pattern fixed while optimizing the continuous center and scale against layer output error. The separate distribution-shaping step uses an orthogonal transform assembled from smaller factors through a Kronecker product. [p. 1](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=1) · [p. 5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=5) · [pp. 7–8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=7)\n\n**Released implementation.** TWLA [splits each weight block into masks](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/tra_gptq.py#L109-L156) and [selects one or two ternary components](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/E2M_ATQ.py#L420-L436) per mask. The [two-component refinement](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/E2M_ATQ.py#L381-L415) fixes both ternary patterns while alternating updates of a common center and two scales against the input Gram matrix. For activations, the [allocation routine](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L439-L483) subtracts both individual loss changes from an adjacent pair’s joint change, then weights this residual interaction in a dynamic program. It [searches all costs up to the rounded bit budget](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L485-L506), so the optimum can leave bits unused. The [driver](https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L609-L626) bypasses that search when the requested activation precision is at least 16 bits.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf",
+    "https://github.com/Kishon-zzx/TWLA",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26bi/zhao26bi.pdf#page=7",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/tra_gptq.py#L109-L156",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/E2M_ATQ.py#L420-L436",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/quantize/E2M_ATQ.py#L381-L415",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L439-L483",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L485-L506",
+    "https://github.com/Kishon-zzx/TWLA/blob/805cbb9887c66fb894f88935e2bcfd5399f384a5/run_twla.py#L609-L626"
+  ],
+  "revision": "805cbb9887c66fb894f88935e2bcfd5399f384a5",
+  "checkout": "ptq/codebases/git-clones/Kishon-zzx/TWLA/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "row": 279,
+  "id": "Q514",
+  "repo": "https://github.com/LeanModels/DFloat11",
+  "revision": "457733886ce6ebc6d8dda1621fad1ffa2661e028",
+  "checkout": "ptq/codebases/git-clones/LeanModels/DFloat11/457733886ce6ebc6d8dda1621fad1ffa2661e028",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/8e8b4449c80879215ff2ee47b6dd01a6-Paper-Conference.pdf#page=1",
+  "method": "Zhang and colleagues separate each bfloat16 (BF16) weight into a sign bit, seven mantissa bits and an eight-bit exponent. Across the projection matrices they study, the sign and mantissa have entropy close to their allocated widths. The exponent has about 2.6 bits of entropy. DFloat11 packs the sign and mantissa together in one byte and encodes the exponents separately. A Huffman tree fitted to their frequencies assigns short codes to common values. The resulting bit stream preserves every weight exactly.\n\nVariable-length codes make the starting location of a weight hard to predict. Each GPU thread takes eight bytes of the exponent stream and a five-bit offset to the first code beginning there. A first pass counts codes. A prefix sum within each thread block converts those counts into output positions, given one stored position per block. Threads decode again and write to those positions. Inference restores the BF16 matrices of a transformer block together just before use and releases the temporary weights afterward. [pp. 4–6](https://proceedings.neurips.cc/paper_files/paper/2025/file/8e8b4449c80879215ff2ee47b6dd01a6-Paper-Conference.pdf#page=4)\n\n**Released implementation.** `get_codec` views the stored weights as 16-bit integers and extracts the eight exponent bits for an empirical histogram. It derives a Huffman code from that histogram. `get_32bit_codec` modifies frequency assignments if necessary to cap code lengths. The code targets redundancy in the representation, so preserving weight values and reducing byte length are compatible objectives. [dfloat11/dfloat11_utils.py, lines 24–65](https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11_utils.py#L24-L65)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/8e8b4449c80879215ff2ee47b6dd01a6-Paper-Conference.pdf",
+    "tmp/combined/514.txt",
+    "ptq-textbook-for-agents/conference-readings/other-papers.jsonl",
+    "https://github.com/LeanModels/DFloat11",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/8e8b4449c80879215ff2ee47b6dd01a6-Paper-Conference.pdf#page=1",
+    "https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11_utils.py#L24-L65",
+    "https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11.py#L543-L558",
+    "https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11_utils.py#L173-L187",
+    "https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11.py#L132-L166",
+    "https://github.com/LeanModels/DFloat11/blob/457733886ce6ebc6d8dda1621fad1ffa2661e028/dfloat11/dfloat11.py#L81-L100"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

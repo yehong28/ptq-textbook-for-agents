@@ -1,0 +1,23 @@
+{
+  "row": 140,
+  "id": "Q177",
+  "repo": "https://github.com/grysgreat/TileQ",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf",
+  "method": "A low-rank correction expresses the rounding error of an expert as a product of two thin matrices. Storing a separate pair for every expert can consume a substantial part of the memory saved by quantization. TileQ arranges the experts in a grid. Experts in one row share a factor on one side of the product, and those in one column share the other factor.\n\nThe implementation projects each token through the shared row factors. For each selected expert the router supplies a coefficient and the tile supplies a destination column. The algorithm sums the weighted projections assigned to each column into a compact buffer. Multiplication by the flattened second factor then computes the combined correction without materializing a separate output tensor for every row and column pair. [p. 1](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=1) · [pp. 4–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=4) · [p. 8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=8) · [p. 27](https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=27)\n\n**Released implementation.** TileQ [collects layer inputs and fits tiled low-rank factors](https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/tileq/run_quantize.py#L166-L207) before passing the saved corrections to scalar GPTQ or vector quantization. In the [inference example](https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/Inference/tileq_mlp.py#L71-L102), each token is projected once across all row factors. The selected expert coordinates determine which rows to gather and which columns to sum into before the final matrix product. Two experts assigned to the same column thus share the final multiply, and the [MLP wrapper](https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/Inference/tileq_mlp.py#L134-L137) applies router weights only in the down projection.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf",
+    "https://github.com/grysgreat/TileQ",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=8",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/gu26c/gu26c.pdf#page=27",
+    "https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/tileq/run_quantize.py#L166-L207",
+    "https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/Inference/tileq_mlp.py#L71-L102",
+    "https://github.com/grysgreat/TileQ/blob/4b9df16eaaddf77bb3063513b66698094e0cb6ad/Inference/tileq_mlp.py#L134-L137"
+  ],
+  "revision": "4b9df16eaaddf77bb3063513b66698094e0cb6ad",
+  "checkout": "ptq/codebases/git-clones/grysgreat/TileQ/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

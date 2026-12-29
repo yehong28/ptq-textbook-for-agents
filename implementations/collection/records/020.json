@@ -1,0 +1,15 @@
+{
+  "row": 20,
+  "id": "Q170",
+  "repo": "https://github.com/Qualcomm-AI-research/concentration_alignment_transforms",
+  "revision": "",
+  "checkout": "",
+  "status": "repo-only",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/federici26a/federici26a.pdf",
+  "method": "A large variation in an input matters most when it points in a direction to which the layer’s weights respond strongly. The authors express the ratio of useful signal to rounding noise in terms of this alignment and the concentration of values in both operands. CAT estimates covariance from a small calibration sample and transforms groups of channels to adjust both properties.\n\nThe block version partitions the feature dimension and fits a dense change of coordinates inside each block. It combines these local operations with a Hadamard transform across blocks. Dividing the dimension into k equal blocks reduces the number of stored dense coefficients by a factor of k. The inverse coordinate change is applied on the weight side of the product. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/federici26a/federici26a.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/federici26a/federici26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/federici26a/federici26a.pdf",
+    "https://github.com/Qualcomm-AI-research/concentration_alignment_transforms"
+  ]
+}

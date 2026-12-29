@@ -4,6 +4,8 @@ For column inputs, `x′=Rx` requires `W′=WR⁻¹`. Orthogonality makes the in
 
 **First check.** Test with rounding disabled and a nonsymmetric orthogonal R. A shared post-RoPE rotation preserves dot products. Moving it before RoPE requires compatibility with relative position rotations. Test distinct positions, since equal positions hide the error.
 
+**In the code.** In [QuIP](../implementations/traces/QuIP.md) check that the reported loss uses the same basis for the residual and the second moment. For [FlatQuant](../implementations/traces/FlatQuant.md), verify matched query and key transformations on dense logits before testing any rounding.
+
 ## Evidence
 
 - [QuIP, Alg. 1, lines 4–5](https://arxiv.org/abs/2307.13304v2) — After diagonal rescaling, QuIP rotates W to UWVᵀ and the corresponding input metric H to VHVᵀ.

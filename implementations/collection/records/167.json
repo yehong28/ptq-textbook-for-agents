@@ -1,0 +1,23 @@
+{
+  "row": 167,
+  "id": "4Feb9juVnH",
+  "repo": "https://github.com/Superone77/FlashLoop",
+  "evidence": "https://openreview.net/pdf?id=4Feb9juVnH",
+  "method": "FlashLoop compresses the different key and value states produced when a looped transformer runs the same block repeatedly. It stores a quantized first-loop cache. For a later loop it subtracts the preceding reconstructed state from the fresh state and quantizes the difference. Reading a state adds the decoded differences to the base. Using the reconstructed predecessor lets the next difference account for prior coding error.\n\nThe base and updates use asymmetric four-bit integers with minimum and maximum values setting the range for each group of 64. Keys are grouped per channel after rotary position encoding and values per token. The latest 64 tokens stay in BF16.\n\nAfter dense early loops, prefill ranks active tokens by their normalized hidden-state change. Skipped tokens reuse the previous cache and generate no new residuals. During decoding the method chooses attention columns from the preceding loop’s probabilities. It replaces their contributions in the old output using a softmax over the selected set scaled by its previous total probability mass. [pp. 4–6](https://openreview.net/pdf?id=4Feb9juVnH#page=4) · [pp. 15–16](https://openreview.net/pdf?id=4Feb9juVnH#page=15)\n\n**Released implementation.** FlashLoop’s [cache builder](https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L382-L397) packs complete groups from the first loop and keeps the remaining tail dense. It [subtracts the decoded first-loop keys and values](https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L415-L438) from the second loop, so each residual can compensate for the anchor’s quantization error. During prefill the [fourth loop may update only positions selected in the third](https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/engine.py#L246-L295). In [residual mode](https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L479-L508) it subtracts the reconstructed earlier streams including the decoded third-loop update, while absolute overrides store the selected targets directly. During decoding the [oldest full group moves out of the tail](https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L1758-L1792) once the tail reaches the residual length plus one group.",
+  "sources": [
+    "https://openreview.net/pdf?id=4Feb9juVnH",
+    "https://github.com/Superone77/FlashLoop",
+    "https://openreview.net/pdf?id=4Feb9juVnH#page=4",
+    "https://openreview.net/pdf?id=4Feb9juVnH#page=15",
+    "https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L382-L397",
+    "https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L415-L438",
+    "https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/engine.py#L246-L295",
+    "https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L479-L508",
+    "https://github.com/Superone77/FlashLoop/blob/35bb41f754fbc102485db648a124daba678bb210/flashloop/cache.py#L1758-L1792"
+  ],
+  "revision": "35bb41f754fbc102485db648a124daba678bb210",
+  "checkout": "ptq/codebases/git-clones/Superone77/FlashLoop/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

@@ -1,0 +1,23 @@
+{
+  "row": 203,
+  "id": "P5OKoZdwlB",
+  "repo": "https://github.com/lwy2020/MicroMix",
+  "revision": "61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce",
+  "checkout": "ptq/codebases/git-clones/lwy2020/MicroMix/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=P5OKoZdwlB#page=1",
+  "method": "MicroMix assigns a floating-point format to each input channel of a linear layer. A microscaling block contains 32 values and one shared eight-bit exponent. Its largest magnitude fixes the power-of-two scale used to round all 32 values. Placing a large activation next to small ones can therefore reduce the resolution available to its neighbors.\n\nThe authors first determine what fraction of a layer belongs in each format. They approximate rounding error using the format’s exponent bias, largest representable value and the block maximum. Comparing that estimate with an INT8 error bound gives magnitude thresholds for four and six bits. Values below the first threshold count toward the four-bit fraction, intermediate values toward six bits and the remainder toward eight bits. Separately, they rank channels by mean absolute activation over calibration tokens. Applying the estimated fractions to this ordering gives each layer a fixed partition, with the highest-ranked channels receiving eight bits.\n\nThe matching weight channels are permuted and quantized offline. At inference a single kernel reorders incoming activations and quantizes each partition in blocks. Separate matrix products use the corresponding MXFP4, MXFP6 or MXFP8 formats with scaling handled directly by the Blackwell Tensor Cores. [pp. 3–6](https://openreview.net/pdf?id=P5OKoZdwlB#page=3) · [p. 17](https://openreview.net/pdf?id=P5OKoZdwlB#page=17)\n\n**Released implementation.** `QLinearLayer` receives a channel permutation and counts for the six- and eight-bit partitions. It derives the four-bit count from the remaining width and stores three reordered weight payloads and their scales. `forward` flattens batch and sequence, applies the matching reorder and quantization to each activation partition and passes all six payloads and scales to `mixedgemm.matmul` before restoring shape. [model/qLinearLayer.py, lines 25–75](https://github.com/lwy2020/MicroMix/blob/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce/model/qLinearLayer.py#L25-L75)",
+  "sources": [
+    "https://openreview.net/pdf?id=P5OKoZdwlB",
+    "tmp/ptq_papers/P5OKoZdwlB.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/lwy2020/MicroMix",
+    "https://openreview.net/pdf?id=P5OKoZdwlB#page=1",
+    "https://github.com/lwy2020/MicroMix/blob/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce/model/qLinearLayer.py#L25-L75",
+    "https://github.com/lwy2020/MicroMix/blob/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce/reorder_indices.py#L41-L69",
+    "https://github.com/lwy2020/MicroMix/blob/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce/reorder_indices.py#L98-L123",
+    "https://github.com/lwy2020/MicroMix/blob/61bbfa3eaf31d87150cfc6b688e0b3f89d6d6cce/model/qLinearLayer.py#L40-L73"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

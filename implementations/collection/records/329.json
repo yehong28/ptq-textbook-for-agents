@@ -1,0 +1,23 @@
+{
+  "row": 329,
+  "id": "Q571",
+  "repo": "https://github.com/NYCU-EDgeAi/subspec",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf",
+  "method": "Substitute Speculative Decoding (SubSpec) uses four-bit weights to propose tokens while an offloaded target model verifies them. The draft reuses target layers already on the GPU. For each offloaded layer the authors keep a GPU copy compressed by half-quadratic quantization (HQQ) in groups of 64 weights. This requires no draft training. In the reported SubSpec configurations all target decoder layers were offloaded, with the embedding and output head resident.\n\nThe target processes the prompt once. The draft reuses the resulting key and value cache and temporarily extends it while growing a tree of continuations. At each depth it ranks candidate children by the product of conditional probabilities along their paths. For greedy target decoding the authors sharpen the draft probabilities at temperature 0.2 before ranking. The target verifies the tree in parallel and replaces speculative cache entries with its own. Each expensive target pass can thus advance generation by several tokens. [pp. 4–8](https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=4) · [p. 10](https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=10) · [p. 17](https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=17)\n\n**Released implementation.** The [four-bit HQQ recipe](https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/recipes/subspec/hqq_4bit_postspec.py#L17-L34) selects all four attention projections and three feedforward projections in every decoder layer, with groups of 64 along axis one. The [device map](https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/recipes/subspec/hqq_4bit_postspec.py#L36-L58) places these target projections on CPU and sends the same names to the draft quantizer. Changing the CPU budget argument alone leaves this recipe’s layer selection fixed. The [offloader](https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/offloaders/prefetch_offloader_postspec.py#L108-L145) schedules the three feedforward projections together and connects the last layer back to the first. Its [prefetch hook](https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/offloaders/prefetch_offloader_postspec.py#L174-L186) records an event for the next module after queuing nonblocking copies.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf",
+    "https://github.com/NYCU-EDgeAi/subspec",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=10",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/4e32ca54ae8a3a0ea4c1fd3663f73b0f-Paper-Conference.pdf#page=17",
+    "https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/recipes/subspec/hqq_4bit_postspec.py#L17-L34",
+    "https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/recipes/subspec/hqq_4bit_postspec.py#L36-L58",
+    "https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/offloaders/prefetch_offloader_postspec.py#L108-L145",
+    "https://github.com/NYCU-EDgeAi/subspec/blob/25366acd2bdecd4b51a9a5170b34f1b1feb98354/specdecodes/helpers/offloaders/prefetch_offloader_postspec.py#L174-L186"
+  ],
+  "revision": "25366acd2bdecd4b51a9a5170b34f1b1feb98354",
+  "checkout": "ptq/codebases/git-clones/NYCU-EDgeAi/subspec/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

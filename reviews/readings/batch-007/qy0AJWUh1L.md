@@ -1,0 +1,36 @@
+# ZO-Act: Efficient Zeroth-Order Fine-Tuning via One-Shot Activation-Informed Low-Rank Subspaces
+Coverage | Paper: archived extracted text pp. 1–17 of 17 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 5 author responses, 2 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=qy0AJWUh1L) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=qy0AJWUh1L&noteId=UvcbRa0QME)
+
+## Can a worse instantaneous approximation make a better optimizer?
+
+The problem is forward-only adaptation of a frozen model, including a MagR INT4 Llama 3 8B. [Section 3 and Algorithms 1–2, pp. 3–4](https://openreview.net/pdf?id=qy0AJWUh1L#page=3) compute an input activation basis V once, then train B in W + VB. At rank one, each layer adds one learned output vector scaled by a token-dependent scalar. Each step uses one reference forward pass and eight perturbed passes on the same batch. Adam's state lives in B coordinates. The discrete backbone never needs a full-precision shadow copy. This is an adapter result for an already quantized network, with no evidence here of improved standalone PTQ.
+
+[Section 4, pp. 5–6](https://openreview.net/pdf?id=qy0AJWUh1L#page=5) gives leading relative estimation variance (k + 1)/q for k total coefficient dimensions and q Gaussian directions. [The formal bound, pp. 12–14](https://openreview.net/pdf?id=qy0AJWUh1L#page=12) concerns gradient descent on a smooth restricted objective. Adam, changes of basis and the gradient outside the chosen subspace all require separate arguments. A large activation singular value predicts gradient energy only to the extent that the corresponding left singular direction also receives a backward signal. The exact expression on p. 6 involves both. For a basis learned from an earlier batch even the current activation singular vectors can change.
+
+[Table 4](https://openreview.net/pdf?id=qy0AJWUh1L#page=8) reports RTE 87.0 for rank-one activation initialization versus 64.3 for leading weight SVD and 52.0 for a random orthogonal basis. [Figure 1](https://openreview.net/pdf?id=qy0AJWUh1L#page=9) follows a first-order trajectory and [Appendix A.5](https://openreview.net/pdf?id=qy0AJWUh1L#page=15) separately follows ZO-Act checkpoints. [Table 6](https://openreview.net/pdf?id=qy0AJWUh1L#page=14) gives four-seed RTE 83.3 ± 3.3 at rank one versus 83.9 ± 1.7 at rank eight. [Table 3](https://openreview.net/pdf?id=qy0AJWUh1L#page=8) reports GSM8K 45.3 ± 0.8 against AGZO's 41.3 ± 2.5. The much shorter 4,500-forward timing experiment in [Table 5](https://openreview.net/pdf?id=qy0AJWUh1L#page=9) gives 42 minutes and 16.1 GB, with 5.8 GB reported for INT4. Keep timing and full training budgets distinct.
+
+## Three reviewers test different explanations
+
+- [Tct7](https://openreview.net/forum?id=qy0AJWUh1L&noteId=pqykXZlLyl) asks what remains beyond AGZO, how the batch is chosen and why a fixed basis should win. [The reply](https://openreview.net/forum?id=qy0AJWUh1L&noteId=59NPfiOG4G) specifies the first training minibatch, frozen nonlinear-component parameters and output heads, and a critical reversal. AGZO's dynamic basis captures **17.96%** on RTE versus **12.58%** fixed. It captures more on BoolQ and GSM8K too. Yet four-seed RTE favors ZO-Act 83.3 versus 75.0. [Tct7 maintained the score](https://openreview.net/forum?id=qy0AJWUh1L&noteId=4oDMbozZHG). [The follow-up](https://openreview.net/forum?id=qy0AJWUh1L&noteId=GO7AkGHpe6) notes the same-batch advantage of dynamic measurement, proposes stable Adam coordinates, and adds Qwen3-4B results against published AGZO numbers. This explains a potential measurement advantage and leaves a causal gap.
+- [3nxd](https://openreview.net/forum?id=qy0AJWUh1L&noteId=wzmymbDlJZ) credits the practical parameterization and asks about different calibration data and longer trajectories. [The reply](https://openreview.net/forum?id=qy0AJWUh1L&noteId=1BFyYOMm2y) reports mean cosine 0.942 across the five task entries for disjoint calibration batches. Changing the batch gives RTE means from 82.4 to 84.1. Refreshing every 100 steps gives 84.8 versus 87.0 in the separate RTE comparison. Within-task stability is better supported than cross-domain portability. The chair mentions a further AGZO query from this reviewer. No such separate comment appears in the archived notes.
+- [GGmS's revised review](https://openreview.net/forum?id=qy0AJWUh1L&noteId=I7Js6yHcd5) and [the authors' response](https://openreview.net/forum?id=qy0AJWUh1L&noteId=tkv4iKuKcp) distinguish optimizer, rank, layer coverage and seed. Holding Adam, q, rank and forward budget fixed gives RTE 87.0 versus 67.9 for MeZO-LoRA and 52.0 for the otherwise identical random frozen basis. On INT4 the reported RTE comparison is 83.4 versus QZO 69.7. Token variation of XV, four-seed bias-only controls and high-norm channel masking address the explanation that rank one is just a bias. First-order LoRA applied to all linear layers still wins most tasks. The initial comparison adapted only query and value. [GGmS raised the score](https://openreview.net/forum?id=qy0AJWUh1L&noteId=iIAvIySXM9) and [the authors acknowledged](https://openreview.net/forum?id=qy0AJWUh1L&noteId=clQ0WlPzVg). The added table numbers in these messages refer to a revision. In the archived manuscript Table 10 gives hyperparameters.
+
+## A cleaner test than another rank sweep
+
+[The chair](https://openreview.net/forum?id=qy0AJWUh1L&noteId=zajynGwpO2) credits the rebuttal but finds novelty and mechanism unresolved. Restrict the textbook claim to activation selection versus random bases under matched optimization. Fixed versus dynamic coordinates is a different intervention.
+
+At rank one, randomly flip the sign of V at refresh points and negate B with it. Both the model and the gradient-capture ratio are identical. Compare preserving Adam's first moment unchanged, negating it consistently, and resetting it. The second moment is sign invariant. Couple perturbation signs so the queries agree before updates. This isolates the cost of losing coordinate consistency without changing the subspace. Then repeat with genuine new bases, tracking prediction drift and gradient capture on an independent next batch. A gain only from the first manipulation would warn that a refresh implementation can lose optimizer history even when its geometry is perfect.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [Tct7](https://openreview.net/forum?id=qy0AJWUh1L&noteId=pqykXZlLyl) | 60 | substantive | Asks which batch fixes the basis and why it should transfer. Limited follow-up detail. |
+| [3nxd](https://openreview.net/forum?id=qy0AJWUh1L&noteId=wzmymbDlJZ) | 60 | substantive | Requests alternative calibration data and longer trajectories to test the fixed subspace. The authors supply the measurements. |
+| [GGmS](https://openreview.net/forum?id=qy0AJWUh1L&noteId=I7Js6yHcd5) | 80 | substantive | Traces confounded optimizer, rank, seed and coverage choices through the matched comparison and explicitly revises the score. |
+
+<!-- checked pages=1-17 reviews=all discussion=all -->

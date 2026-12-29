@@ -1,0 +1,26 @@
+{
+  "row": 330,
+  "id": "6CGjZYp6ft",
+  "repo": "https://github.com/lqinfdim/RLMServing",
+  "evidence": "https://openreview.net/pdf?id=6CGjZYp6ft",
+  "method": "The authors benchmark reasoning models as serving workloads. Their Accuracy, Service-end, User-end (ASU) framework tracks answer quality, system throughput and waiting time. A server counts all generated tokens across simultaneous requests. A user who sees only the final response waits through the internal reasoning sequence before the first visible token appears. The study therefore distinguishes that delay from time to the first generated token and also records elapsed time to completion.\n\nThe benchmark pairs DeepSeek-R1 distilled models with conventional counterparts at several sizes and varies the output budget and batch size. It follows the number of active requests and the fraction of key and value cache space in use. When requests arrive in waves, a few long responses can keep a batch open after most of its requests have finished.\n\nThe authors separately evaluate weight compression with INT4 GPTQ, 4-bit activation-aware weight quantization (AWQ), FP8 and linear 4-bit BitsAndBytes, and cache compression with the E4M3 and E5M2 variants of FP8 in vLLM. [pp. 3–7](https://openreview.net/pdf?id=6CGjZYp6ft#page=3) · [p. 24](https://openreview.net/pdf?id=6CGjZYp6ft#page=24)\n\n**Released implementation.** Sections 3.2 and 4 assess accuracy, service throughput and user-visible latency across token budgets. The [7B pilot](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/7b-rllm.sh#L6-L19) uses DeepSeek-R1-Distill-Qwen-7B, tensor parallelism two and client batch size 64. Its [vLLM command](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/start-vllm-service.sh#L99-L106) serves BF16 with the reasoning parser. It does not select the separate §5 quantization experiments. The [client loop](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/benchmark-rllm.sh#L49-L62) sweeps generation limits from 256 to 20,480 and [streams completions](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L189-L205). The [default visibility flag](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/main.py#L70-L73) is false, so [the first visible timestamp](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L270-L284) waits for content even when reasoning arrives earlier. The [counter](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L240-L268) adds one per nonempty reasoning or content field in a stream update and estimates input length by whitespace splitting. The [statistics code](https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L154-L170) divides combined counts by end-to-end time for one throughput field and output counts by generation time for another. Chunking and tokenization can therefore affect comparisons with model-token throughput.",
+  "sources": [
+    "https://openreview.net/pdf?id=6CGjZYp6ft",
+    "https://github.com/lqinfdim/RLMServing",
+    "https://openreview.net/pdf?id=6CGjZYp6ft#page=3",
+    "https://openreview.net/pdf?id=6CGjZYp6ft#page=24",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/7b-rllm.sh#L6-L19",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/start-vllm-service.sh#L99-L106",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/pilot-study/benchmark-rllm.sh#L49-L62",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L189-L205",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/main.py#L70-L73",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L270-L284",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L240-L268",
+    "https://github.com/lqinfdim/RLMServing/blob/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac/asu_perf_benchmark_suite/metrics.py#L154-L170"
+  ],
+  "revision": "ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac",
+  "checkout": "ptq/codebases/collection/lqinfdim/RLMServing/ded058b2fc113dd0bfd2cbc9466c2a83b0c16dac",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

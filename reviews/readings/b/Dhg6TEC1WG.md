@@ -1,0 +1,39 @@
+# QUASAR: Lowering the Loss Floor of Quantization-Aware Training with Loss-Aware Reconstruction
+
+Coverage | Paper: pp. 1–44, all extracted text including proofs, appendices and references. Dense tables have scrambled reading order and some equation symbols are corrupted | Reviews: 3/3 | Discussion: 13/13 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · Dhg6TEC1WG](https://openreview.net/pdf?id=Dhg6TEC1WG) · [Reject](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=bDWlnxSEYH)
+
+## The proposed change and what would explain a win
+
+In [Fig. 1, p. 2](https://openreview.net/pdf?id=Dhg6TEC1WG#page=2), training evaluates a gradient at reconstructed weights and applies it to latent weights. The authors ask whether improving this reconstruction throughout training lowers the eventual loss floor. [Algorithm 1, p. 5](https://openreview.net/pdf?id=Dhg6TEC1WG#page=5) assigns codes from 15 candidate clipping ranges for the integer experiments. For each assignment it refits the dequantizer by least squares weighted by the optimizer's running second moment. It picks the lowest weighted residual and keeps the ordinary straight-through update. [Appendix D, p. 31](https://openreview.net/pdf?id=Dhg6TEC1WG#page=31) distinguishes 4,096-step distillation of the quantized linear layers from math adaptation updating all student parameters. [Appendix A.1, pp. 19–21](https://openreview.net/pdf?id=Dhg6TEC1WG#page=19) limits deployment claims for INT2 and INT3 and spells out which formats can store a fitted offset.
+
+[§5.1, pp. 7–8](https://openreview.net/pdf?id=Dhg6TEC1WG#page=7) reports an INT2 gain over the strongest QAT baseline of 13.3 points on Qwen distillation and 10.9 points on math adaptation. How much credit belongs to estimating curvature? In [Table 8, p. 38](https://openreview.net/pdf?id=Dhg6TEC1WG#page=38), standard QAT, search only at initialization, repeated search with uniform fit and full QUASAR have held-out KL of 0.175, 0.172, 0.114 and 0.112. There is a large case for repeated reconstruction. The separate case for the fitted weights is harder.
+
+## Three distinct demands for evidence
+
+**[x6Zb, 2](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=wzh9R5h7Kz) asked what remains beyond familiar components.** The [authors claimed priority for per-step loss-aware reconstruction](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=VUKL2cFr99). More persuasively, they [crossed the ingredients at three precisions](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=mTJUennwwf). On INT2, search with uniform fit reduces KL by 34.7% versus standard QAT and both ingredients by 35.3%. At INT4 these reductions are 8.1% and 13.8%. The incremental effects are 0.6 and 5.7 percentage points of the baseline KL. Standalone weighting also overtakes standalone search at INT4. But the corresponding gain from weighting on the five-task average is 1.0 point at INT2 and 0.4 at INT4. The stronger relative KL effect at four bits need not yield the larger task effect. [Fig. 7, p. 18](https://openreview.net/pdf?id=Dhg6TEC1WG#page=18) offers a useful clue. Median chosen range is 60% of full width at INT2 and 95% at INT4, leaving less scope for clipping at higher precision.
+
+The [theory reply](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=SxjFUQb0gA) correctly separates the stationarity bound in [Theorem 1(i), p. 6](https://openreview.net/pdf?id=Dhg6TEC1WG#page=6) from the final-loss bound requiring global PL. A positive saliency floor is one sufficient condition for bounding mismatch, as [Appendix B, pp. 23–25](https://openreview.net/pdf?id=Dhg6TEC1WG#page=23) shows. Fitting a relation to a trajectory minimum in [Fig. 16, p. 29](https://openreview.net/pdf?id=Dhg6TEC1WG#page=29) cannot establish a global inequality. The [efficiency and comparison reply](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=1VC4Y7WNLa) also recasts the Google result as an artifact comparison given unknown training and differing group sizes. Its new INT3 times differ from [Table 4, p. 18](https://openreview.net/pdf?id=Dhg6TEC1WG#page=18). Both indicate small overhead in those runs.
+
+**[iGqX, 3](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=qon6LOTZLj) asked whether dropping the first-order term changes the choice.** The [reply](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=CNbNj76WSQ) tests nine candidates and says the winner stayed fixed across 12 checkpoints and an adaptation check. That is a stronger answer than small weight movement alone. It does not bound the higher-order remainder or resolve close calls within every group. On neglected interactions the [authors' INT4 comparison](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=gpusSKtYZl) gives KL of 0.0167, 0.0157 and 0.0146 for uniform, Adam and a costlier layerwise factored estimate. This is more relevant than the correlation in [Fig. 15, p. 28](https://openreview.net/pdf?id=Dhg6TEC1WG#page=28), which is between **matrix means**. Those means cannot validate rankings inside groups.
+
+**[h1R3, archived rating 4](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=nm0NIzKrPo) asked for a competing explanation and a complete algorithm.** In [matched runs](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=wmpgjS8GbT), plain fitting gives smaller plain residuals yet worse held-out KL at each precision. The [curvature and training reply](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=32oYrW4HAC) and [export explanation](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=mkJmp1Z1ea) clarify that final reconstruction is done once more and its parameters are saved. [The reviewer wanted to increase the score](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=vzIK2vdQUQ) and separately asked about cross-layer curvature. A [follow-up](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=lVfHCx9ko3) reports 0.0144 versus 0.0146 KL, with limited implementation detail. That tiny change could reflect a constraint on which local decisions can change.
+
+## What survives the decision
+
+The [chair](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=usXdUJ6OI8) cites LAQ and OCTAV as prior art missing from the framing, wants direct comparisons, and questions evidence for weighting across models. This is the chair's priority challenge, without an independent comparison to those papers here. Keep the chapter's precision reversal, and label its table as **new rebuttal runs**. The archived appendix has Table 8, not the promised expanded Table E.2. For a new project, cross search and weighting with a uniform least-squares refit in **every** cell. Standard min–max QAT does not give that control. Record how often the costly statistic changes a choice and the downstream value of those changes.
+
+Additional thread records · [Authors 14](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=DhtR2kvBFP) · [Authors 15](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=QAqtiNlSn3)
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [iGqX](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=qon6LOTZLj) | 70 | substantive | Asks whether deleting a term actually changes the winning candidate. This is checkable separately from the derivation. |
+| [x6Zb](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=wzh9R5h7Kz) | 60 | substantive | Challenges which part of per-step reconstruction adds to known ingredients. The supporting controls come mainly from the reply. |
+| [h1R3](https://openreview.net/forum?id=Dhg6TEC1WG&noteId=nm0NIzKrPo) | 70 | substantive | Requests a competing explanation and later identifies what is new in the latent-weight update. |
+
+<!-- checked pages=1-44 reviews=all discussion=all -->

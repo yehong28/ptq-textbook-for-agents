@@ -1,0 +1,22 @@
+{
+  "row": 39,
+  "id": "WG7GzGx3G9",
+  "repo": "https://github.com/Coco58323/Rotated_Runtime_Smooth",
+  "revision": "100aa5ffdf11dd32ea3017f2734e703c1e28a5a7",
+  "checkout": "ptq/codebases/git-clones/Coco58323/Rotated_Runtime_Smooth/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7",
+  "status": "local-code",
+  "evidence": "https://coco58323.github.io/rrs2024.github.io/",
+  "method": "Activation smoothing can handle a channel that stays large across many tokens. A single spike poses a different problem. If that spike sets the scale for its entire channel, ordinary values in the channel can shrink below the resolution of the quantizer. Rotated Runtime Smooth (RRS) first spreads such a spike over the coordinates of its own token with a Hadamard rotation. The authors rotate weights offline, quantize them with GPTQ and insert online rotations before the attention output and feedforward down projections.\n\nRuntime Smooth then addresses channels whose magnitudes remain persistently large. It orders channels by activation maxima, permutes the matching weight columns and groups adjacent channels to fit a matrix multiplication tile. At inference each group gets a scale from its current maximum absolute activation. The kernel divides activations by that scale before quantization, multiplies the integer tiles, then restores the scale on the dequantized partial sum before adding contributions from other tiles. The weight quantizer never has to represent the runtime multiplier. [Manuscript](https://openreview.net/pdf?id=WG7GzGx3G9#page=4)\n\n**Implementation.** The runtime smoothing branch computes channel maxima from the incoming tensor, floors them at 1e−5, divides before activation rounding and multiplies back afterward. With `act_scale_g128`, channels are sorted by scale and 128 share one maximum before the permutation is reversed. The resulting scales depend on the current input and sequence extent. [Source lines](https://github.com/Coco58323/Rotated_Runtime_Smooth/blob/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7/src/quant_utils.py#L251-L305)",
+  "sources": [
+    "https://openreview.net/pdf?id=WG7GzGx3G9#page=4",
+    "https://openreview.net/pdf?id=WG7GzGx3G9",
+    "https://github.com/Coco58323/Rotated_Runtime_Smooth",
+    "https://coco58323.github.io/rrs2024.github.io/",
+    "https://github.com/Coco58323/Rotated_Runtime_Smooth/blob/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7/src/quant_utils.py#L251-L305",
+    "https://github.com/Coco58323/Rotated_Runtime_Smooth/blob/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7/src/quant_utils.py#L232-L256",
+    "https://github.com/Coco58323/Rotated_Runtime_Smooth/blob/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7/src/quant_utils.py#L258-L280",
+    "https://github.com/Coco58323/Rotated_Runtime_Smooth/blob/100aa5ffdf11dd32ea3017f2734e703c1e28a5a7/src/quant_utils.py#L280-L288"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

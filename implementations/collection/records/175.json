@@ -1,0 +1,21 @@
+{
+  "row": 175,
+  "id": "Q096",
+  "repo": "https://github.com/chenzx921020/MoEQuant",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf",
+  "method": "In a mixture of experts, each token reaches only a few experts and contributes to each with a different routing weight. MoEQuant generates a calibration sample that spreads examples more evenly among experts. It then weights each example’s contribution to quantization according to its affinity with the expert being calibrated.\n\nSample generation treats a sequence as a path through possible next tokens. A probability filter removes unlikely continuations, and a score that combines sequence likelihood with imbalance in expert use guides the remaining search. In the quantizer, a token’s expert contribution includes the router multiplier on the expert output. This multiplier also enters the error incurred when the output changes under rounding. [pp. 1–2](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf#page=1) · [pp. 4–9](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf#page=4)\n\n**Released implementation.** The [MoEQuant driver](https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/main.py#L184-L209) separates the choice of calibration data from the choice of solver. The EBSS switch takes the first requested records from a supplied JSONL file and shuffles that subset, while the AGQ switch selects the expert-aware GPTQ routine. Its [routing hooks](https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/gptq_utils_moe.py#L358-L378) renormalize Mixtral’s top two scores to sum to one but keep Qwen’s top four softmax probabilities at their original scale. Each [expert accumulator](https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/gptq_utils_moe.py#L40-L57) multiplies the selected inputs by the square root of their score, so each token contributes to the Gram matrix in direct proportion to its routing weight.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf",
+    "https://github.com/chenzx921020/MoEQuant",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25aa/chen25aa.pdf#page=4",
+    "https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/main.py#L184-L209",
+    "https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/gptq_utils_moe.py#L358-L378",
+    "https://github.com/chenzx921020/MoEQuant/blob/d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0/code/fake_quant/gptq_utils_moe.py#L40-L57"
+  ],
+  "revision": "d77ba1b7f31f4131a90798f5a6df5bf5d3b414b0",
+  "checkout": "ptq/codebases/git-clones/chenzx921020/MoEQuant/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

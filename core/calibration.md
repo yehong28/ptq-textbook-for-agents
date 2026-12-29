@@ -4,6 +4,8 @@ Calibration chooses a distribution over update costs. Pooling `Σ XᵢXᵢᵀ / 
 
 **First check.** Split an unchanged token stream into unequal batches. A token-weighted estimate should survive repartitioning when states and masks stay fixed. Then compare independent calibration draws on the same untouched prompts.
 
+**In the code.** [RPTQ](../implementations/traces/RPTQ4LLM.md) can fill only 126 of 128 allocated slots under the mixed loader. Count actual captures. The [five-token example](../implementations/calibration.md) shows why the order of importance scores matters even with the correct count.
+
 ## Evidence
 
 - [GPTQ, Alg. 1](https://arxiv.org/abs/2210.17323v2) — For input tokens stored as columns of X, GPTQ starts from the inverse of 2XXᵀ + λI, using an uncentered sum over calibration tokens.

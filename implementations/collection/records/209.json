@@ -1,0 +1,25 @@
+{
+  "row": 209,
+  "id": "Y6SR8urjb1",
+  "repo": "https://github.com/IST-DASLab/MatGPTQ",
+  "revision": "68ac12be3c8740bca97a3af08fc38160e56d5fc8",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/MatGPTQ/68ac12be3c8740bca97a3af08fc38160e56d5fc8",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/README.md",
+  "method": "MatGPTQ packs several quantized versions of a layer into a single integer code per weight. The lower-precision variants read only the leading bits. For example, discarding the bottom four bits maps 16 consecutive integers to the lowest value in that group. The authors add 7.5 in the original code units to center the reconstruction. The authors fold each width’s midpoint correction into its zero point. An eight-bit checkpoint stores the leading pair of bits together, then separate buffers for the third bit, fourth bit, fifth and sixth bits, and final pair.\n\nThe fitting objective is a weighted sum of squared layer-output errors across target precisions. A grid search scores each group scale and zero point at every target width. When processing a weight, the algorithm tests master codes by the errors of all their decoded prefixes. The chosen code can therefore differ from ordinary eight-bit rounding. The GPTQ update uses the calibration inputs’ shared second-moment matrix to compensate the remaining weights for the weighted mean of the errors at the different widths. [pp. 4–6](https://openreview.net/pdf?id=Y6SR8urjb1#page=4)\n\n**Released implementation.** `MatGPTQ.step` can reorder columns by the diagonal of the captured input Hessian, applying the same permutation to the weights and both Hessian axes. It then iterates over blocks and fits scale and zero-point values at each group boundary. These calibration groups determine which columns share one grid before the nested widths are selected. [src/mat_gptq.py, lines 147–185](https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/mat_gptq.py#L147-L185)",
+  "sources": [
+    "https://openreview.net/pdf?id=Y6SR8urjb1",
+    "tmp/ptq_papers/Y6SR8urjb1.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/IST-DASLab/MatGPTQ",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/README.md",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/mat_gptq.py#L147-L185",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/quant_utils_matgpqt.py#L20-L40",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/mat_gptq.py#L211-L225",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/quant_utils_matgpqt.py#L152-L162",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/quant_utils_matgpqt.py#L43-L65",
+    "https://github.com/IST-DASLab/MatGPTQ/blob/68ac12be3c8740bca97a3af08fc38160e56d5fc8/src/mat_gptq.py#L178-L196"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

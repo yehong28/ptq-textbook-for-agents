@@ -1,0 +1,21 @@
+# NMG-GD | When a structural claim is only true of a mean
+
+[Submission](https://openreview.net/pdf?id=WcUgnYwnjG#page=1) · [Rejected](https://openreview.net/forum?id=WcUgnYwnjG&noteId=C28sG1QUE0) · 15 extracted pages, three reports and five other notes. Here quantization means thresholding a continuous adjacency matrix.
+
+The authors want the reverse process to start nearer the structure of a real graph. Keep the GraphGDP score network with continuous features plus a thresholded view, but guide the perturbation toward a degree-based reference. The [chair](https://openreview.net/forum?id=WcUgnYwnjG&noteId=aAhHGRXeiE) attributes the network to the proposal. [Section 4.2](https://openreview.net/pdf?id=WcUgnYwnjG#page=6) and the authors explicitly say they reuse it. An ablation of every borrowed feature is lower priority than isolating what changed.
+
+* [HQfe](https://openreview.net/forum?id=WcUgnYwnjG&noteId=HwlFW9imSk) gets an [explicit answer](https://openreview.net/forum?id=WcUgnYwnjG&noteId=YnGNCyV5h7) — the reference is the matrix kᵢkⱼ/(2m). This is an approximation to an expected adjacency. It is not itself a draw from the simple graphs with those degrees. With just one undirected edge between two vertices the formula gives 1/2 off diagonal whereas that edge must occur. Even retaining a degree sequence exactly would not fix clustering. A six-cycle and two disjoint triangles have identical degrees.
+* [V2QX](https://openreview.net/forum?id=WcUgnYwnjG&noteId=EGid5ZZlgs) asks what the reverse sampler knows. [Authors](https://openreview.net/forum?id=WcUgnYwnjG&noteId=aty2WJIV2K) say the drift uses the noisy graph. Yet Eq. 14 and the [derivation](https://openreview.net/pdf?id=WcUgnYwnjG#page=15) use a fixed reference computed from the clean graph. Recomputing it from the moving state changes the drift and removes the justification for that conditional Gaussian. A sampler description should start with a fresh draw and list exactly where each statistic comes from. The reviewer’s claim of losing every classical metric also needs qualification. [Table 1](https://openreview.net/pdf?id=WcUgnYwnjG#page=8) gives Enzymes average .023 versus .016 Pard, .019 BIGG and .022 GraphGDP, with a tie on some individual metrics. The reply’s second-place characterization also fails this average check.
+* [dfPc](https://openreview.net/forum?id=WcUgnYwnjG&noteId=IutsAkYn6J) separates an easier starting point from an easier learning problem. The [answer](https://openreview.net/forum?id=WcUgnYwnjG&noteId=n5qFHupaoU) describes weak directionality and defers timing. Cross the training perturbation with the sampling initialization, preserving access to information, then report results with a common threshold and with thresholds adjusted to equal density.
+
+**Check the limit directly.** Under Eq. 14 as integrated noise grows, each off-diagonal entry remains Gaussian with unit variance around the reference times η. With reference zero and threshold 0.3 even a null entry becomes an edge with probability about 38%. Matching the conditional mean cannot ensure exact degree preservation after quantization. Also [Eq. 7](https://openreview.net/pdf?id=WcUgnYwnjG#page=5) adds a nonzero mean proportional to the square root of the step size, where the claimed drift requires first order. Subdivide a unit interval and check the mean and variance before interpreting a training curve. A useful weak bias remains plausible even if the advertised endpoint does not follow.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [HQfe](https://openreview.net/forum?id=WcUgnYwnjG&noteId=HwlFW9imSk) | 60 | mixed | Obtains the exact statistic and asks for novelty beyond it. Mistakes the reused architecture for a new one. |
+| [V2QX](https://openreview.net/forum?id=WcUgnYwnjG&noteId=EGid5ZZlgs) | 70 | substantive | Traces a possible inference dependency through the drift and distinguishes node features. Its impact depends on which definition actually ran. |
+| [dfPc](https://openreview.net/forum?id=WcUgnYwnjG&noteId=IutsAkYn6J) | 70 | substantive | Separates the starting law from score learning and mean from covariance. Overcredits the derivation without testing its limiting variance. |
+
+<!-- checked pages=1-15 reviews=all discussion=all -->

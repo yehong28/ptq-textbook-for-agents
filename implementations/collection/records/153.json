@@ -1,0 +1,20 @@
+{
+  "row": 153,
+  "id": "TJo6aQb7mK",
+  "repo": "https://github.com/NolanoOrg/SpectraSuite",
+  "evidence": "https://openreview.net/pdf?id=TJo6aQb7mK",
+  "method": "Spectra compares six models at each of nine sizes from 99 million to 3.9 billion parameters. A floating-point model, FloatLM, and a ternary model, TriLM, each train on the same 300 billion tokens from SlimPajama. Four QuantLM variants come from applying symmetric GPTQ to the trained FloatLM at three, four, six or eight bits. The authors scale calibration to a million tokens and leave embeddings, the language modeling head and activations at their original precision.\n\nTriLM keeps floating-point weights during training. On each forward pass it computes a scale from the mean absolute weight, divides by that scale, clips to the interval from −1 to 1 and rounds to a ternary label. Multiplying the label by the scale gives the effective weight. A straight-through gradient lets small updates accumulate in the underlying weights before a label changes. The training schedule lowers the peak learning rate halfway through and removes weight decay about two-thirds of the way through. [p. 3](https://openreview.net/pdf?id=TJo6aQb7mK#page=3) · [pp. 5–7](https://openreview.net/pdf?id=TJo6aQb7mK#page=5)\n\n**Repository coverage.** Spectra’s [release inventory](https://github.com/NolanoOrg/SpectraSuite/blob/21ce2a4061407476907d60fde588c4f532f7b8de/README.md#L5-L13) lists pretrained FP16 and ternary models alongside four post-training quantization widths. The checkpoints expose unpacked FP16 weights, so loading a TriLM directly does not measure packed ternary storage. The [packing example](https://github.com/NolanoOrg/SpectraSuite/blob/21ce2a4061407476907d60fde588c4f532f7b8de/README.md#L54-L77) allows a separate nonzero magnitude per model-parallel shard, up to six in the 3.9B model, while embeddings, the language-model head and activations stay outside the quantizer. This revision provides usage and checking examples without the training or packing implementation.",
+  "sources": [
+    "https://openreview.net/pdf?id=TJo6aQb7mK",
+    "https://github.com/NolanoOrg/SpectraSuite",
+    "https://openreview.net/pdf?id=TJo6aQb7mK#page=3",
+    "https://openreview.net/pdf?id=TJo6aQb7mK#page=5",
+    "https://github.com/NolanoOrg/SpectraSuite/blob/21ce2a4061407476907d60fde588c4f532f7b8de/README.md#L5-L13",
+    "https://github.com/NolanoOrg/SpectraSuite/blob/21ce2a4061407476907d60fde588c4f532f7b8de/README.md#L54-L77"
+  ],
+  "revision": "21ce2a4061407476907d60fde588c4f532f7b8de",
+  "checkout": "ptq/codebases/git-clones/NolanoOrg/SpectraSuite/HEAD",
+  "status": "repo-only",
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

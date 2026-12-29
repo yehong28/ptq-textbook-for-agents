@@ -4,6 +4,8 @@ Keys affect the weights assigned to tokens. Values affect what those weights ret
 
 **First check.** Replay identical queries before, at and after the first group closes. Record which bytes are actually read. If all queried tokens are still in the high-precision tail, the run says nothing about compressed-cache quality.
 
+**In the code.** Compare the read and write schedules at the same token. In the [255-token prompt example](../implementations/cache.md#a-255-token-prompt-exposes-three-schedules), KIVI and QJL finish position 256 with the same count of compressed keys but use different counts to score it.
+
 ## Evidence
 
 - [KIVI, §§3.2–3.3](https://arxiv.org/abs/2402.02750v2) — Keys share quantization parameters across positions within a channel, while values share them across features within a token.

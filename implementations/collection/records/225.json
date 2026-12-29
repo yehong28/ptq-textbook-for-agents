@@ -1,0 +1,15 @@
+{
+  "row": 225,
+  "id": "u3TL0qxLWf",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "SeedLM encodes a short contiguous block of weights as a linear combination of pseudorandom vectors. A seed identifies all the vectors needed for one block. At inference a linear feedback shift register regenerates the corresponding matrix, whose entries are normalized to the interval from −1 to 1. Multiplication by the stored coefficients reconstructs the block on demand. Fitting uses only the original weights.\n\nFor each candidate seed, the authors first solve a continuous least-squares problem by projecting the weight vector with the matrix pseudoinverse. They quantize the resulting coefficients to signed four-bit integers with one shared four-bit exponent. The comparison between seeds uses squared weight error after this quantization step. The pseudoinverses can be cached and reused across blocks. A 16-bit register supplies 65,535 nonzero candidates.\n\nThe authors search over block length, seed length and the number of coefficients using synthetic Gaussian vectors. The four-bit configuration spends 16 bits on the seed, 12 on three coefficients and four on the exponent for eight weights. At three bits it spends 36 bits on twelve weights by increasing the coefficient count to four and keeping the same seed and exponent widths. [pp. 3–7](https://openreview.net/pdf?id=u3TL0qxLWf#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=u3TL0qxLWf",
+    "tmp/ptq_papers/u3TL0qxLWf.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

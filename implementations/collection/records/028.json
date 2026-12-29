@@ -1,0 +1,24 @@
+{
+  "row": 28,
+  "id": "KWtOTMMvKU",
+  "repo": "https://github.com/snudatalab/PQQP",
+  "revision": "4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6",
+  "checkout": "ptq/codebases/git-clones/snudatalab/PQQP/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=KWtOTMMvKU",
+  "method": "This study asks whether the relative damage caused by two compression operations in isolation predicts which order will work better. The authors first measure each operation on the original model. For a common scale, they interpolate along a quantization-only performance curve to find the compression ratio that would produce the same score as pruning. This compression equivalent ratio depends on the model, the metric and the quantizer used to construct the curve.\n\nThey then apply both operations in both orders at fixed settings. For language models the score is negative perplexity. The advantage of quantizing first is therefore perplexity after pruning first minus perplexity after quantizing first. Their hypothesis predicts that this advantage increases as pruning becomes more damaging relative to quantization. [Manuscript](https://openreview.net/pdf?id=KWtOTMMvKU#page=4)\n\n**Implementation.** The experiment entry point explicitly prunes before quantization when `prune_before_quant` is set. GPTQ then samples calibration sequences for the resulting checkpoint, while the RTN branch skips that calibration. Loading an existing rotated quantized model is a separate branch that requires rotation. Operation order therefore determines both the weights and the observations seen by the second operation. [Source lines](https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/main.py#L48-L77)",
+  "sources": [
+    "https://openreview.net/pdf?id=KWtOTMMvKU#page=4",
+    "https://openreview.net/pdf?id=KWtOTMMvKU",
+    "https://github.com/snudatalab/PQQP",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/main.py#L48-L77",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/utils.py#L212-L213",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/main.py#L47-L73",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/main.py#L108-L131",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/prune_utils.py#L95-L114",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/prune_utils.py#L175-L203",
+    "https://github.com/snudatalab/PQQP/blob/4658c4eac0a9e1ea1d52b80455b52bc0eaeb36a6/src/prune_utils.py#L204-L241"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "row": 168,
+  "id": "JElN0LJMKB",
+  "repo": "https://github.com/zjxyz/AdaQTransform",
+  "evidence": "https://openreview.net/pdf?id=JElN0LJMKB",
+  "method": "In ordinary uniform quantization the same step size determines both an integer weight code and the value recovered from that code. Changing it during calibration can shift the lower integer on which a learned rounding decision depends. AdaQTransform gives the encoding and decoding steps separate roles. The authors first minimize weight reconstruction error to initialize a per-output-channel step, then keep the original weights and the integer floors obtained with this step fixed.\n\nStarting from the same step for decoding, they optimize a channel multiplier alongside the AdaRound parameters that control upward rounding and the activation step shared across the tensor. They also learn an additive correction for each output bias. The objective is squared distance to the full-precision output on unlabeled examples. The multiplier changes the gain of an output channel and the offset can correct a persistent mean error.\n\nOnce rounding is fixed, the multiplier folds into the product of the weight and activation scales, and the offset adds to the original bias. The result still uses an integer dot product followed by output scaling and bias addition. [pp. 3–6](https://openreview.net/pdf?id=JElN0LJMKB#page=3)\n\n**Repository coverage.** [§3.2, Case 2.2, p. 4](https://openreview.net/pdf?id=JElN0LJMKB#page=4) separates the step used to initialize integer weight bins from the step used to reconstruct their values. [§3.3, Eqs. 6–8, p. 5](https://openreview.net/pdf?id=JElN0LJMKB#page=5) fixes the initial floor and fits rounding variables, an activation step and per-output-channel scale and translation against FP32 feature targets. [§3.3.1, Eq. 9, p. 5](https://openreview.net/pdf?id=JElN0LJMKB#page=5) folds the learned scale into the product of weight and activation steps and adds the translation to bias for inference. The pinned repository contains only [README.md, L1–1](https://github.com/zjxyz/AdaQTransform/blob/5fbf9b1d8705038422efd3e6262651d2443bb08f/README.md#L1-L1), the heading `# AdaQTransform`. There is no executable entry point, optimizer, export or inference code at this revision. The reconstruction and folding rules are manuscript claims only.",
+  "sources": [
+    "https://openreview.net/pdf?id=JElN0LJMKB",
+    "https://github.com/zjxyz/AdaQTransform",
+    "https://openreview.net/pdf?id=JElN0LJMKB#page=3",
+    "https://openreview.net/pdf?id=JElN0LJMKB#page=4",
+    "https://openreview.net/pdf?id=JElN0LJMKB#page=5",
+    "https://github.com/zjxyz/AdaQTransform/blob/5fbf9b1d8705038422efd3e6262651d2443bb08f/README.md#L1-L1"
+  ],
+  "revision": "5fbf9b1d8705038422efd3e6262651d2443bb08f",
+  "checkout": "ptq/codebases/collection/zjxyz/AdaQTransform/5fbf9b1d8705038422efd3e6262651d2443bb08f",
+  "status": "repo-only",
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

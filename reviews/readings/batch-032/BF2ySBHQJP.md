@@ -1,0 +1,36 @@
+# When Is Component Sensitivity Compositional? | A diagnostic must beat the budget alone
+
+[Submission](https://openreview.net/pdf?id=BF2ySBHQJP#page=1) · 2027 · [Rejected](https://openreview.net/forum?id=BF2ySBHQJP&noteId=b1KV9xeMWh) · All 25 extracted pages and all five archived notes. Three official reviews. The [chair](https://openreview.net/forum?id=BF2ySBHQJP&noteId=wqTIs30P3F) describes a substantial rebuttal missing here. The authors' code bundle and parser annotations were outside the manuscript extraction.
+
+## Three ways for importance to fail
+
+The authors ask whether a scalar measured by changing one component alone can guide changes to many. A proxy could estimate isolated effects poorly, the isolated effects could sum to a bad prediction, or the chosen set could lose utility. **Any one of these can happen without the others.** For instance a strictly increasing saturation applied to a sum of positive values preserves the best set at fixed cardinality while making the additive prediction arbitrarily optimistic. [Section 2](https://openreview.net/pdf?id=BF2ySBHQJP#page=3) defines utility against a particular starting model, sample and metric.
+
+- **A fair intervention matters.** In [group refinement](https://openreview.net/pdf?id=BF2ySBHQJP#page=4) the authors rerun GPTQ for each proposed pattern because splicing solutions also changes which errors received compensation. On [12 candidates in a single Qwen layer](https://openreview.net/pdf?id=BF2ySBHQJP#page=21), directly measuring isolated gains and picking the best three achieves only the 39th, 49th and 40th percentiles of random triples across seeds. Two prediction signs reverse on the selection sample. In the RTN check, the sign can reverse without compensation. Two of those joint effects are close to zero.
+- **Bad forecasts can still make good choices.** For the 7B adapters the summed prediction of 2.50 nats exceeds the available base loss of 1.5551. The selected six still realize 0.415 versus 0.434 for the last six on the [packed protocol](https://openreview.net/pdf?id=BF2ySBHQJP#page=13). Their ordering reverses on [separately scored examples](https://openreview.net/pdf?id=BF2ySBHQJP#page=22), with both context and example selection changed. The [answer extraction audit](https://openreview.net/pdf?id=BF2ySBHQJP#page=20) also restores an apparent zero base to 73.5% at 7B. Agreement on 195/200 parser cases was with [AI annotations](https://openreview.net/pdf?id=BF2ySBHQJP#page=10). It is not a human validation rate.
+- **A small typical interaction can hide a bad chosen set.** For 14B layer skipping, the median pair interaction is 0.063. After the chosen 12 layers are removed, [rank correlations](https://openreview.net/pdf?id=BF2ySBHQJP#page=18) are 0.124, 0.026 and 0.334. For one random 12-layer background they exceed 0.72 throughout. Static versus greedy damage is 1.013 versus 0.540 nats. A second random background gives intermediate results. The important distribution is the set the algorithm actually creates.
+- **Test the deployed background.** The [pruning study](https://openreview.net/pdf?id=BF2ySBHQJP#page=15) removes channels without recovery. The [second corpus](https://openreview.net/pdf?id=BF2ySBHQJP#page=24) takes one apparent improvement from 0.048 to 0.001 nats. In [expert removal](https://openreview.net/pdf?id=BF2ySBHQJP#page=16), freezing routing still leaves substantial early-layer interactions. The [alignment correlations](https://openreview.net/pdf?id=BF2ySBHQJP#page=25) pool heterogeneous settings and exclude quantization and adaptation.
+
+## Which reviewer claims survive verification?
+
+[Hwki](https://openreview.net/forum?id=BF2ySBHQJP&noteId=uPu2LYNuaz) asks whether success can be forecast without putting the measured advantage into the diagnostic. This is a direct problem for the [layer-skip definition](https://openreview.net/pdf?id=BF2ySBHQJP#page=3), which includes a measured greedy advantage in one condition. It is fine for describing observed regimes. It cannot serve as a cheap pre-run decision rule. The reviewer also asks about recovered sparse models.
+
+[6RxM](https://openreview.net/forum?id=BF2ySBHQJP&noteId=a6y82pJTm4) asks about partial remeasurement and the scope of the selector evidence. The [chair](https://openreview.net/forum?id=BF2ySBHQJP&noteId=wqTIs30P3F) reports a likely AI flag and explicitly says the conclusion stands on excluding the report. We have neither the flag's basis nor a reply. Independently, [Table A30](https://openreview.net/pdf?id=BF2ySBHQJP#page=23) counts 48 evaluations for static selection versus 510 for greedy on that 14B model. One refresh after six removals would cost 48 + 42 = 90 under the same convention. Its effectiveness is open.
+
+[w5yH](https://openreview.net/forum?id=BF2ySBHQJP&noteId=Z7xFfSdgYd) asks whether improved likelihood changes decisions people care about. The [two downstream intervals](https://openreview.net/pdf?id=BF2ySBHQJP#page=23) span zero. That leaves unresolved effects, including nontrivial differences on ARC. Interpreting this as proof of no movement would go too far. The [paired adapter results](https://openreview.net/pdf?id=BF2ySBHQJP#page=21) also distinguish comparisons *between placements* from losses against the 1.5B base.
+
+The chair credits the authors' candor. According to that report, downstream results favored remeasurement at 50% but static selection on pooled accuracy at 25% on 14B, most pruning penalties faded after LoRA recovery, and background rank correlation added no predictive value beyond budget. **These are secondhand rebuttal findings.** The available Hwki text asks a broader prediction question. The specific budget comparison is reported by the chair.
+
+## A prospective test that costs much less than a new allocator
+
+Hide outcomes for whole models and budgets. Predict the held-out gain over the static rule using only removal count and fraction. Add a small number of predeclared measurements on the proposed deployment background. Charge for computing each diagnostic. Compare always static, one refresh, always greedy and diagnostic routing under a common search allowance. Report the downstream regret of the decision, including the cost of choosing greedy unnecessarily. A signal can be scientifically interesting and still fail to improve on a free predictor. The experiment remains worth running even if the flagged review is discarded.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [Hwki](https://openreview.net/forum?id=BF2ySBHQJP&noteId=uPu2LYNuaz) | 70 | substantive | Identifies leakage of the outcome into a diagnostic and asks about recovered backgrounds. The chair reports further testing, but the exchanges are missing. |
+| [6RxM](https://openreview.net/forum?id=BF2ySBHQJP&noteId=a6y82pJTm4) | 50 | substantive | Chair reports a likely AI flag. No process evidence resolves it. The cost table and one-layer candidate restriction independently support the questions. |
+| [w5yH](https://openreview.net/forum?id=BF2ySBHQJP&noteId=Z7xFfSdgYd) | 60 | mixed | Compares the NLL advantage with actual downstream intervals. Moves too quickly from lack of resolution to absence of change. |
+
+<!-- checked pages=1-25 reviews=all discussion=all -->

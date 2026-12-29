@@ -1,0 +1,24 @@
+{
+  "row": 252,
+  "id": "CQDc2CcjFm",
+  "repo": "https://github.com/muZeroQuant/muZero",
+  "revision": "e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2",
+  "checkout": "ptq/codebases/git-clones/muZeroQuant/muZero/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=CQDc2CcjFm#page=1",
+  "method": "In the authors’ Qwen3-8B sample, the median key group puts at least 1% of its entries into only seven of sixteen uniform bins. Meanwhile, opposing terms in a query–key dot product often cancel. Rounding small coordinates can change the sign of the remaining logit. μ-Zero uses a logarithmic change of coordinates to put finer steps around zero while still covering both tails.\n\nThe encoder records the minimum and range for each group. It locates real zero within the normalized interval, clips that location to the interval and rounds it to an integer code. For a group spanning zero, this code decodes exactly to zero. The remaining intervals on each side follow the position of that anchor. Within each side, the encoder divides distance from the anchor by that side’s extent, then applies a logarithmic transform. For normalized distance u and strength α, the encoder divides log(1 + αu) by log(1 + α) before rounding to the side’s grid. Decoding reverses this step by exponentiation.\n\nThe two sides share a shape parameter. During prefill a rule based on tail and concentration ratios and the offset of the zero anchor chooses among 2, 4 and 16 per layer and cache type. The default two- and four-bit configurations retain 2. The grid requires no additional per-group parameters. [pp. 4–7](https://openreview.net/pdf?id=CQDc2CcjFm#page=4)\n\n**Released implementation.** `_quantize_rows_torch` normalizes each group by its range and maps zero to an integer anchor. It allocates the available codes to the two sides of that anchor and uses separate log1p transforms on normalized positive and negative distances. It packs the result and returns the group minimum and range for reconstruction. This preserves a zero boundary even for asymmetric extrema. [muzero/quantizer.py, lines 160–189](https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/quantizer.py#L160-L189)",
+  "sources": [
+    "https://openreview.net/pdf?id=CQDc2CcjFm",
+    "tmp/ptq_papers/CQDc2CcjFm.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://github.com/muZeroQuant/muZero",
+    "https://openreview.net/pdf?id=CQDc2CcjFm#page=1",
+    "https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/quantizer.py#L160-L189",
+    "https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/cache/layer.py#L223-L246",
+    "https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/quantizer.py#L161-L186",
+    "https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/quantizer.py#L189-L202",
+    "https://github.com/muZeroQuant/muZero/blob/e5cf4dfe5e0253b7db59bcb77b6cb45718f8ded2/muzero/quantizer.py#L239-L255"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

@@ -1,0 +1,21 @@
+{
+  "row": 291,
+  "id": "1USeVjsKau",
+  "repo": "https://github.com/z-lab/paroquant",
+  "evidence": "https://openreview.net/pdf?id=1USeVjsKau",
+  "method": "In a linear layer, ParoQuant divides input channels into groups of 128. Each group gets a learned scale per channel followed by eight rounds of two-channel Givens rotations. A round picks up to 64 disjoint pairs at random, skipping previously used pairs. Within a round every pair can update simultaneously. Across rounds a channel can meet different partners, spreading an extreme weight over several coordinates before the group shares a four-bit grid.\n\nThe transformed weights are stored offline. At inference a fused CUDA kernel applies the compensating inverse to the activations. The two transforms cancel in exact arithmetic. Quantizing the transformed weights breaks this identity, and the fitting objective measures the resulting error at the output of a whole decoder block.\n\nThe target is the original block operating on clean inputs. The quantized block receives outputs of its already quantized predecessors. First the optimizer adjusts angles and channel scales. A second pass fine-tunes weights and the quantizer’s scales and zero points. Each stage uses ten epochs of AdamW. [pp. 4–7](https://openreview.net/pdf?id=1USeVjsKau#page=4)\n\n**Released implementation.** ParoQuant’s [training surrogate](https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/optim/qlinear.py#L79-L123) scales weight columns, applies pairwise rotations and quantizes in the rotated basis. It then reverses the round order, negates the angles and divides by the channel scales so it can multiply the original input directly. The [exporter](https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/cli/convert.py#L170-L188) keeps the quantized weights in the rotated basis and [stores the reciprocal channel scales](https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/cli/convert.py#L243-L277) in FP16. The [Transformers backend](https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/inference/backends/transformers/modules.py#L24-L71) therefore transforms FP16 activations before the packed matrix product. Copying training scales directly into that inference buffer would invert the intended compensation.",
+  "sources": [
+    "https://openreview.net/pdf?id=1USeVjsKau",
+    "https://github.com/z-lab/paroquant",
+    "https://openreview.net/pdf?id=1USeVjsKau#page=4",
+    "https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/optim/qlinear.py#L79-L123",
+    "https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/cli/convert.py#L170-L188",
+    "https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/cli/convert.py#L243-L277",
+    "https://github.com/z-lab/paroquant/blob/9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1/paroquant/inference/backends/transformers/modules.py#L24-L71"
+  ],
+  "revision": "9ee635a9c2e7d02c46b1c0ac4071d69afbbfc1f1",
+  "checkout": "ptq/codebases/git-clones/z-lab/paroquant/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

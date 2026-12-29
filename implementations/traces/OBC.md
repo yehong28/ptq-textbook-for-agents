@@ -1,0 +1,39 @@
+# OBC and the price of choosing a different order per row
+
+Local revision `9b7979bfc9ee20d87db553823a32ee9890beaa99` · [Paper](https://arxiv.org/abs/2208.11580v2) · [OBQ and outlier handling](https://arxiv.org/pdf/2208.11580v2#page=7)
+
+**When can two output rows share the same inverse Hessian?** They can share it while their free input coordinates coincide. Once the rows commit different coordinates, each needs the inverse on its own remaining set. A port that takes the free principal submatrix of the original inverse generally pays the wrong price for the next commitment. The released implementation keeps independent copies, even for rows that happen to make identical choices.
+
+## Determine which network supplies the inputs
+
+Take the [ResNet-18 example](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/README.md#L20-L47), `python main_trueobs.py rn18 imagenet quant --wbits 4 --abits 4 --save rn18_4w4a.pth`. The [model factory](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/modelutils.py#L180-L202) loads pretrained torchvision weights on CUDA in evaluation mode. The [driver](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/main_trueobs.py#L51-L74) builds two instances. Only `modelp` receives a possible pruned state from `--load` and the activation wrappers. The [forward hooks](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/main_trueobs.py#L109-L133) run on `modeld`, which stays dense throughout calibration. They collect all layers before any weight is quantized. Thus a downstream layer sees the dense network's distribution even when its own starting weights have been pruned. This distinction matters when comparing independent fitting to sequential replay through a compressed prefix.
+
+The [sampling defaults](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/main_trueobs.py#L26-L39) select 1,024 images with seed zero. The [loader](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/datautils.py#L99-L118) shuffles that subset in batches of 128. Ten passes give 10,240 image presentations through [random crops and flips](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/datautils.py#L27-L52). Setting `--noaug` also cuts the default pass count to one. To isolate augmentation, explicitly hold the pass count fixed.
+
+For an ordinary convolution, [TrueOBS.add_batch](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L18-L52) flattens filters to `W[m,d]` with `d=C_in × k_h × k_w` and unfolds activations to columns `X[d,B·L]` for L output positions. The update computes `H = 2 Σ XXᵀ / Σ B`. Batch size is recorded before flattening, so this sums position errors per image. With linear layers it similarly sums token errors per sequence. The Gram product runs in the input dtype before conversion for FP64 accumulation. [Preparation](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L54-L87) casts H to FP32, adds optional relative damping, then sets any remaining zero diagonal to one and clears the corresponding weight column. Damping defaults to zero. On a Cholesky runtime error the code retries once with an absolute unit ridge. Absolute regularization makes the denominator convention matter even when a scalar rescaling would otherwise leave the ranking intact.
+
+## Trace the grid and the greedy step
+
+[Configuration](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/main_trueobs.py#L93-L107) gives symmetric per-output weight grids and an asymmetric tensor-wide activation grid by default. The flag `--asym` actually sets the activation quantizer's `sym` to true. For asymmetric weights use `--wasym`. Despite the name, `--wperweight` disables per-channel fitting, resulting in a shared grid. The [parameter search](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/quant.py#L30-L99) includes zero in the range and tests 80 shrink factors from 1 to 0.21 by default, minimizing the sum of absolute errors raised to 2.4. This is separate from minimizing output loss. In the symmetric 4-bit case with mixed signs, the zero point is 8, leaving decoded multipliers −8 through 7.
+
+[The quantization loop](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L111-L156) fits the grid once and re-rounds the evolving row on every iteration. Let G be the inverse on free coordinates. With `r = w[j] − q[j]`, the unconstrained coordinates absorb the fixed displacement as follows.
+
+```text
+candidate score = r² / G[j,j]
+w ← w − G[:,j] r / G[j,j]
+G ← G − G[:,j] G[j,:] / G[j,j]
+```
+
+The last line is the Schur complement giving the inverse on the surviving coordinates. The implementation masks the spent coordinate and stores its committed value in a separate tensor. It divides scores by two for reporting because H includes the factor two. The minimum-score choice has an exception. If any unmasked squared error exceeds `scale²/4` and the greedy choice has nonzero current weight, the row selects the largest raw squared error. This gives clipped values a chance to redistribute their error early. An exact half-step tie does not trigger it.
+
+[Preparing the row batch](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/trueobs.py#L89-L109) also isolates existing zero coordinates in each row's H and reinverts. Only the minimum zero count across that batch is masked initially, leaving additional zeros as zero-cost candidates. With 32 rows and 4,608 inputs, the replicated FP32 inverses alone occupy 2.53125 GiB. A same-size batched outer product can coexist with them, alongside the FP64 statistics of layers awaiting processing. This explains why scaling this loop to a wide transformer involves both memory and repeated matrix work.
+
+## A falsifiable two-coordinate check
+
+Fix a unit grid containing zero and one, `w=(0.20,0.45)` and `H=[[2,1],[1,2]]`. Both inverse diagonals are 2/3. Choosing coordinate zero first rounds it to zero, raises its neighbor to 0.55 and reduces the remaining inverse diagonal to 1/2. Rounding that neighbor to one gives a total predicted loss of `0.03 + 0.2025 = 0.2325`, equal to direct evaluation of `(w−q) H (w−q)ᵀ / 2`. Independent nearest rounding gives 0.3325. Keeping the old inverse diagonal would predict only 0.181875. Check this equality first on a dense row with no ridge. Separately limit the largest level to one and try `(0.20,1.60)`. The outlier rule should reverse the first choice.
+
+## Know what the checkpoint measures
+
+[Activation fitting and saving](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/main_trueobs.py#L166-L183) use a single fresh dense batch, consistent with the [paper's activation experiment](https://arxiv.org/pdf/2208.11580v2#page=15). The [wrapper](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/quant.py#L111-L137) feeds decoded floating inputs to the underlying module. The saved state contains decoded weights and wrapper parameters. There is no packed INT4 inference measurement here. The [paper's standalone comparison](https://arxiv.org/pdf/2208.11580v2#page=9) uses asymmetric per-channel weights after batchnorm tuning. Matching it requires distinguishing that setup from the README command and accounting for the [separate statistics pass](https://github.com/IST-DASLab/OBC/blob/9b7979bfc9ee20d87db553823a32ee9890beaa99/postproc.py#L97-L119). This source trace and arithmetic establish neither ImageNet accuracy nor peak GPU usage.
+
+[Compare implementations](../rounding.md) · [Check the arithmetic](../checks/solvers.py)

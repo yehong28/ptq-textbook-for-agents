@@ -1,0 +1,22 @@
+{
+  "row": 190,
+  "id": "Q229",
+  "repo": "https://github.com/IntelChina-AI/BitTern",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf",
+  "method": "Ternary compression replaces a weight with zero or one of two signed levels. The thresholds determine which weights disappear and which retain a nonzero contribution. CAT-Q learns factors that change both the distribution of weights and the thresholds. A smooth approximation to the discrete assignment lets the authors optimize those factors before committing to three levels.\n\nCalibration starts at the identity mapping on the pretrained weights. In the first phase the method increases the sharpness of a differentiable approximation to the ternary rule. It then switches to discrete assignments and carries forward the gradients computed at the end of the smooth phase to update the three modulation factors. The default schedule uses 60 epochs on 512 samples. [p. 1](https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf#page=1) · [pp. 5–7](https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf#page=5)\n\n**Released implementation.** The [CAT-Q release](https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/README.md#L18-L29) documents inference and packed deployment. Its [forward pass](https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/quantizer.py#L94-L118) groups weights, computes a mean and scale according to configuration, applies optional checkpoint factors and rounds to one of three codes. It can restore the mean after scaling, but the [Q2_0 representation](https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/q2_0.py#L46-L88) stores only a half-precision scale and 32 bytes of shifted two-bit codes per 128 weights. The [block dimensions](https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/q2_0.py#L16-L25) give 2.125 bits per weight for the blocks alone, with no separate mean field. This path establishes the hard assignment and layout while leaving the paper’s smooth training procedure unverified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf",
+    "https://github.com/IntelChina-AI/BitTern",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26dr/wang26dr.pdf#page=5",
+    "https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/README.md#L18-L29",
+    "https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/quantizer.py#L94-L118",
+    "https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/q2_0.py#L46-L88",
+    "https://github.com/IntelChina-AI/BitTern/blob/5a8fcd4f7e0366554b732d300a37e6ea467c3c35/projects/cat-q/quantize/q2_0.py#L16-L25"
+  ],
+  "revision": "5a8fcd4f7e0366554b732d300a37e6ea467c3c35",
+  "checkout": "ptq/codebases/git-clones/IntelChina-AI/BitTern/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

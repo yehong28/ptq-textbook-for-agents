@@ -1,0 +1,22 @@
+{
+  "row": 182,
+  "id": "Q088",
+  "repo": "https://github.com/vsingh-group/im-unpack",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf",
+  "method": "IM-Unpack first rounds the operands of a matrix product to integers. Where an integer exceeds the range of the hardware, the method decomposes it into smaller components and expands the matrix to hold them. Multiplying these expanded matrices recovers the original integer product using narrow arithmetic.\n\nIn the row-based procedure an out-of-range entry triggers a split of the entire row. Division by a power of two produces a quotient row and a remainder row. A companion matrix records the multiplier needed to recombine them. The algorithm processes the added row again if any quotient still exceeds the allowed range. Rows whose entries fit remain at their original width. [p. 1](https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf#page=1) · [pp. 4–6](https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf#page=4)\n\n**Released implementation.** IM-Unpack’s [row routine](https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L30-L56) splits an entire row whenever any magnitude reaches the radix, which is eight in the four-bit example. It leaves the remainders in place, appends floor quotients and records each new row’s original index and multiplied scale. The [column routine](https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L3-L28) instead duplicates matching columns of the other operand and multiplies their scales. The supplied [correctness check](https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/check_unpack_correct.py#L6-L19) expands both operands by rows and [accumulates the weighted results](https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L140-L153) along both output axes. The check uses a floating-point product of the expanded operands, so it tests the algebra independently of narrow-integer kernel performance.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf",
+    "https://github.com/vsingh-group/im-unpack",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zeng24g/zeng24g.pdf#page=4",
+    "https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L30-L56",
+    "https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L3-L28",
+    "https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/check_unpack_correct.py#L6-L19",
+    "https://github.com/vsingh-group/im-unpack/blob/75def8fd9f062a72cd619cf5875764a784db31ff/unpack.py#L140-L153"
+  ],
+  "revision": "75def8fd9f062a72cd619cf5875764a784db31ff",
+  "checkout": "ptq/codebases/git-clones/vsingh-group/im-unpack/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

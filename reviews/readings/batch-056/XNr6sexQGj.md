@@ -1,0 +1,31 @@
+# Zero-shot Quantization for Object Detection
+
+Coverage | Paper: pp. 1–18, all extracted text including references, including revised Appendices B–D and extracted figure labels | Reviews: 3/3 | Discussion: 14/14 archived responses and comments, chair report and decision
+
+[ICLR 2025 manuscript · XNr6sexQGj](https://openreview.net/pdf?id=XNr6sexQGj) · [Reject](https://openreview.net/forum?id=XNr6sexQGj&noteId=rEAWkaJWNH)
+
+## Zero images, zero labels and cheap training are three separate claims
+
+[Equations 3–5, pp. 4–5](https://openreview.net/pdf?id=XNr6sexQGj#page=4) optimize a noise image against the original detector's batch normalization statistics and detection objective. [Algorithm 1, p. 6](https://openreview.net/pdf?id=XNr6sexQGj#page=6) begins with a sampled box, adds confident new regions, removes unsupported targets and freezes the labels for final synthesis. [Equations 6–8, p. 7](https://openreview.net/pdf?id=XNr6sexQGj#page=7) combine hard targets, teacher predictions and intermediate features for quantization-aware training. [Appendix A, p. 14](https://openreview.net/pdf?id=XNr6sexQGj#page=14) discloses 2,500 optimization iterations, a zero coefficient on total variation and exceptions for first and last layers.
+
+Read [Table 2 and Section 4.1, p. 8](https://openreview.net/pdf?id=XNr6sexQGj#page=8) carefully before quoting the advertised YOLOv5-m five-bit improvement of 37.1 versus 32.9 mAP. The prose specifies 2,000 genuine label sets, despite no real images. [Table 5, p. 10](https://openreview.net/pdf?id=XNr6sexQGj#page=10) actually separates these conditions for the small detector. At four bits Table 2's 19.0 is the real-label value. Fully adaptive sampling reaches 15.0. Likewise the 28.0 five-bit headline for small becomes 26.1. No comparable medium-model row here verifies 4.2 points without labels.
+
+## Tests that changed the interpretation
+
+* [R2o8](https://openreview.net/forum?id=XNr6sexQGj&noteId=OvL4e6C4Ik) requested the initialization, teacher identity, feature taps and synthesis bill. [The authors](https://openreview.net/forum?id=XNr6sexQGj&noteId=Y59w1cQa3K) explain the fixed full-precision original, updates to pixels and targets, and all convolution and normalization features. A [second reply](https://openreview.net/forum?id=XNr6sexQGj&noteId=Sf3BSbc1rx) distinguishes random object arrangements from genuine boxes. The [reviewer returned](https://openreview.net/forum?id=XNr6sexQGj&noteId=02vwNHh5fw) with a diagram discrepancy and the cost of scaling up. The [correction](https://openreview.net/forum?id=XNr6sexQGj&noteId=wE9IzYHNzx) fixes KL versus the combined objective and defers scaling. [Appendix C, p. 16](https://openreview.net/pdf?id=XNr6sexQGj#page=16) now reports eight RTX 4090s for 160 minutes to generate 2,000 images, about 21.3 GPU-hours. [Page 9](https://openreview.net/pdf?id=XNr6sexQGj#page=9) compares 15 minutes versus four hours for *fine-tuning* on the medium detector. Do not splice different detector runs into a single total.
+* [f6ut](https://openreview.net/forum?id=XNr6sexQGj&noteId=7gc8X4SxdH) challenged complexity, synthetic variability, architecture breadth, class skew, data volume and distillation dependence. [Five subset runs](https://openreview.net/forum?id=XNr6sexQGj&noteId=Wvomh4eXjD) yield four-bit standard deviation 0.286, but reuse one pool and center near 19 rather than 15. Ask which labels were available. The [size sweep](https://openreview.net/forum?id=XNr6sexQGj&noteId=5vQjQ2njXc) and [Table 7](https://openreview.net/pdf?id=XNr6sexQGj#page=15) suggest diminishing returns, with new architectures deferred. The [distillation defense](https://openreview.net/forum?id=XNr6sexQGj&noteId=1gaVBIMKI5) combines a noise failure with a loss ablation. Neither establishes rare-class recall.
+* [3tqE](https://openreview.net/forum?id=XNr6sexQGj&noteId=5R88bkWIl5) requested the most relevant previous sampler, a class-distribution metric, visual evidence and an explanation of the noise baseline. [The distribution test](https://openreview.net/forum?id=XNr6sexQGj&noteId=YdNDCNfziw) favors adaptive sampling, KL 0.177 versus 0.241. The [matched training control](https://openreview.net/forum?id=XNr6sexQGj&noteId=foTxcsV9Av) favors it at five to eight bits but reverses at four, 15.0 versus 16.1 for false-positive sampling. [Gaussian divergence](https://openreview.net/forum?id=XNr6sexQGj&noteId=VhmnsR3PkK) is a useful negative control. The [revision](https://openreview.net/forum?id=XNr6sexQGj&noteId=Oc1JqFzggv) adds qualitative results through [Appendix D](https://openreview.net/pdf?id=XNr6sexQGj#page=17).
+
+The [chair](https://openreview.net/forum?id=XNr6sexQGj&noteId=uNkHatT9y3) recognized novelty, citing clarity, scale and scope in [rejection](https://openreview.net/forum?id=XNr6sexQGj&noteId=rEAWkaJWNH). Keep the low-bit reversal. Measure information access, inversion cost and fine-tuning separately for each backbone and report the number of reuses required to break even. Match sampler and distillation before treating distribution similarity as a proxy for detector quality.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer R2o8](https://openreview.net/forum?id=XNr6sexQGj&noteId=OvL4e6C4Ik) | 80 | substantive | Tracks the figure correction and turns newly revealed hardware costs into a follow-up on larger detectors. Does not resolve the label budget discrepancy. |
+| [Reviewer f6ut](https://openreview.net/forum?id=XNr6sexQGj&noteId=7gc8X4SxdH) | 50 | mixed | Suggests variability and size checks but does not distinguish the label regimes behind the quoted gains. |
+| [Reviewer 3tqE](https://openreview.net/forum?id=XNr6sexQGj&noteId=5R88bkWIl5) | 70 | substantive | Names the omitted sampler and asks to measure both distribution match and detector behavior. The follow-up evidence leaves small advantages untested across seeds. |
+
+Additional thread records · [Authors 13](https://openreview.net/forum?id=XNr6sexQGj&noteId=o9KJQEC3HT) · [Authors 14](https://openreview.net/forum?id=XNr6sexQGj&noteId=hpLsaGalsL) · [Authors 15](https://openreview.net/forum?id=XNr6sexQGj&noteId=Dp2oktoelx)
+
+<!-- checked pages=1-18 reviews=all discussion=all -->

@@ -1,0 +1,14 @@
+{
+  "row": 90,
+  "id": "zJAORUCoh5",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "In sequential quantization each projection can observe inputs produced by the layers already rounded. Independent rounding lacks these observations. The authors estimate a substitute with two calibration passes through the floating-point network. The first records clean inputs. The second injects Gaussian noise at each linear map and carries its effects through subsequent layers. For QuIP# the noise scale depends on each channel’s peak absolute input. The GPTQ experiments use isotropic noise.\n\nAt each projection the difference between the two runs supplies an estimated perturbation. The quantized projection sees the clean input plus a chosen fraction of that perturbation. The floating-point target can retain a smaller fraction, asking the projection to remove some of the disturbance. A quadratic penalty discourages movement away from the original weights. [Manuscript](https://openreview.net/pdf?id=zJAORUCoh5#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=zJAORUCoh5#page=4",
+    "https://openreview.net/pdf?id=zJAORUCoh5"
+  ]
+}

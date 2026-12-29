@@ -1,0 +1,26 @@
+{
+  "row": 234,
+  "id": "6ge2NdeE7W",
+  "repo": "https://github.com/Dao-AILab/sealkv-kv-quant-inference",
+  "revision": "b14f5c5a4f69509e5a3bbfba4e23798498c2fac1",
+  "checkout": "ptq/codebases/git-clones/Dao-AILab/sealkv-kv-quant-inference/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/README.md",
+  "method": "SealKV waits for a complete block of keys and values to accumulate in the recent window, then encodes the block once before its tokens leave that window. A prefix and a recent window stay in BF16. A fixed randomized Hadamard transform mixes channels in queries, keys and values after positional encoding of queries and keys. Mixing preserves the length of the mean vector shared across tokens, so the encoder computes that vector separately per block and head.\n\nThe encoder rounds the mean for storage and subtracts this rounded copy from every row. It rescales each residual row to the standard deviation of a fixed codebook. Computed Permutation Trellis Coding represents the row as a circular bitstream. Each coordinate reads a ten-bit window that advances by the payload width. Neighboring windows overlap, so a Viterbi search chooses the path jointly to minimize squared error.\n\nDuring attention, a single query dot product with each block’s key mean supplies an offset for all its scores. The value mean contributes in proportion to the block’s attention mass. A common softmax covers the compressed and BF16 regions, and the kernel rotates the output back once. [pp. 3–6](https://openreview.net/pdf?id=6ge2NdeE7W#page=3)\n\n**Released implementation.** `trellis_ref.quantize` is a reference encoder, distinct from the fused attention kernel. It enumerates candidate symbols and reduced states, translates their combinations into codebook values, groups incoming transitions by destination and iterates the columns in reverse order. It accumulates distortion in float32 even though the selected symbols are unsigned bytes. [sealkv/trellis_ref.py, lines 27–88](https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/trellis_ref.py#L27-L88)",
+  "sources": [
+    "https://openreview.net/pdf?id=6ge2NdeE7W",
+    "tmp/ptq_papers/6ge2NdeE7W.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/README.md",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/trellis_ref.py#L27-L88",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/kernels/k2v2.py#L85-L101",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/codec.py#L36-L56",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/codec3.py#L85-L90",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/codec2.py#L118-L124",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/codec.py#L195-L208",
+    "https://github.com/Dao-AILab/sealkv-kv-quant-inference/blob/b14f5c5a4f69509e5a3bbfba4e23798498c2fac1/sealkv/kernels/k2v2.py#L1-L31"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

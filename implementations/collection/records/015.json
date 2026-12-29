@@ -1,0 +1,22 @@
+{
+  "row": 15,
+  "id": "Q495",
+  "repo": "https://github.com/mint-vu/Zero-Sum-SVD",
+  "revision": "37e73f60875dbd5f0bf06327ae51d182c19fea33",
+  "checkout": "ptq/codebases/git-clones/mint-vu/Zero-Sum-SVD/37e73f60875dbd5f0bf06327ae51d182c19fea33",
+  "status": "local-code",
+  "evidence": "https://proceedings.mlr.press/v306/abbasi26a.html",
+  "method": "Zero Sum SVD uses activation statistics to decide the removal order within a matrix and gradients to choose between matrices. After multiplying each weight matrix by a factor of its input Gram matrix, the authors decompose the product and transform the calibration gradient into the same coordinates. They project the gradient onto each pair of singular vectors, multiply by the singular value and negate the result to estimate the loss change from deletion. The sign distinguishes a predicted loss increase from a decrease.\n\nOnly the smallest remaining singular value in each matrix is eligible. Two priority queues separate nonnegative and negative predicted changes and sort each by absolute impact. If the running total is positive, the algorithm prefers the negative queue. Otherwise it prefers the nonnegative queue. Each deletion exposes the next candidate from the same matrix and saves one row plus one column of factor entries. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/abbasi26a/abbasi26a.pdf#page=3)\n\n**Implementation.** The zero-sum planner’s `pop_one` pulls from a queue that prefers a selected sign of predicted loss change, then falls back to any remaining candidate. It rejects stale module versions or exhausted modules before returning a component. Thus a component with low local sensitivity can be deferred to balance the signed model-wide sum. [Source lines](https://github.com/mint-vu/Zero-Sum-SVD/blob/37e73f60875dbd5f0bf06327ae51d182c19fea33/compression/planning.py#L325-L362)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/abbasi26a/abbasi26a.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/abbasi26a/abbasi26a.pdf",
+    "https://github.com/mint-vu/Zero-Sum-SVD",
+    "https://proceedings.mlr.press/v306/abbasi26a.html",
+    "https://github.com/mint-vu/Zero-Sum-SVD/blob/37e73f60875dbd5f0bf06327ae51d182c19fea33/compression/planning.py#L325-L362",
+    "https://github.com/mint-vu/Zero-Sum-SVD/blob/37e73f60875dbd5f0bf06327ae51d182c19fea33/compression/planning.py#L383-L406",
+    "https://github.com/mint-vu/Zero-Sum-SVD/blob/37e73f60875dbd5f0bf06327ae51d182c19fea33/compression/planning.py#L330-L341",
+    "https://github.com/mint-vu/Zero-Sum-SVD/blob/37e73f60875dbd5f0bf06327ae51d182c19fea33/compression/planning.py#L406-L437"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

@@ -1,0 +1,21 @@
+{
+  "row": 18,
+  "id": "sEwLB21Bgz",
+  "repo": "https://github.com/Yurushia1531998/DistriQuant",
+  "revision": "ca828d3dc45a185d0ecae16618e0ab35e80bb0f3",
+  "checkout": "ptq/codebases/git-clones/Yurushia1531998/DistriQuant/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3",
+  "status": "local-code",
+  "evidence": "https://github.com/Yurushia1531998/DistriQuant",
+  "method": "DistriQuant changes which weights get a second binary component. Its starting observation concerns the fraction of total activation variance carried by a direction. Some directions that account for little variance on C4 gain relative importance on math and code inputs. Binary quantization can further reduce their share. The authors therefore score candidate weight partitions using activations normalized for their covariance.\n\nWithin a weight block, a score based on column energy and the diagonal of a triangular factor of the damped inverse Hessian ranks the columns. A candidate split assigns the leading columns to one group and the rest to another. The authors simulate quantization separately in each group and compare the combined output with the full-precision reference. They project both through the same random orthonormal matrix, center each result and whiten it using its own regularized covariance. The mean squared distance between corresponding whitened token representations ranks the splits. [Manuscript](https://openreview.net/pdf?id=sEwLB21Bgz#page=4)\n\n**Implementation.** `prepare_whitened_dot_cache` centers matching flattened original and rounded inputs, stores both Gram matrices and their cross moment, then freezes an inverse-square-root whitening factor in the projected FP output space. The projection width and input shapes are checked explicitly. Scoring masks in these coordinates changes the influence of directions with different variances. [Source lines](https://github.com/Yurushia1531998/DistriQuant/blob/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3/utils/whitened_reconstruction.py#L20-L67)",
+  "sources": [
+    "https://openreview.net/pdf?id=sEwLB21Bgz#page=4",
+    "https://openreview.net/pdf?id=sEwLB21Bgz",
+    "https://github.com/Yurushia1531998/DistriQuant",
+    "https://github.com/Yurushia1531998/DistriQuant/blob/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3/utils/whitened_reconstruction.py#L20-L67",
+    "https://github.com/Yurushia1531998/DistriQuant/blob/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3/utils/whitened_reconstruction.py#L32-L66",
+    "https://github.com/Yurushia1531998/DistriQuant/blob/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3/utils/whitened_reconstruction.py#L79-L106",
+    "https://github.com/Yurushia1531998/DistriQuant/blob/ca828d3dc45a185d0ecae16618e0ab35e80bb0f3/binary_arb.py#L605-L621"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

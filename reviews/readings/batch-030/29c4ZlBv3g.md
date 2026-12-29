@@ -1,0 +1,35 @@
+# Making Analog Training Scale — Co-Designing Mapping, Optimizer, and Converters
+
+Coverage | Paper: pp. 1–43, all extracted text including references, through Appendix F.4. Revised appendices referenced in replies are separate from this text | Reviews: 3/3 | Discussion: 11/11 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · 29c4ZlBv3g](https://openreview.net/pdf?id=29c4ZlBv3g) · [Reject](https://openreview.net/forum?id=29c4ZlBv3g&noteId=UNC3ZSbKpe)
+
+## Three meanings of scale
+
+[Sections 2–2.2](https://openreview.net/pdf?id=29c4ZlBv3g#page=5) keep forward and backward matrix-vector products on simulated arrays and accumulate weight gradients, optimizer states and unissued increments digitally. The residual tracks requested pulse quanta. The device can realize a different update and there is no immediate readback. Physical occupancy is kept broad as the logical initialization shrinks with width. [Figure 3 and Appendix C.1](https://openreview.net/pdf?id=29c4ZlBv3g#page=21) distinguish low-precision values with FP32 reductions, sequential low-precision addition replay and single-step write fragmentation. None alone proves that every analog gradient algorithm must fail.
+
+The converter theorem in [§2.3](https://openreview.net/pdf?id=29c4ZlBv3g#page=8) is about increasing precision for a fixed dimension, absolutely continuous input law with finite second moment and rails proportional to a vector norm. [Appendix F, Eq. 29](https://openreview.net/pdf?id=29c4ZlBv3g#page=39) gives the matching leading reconstruction error constant for dimension at least two. At finite precision [Appendix C.3](https://openreview.net/pdf?id=29c4ZlBv3g#page=24) reports the six-bit Gaussian and Laplace curves within 10% of the calibrated optimum through width 1,024 with separation from about 2,048. That distinction matters for PTQ.
+
+The training claim in [Fig. 6](https://openreview.net/pdf?id=29c4ZlBv3g#page=9) uses five schedules up to 123.55M parameters, with slopes 0.231 analog and 0.238 digital and consistently higher analog loss. [Appendix C.5](https://openreview.net/pdf?id=29c4ZlBv3g#page=25) specifies one seed, co-varying token budgets, no tile limits, 16-bit DAC and 9-bit ADC, and an algorithmic compute proxy. An asymptote, a five-point trend and measured physical efficiency are three separate questions. [Page 10](https://openreview.net/pdf?id=29c4ZlBv3g#page=10) discloses extensive AI assistance including hypotheses, methods, proofs, code, analysis and drafting, explicitly excluding translation. The authors report checking the outputs.
+
+## How far the replies go
+
+- [BsyX](https://openreview.net/forum?id=29c4ZlBv3g&noteId=IZ53DUJL5f) makes repeated training decisive, then asks about array partitioning, drift, competing equilibrium methods and savings after digital work. The [three-seed reply](https://openreview.net/forum?id=29c4ZlBv3g&noteId=7N1PlP6mUR) reports analog and digital XLarge loss of 3.3459 ± 0.0375 and 3.2526 ± 0.0351. It acknowledges unmodeled temperature and temporal correlations and retains backpropagation for Transformer compatibility. The [energy reply](https://openreview.net/forum?id=29c4ZlBv3g&noteId=HSFvAnuJMP) grants at most an idealized two-thirds saving when projections dominate and analog work costs zero. [BsyX explicitly says](https://openreview.net/forum?id=29c4ZlBv3g&noteId=2HPnW4Yl4a) resolving the seed issue averted a downgrade. The [authors acknowledge](https://openreview.net/forum?id=29c4ZlBv3g&noteId=1HXL6HU3IH) that response.
+- [zV7w](https://openreview.net/forum?id=29c4ZlBv3g&noteId=Mi3K8Jl37p) locates unlimited tiles on p. 25, asks for partitioned sums and error bars, and finds mixed precision familiar. The [reply](https://openreview.net/forum?id=29c4ZlBv3g&noteId=khI5RdqzMd) holds Adam in place and reports XLarge loss 10.8410 before converter alignment, 3.4903 with it and 3.3459 after mapping and initialization. The finite-tile simulation independently converts partial reads before FP32 summation. Its table lists all four tile limits at XLarge, whereas [two](https://openreview.net/forum?id=29c4ZlBv3g&noteId=7N1PlP6mUR) [other replies](https://openreview.net/forum?id=29c4ZlBv3g&noteId=YAdZJN8woB) claim completion there only at 1,024. Three-seed verification of the tile sweep was pending.
+- [D4o6](https://openreview.net/forum?id=29c4ZlBv3g&noteId=g7EixigZUL) questions novelty, conference relevance, circuit realism, large arrays and the apparent absence of accuracy benchmarks. [Tables 4–5](https://openreview.net/pdf?id=29c4ZlBv3g#page=26) already contain 22 small downstream screens. The [benchmark reply](https://openreview.net/forum?id=29c4ZlBv3g&noteId=YAdZJN8woB) adds vision results. The [SPICE reply](https://openreview.net/forum?id=29c4ZlBv3g&noteId=rm1SuwjsKV) and [references](https://openreview.net/forum?id=29c4ZlBv3g&noteId=m09PunKGap) describe post-calibration assumptions and fits on 2×2 to 8×8 arrays. A [later extension](https://openreview.net/forum?id=29c4ZlBv3g&noteId=g1WjnJRbL8) to 128×128 reports 38.81% relative error after offset correction there. Training with that larger-array calibration remained future work.
+
+After the [author summary](https://openreview.net/forum?id=29c4ZlBv3g&noteId=g94IwUUlFB) and [chair's discussion request](https://openreview.net/forum?id=29c4ZlBv3g&noteId=GUDXm9pD93), the [chair](https://openreview.net/forum?id=29c4ZlBv3g&noteId=mez2Fq3sRM) credits variability checks but cites missing tiling and peripheral costs. The tiling criticism fits the submitted scaling runs. It overlooks a finite-tile table if applied to the whole discussion. The calibrated end-to-end case remains unresolved.
+
+## Transfer to PTQ
+
+Build a table crossing array size with precision and calibration source. Record both partial-sum error and retries at matched target loss. Keep the finite-array experiments distinct from circuit calibration at that size. Likewise, a PTQ result combining tiny-kernel accuracy, large-model emulation and a cost estimate should disclose which configuration, if any, satisfies all three.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer BsyX](https://openreview.net/forum?id=29c4ZlBv3g&noteId=IZ53DUJL5f) | 70 | substantive | Sets a specific seed-dependent decision in advance and follows through. Links digital work to the energy ceiling, while acknowledging limited circuit expertise. |
+| [Reviewer zV7w](https://openreview.net/forum?id=29c4ZlBv3g&noteId=Mi3K8Jl37p) | 60 | substantive | Traces a pivotal unlimited-tile assumption to Appendix C.5 and requests a controlled physical-size sweep. No assessment of the returned table is archived. |
+| [Reviewer D4o6](https://openreview.net/forum?id=29c4ZlBv3g&noteId=g7EixigZUL) | 60 | mixed | Pushes for a circuit-derived model and points out the array-size mismatch. Misses the existing downstream accuracy screens and some modeled noise. |
+
+<!-- checked pages=1-43 reviews=all discussion=all -->

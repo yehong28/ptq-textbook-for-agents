@@ -1,0 +1,23 @@
+{
+  "row": 22,
+  "id": "LJ3qgkXdhV",
+  "repo": "https://github.com/IST-DASLab/RCO",
+  "revision": "9a1e09c07d468109cbe60a1b87d5036034a79d10",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/RCO/9a1e09c07d468109cbe60a1b87d5036034a79d10",
+  "status": "local-code",
+  "evidence": "https://github.com/IST-DASLab/RCO",
+  "method": "Riemannian Constrained Optimization (RCO) searches over a library of quantized layers. Each layer gets one score per candidate bit width. A softmax converts those scores to probabilities. Summing each layer’s expected bit width times its parameter count gives the continuous budget constraint. The quality objective is the Kullback–Leibler divergence from the original model’s cached next-token distribution to the compressed model’s distribution on calibration examples.\n\nFor each forward pass, the algorithm adds Gumbel noise to the scores and uses dynamic programming to select one option per layer within budget. Backpropagation uses the derivatives of the corresponding soft probabilities. Before Adam updates the scores, RCO removes the component of the gradient normal to the surface of constant expected cost. [Manuscript](https://openreview.net/pdf?id=LJ3qgkXdhV#page=3)\n\n**Implementation.** `budget_normal` forms the gradient of expected cost from the softmax probabilities and each option’s deviation from its group mean cost. `project_gradient` subtracts the component of the model-loss gradient along that normal, optionally including group weights. This makes the step budget-preserving to first order; later retraction is a separate operation. [Source lines](https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/manifold.py#L32-L66)",
+  "sources": [
+    "https://openreview.net/pdf?id=LJ3qgkXdhV#page=3",
+    "https://openreview.net/pdf?id=LJ3qgkXdhV",
+    "https://github.com/IST-DASLab/RCO",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/manifold.py#L32-L66",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/search/quant.py#L712-L730",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/manifold.py#L32-L65",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/search/quant.py#L329-L332",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/manifold.py#L83-L118",
+    "https://github.com/IST-DASLab/RCO/blob/9a1e09c07d468109cbe60a1b87d5036034a79d10/src/manifold.py#L121-L145"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

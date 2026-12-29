@@ -1,0 +1,21 @@
+{
+  "row": 144,
+  "id": "NFB4QGGS65",
+  "repo": "https://github.com/IST-DASLab/GPTQ-Babai",
+  "evidence": "https://openreview.net/pdf?id=NFB4QGGS65",
+  "method": "GPTQ adjusts the remaining weights after each rounding decision. A scale that covers a group before this sweep can leave some adjusted weights outside the representable interval. The paper studies two ways to retain those values while keeping fine spacing for the more common weights. Its analysis of GPTQ as Babai’s nearest plane algorithm assumes rounding without clipping.\n\nScale-adjusted SpQR stores a dense array of small integers with group scales and a sparse floating-point correction for overflows observed during compensation. Starting with scales chosen for mean squared error, the authors vary them by a common multiplier. They rerun unclipped GPTQ, count overflows and use binary search to reach a target density of sparse corrections.\n\nHuffman-encoded post-training quantization (HPTQ) uses one scale per matrix. Each rounded integer can have a different code length, so rare large integers can cost more bits than common ones. The authors vary the scale, rerun GPTQ and measure the Huffman coding cost until the average reaches its target. A control called HRTN uses the same coding scheme with independent nearest rounding. [pp. 9–10](https://openreview.net/pdf?id=NFB4QGGS65#page=9)\n\n**Released implementation.** Supplying an outlier percentage [selects SSQR](https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq.py#L225-L243). For each output row the [scale search](https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L343-L388) tries ten bisection steps with one multiplier shared across that row’s groups, then reruns at the upper endpoint. On overflow it stores the clamped integer and a correction that restores the full compensated value, which is also the value fed back into the triangular solve. The [reference checkpoint](https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L396-L403) represents those corrections in a full matrix and [adds it back after group decoding](https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L425-L443), so counting nonzeros alone cannot establish the size of this checkpoint.",
+  "sources": [
+    "https://openreview.net/pdf?id=NFB4QGGS65",
+    "https://github.com/IST-DASLab/GPTQ-Babai",
+    "https://openreview.net/pdf?id=NFB4QGGS65#page=9",
+    "https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq.py#L225-L243",
+    "https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L343-L388",
+    "https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L396-L403",
+    "https://github.com/IST-DASLab/GPTQ-Babai/blob/02d915ef1c6493f971732718746e723edd592c06/quantization/gptq_core.py#L425-L443"
+  ],
+  "revision": "02d915ef1c6493f971732718746e723edd592c06",
+  "checkout": "ptq/codebases/git-clones/IST-DASLab/GPTQ-Babai/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

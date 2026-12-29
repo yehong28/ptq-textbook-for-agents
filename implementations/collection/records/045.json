@@ -1,0 +1,18 @@
+{
+  "row": 45,
+  "id": "veFs5UfYq9",
+  "repo": "https://github.com/xuzukang/kbvq_moe",
+  "revision": "9f0e99143d0bb409227b8328b8df595c968b7b65",
+  "checkout": "ptq/codebases/git-clones/xuzukang/kbvq_moe/HEAD",
+  "status": "repo-only",
+  "evidence": "https://github.com/xuzukang/kbvq_moe",
+  "method": "KBVQ-MoE separates a low-rank mapping shared across experts from the weights assigned to a vector quantizer. For a given projection, the authors compute an input second-moment matrix from calibration activations. They form a Karhunen–Loève transform by taking its eigenvectors and scaling each by the square root of the corresponding eigenvalue. Multiplying each expert’s weights by this matrix emphasizes directions with high input energy.\n\nThe transformed matrices are stacked along their output dimension for one truncated singular value decomposition. Mapping the input directions back to the original coordinates gives a common projection. Each expert has its own coefficients for combining those directions. Both factors stay in full precision. The authors subtract each expert’s reconstructed low-rank matrix from its original weights and assign small vectors of the remainder to the nearest codebook entry. [Manuscript](https://openreview.net/pdf?id=veFs5UfYq9#page=4)\n\n**Repository coverage.** The [repository description](https://github.com/xuzukang/kbvq_moe/blob/9f0e99143d0bb409227b8328b8df595c968b7b65/README.md#L1-L2) identifies the KLT-guided SVD and bias-corrected vector quantization method. At this commit the entire tracked tree contains that README and the camera-ready manuscript PDF. The calibration routine, expert residual encoder and bias correction remain unverified in executable source.",
+  "sources": [
+    "https://openreview.net/pdf?id=veFs5UfYq9#page=4",
+    "https://openreview.net/pdf?id=veFs5UfYq9",
+    "https://github.com/xuzukang/kbvq_moe",
+    "https://github.com/xuzukang/kbvq_moe/blob/9f0e99143d0bb409227b8328b8df595c968b7b65/README.md#L1-L2"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

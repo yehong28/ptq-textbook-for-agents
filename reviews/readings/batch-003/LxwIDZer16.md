@@ -1,0 +1,38 @@
+# When Cleaner Caches Break: Training Recipes Shape MLA Cache Quantizability
+Coverage | Paper: submitted extracted text pp. 1–38 of 38 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 4 author responses, 1 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=LxwIDZer16) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=LxwIDZer16&noteId=0zIIRek0i6)
+
+## Which checkpoint should ship with which cache?
+
+The paper asks whether a better BF16 model remains better after quantizing the shared latent from which MLA reconstructs keys and values. Keep three outcomes separate. Reconstruction distortion describes stored coordinates. Damage is the change in negative log likelihood relative to the same model on a matched BF16 execution path. Final NLL includes the baseline advantage.
+
+[Section 3](https://openreview.net/pdf?id=LxwIDZer16#page=3) compares six paired training runs at matched initialization, data order, architecture and one billion tokens within each pair. Optimizer, peak rate and decay vary together. With symmetric seven-level INT3, Token3 quantizes each 128-channel group immediately. Stream3 keeps incomplete 128-token blocks in BF16, quantizing at closure before attention with a scale per channel. Tail3 retains that closure schedule but groups channels within each token. All keep the positional key in BF16. [Appendix A](https://openreview.net/pdf?id=LxwIDZer16#page=12) counts 896 of 1,023 predictions exposed to closed entries. This is exposure by availability, irrespective of how much attention falls on those entries. [Appendix I](https://openreview.net/pdf?id=LxwIDZer16#page=24) disqualifies earlier temporal experiments using future scale information and excludes a failed chunked path. This correction matters for interpreting old code-domain and retrieval diagnostics.
+
+[Tables 1–4](https://openreview.net/pdf?id=LxwIDZer16#page=4) show Muon has lower BF16 loss and incurs more Stream3 damage in all six pairs while retaining lower final Stream3 loss. Relative reconstruction MSE falls 21.8–33.6% under Muon on unperturbed reference activations, but absolute MSE is higher at 350M and 600M. Token3 reverses the final ranking at 125M and 350M. In one 125M pair Muon goes from 3.84919 to 4.48561 nats per token, AdamW from 3.94444 to 3.98777. Muon retains the lead in both 600M pairs and at INT4 everywhere. Article intervals condition on checkpoints. Three, one and two pairs by size cannot establish a scaling law.
+
+[Tables 31 and 38–39](https://openreview.net/pdf?id=LxwIDZer16#page=27) expose a second question. In twelve small checkpoints plus V2-Lite and Coder, Tail3 has higher mean distortion and damage than Stream3. [Moonlight](https://openreview.net/pdf?id=LxwIDZer16#page=33) reverses this on every one of 47 articles. Relative MSE rises 24.3%, raw MSE 23.8%, yet damage falls from 0.10926 to 0.03481. Production errors use each policy's trajectory. The identical-input test [Appendix K](https://openreview.net/pdf?id=LxwIDZer16#page=30) covers only the small checkpoints. Grouping, read frequency and subsequent error propagation can all change the price of a stored error.
+
+## Reviewers turned one reversal into several experiments
+
+- [3f4n](https://openreview.net/forum?id=LxwIDZer16&noteId=r8L4lNiMsJ) valued causal closure yet questioned the weak grid, noisy seeds, undertraining, missing mechanism and novelty. Does reversal survive eight levels at the same grouping? [The reply](https://openreview.net/forum?id=LxwIDZer16&noteId=NIuga95vTB) adds two 125M seeds. Across five 125M pairs and one 350M pair, final ranking flips in all six with either seven-level grid, two with symmetric eight-level and zero with asymmetric eight-level. In the latter case Muon still incurs greater damage in all six. This sharply limits the recipe-selection claim while preserving the sensitivity result. The original Asym3 was temporal, so it could not answer the question.
+- [AWya](https://openreview.net/forum?id=LxwIDZer16&noteId=PFln5fdoNR) sought convergence, a perturbation mechanism and generation. [The authors](https://openreview.net/forum?id=LxwIDZer16&noteId=wHBhp61skj) say lowering the 600M AdamW rate reduces Token3 damage from 0.280 to 0.034 at similar fit. A longer schedule also alters the comparison. They report 5.8–7.1× larger latent-to-key gain in fragile settings and finite-amplitude tests along actual errors. HumanEval on Moonlight moves from 73.8% BF16 to 73.2% Asym3, 68.9% Stream3 and 64.6% Token3. The latter two reverse their WikiText damage ranking. Only Moonlight Token3 clears the stated Holm correction. [AWya said the response addressed the concerns](https://openreview.net/forum?id=LxwIDZer16&noteId=kh7iFCtEna).
+- [qSQU](https://openreview.net/forum?id=LxwIDZer16&noteId=RIohC9FK5e) credited the controls but questioned novelty relative to previous cache and optimizer studies, unmatched perturbation norms and reproducibility. [The reply](https://openreview.net/forum?id=LxwIDZer16&noteId=ZR6pelE3RE) reports matched-norm noise tests and a within-Muon decay intervention. A tenfold larger coefficient reduces 125M Token3 damage from 0.39 ± 0.19 to 0.07 ± 0.01 over five seeds, with only 0.020 ± 0.017 BF16 loss change. A smaller streaming excess survives. The new 0.04-nat stage match on smaller models is distinct from the failed 0.01-nat 600M match in [Table 24](https://openreview.net/pdf?id=LxwIDZer16#page=21).
+
+## What to retain
+
+The [general response](https://openreview.net/forum?id=LxwIDZer16&noteId=o48Y1mugqd) reports static centering removes 74% of fragile Token3 damage at 125M and 89% at 350M. It also corrects the participation-ratio interpretation after centering, and reports that protecting Moonlight's first token alone removes 91% of streaming damage. These are author-reported revision results outside the 38-page file. Cross centering and first-token protection on fixed checkpoints to separate a persistent channel offset from a disproportionately reused cache position. Record residuals after latent-to-key projection and attended contribution per read.
+
+The [chair](https://openreview.net/forum?id=LxwIDZer16&noteId=0AVdPZ2w5O) cites methodological problems, narrow claims and alleged absence of human oversight. [Page 10](https://openreview.net/pdf?id=LxwIDZer16#page=10) discloses extensive AI assistance and asserts human direction. The archive cannot settle authorship or oversight independently. One reviewer explicitly acknowledged the response. Retain the causal checks, narrow counterexamples and specific replication targets without presenting the chair's attribution as an established fact.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [3f4n](https://openreview.net/forum?id=LxwIDZer16&noteId=r8L4lNiMsJ) | 70 | substantive | Requests the same grouping with a denser grid so that the reversal can be separated from the original weak quantizer. |
+| [AWya](https://openreview.net/forum?id=LxwIDZer16&noteId=PFln5fdoNR) | 60 | substantive | Asks whether convergence or perturbations explain the effect. The acknowledgment of new results is broad. |
+| [qSQU](https://openreview.net/forum?id=LxwIDZer16&noteId=RIohC9FK5e) | 70 | substantive | Identifies unmatched perturbation norms and related optimizer studies. A matched perturbation directly tests the explanation. |
+
+<!-- checked pages=1-38 reviews=all discussion=all -->

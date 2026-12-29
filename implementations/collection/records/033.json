@@ -1,0 +1,14 @@
+{
+  "row": 33,
+  "id": "5n4xeaG7bM",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "CurveTQ encodes each weight row in blocks of 64 columns in the original coordinates. It approximates each block maximum with a product of a row factor, a column-group factor and a four-bit residual scale, rounding upward to cover the maximum. Each layer gets a table of 128 eight-bit values drawn from equally spaced quantiles of its normalized weights.\n\nA trellis path specifies the sequence of reconstructions. Each new code combines with a 14-bit history to select a table entry and determine the next history. Viterbi search keeps the cheapest partial path to each state. It may choose the starting state freely, so the compressed block must store 14 extra bits, about 0.219 bits per weight. [Manuscript](https://openreview.net/pdf?id=5n4xeaG7bM#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=5n4xeaG7bM#page=3",
+    "https://openreview.net/pdf?id=5n4xeaG7bM"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "row": 237,
+  "id": "K6mOMIOghl",
+  "repo": "https://github.com/Zincwolf/sage",
+  "revision": "cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2",
+  "checkout": "ptq/codebases/git-clones/Zincwolf/sage/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/README.md",
+  "method": "Split Adaptation and Grouping by Energy (SAGE) encodes eight weights from one row with eight exact signs, an index into a codebook of nonnegative unit directions and a quantized radius. The ten remaining bits can encode 64 directions and four radius bits, 128 and three, or 256 and two. A group of 128 weights shares a uniform radius grid.\n\nThe authors rank input channels by mean squared activation and divide the ranking into eight tiers. Taking one channel from each tier puts a sensitive coordinate alongside less sensitive ones. Weighted spherical clustering fits directions, with channel energies raised to 0.75 and normalized within each vector. For each candidate direction the best radius is the weighted projection of the absolute weights onto that direction. After rounding radii, the authors score each split by squared column errors weighted by the original energies and choose the lowest error per matrix.\n\nCalibration uses prompts paired with the original model’s greedy responses. Each quantized block receives outputs from preceding quantized blocks and fits the original block’s clean output. Only continuous radii and codebook angles change. Permutations, bit splits and direction indices stay fixed. [pp. 4–6](https://openreview.net/pdf?id=K6mOMIOghl#page=4)\n\n**Released implementation.** The SAGE GEMV kernel indexes a direction codebook, restores sign bits directly in pairs of half values and forms their dot product with input pairs. It recovers a radius from the stored index and endpoints before accumulating the directional result. The compile-time accumulation path can use half or float, so the packed vector format alone does not determine accumulation precision. [csrc/sage/sage_gemv_cuda.cu, lines 70–123](https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/csrc/sage/sage_gemv_cuda.cu#L70-L123)",
+  "sources": [
+    "https://openreview.net/pdf?id=K6mOMIOghl",
+    "tmp/ptq_papers/K6mOMIOghl.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/Zincwolf/sage",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/README.md",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/csrc/sage/sage_gemv_cuda.cu#L70-L123",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/weight_vq/sage/config.py#L14-L32",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/patches/paroquant/0004-Add-SAGE-ESG-and-ABS-with-FP16-grid-QDQ.patch#L247-L258",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/patches/paroquant/0004-Add-SAGE-ESG-and-ABS-with-FP16-grid-QDQ.patch#L260-L295",
+    "https://github.com/Zincwolf/sage/blob/cadca0e3ec1628c1c5d88da39e4ad4f2cfa0ecb2/weight_vq/inference/linear.py#L289-L309"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

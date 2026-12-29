@@ -1,0 +1,24 @@
+{
+  "row": 65,
+  "id": "Q467",
+  "repo": "https://github.com/Vahe1994/AQLM",
+  "revision": "a35bcf137cd8654953709fa756d53416ed7dc81e",
+  "checkout": "ptq/codebases/git-clones/Vahe1994/AQLM/a35bcf137cd8654953709fa756d53416ed7dc81e",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/091166620a04a289c555f411d8899049-Paper-Conference.pdf",
+  "method": "PV-Tuning separates two choices in a compressed model. It can adjust the continuous values that represent the weights, and it can change the assignment of individual weights to those values. The method alternates between the two updates. The authors test an unrestricted assignment update and one limited to a subset of the parameters.\n\nA partition groups weights that share the same quantized value. Holding the partition fixed, the optimizer can move a representative value, changing every weight in its group together. For the other step, the authors use a local approximation to the loss to choose changes of group membership. Restricting that step limits how many weights can move to different groups in a single update. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/091166620a04a289c555f411d8899049-Paper-Conference.pdf#page=1)\n\n**Implementation.** On the authors’ `pv-tuning` branch, `StraightThroughAdamW._optimize_quantized_weights` uses either a continuous straight-through buffer or an aggregated decoded weight as its target. `beam_search_update_codes_` then changes the discrete state in place, with explicit controls for beam width, the maximum changed fraction and trust ratio. A dense optimizer update and an accepted code change are separate events. [Source lines](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/pv_optimizer.py#L269-L314) The [example](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/README.md#L195-L201) keeps the straight-through buffer across steps and permits one percent of groups to compete. The [ranking](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/beam_search_l2.py#L105-L119) uses distance from the current buffer to the old assignments decoded with updated table values. The [trust check](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/beam_search_l2.py#L129-L146) includes the first group reaching or exceeding the threshold. Thus the accepted displacement can exceed one percent of the decoded weight norm. The [conversion example](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/README.md#L207-L220) omits the [opt-in flag](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/convert_legacy_model_format.py#L142-L146) that gates the [FSDP loader](https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/convert_legacy_model_format.py#L166-L179). As printed, the first branch uses the dummy checkpoint path instead of the saved FSDP weight directory.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/091166620a04a289c555f411d8899049-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/091166620a04a289c555f411d8899049-Paper-Conference.pdf",
+    "https://github.com/Vahe1994/AQLM",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/pv_optimizer.py#L269-L314",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/README.md#L195-L201",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/beam_search_l2.py#L105-L119",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/src/beam_search_l2.py#L129-L146",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/README.md#L207-L220",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/convert_legacy_model_format.py#L142-L146",
+    "https://github.com/Vahe1994/AQLM/blob/a35bcf137cd8654953709fa756d53416ed7dc81e/convert_legacy_model_format.py#L166-L179"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

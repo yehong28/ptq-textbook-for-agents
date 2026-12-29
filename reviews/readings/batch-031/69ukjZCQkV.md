@@ -1,0 +1,32 @@
+# GR4DGS: Sparse-View 4D Gaussian Compression via Temporal Grid Prediction
+Coverage | Paper: archived extracted text pp. 1–24 of 24 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 2 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=69ukjZCQkV) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=69ukjZCQkV&noteId=uADSZa32aT)
+
+## Two different compression questions
+
+A studio with existing motion fields might require the exact decoded grids. An encoder designer can instead refit the fields to meet a distortion target. [Sections 3–4, pp. 3–6](https://openreview.net/pdf?id=69ukjZCQkV#page=3) address both. In the three-camera reproduction of 4DGC, grids consume about 99% of each update and the finest level dominates. Only 3.7–5.2% of its quantized values change between frames. After an initial intra frame, Eq. 2 codes integer differences against the preceding decoded grid. Reconstruction is exact relative to the quantized representation. The E2E variant learns under a residual-rate penalty at all three levels. Eq. 6 inherits unread grid cells and resets queried cells, the motion MLP and entropy model from a shared warm-up.
+
+[Tables 1–3, pp. 7–9](https://openreview.net/pdf?id=69ukjZCQkV#page=7) compare six scenes over 299 updates at the default rate weight. Exact recoding saves 65–72% per update and 58–66% once the uncompressed keyframe counts. E2E saves 88–93% and 81–86% respectively, with at most 0.03 dB difference in per-scene mean PSNR across single runs. Tables include native motion MLP bytes and omit transport framing. Context coding is a separate probe using encoder partitions. [Appendices D–F, pp. 19–22](https://openreview.net/pdf?id=69ukjZCQkV#page=19) disclose that initialization masks see all 300 frames, so sequential decoding does not imply online capture. Two of 30 warm-up seeds produced unusually expensive updates and were screened out of main runs.
+
+## What the reviews changed
+
+- [CFNA](https://openreview.net/forum?id=69ukjZCQkV&noteId=ShpRmg4nko) describes the cost breakdown as persuasive, then compares [Table 9, p. 24](https://openreview.net/pdf?id=69ukjZCQkV#page=24) against Table 1. On cook spinach, changing the baseline rate weight gives 0.020 MiB at 21.325 dB versus E2E's 0.084 at 21.387. The question is whether the frontier moves. The reviewer also wants recent comparators, view dependence and keyframe compression. [Authors](https://openreview.net/forum?id=69ukjZCQkV&noteId=XWSbXVIJ5K) report that at a common middle weight, 3 × 10⁻⁵, cook sequence size **increases** from 35.404 to 37.495 MiB for exact recoding but falls to 28.557 for E2E. At 10⁻⁴ E2E costs 0.25% more. Their cook E2E BD-rate of −14.84% interpolates over only 0.02216 dB. Compressing the common keyframe improves the middle-weight percentage to 21.16% while leaving absolute savings unchanged. GIFStream wins at the tested cook point, E2E beats iFVC there, and the other three proposed comparators receive qualitative discussion.
+- [hEez](https://openreview.net/forum?id=69ukjZCQkV&noteId=qsQMgdrOhg) checks both quality and bytes, including a cheaper tuned point that still has slightly worse quality. The reviewer catches a more consequential confound in [Appendix B and Table 5, pp. 16–18](https://openreview.net/pdf?id=69ukjZCQkV#page=16). Plain inheritance carries both networks forward as well as the grid. Rate-only warm starts already avert most drift. [Authors](https://openreview.net/forum?id=69ukjZCQkV&noteId=g0b9AgNLpe) report a new matched salmon test. Resetting both networks while retaining the entire grid recovers about 0.42 dB. Changing only the inheritance mask after reset yields 0.0173 dB more, while full inheritance uses 10.32% fewer bytes. This does not identify either network alone. The original 1.75 dB deficit used a different baseline. The same reply confirms adapted QUEEN depth settings and schedule, unequal temporal access for TeTriRF and mixed accounting.
+- [4bXf](https://openreview.net/forum?id=69ukjZCQkV&noteId=ow6Cp0n6he) initially supports the practical value, distinguishes earlier feature-grid prediction from exact Gaussian motion recoding and asks which part requires sparse cameras. No dedicated reply survives. [The response to CFNA](https://openreview.net/forum?id=69ukjZCQkV&noteId=XWSbXVIJ5K) reports roughly 95% unchanged finest-grid entries across three, six and nine cameras on cook alone, despite an 8.22 dB improvement from three to six. Other scenes lack this control. The [chair](https://openreview.net/forum?id=69ukjZCQkV&noteId=A98fyKVtUO) reports a shift from one weak accept to two weak rejects and one clear reject overall, citing limited novelty, tuning and protocol gaps.
+
+The submitted text ends at Table 9. Appendix G and Tables 10–12 on pp. 25–26 refer to a separate revision cited by the replies. [Page 10](https://openreview.net/pdf?id=69ukjZCQkV#page=10) discloses author use of Claude and Codex across development, analysis and writing. This says nothing about reviewer use.
+
+## Transfer to PTQ
+
+Separate lossless recoding of a frozen quantized model from moving its achievable rate–distortion curve. For temporal caches, test a third proposition too. [Table 7, p. 22](https://openreview.net/pdf?id=69ukjZCQkV#page=22) shows that pruning unused entries can hurt subsequent prediction. Measure the reactivation cost of an idle entry against the memory and bit cost of preserving its prior value.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [CFNA](https://openreview.net/forum?id=69ukjZCQkV&noteId=ShpRmg4nko) | 60 | substantive | Crosses the baseline sweep with headline E2E and asks about shared keyframe bytes. Treats the initial drift controls as cleaner than they were. |
+| [hEez](https://openreview.net/forum?id=69ukjZCQkV&noteId=qsQMgdrOhg) | 70 | substantive | Finds the two simultaneous network resets across appendix and ablation, then specifies the missing control. Only one original review is visible. |
+| [4bXf](https://openreview.net/forum?id=69ukjZCQkV&noteId=ow6Cp0n6he) | 60 | substantive | Links predictive-grid prior work to an exact recovery distinction and identifies the single-scene view test. The later score change is only reported in aggregate. |
+
+<!-- checked pages=1-24 reviews=all discussion=all -->

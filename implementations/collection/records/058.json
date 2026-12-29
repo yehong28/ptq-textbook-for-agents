@@ -1,0 +1,18 @@
+{
+  "row": 58,
+  "id": "Q388",
+  "repo": "https://github.com/spcl/QuaRot",
+  "revision": "5008669b08c1f11f9b64d52d16fddd47ca754c5a",
+  "checkout": "ptq/codebases/QuaRot",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/b5b939436789f76f08b9d0da5e81af7c-Paper-Conference.pdf",
+  "method": "QuaRot applies rotations to intermediate vectors and compensates in the surrounding weight matrices. The unrounded network computes the same function in the new coordinates. A large coordinate in the original representation contributes to many coordinates in the rotated one.\n\nThe method absorbs the learned scaling of the normalization layers into adjoining weight matrices. It can then change the basis of the residual stream by modifying those matrices ahead of inference. In the feed-forward branch a nonlinear gate lies between the projections. A Hadamard transform is applied to its output during inference and countered in the next projection. The implementation also rotates attention features before compressing the cache. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/b5b939436789f76f08b9d0da5e81af7c-Paper-Conference.pdf#page=1)\n\n**Implementation.** `rotate_model` chooses one hidden-size orthogonal matrix, folds it into embeddings and the output head, and then transforms both sides of attention and MLP in every block. `rotate_ov_proj` separately applies a head-sized output Hadamard to V and an input Hadamard to the output projection. The model-family dispatch identifies the Llama and OPT output names explicitly. [Source lines](https://github.com/spcl/QuaRot/blob/5008669b08c1f11f9b64d52d16fddd47ca754c5a/fake_quant/rotation_utils.py#L216-L254)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/b5b939436789f76f08b9d0da5e81af7c-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/b5b939436789f76f08b9d0da5e81af7c-Paper-Conference.pdf",
+    "https://github.com/spcl/QuaRot",
+    "https://github.com/spcl/QuaRot/blob/5008669b08c1f11f9b64d52d16fddd47ca754c5a/fake_quant/rotation_utils.py#L216-L254"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

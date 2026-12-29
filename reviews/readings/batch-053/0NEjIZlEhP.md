@@ -1,0 +1,31 @@
+# Verified Relative Output Margins for Neural Network Twins
+
+Coverage | Paper: pp. 1–18 of 18 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 5/5 | Discussion: all 13 author replies and 7 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=0NEjIZlEhP#page=1) · [ICLR 2025 discussion](https://openreview.net/forum?id=0NEjIZlEhP) · [Chair](https://openreview.net/forum?id=0NEjIZlEhP&noteId=h1MVkNwteF) · [Reject](https://openreview.net/forum?id=0NEjIZlEhP&noteId=gEQ1rgAkSr)
+
+## A certified comparison can still fail to answer a decision question
+
+After compression, can a classifier lose a correct prediction wherever its reference is right? Sections 2–3 compare the odds of a specified class against a competitor in each network. Lemma A.1 turns the log of the ratio of those odds into a difference between two logit gaps. Equations 1–5 minimize that difference over the **same input**. Relaxing ReLU constraints yields a safe lower bound. Reversing the networks and negating gives an upper bound (Theorem 3.1). Independent optimization permits different inputs, widening the interval (Theorem A.4, p. 15).
+
+If the checked model’s gap dominates the reference gap against every rival throughout a region with a fixed true class, every strict correct reference prediction there stays correct. Both models can still be wrong elsewhere. Failure to verify dominance need not reveal a changed decision. Several responses use a zero threshold for OM. In Definition 2.1 OM is positive by construction. Zero is the threshold for its **log**, equivalent to one for the ratio.
+
+## What information does a positive certificate add?
+
+[eQgt](https://openreview.net/forum?id=0NEjIZlEhP&noteId=ui0x8oOPW7) compares binary logit gaps 0 and 10 with 1,000 and 1,010. The difference is identical. Only the former starts at a tie. Large gaps demonstrate confidence, with correctness a separate question. Even rescaling all logits by a positive constant leaves predictions unchanged while shifting this comparison. The [first reply](https://openreview.net/forum?id=0NEjIZlEhP&noteId=nX2keKXAbk) discusses transitivity, then [eQgt](https://openreview.net/forum?id=0NEjIZlEhP&noteId=ptPhyAnaxC) asks about different inputs to **the same pair**. The [case split](https://openreview.net/forum?id=0NEjIZlEhP&noteId=i9DlmJLNWu) defends the conditional implication. After [another challenge](https://openreview.net/forum?id=0NEjIZlEhP&noteId=gGkrjPmMoU), the [authors](https://openreview.net/forum?id=0NEjIZlEhP&noteId=NXqKjBDu4Q) distinguish true labels from predictions and counting from averaging. Equal weighting still counts a tie and two saturated outputs alike. [The score stands](https://openreview.net/forum?id=0NEjIZlEhP&noteId=lDalaE9EU9) amid [continued disagreement](https://openreview.net/forum?id=0NEjIZlEhP&noteId=7EKSTuRTkN).
+
+[tfBm](https://openreview.net/forum?id=0NEjIZlEhP&noteId=rSj3YMky2I) sees a standard logit objective and [questions](https://openreview.net/forum?id=0NEjIZlEhP&noteId=60prFq0T1m) whether the [asymmetry explanation](https://openreview.net/forum?id=0NEjIZlEhP&noteId=2Xs1WqCdrL) justifies the measure. The [authors’ example](https://openreview.net/forum?id=0NEjIZlEhP&noteId=3yYlWaI42B), p. 8, is suggestive. Three models all certify 100% at radius .001, yet differ at larger radii. The [final reviewer proposal](https://openreview.net/forum?id=0NEjIZlEhP&noteId=3sUm9CkYK2) survives the [last reply](https://openreview.net/forum?id=0NEjIZlEhP&noteId=KddxxI2ckV). Compare model selection using ordinary certified accuracy, central gaps alone, and the additional joint certificate. Figure 2 tests a different question about interval width.
+
+[mznd](https://openreview.net/forum?id=0NEjIZlEhP&noteId=q3xQfmKcci) asks for scale, absolute tightness, meaningful radii, competing solvers and ground truth. The [response](https://openreview.net/forum?id=0NEjIZlEhP&noteId=l7LWkTuOKQ) establishes none beyond existing comparisons and sample labels. [dty1](https://openreview.net/forum?id=0NEjIZlEhP&noteId=Am2RCdYS8z) [raises the score](https://openreview.net/forum?id=0NEjIZlEhP&noteId=a0DuxGaPCU) after [clarification](https://openreview.net/forum?id=0NEjIZlEhP&noteId=oaNxZX9Em6) that architectures may differ. [c8iL](https://openreview.net/forum?id=0NEjIZlEhP&noteId=avhu1IrB8Z) [maintains concern](https://openreview.net/forum?id=0NEjIZlEhP&noteId=iMvYCPi6L2) about generalization despite [CNN examples](https://openreview.net/forum?id=0NEjIZlEhP&noteId=FdR6lxz7uz) and the [valid sign correction defense](https://openreview.net/forum?id=0NEjIZlEhP&noteId=54Mh86rQ7r). The [chair](https://openreview.net/forum?id=0NEjIZlEhP&noteId=h1MVkNwteF) prioritizes metric meaning. Page 5 separately mentions models, data and code, outside this manuscript review.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [mznd](https://openreview.net/forum?id=0NEjIZlEhP&noteId=q3xQfmKcci) | 60 | mixed | Separates bound tightness from realistic radius and labels. Suggests an alternative solver comparison without identifying a method. |
+| [tfBm](https://openreview.net/forum?id=0NEjIZlEhP&noteId=rSj3YMky2I) | 80 | substantive | Develops the joint-versus-separate objection into a test of incremental value across several exchanges. A negative log ratio alone need not imply near-zero probability. |
+| [dty1](https://openreview.net/forum?id=0NEjIZlEhP&noteId=Am2RCdYS8z) | 50 | mixed | Asks for an ordinary robustness comparison and raises the score. Overlooks that different architectures already qualify and leaves the reason for the change unspecified. |
+| [c8iL](https://openreview.net/forum?id=0NEjIZlEhP&noteId=avhu1IrB8Z) | 60 | mixed | Identifies a gap between local certification and broader claims. Misses convolutional tests and the reversal of network order in the proposed sign correction. |
+| [eQgt](https://openreview.net/forum?id=0NEjIZlEhP&noteId=ui0x8oOPW7) | 80 | substantive | Uses a numerical counterexample, separates two comparison baselines and repeatedly clarifies the ground-truth condition. Overstates the link between confidence and accuracy. |
+
+<!-- checked pages=1-18 reviews=all discussion=all -->

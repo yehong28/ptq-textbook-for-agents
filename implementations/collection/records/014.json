@@ -1,0 +1,18 @@
+{
+  "row": 14,
+  "id": "Q387",
+  "repo": "https://github.com/SamsungLabs/aespa",
+  "revision": "7f62dbe8c29862afa622379a3d20d161d4d58a43",
+  "checkout": "ptq/codebases/collection/SamsungLabs/aespa/7f62dbe8c29862afa622379a3d20d161d4d58a43",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/ab6eba9a853087993addff937c8cec87-Paper-Conference.pdf",
+  "method": "An attention module uses query and key projections to determine the weights applied to the projected values. When aespa rounds one of these projections, it estimates the change in the output of the combined attention calculation. The method works through the projections one at a time, using the other projections in the error estimate.\n\nFor the value projection the authors hold queries and keys in full precision. The attention probabilities computed from them determine how a local value error contributes to each output position. The authors collect products of the calibration activations weighted by these interactions and use them to evaluate candidate weights. For the query and key projections they also approximate the effect of a change to the attention probabilities. Once accumulated, the statistics can be reused in the search. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/ab6eba9a853087993addff937c8cec87-Paper-Conference.pdf#page=1)\n\n**Implementation.** The calibration hooks `compute_cov_in_batch` and `compute_cov_out_batch` accumulate two token-weighted second moments. Inputs are flattened into a single feature-by-token matrix. Outputs are first split by attention head, giving a separate head-dimension Gram matrix per head. This is where head structure enters the later grid fitting. [Source lines](https://github.com/SamsungLabs/aespa/blob/7f62dbe8c29862afa622379a3d20d161d4d58a43/aespa.py#L19-L54)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/ab6eba9a853087993addff937c8cec87-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/ab6eba9a853087993addff937c8cec87-Paper-Conference.pdf",
+    "https://github.com/SamsungLabs/aespa",
+    "https://github.com/SamsungLabs/aespa/blob/7f62dbe8c29862afa622379a3d20d161d4d58a43/aespa.py#L19-L54"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

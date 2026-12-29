@@ -1,0 +1,14 @@
+{
+  "row": 17,
+  "id": "r0CH5dF3Se",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The manuscript cites BitBLAS for execution and QuIP resources for comparisons. The multi-Boolean extraction implementation remains unverified.",
+  "method": "The multi-Boolean kernel model (MBOK) represents a linear layer as the sum of several signed matrices, each with its own floating-point input and output scales. To extract one term, the authors record every weight sign and compute the leading singular triplet of the matrix of absolute values. They multiply each of the two leading singular vectors by the square root of the leading singular value to obtain the input and output scales. Subtracting the resulting signed approximation gives the residual for the next extraction.\n\nThis initialization needs no examples. The subsequent training stage uses the full-precision model as a teacher. It combines forward Kullback–Leibler divergence between token distributions at temperature one with squared differences at selected hidden states, weighting the latter by ten. The authors train the scales and allow changes to the last sign matrix while freezing earlier sign matrices. Their Boolean optimizer accumulates a floating-point update signal to decide which signs to flip. [Manuscript](https://openreview.net/pdf?id=r0CH5dF3Se#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=r0CH5dF3Se#page=3",
+    "https://openreview.net/pdf?id=r0CH5dF3Se"
+  ]
+}

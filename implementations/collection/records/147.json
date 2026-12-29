@@ -1,0 +1,24 @@
+{
+  "row": 147,
+  "id": "JzG7kSpjJk",
+  "repo": "https://github.com/johnheo/adadim-llm",
+  "evidence": "https://openreview.net/pdf?id=JzG7kSpjJk",
+  "method": "AdaDim chooses which weights share a quantization range in each linear projection. In a matrix with output channels as rows, conventional groups run across input features within a row. A large activation on one feature then multiplies errors from many different groups. Grouping down a column instead puts weights driven by that feature together and lets them share a range independent of neighboring features.\n\nThe authors observe that sensitivity can favor either axis even across instances of the same projection at different depths. They round the original matrix twice, once for each grouping direction. Both candidates receive the same calibration inputs. The method compares the Euclidean distances between their outputs and the original layer output and retains the lower-error direction. This selection uses no task labels or gradient estimates.\n\nFor round-to-nearest, the chosen candidate is already the result. For GPTQ, the initial test still uses nearest rounding. The authors then run error compensation in the selected layout, using activation ordering for input-channel groups and reordering with static groups for output-channel groups. [pp. 4–6](https://openreview.net/pdf?id=JzG7kSpjJk#page=4)\n\n**Released implementation.** [§3.3, Eq. (1), pp. 4–5](https://openreview.net/pdf?id=JzG7kSpjJk#page=5) chooses between output-channel and input-channel grouping by the reconstruction error of a linear map. [The Llama-2-7B RTN script](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/scripts/rtn/lmeval.sh#L28-L38) selects three bits and groups of 128. Its output filename contains `ada`, a consequential detail because [the entry point](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/entry.py#L86-L95) sets `adaptive='ada' in args.output_path` independently of the RTN flag. [The quantizer](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/quantizer.py#L16-L35) transposes the input-channel candidate before making contiguous groups and [transposes back after decoding](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/quantizer.py#L51-L65). The [selection loop](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/rtn_ada.py#L49-L92) scores the whole attention output for Q/K/V and the MLP output for gate/up. Only the output and down projections are scored individually. It restores the current module state between candidates, keeps output-channel grouping on ties, and commits each winning state before the next decision. Thus later comparisons within a module can include earlier choices. Across decoder blocks, [the driver](https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/rtn_ada.py#L147-L179) advances the captured inputs before fitting that block. These RTN decisions therefore use inputs from the original block trajectory.",
+  "sources": [
+    "https://openreview.net/pdf?id=JzG7kSpjJk",
+    "https://github.com/johnheo/adadim-llm",
+    "https://openreview.net/pdf?id=JzG7kSpjJk#page=4",
+    "https://openreview.net/pdf?id=JzG7kSpjJk#page=5",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/scripts/rtn/lmeval.sh#L28-L38",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/entry.py#L86-L95",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/quantizer.py#L16-L35",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/quantizer.py#L51-L65",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/rtn_ada.py#L49-L92",
+    "https://github.com/johnheo/adadim-llm/blob/49ee38e23729ea64d030064ab78bbf164788c534/adadim/quantize/rtn_ada.py#L147-L179"
+  ],
+  "revision": "49ee38e23729ea64d030064ab78bbf164788c534",
+  "checkout": "ptq/codebases/collection/johnheo/adadim-llm/49ee38e23729ea64d030064ab78bbf164788c534",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

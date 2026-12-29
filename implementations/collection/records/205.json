@@ -1,0 +1,15 @@
+{
+  "row": 205,
+  "id": "mcts2oO1Og",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "The study behind Pinpoint Quantization (PinQ) begins with cases where FP16 predicts correctly and INT3 fails. The authors construct examples involving less widely represented languages, long contexts, complex facts and multi-hop reasoning. They replace one attention head or feed-forward module’s output with its quantized counterpart at the same FP16 input. All other modules remain in FP16. The Kullback–Leibler divergence from the original output distribution measures the intervention’s downstream effect. They also examine which tokens the module’s residual contribution favors and how its norm changes.\n\nFor deployment the authors repeat the intervention at the level of whole weight matrices on a separate corpus. They try 2, 3, 4, 6 and 8 bits, using affine minimum–maximum quantization in groups of 128. For each matrix and width they average next-token divergence over valid positions. A dynamic program chooses one width per matrix to minimize the sum of these scores under a budget charging each matrix its parameter count times its width. Embeddings, the language modeling head, normalization parameters and biases remain in FP16. [pp. 4–5](https://openreview.net/pdf?id=mcts2oO1Og#page=4) · [p. 7](https://openreview.net/pdf?id=mcts2oO1Og#page=7) · [p. 22](https://openreview.net/pdf?id=mcts2oO1Og#page=22) · [p. 25](https://openreview.net/pdf?id=mcts2oO1Og#page=25)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=mcts2oO1Og",
+    "tmp/ptq_papers/mcts2oO1Og.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

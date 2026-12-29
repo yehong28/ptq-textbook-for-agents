@@ -1,0 +1,24 @@
+{
+  "row": 207,
+  "id": "Q484",
+  "repo": "https://github.com/SNU-ARC/NestedFP",
+  "revision": "3caed83ef6c3c80ae93cc10ab43450201db70df0",
+  "checkout": "ptq/codebases/git-clones/SNU-ARC/NestedFP/3caed83ef6c3c80ae93cc10ab43450201db70df0",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/42215a7453772c9cd277c7e75a2b2387-Paper-Conference.pdf#page=1",
+  "method": "NestedFP stores each eligible half-precision weight in two byte arrays so a server can change precision without holding two complete models. The upper array alone is an eight-bit floating-point tensor with four exponent and three mantissa bits, called E4M3. A layer containing any magnitude above 1.75 stays in FP16 in either mode. This restriction lets the authors omit the leading exponent bit in eligible layers.\n\nOffline conversion copies the sign and four exponent bits into the upper byte, rounds the leading three mantissa bits to nearest with ties to even, and stores the original low eight mantissa bits in the lower byte. The exponent bias difference supplies a fixed factor of 256. The two bytes deliberately overlap by one original mantissa bit. If the upper byte’s low bit differs from the lower byte’s high bit, rounding incremented the upper part.\n\nIn FP16 mode the matrix multiplication kernel reverses that increment, restores the omitted exponent bit and combines the mantissa fragments in registers. It processes four weights per 32-bit operation and pipelines loading, reconstruction and tensor-core computation. FP8 mode reads only the upper array. [pp. 5–7](https://proceedings.neurips.cc/paper_files/paper/2025/file/42215a7453772c9cd277c7e75a2b2387-Paper-Conference.pdf#page=5)\n\n**Released implementation.** The NestedFP linear layer requires an absent bias and checks the global precision mode on every call [dispatch inputs](https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L112-L121). For eligible layers in FP8 mode, the active `fp16_to_fp8_stable` path uses 70% of the E4M3 maximum divided by each row’s absolute maximum with a floor of 0.00001. It clamps the scale to [0.1, 50], saturates the scaled input and applies the reciprocal scale to the result of multiplying by the upper weight bytes [active FP8 path](https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L151-L192). The separate percentile-based converter is unused in this branch [alternative converter](https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L123-L149). FP16 mode passes both weight fragments to the custom operator, and ineligible layers use the ordinary linear operation in either mode [kernel selection](https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L185-L203).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/42215a7453772c9cd277c7e75a2b2387-Paper-Conference.pdf",
+    "tmp/combined/484.txt",
+    "ptq-textbook-for-agents/conference-readings/other-papers.jsonl",
+    "https://github.com/SNU-ARC/NestedFP",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/42215a7453772c9cd277c7e75a2b2387-Paper-Conference.pdf#page=1",
+    "https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L97-L146",
+    "https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L112-L121",
+    "https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L151-L192",
+    "https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L123-L149",
+    "https://github.com/SNU-ARC/NestedFP/blob/3caed83ef6c3c80ae93cc10ab43450201db70df0/vllm/vllm/model_executor/layers/quantization/nestedfp.py#L185-L203"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

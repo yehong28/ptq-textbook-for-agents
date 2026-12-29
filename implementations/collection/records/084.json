@@ -1,0 +1,22 @@
+{
+  "row": 84,
+  "id": "hYEPYy0e8d",
+  "repo": "https://github.com/ZikangZhu-02/DepthQuant",
+  "revision": "11a381594e39a7a381bb60759d5839c84a191c6d",
+  "checkout": "ptq/codebases/git-clones/ZikangZhu-02/DepthQuant/11a381594e39a7a381bb60759d5839c84a191c6d",
+  "status": "local-code",
+  "evidence": "https://github.com/ZikangZhu-02/DepthQuant",
+  "method": "DepthQuant assigns one bit width to a contiguous block of input columns across all output rows of a decoder projection. For a fixed column count, upgrading a block costs more in projections with more output rows. For each candidate width the authors round the block on an asymmetric grid and multiply its weight error by calibration inputs. They propagate this output perturbation through the rest of the current transformer layer and the next one, using a first-order approximation around the full-precision activations. Random sign probes estimate the squared size of the response. The final layer uses the normalization and language model head as its endpoint.\n\nStarting at minimum precision, each layer spends bits in order of estimated response reduction per added bit. The initial assignment is the point in that sequence closest to the requested per-layer budget. On separate calibration examples the authors apply GPTQ to one layer at a time and measure the Kullback–Leibler divergence from the teacher’s next-token distribution at each permitted assignment. Dynamic programming selects one assignment per layer to minimize the sum of these divergences while preserving the initial total bit count. Finally a grid search adjusts each row’s range around its midpoint to minimize weight error. [Manuscript](https://openreview.net/pdf?id=hYEPYy0e8d#page=4)\n\n**Implementation.** `build_layer_budget_points` constructs a cost table indexed by item and candidate bit width, validates its shape, and reuses that table for every requested budget. It returns the achieved average width, selected summed cost, per-item assignments and a module map. A requested budget and an actually realizable discrete assignment are reported separately. [Source lines](https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_frontier.py#L36-L71)",
+  "sources": [
+    "https://openreview.net/pdf?id=hYEPYy0e8d#page=4",
+    "https://openreview.net/pdf?id=hYEPYy0e8d",
+    "https://github.com/ZikangZhu-02/DepthQuant",
+    "https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_frontier.py#L36-L71",
+    "https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_frontier.py#L36-L70",
+    "https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_frontier.py#L73-L94",
+    "https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_cross_layer.py#L38-L55",
+    "https://github.com/ZikangZhu-02/DepthQuant/blob/11a381594e39a7a381bb60759d5839c84a191c6d/depthquant/layer_kl_cross_layer.py#L65-L85"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

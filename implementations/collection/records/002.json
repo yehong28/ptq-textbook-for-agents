@@ -1,0 +1,18 @@
+{
+  "row": 2,
+  "id": "Q090",
+  "repo": "https://github.com/ChengZhang-98/lqer",
+  "revision": "88b6960c696a9dd1d52a28bc40ab868be883e597",
+  "checkout": "ptq/codebases/collection/ChengZhang-98/lqer/88b6960c696a9dd1d52a28bc40ab868be883e597",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhang24j/zhang24j.pdf",
+  "method": "LQER approximates the difference between the original weights and their quantized values with two thin matrices. It keeps these higher-precision factors separate at inference and adds their contribution to the low-precision matrix product. The evaluation also revisits how an existing quantizer was scored across tasks.\n\nThe basic reconstruction takes the leading singular vectors and singular values of the matrix of weight errors. In the activation-aware version, calibration supplies one multiplier per input channel. The authors average absolute activations over tokens within each sample and take the maximum across samples. They rescale the error rows before the decomposition and absorb the inverse scaling into the resulting low-rank factors. [Manuscript](https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhang24j/zhang24j.pdf#page=1)\n\n**Implementation.** `WeightApproximatorLqerAct.approximate` takes the SVD of the transposed quantization residual after multiplying by the diagonal activation scale. Undoing that scale on the retained left singular vectors and putting the singular values into the right factor restores the original coordinates. Both factors pass through their own quantizers, so a truncated-SVD reconstruction in floating point is only an intermediate result. [Source lines](https://github.com/ChengZhang-98/lqer/blob/88b6960c696a9dd1d52a28bc40ab868be883e597/src/lqer/approximate/lqer_act.py#L62-L100)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhang24j/zhang24j.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhang24j/zhang24j.pdf",
+    "https://github.com/ChengZhang-98/lqer",
+    "https://github.com/ChengZhang-98/lqer/blob/88b6960c696a9dd1d52a28bc40ab868be883e597/src/lqer/approximate/lqer_act.py#L62-L100"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

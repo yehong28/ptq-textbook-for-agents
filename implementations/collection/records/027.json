@@ -1,0 +1,21 @@
+{
+  "row": 27,
+  "id": "LWYZ1nNkJl",
+  "repo": "https://github.com/list0830/ResComp",
+  "revision": "354a96255e1738e4063212599402503e43e2013d",
+  "checkout": "ptq/codebases/git-clones/list0830/ResComp/354a96255e1738e4063212599402503e43e2013d",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=LWYZ1nNkJl",
+  "method": "As a quantizer rounds each column of a weight matrix, it can adjust later columns to offset the resulting output error. Those later columns may have moved substantially by the time they are rounded. The authors examine a subtle consequence for GPTAQ, which compares activations from a full-precision pass with those from a pass through previously quantized layers. Applying the current compensated weights to the full-precision inputs changes the reference itself.\n\nThe proposed compensation-aware error keeps the target equal to the original weights applied to the original inputs. The difference between this target and the current output has two parts. The current weights act on the difference between the two input streams. The difference between original and current weights acts on the original inputs. That second contribution is zero initially and can grow as the algorithm redistributes rounding errors. [Manuscript](https://openreview.net/pdf?id=LWYZ1nNkJl#page=4)\n\n**Implementation.** `GPTAQ.fasterquant` keeps the original and updated column weights. Its feedback adds a term proportional to their difference through `R` alongside the ordinary quantization error and the asymmetric-input term. The `org` and `allw` branches begin their within-block updates at different columns, and `allw` clamps the compensated weights for the cross-block update. [Source lines](https://github.com/list0830/ResComp/blob/354a96255e1738e4063212599402503e43e2013d/fake_quant/gptaq_utils_r.py#L171-L193)",
+  "sources": [
+    "https://openreview.net/pdf?id=LWYZ1nNkJl#page=4",
+    "https://openreview.net/pdf?id=LWYZ1nNkJl",
+    "https://github.com/list0830/ResComp",
+    "https://github.com/list0830/ResComp/blob/354a96255e1738e4063212599402503e43e2013d/fake_quant/gptaq_utils_r.py#L171-L193",
+    "https://github.com/list0830/ResComp/blob/354a96255e1738e4063212599402503e43e2013d/fake_quant/gptaq_utils_r.py#L89-L106",
+    "https://github.com/list0830/ResComp/blob/354a96255e1738e4063212599402503e43e2013d/fake_quant/gptaq_utils_r.py#L106-L117",
+    "https://github.com/list0830/ResComp/blob/354a96255e1738e4063212599402503e43e2013d/fake_quant/gptaq_utils_r.py#L172-L192"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

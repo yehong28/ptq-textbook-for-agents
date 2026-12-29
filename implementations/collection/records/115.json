@@ -1,0 +1,18 @@
+{
+  "row": 115,
+  "id": "Q382",
+  "repo": "https://github.com/Hsu1023/DuQuant",
+  "revision": "ed1dd6915dd569a7580f669579a3ed246ae0c4f5",
+  "checkout": "ptq/codebases/DuQuant",
+  "status": "local-code",
+  "evidence": "https://github.com/Hsu1023/DuQuant/blob/ed1dd6915dd569a7580f669579a3ed246ae0c4f5/README.md",
+  "method": "DuQuant applies reciprocal channel scaling to inputs and weights, then uses two block rotations separated by a permutation. The first mixing spreads extreme coordinates within their blocks, the permutation redistributes them across blocks, and the second mixing redistributes the remaining extremes locally. Input and weight must use the same gather and rotation order to preserve the original dot product. [Manuscript, pp. 3–5](https://proceedings.neurips.cc/paper_files/paper/2024/file/9febda1c8344cc5f2d51713964864e93-Paper-Conference.pdf#page=3).\n\nThe layerwise driver initializes `rotate_inps` by averaging captured hidden states over the calibration-sample dimension. It keeps a separate deep copy for full-precision block inputs. Opposite-signed spikes at the same sequence position can cancel before selection of the transform, even though both spikes matter for an individual token’s quantization. [Implementation](https://github.com/Hsu1023/DuQuant/blob/ed1dd6915dd569a7580f669579a3ed246ae0c4f5/quantize/duquant.py#L134-L146).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/9febda1c8344cc5f2d51713964864e93-Paper-Conference.pdf#page=3",
+    "https://github.com/Hsu1023/DuQuant/blob/ed1dd6915dd569a7580f669579a3ed246ae0c4f5/quantize/duquant.py#L134-L146",
+    "https://github.com/Hsu1023/DuQuant",
+    "data/quant_conferences/382.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

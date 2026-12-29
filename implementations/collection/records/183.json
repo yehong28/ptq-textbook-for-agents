@@ -1,0 +1,24 @@
+{
+  "row": 183,
+  "id": "Q261",
+  "repo": "https://github.com/harrysyz99/autoqra",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf",
+  "method": "A low-rank adapter and the frozen weights it modifies both occupy memory. AutoQRA assigns each layer a weight precision and an adapter rank under one memory limit. An evolutionary search generates combinations of the two choices. The authors evaluate selected candidates partially, use a predictor to screen alternatives and refine the search in selected regions.\n\nThe predictor learns from candidates evaluated at both a shorter training budget and the final budget. Its inputs include the partial score, log memory use and features of the proposed allocation. The authors use a regression loss that reduces the influence of large residuals. Until enough paired observations exist, candidates advance by their measured partial scores. Final selection uses measured scores at the full budget. [pp. 1–3](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf#page=1) · [pp. 5–7](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf#page=5)\n\n**Released implementation.** AutoQRA’s [evolutionary search](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L225-L275) generates nearby bit-width and rank assignments, repairs their memory budgets and uses a surrogate or the low-fidelity score to choose which candidates to promote. The [default mode](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L135-L152) is `proxy`. In that mode the [high-fidelity field](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L182-L207) is the proxy score plus Gaussian noise with standard deviation 0.02, whereas `real_task` calls an evaluator with a fidelity flag. The [public command line](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/cli.py#L27-L31) also defaults to the proxy. The supplied [Qwen3 training and evaluation script](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/scripts/run_search_real_task.sh#L10-L22) explicitly selects `real_task`, so the run configuration determines how to interpret the promoted score. The [Bayesian refinement](https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase3_bo.py#L157-L185) pools budget-feasible neighbors across Pareto points and selects the largest expected improvement.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf",
+    "https://github.com/harrysyz99/autoqra",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26bm/zhou26bm.pdf#page=5",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L225-L275",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L135-L152",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase2_evolution.py#L182-L207",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/cli.py#L27-L31",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/scripts/run_search_real_task.sh#L10-L22",
+    "https://github.com/harrysyz99/autoqra/blob/66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca/autoqra/search/phase3_bo.py#L157-L185"
+  ],
+  "revision": "66a5de5f2372695b2a3a6bed4e4c4b647d47f1ca",
+  "checkout": "ptq/codebases/git-clones/harrysyz99/autoqra/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

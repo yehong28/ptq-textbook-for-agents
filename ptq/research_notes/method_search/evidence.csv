@@ -1,0 +1,48 @@
+memo,arxiv,locator,model,setting,metric,preferred,reference,ref_value,comparison,comparison_value,comparison_minus_ref,limitation,primary_url
+benchmarks.md,2606.00079,T3 p8,Qwen3-30B-A3B-Base,2-bit routed,seven-task mean,higher,GEMQ,61.49,BitsMoE,64.29,2.8,Unequal unverified full bytes. GSM8K drives the sign.,https://arxiv.org/pdf/2606.00079#page=8
+benchmarks.md,2606.00079,T3 p8,Qwen3-30B-A3B-Base,2-bit routed,GSM8K,higher,GEMQ,46.10,BitsMoE,71.04,24.94,Five shots,https://arxiv.org/pdf/2606.00079#page=8
+benchmarks.md,2606.00079,T3 p8,Qwen3-30B-A3B-Base,2-bit routed,HellaSwag,higher,GEMQ,78.68,BitsMoE,70.43,-8.25,Zero shots,https://arxiv.org/pdf/2606.00079#page=8
+benchmarks.md,2606.00079,T1 p7,Qwen3-Next-80B-A3B-Instruct,2-bit routed,seven-task mean,higher,HQQ,67.65,BitsMoE,70.70,3.05,Different checkpoint from Thinking,https://arxiv.org/pdf/2606.00079#page=7
+benchmarks.md,2611.37751,T1 p8,Qwen3.6-35B-A3B,routed 2.358 vs 2.022,five-task mean,higher,MC-MoE,83.07,RTAQ,85.81,2.74,Average two GPQA extractors before task mean,https://arxiv.org/pdf/2611.37751#page=8
+benchmarks.md,2611.37751,T1 p8,Nemotron-3-Nano-30B-A3B,routed 2.358 vs 2.025,five-task mean,higher,MC-MoE,76.30,RTAQ,77.68,1.38,Unequal routed rates,https://arxiv.org/pdf/2611.37751#page=8
+benchmarks.md,2611.37751,T1 p8,Qwen3-Next-80B-A3B-Thinking,routed 2.307 vs 2.016,five-task mean,higher,TileQ,78.79,RTAQ,81.03,2.24,Strict GPQA alone gives 81.20,https://arxiv.org/pdf/2611.37751#page=8
+benchmarks.md,2604.18556,T1 p8,Llama-3.1-70B-Instruct,2.13 vs 2.00,five-task mean,higher,GSQ,75.57,QTIP,77.25,1.68,Distinct representation and bit accounting,https://arxiv.org/pdf/2604.18556#page=8
+benchmarks.md,2604.18556,T1 p8,Llama-3.1-8B-Instruct,2.13 vs 2.00,five-task mean,higher,GSQ,68.55,QTIP,69.88,1.33,Verify first-block exemptions,https://arxiv.org/pdf/2604.18556#page=8
+benchmarks.md,2612.19368,T1 p7,Llama-3.1-70B-Instruct,2.125 G128,five-task mean,higher,SignRoundV2,75.45,ReCast + GPTQ,75.60,0.15,Before global scale tuning,https://arxiv.org/pdf/2612.19368#page=7
+benchmarks.md,2612.19368,T2 p7,Llama-3.1-70B-Instruct,2.125 G128,five-task mean,higher,SignRoundV2,76.72,ReCast + GPTQ,77.14,0.42,After global scale tuning,https://arxiv.org/pdf/2612.19368#page=7
+benchmarks.md,2612.19368,T1 vs T2 p7,Llama-3.1-70B-Instruct,2.125 G128,five-task mean,higher,ReCast + GPTQ,75.60,Same with scale refinement,77.14,1.54,Extra recovery resources,https://arxiv.org/pdf/2612.19368#page=7
+benchmarks.md,2612.19368,T2 p7,Llama-3.1-70B-Instruct,1.71 G128,five-task mean,higher,SignRoundV2,74.52,ReCast + GPTQ,75.52,1,Ternary after refinement,https://arxiv.org/pdf/2612.19368#page=7
+benchmarks.md,2612.19368,T2 p7,Llama-3.1-8B-Instruct,2.125 G128,five-task mean,higher,SignRoundV2,67.80,ReCast + SRV2,67.58,-0.22,Same backend. Adding shaping hurts this row.,https://arxiv.org/pdf/2612.19368#page=7
+scalar.md,2512.04746,T1 p7,Llama-3-70B,W2 symmetric G128,five-task mean,higher,SignRoundV2,69.02,Enhanced recipe,70.16,1.14,More samples and steps. Different checkpoint from 3.1.,https://arxiv.org/pdf/2512.04746#page=7
+scalar.md,2612.41241,T1-2 p6,Qwen3-14B-Base,W2 row with rotation,six-task mean,higher,ADMM-Q,65.93,DuetQ affine,71.72,5.79,A real offset is allowed,https://arxiv.org/pdf/2612.41241#page=6
+scalar.md,2612.41241,T1-2 p6,Qwen3-14B-Base,W2 row with rotation,six-task mean,higher,DuetQ affine,71.72,DuetQ nonuniform,71.97,0.25,Small incremental gain,https://arxiv.org/pdf/2612.41241#page=6
+vector.md,2611.22019,T4 p11,Llama-3.1-70B-Instruct,K=2 YAQA B,WikiText-2 KL,lower,QTIP 1MAD,0.3221,CPTC Q5,0.3145,-0.0076,Three rotation seeds. K excludes metadata.,https://arxiv.org/pdf/2611.22019#page=11
+vector.md,2611.22019,T4 p11,Llama-3.1-70B-Instruct,K=2 YAQA B,five-task mean,higher,QTIP 1MAD,74.3,CPTC Q5,74.7,0.4,Seed zero. BoolQ replaces WinoGrande relative to GSQ.,https://arxiv.org/pdf/2611.22019#page=11
+vector.md,2611.22019,T4 p11,Llama-3.1-8B-Instruct,K=2 YAQA B,five-task mean,higher,QTIP 1MAD,67.3,CPTC Q5,67.1,-0.2,Seed zero. KL improved while task score fell.,https://arxiv.org/pdf/2611.22019#page=11
+recovery.md,2504.09629,T1-3,Llama-2-70B,per-channel W2,three-task mean,higher,QuIP,66.28,QuIP + QEP,69.98,3.7,MLP propagation coefficient set to zero,https://arxiv.org/pdf/2504.09629
+recovery.md,2504.02692,T3-4,Llama-3-8B-Instruct,symmetric W3 G128,eight-task mean,higher,GPTQ,62.5,GPTAQ,63.8,1.3,C4 calibration,https://arxiv.org/pdf/2504.02692
+recovery.md,2609.31009,T16,Qwen3-30B-A3B,W2A16,seven-task mean,higher,GPTQ,53.47,G²PTQ,61.84,8.37,Check scope. Different suite from BitsMoE.,https://arxiv.org/pdf/2609.31009
+recovery.md,2609.31009,T16,Qwen3-30B-A3B,W2A16,seven-task mean,higher,G²PTQ,61.84,G²PTQ star,62.61,0.77,Four refreshes. Large calibration corpus.,https://arxiv.org/pdf/2609.31009
+recovery.md,2610.11226,T1-2,Qwen3-30B-A3B,W3A16 G128,QA mean,higher,GPTQ,72.12,GPTQ + DRQ,72.90,0.78,Expert and attention weights,https://arxiv.org/pdf/2610.11226
+reasoning.md,2612.33476,T1,Qwen3.5-35B-A3B,affine INT3 G32 4.00,AIME pass@1,higher,Unweighted MSE,65.42,FisherQuant,80.42,15,No calibration vs short no-think calibration,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.33476,T1,Qwen3-8B,affine INT3 G32 4.00,AIME pass@1,higher,Unweighted MSE,34.17,FisherQuant,62.29,28.12,No calibration vs MATH calibration,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.33476,T3,Qwen3.5-35B-A3B,restored INT3 4.01 vs 4.03,AIME pass@1,higher,Top routed elements restored,25.83,Dense projections restored,82.08,56.25,Granularity also differs,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.33476,C.2,Qwen3-8B,3.59 bpw,prefix KL,lower,GPTQ,0.0398,Fisher-GPTQ,0.0338,-0.006,AIME calibration. Compare next two rows.,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.33476,C.2,Qwen3-8B,3.59 bpw,AIME pass@1,higher,GPTQ,69.17,Fisher-GPTQ,63.33,-5.84,Target-domain calibration,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.33476,C.2,Qwen3-8B,3.59 bpw,AIME truncation %,lower,GPTQ,6.3,Fisher-GPTQ,16.9,10.6,Target-domain calibration,https://arxiv.org/pdf/2612.33476
+reasoning.md,2612.24291,T1,Qwen3.5-9B,W4A4,MATH-500 strict,higher,SpinQuant,48.2,ConciseQuant,56.4,8.2,Both stages,https://arxiv.org/pdf/2612.24291
+reasoning.md,2612.24291,T1,Qwen3.5-9B,W4A4,MATH-500 permissive,higher,SpinQuant,64.8,Rotation 0.75,64.4,-0.4,First stage only,https://arxiv.org/pdf/2612.24291
+reasoning.md,2610.15259,T2,R1-Distill-Qwen-1.5B,W4A4KV4 8K history,MATH-500,higher,Block MSE,77.2,RECAP,78.2,1,Different decoding in some 12K rows,https://arxiv.org/pdf/2610.15259
+reasoning.md,2610.15259,T2,R1-Distill-Qwen-1.5B,W4A4KV4 8K history,AIME-120,higher,Block MSE,14.4,RECAP,16.7,2.3,Small panel,https://arxiv.org/pdf/2610.15259
+cache.md,2610.39931,T1 p10,Qwen3.5-4B,state 4.758 vs 4.753,seven-task mean,higher,STEP@4,31.44,GGA@4,50.92,19.48,Equivalent bits include protected pivots and scales,https://arxiv.org/pdf/2610.39931#page=10
+cache.md,2610.39931,T1 p10,Qwen3.5-9B,state 5.679 vs 5.780,seven-task mean,higher,GGA@5,78.22,GGA@4 + PW8,78.63,0.41,Queue spends extra bits,https://arxiv.org/pdf/2610.39931#page=10
+cache.md,2609.38169,T4,Qwen3.6-35B-A3B,nominal state 4 vs 6,seven-task mean,higher,STEP@4,54.09,STEP@6,71.03,16.94,Evaluate separately from GGA's seven tasks,https://arxiv.org/pdf/2609.38169
+fp4.md,2612.40738,T3-5 p7,Qwen3.5-35B-A3B,MXFP4 simulation,six-task mean,higher,MBS,74.67,MacroFit,75.51,0.84,Partial MMLU-Pro,https://arxiv.org/pdf/2612.40738#page=7
+fp4.md,2612.40738,T9 p12,Qwen3-8B,MXFP4 simulation,WikiText-2 PPL,lower,MacroFit,13.31,Full objective,13.44,0.13,Held-out complete squared error favors Full,https://arxiv.org/pdf/2612.40738#page=12
+fp4.md,2609.34680,T41/45,Qwen3-8B,MXFP4 same .196 extra,Fit-7,lower,WUSH,0.0500,HiRes without one-code,0.0401,-0.0099,Local score only,https://arxiv.org/pdf/2609.34680
+fp4.md,2609.34680,T26/41/45,Qwen3-8B,MXFP4 .196 vs .492 extra,Acc5,higher,WUSH,67.85,Full HiRes,67.74,-0.11,More auxiliary storage,https://arxiv.org/pdf/2609.34680
+search.md,2611.23388,T4,Qwen3.6-35B-A3B,W4A16,reported mean,higher,Best public,77.7,QDA,79.0,1.3,Includes search and optional recovery,https://arxiv.org/pdf/2611.23388
+search.md,2611.23388,T4,Qwen3.6-35B-A3B,W3A16,reported mean,higher,Best public,75.9,QDA,75.7,-0.2,Public comparator wins,https://arxiv.org/pdf/2611.23388
+search.md,2611.23388,T3,GLM-5.3-Flash,NVFP4 190.4 vs 183.6 GiB,reported mean,higher,Public NVFP4 190.4 GiB,75.3,QDA,76.4,1.1,Different runtime coverage and storage must be checked,https://arxiv.org/pdf/2611.23388
+search.md,2609.34680,T4 and App,Llama-3.1-8B,240 evaluator calls,median WT2 PPL,lower,Structured reflection,8.09,QuantForge,7.80,-0.29,Eight seeds. Distinguish from production run.,https://arxiv.org/pdf/2609.34680
+search.md,2611.11975,T2,Qwen2.5-7B,W4,three-task best,higher,Legal random,73.4465,AutoQS,73.8521,0.4056,Optimized on this panel. One matched seed.,https://arxiv.org/pdf/2611.11975

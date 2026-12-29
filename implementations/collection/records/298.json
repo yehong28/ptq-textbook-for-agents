@@ -1,0 +1,23 @@
+{
+  "row": 298,
+  "id": "Q118",
+  "repo": "https://github.com/krafton-ai/lexico",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf",
+  "method": "Lexico compresses the keys and values stored for past tokens by expressing each vector as a weighted sum of entries from a dictionary shared across prompts. It searches among 4,096 entries, repeatedly choosing a vector that explains part of the remaining error and refitting the coefficients. Each retained term costs an index and a coefficient, so the number of terms controls storage.\n\nA separate dictionary is trained on cache vectors from each layer. Training alternates between solving for sparse coefficients with the dictionary held fixed and taking a gradient step on the dictionary to reduce squared reconstruction error. The stored representation uses one byte per nonzero coefficient, two for its index and a two-byte offset for the vector. A dense 128-coordinate FP16 vector occupies 256 bytes. [p. 1](https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf#page=1) · [pp. 4–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf#page=4)\n\n**Released implementation.** Lexico’s [cache defaults](https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L10-L21) allow 14 dictionary terms per vector and retain the last 128 prompt positions in a [dense buffer](https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L87-L107). The [compressor](https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L159-L191) flattens positions, batches and heads into signals and runs orthogonal matching pursuit, [selecting the largest absolute projection](https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/omp.py#L64-L80) at each step. When the buffer is already full, the [update](https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L109-L152) constructs the attention operands before converting the oldest 32 entries to sparse coefficients. Those tokens therefore remain dense for the current query and first appear in sparse form for the next one.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf",
+    "https://github.com/krafton-ai/lexico",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/kim25ae/kim25ae.pdf#page=4",
+    "https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L10-L21",
+    "https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L87-L107",
+    "https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L159-L191",
+    "https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/omp.py#L64-L80",
+    "https://github.com/krafton-ai/lexico/blob/25cd98aca51362ffa5061ba2b29f1f0f42911c82/lexico/cache_utils.py#L109-L152"
+  ],
+  "revision": "25cd98aca51362ffa5061ba2b29f1f0f42911c82",
+  "checkout": "ptq/codebases/git-clones/krafton-ai/lexico/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

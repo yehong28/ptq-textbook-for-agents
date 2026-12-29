@@ -1,0 +1,15 @@
+{
+  "row": 195,
+  "id": "BhYm577QTB",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "AquaPIC keeps a quantized model in device memory and stores many small corrections in a second memory tier. Each attention or feed-forward block has a bank of corrections. A single choice selects one pair of low-rank factors for every projection in the block. One choice is a fixed fallback fitted to all calibration inputs.\n\nTo specialize the other entries, the authors repeatedly assign each input to the correction set yielding the smallest sum of normalized squared output errors across projections. They refit each projection on the assigned inputs. This involves damping the input second-moment matrix, multiplying the weight residual by its Cholesky factor, taking a randomized truncated singular value decomposition and undoing the weighting in the input-side factor.\n\nAt inference the input to the next block is unavailable when the transfer must begin. The authors train a two-layer predictor with soft targets that give more probability to lower-error corrections. It uses the residual stream entering the current block to select the next block’s correction. The system fetches that set while the current block runs and adds each low-rank output to its quantized projection. [pp. 4–7](https://openreview.net/pdf?id=BhYm577QTB#page=4) · [p. 13](https://openreview.net/pdf?id=BhYm577QTB#page=13)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=BhYm577QTB",
+    "tmp/ptq_papers/BhYm577QTB.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

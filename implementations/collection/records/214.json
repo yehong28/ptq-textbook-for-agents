@@ -1,0 +1,15 @@
+{
+  "row": 214,
+  "id": "ylk9tGGim0",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "Q2F divides the vocabulary projection between a neural processing unit (NPU) and a CPU. In a model with tied embedding and output weights, the CPU already holds a higher-precision copy of the vocabulary rows. At every decoding step the NPU computes a low-bit score for every token. The CPU scans these scores, selects the top K and recomputes only their dot products with the final hidden state using its embedding table. Greedy decoding takes the best revised score. Sampling applies temperature and token filters within this candidate set.\n\nThe authors select four-bit rows by measuring each token’s squared two-bit logit error at each calibration position, weighting it by the original token probability and averaging across positions. This separable part of a Fisher approximation gives weight to plausible alternative tokens even if they never appear as labels. Remaining rows use two bits. An offline permutation groups rows of each precision together and updates the embedding table and tokenizer consistently.\n\nOptional fine-tuning minimizes divergence from the FP16 head’s distribution. Only the coarse head’s weights and scales change. The decoder, refinement table and precision assignment stay fixed. [pp. 3–7](https://openreview.net/pdf?id=ylk9tGGim0#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=ylk9tGGim0",
+    "tmp/ptq_papers/ylk9tGGim0.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

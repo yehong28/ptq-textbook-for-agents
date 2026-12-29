@@ -1,0 +1,14 @@
+{
+  "row": 61,
+  "id": "Q168",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "When a model spans several GPUs, a layer can spend time both multiplying matrices locally and communicating intermediate results. CoCoQuant estimates those costs from hardware throughput and bandwidth and measures the sensitivity of each operation to reduced precision. Its allocation selects bit widths for both activities, arranging neighboring operations so the communication and computation can share a low-precision format.\n\nThe revised execution order moves elementwise operations into the part of the computation where each device still holds a shard. Immediately after the local sum, normalization and expert routing consume higher-precision accumulators. The system then compresses the results for the collective operation that gathers the shards. The next matrix multiplication accepts the gathered data in that format. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/duanmu26a/duanmu26a.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/duanmu26a/duanmu26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/duanmu26a/duanmu26a.pdf"
+  ]
+}

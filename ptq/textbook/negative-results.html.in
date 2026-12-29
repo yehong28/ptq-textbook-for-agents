@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Negative results in quantization · Books I and II</title>
+<style>
+:root{--ink:#18333b;--sea:#006758;--dim:#50666b;--rust:#923b1f;--paper:#fffefa;--line:#cbd9d4;--ui:"Segoe UI",system-ui,sans-serif;--text:Cambria,Georgia,serif}
+*{box-sizing:border-box}
+body{margin:auto;width:min(1140px,92%);color:var(--ink);background:var(--paper);font:16px/1.48 var(--ui)}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--rust)}
+:focus-visible{outline:3px solid #da9e43;outline-offset:3px}
+.eyebrow,.source{font:650 12px/1.6 var(--ui);letter-spacing:.09em;text-transform:uppercase;color:var(--rust)}
+.eyebrow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:26px;padding-bottom:12px;border-bottom:2px solid var(--sea)}
+.eyebrow a{font-size:14px;letter-spacing:0;text-transform:none;font-weight:500}
+h1,h2{font-family:var(--text);font-weight:normal;line-height:1.09;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,62px);margin:30px 0 12px}
+header p{font:21px/1.45 var(--text);max-width:780px;margin:0 0 25px}
+nav{display:flex;align-items:center;flex-wrap:wrap;border-block:1px solid var(--line);padding:9px 0;gap:10px 18px}
+nav a{font-size:15px;text-decoration:none;color:var(--dim);font-weight:500;padding:7px 0;border-bottom:3px solid transparent}
+nav [aria-current=true]{color:var(--sea);font-weight:700;border-color:var(--sea)}
+input,select{font:15px var(--ui);padding:9px 12px;color:var(--ink);background:white;border:1px solid #98b0ab;border-radius:5px;min-width:0}
+select{margin-left:auto;max-width:100%}
+input{width:233px;max-width:100%}
+#status,footer{font-size:14px;color:var(--dim)}
+#status{margin:14px 0}
+article{display:grid;grid-template-columns:206px minmax(0,1fr);gap:4px 35px;padding:27px 0 30px;border-top:1px solid var(--line)}
+aside a{font-size:15px;display:block;margin-top:8px;line-height:1.4}
+article>div{max-width:780px}
+h2{margin:0 0 12px;font-size:clamp(23px,2.4vw,29px);line-height:1.17}
+article p{font:19px/1.52 var(--text);margin:.5em 0}
+@CASE_STYLE@
+#quotemode{display:flex;align-items:center;gap:8px;font:15px var(--ui);color:var(--sea);cursor:pointer}
+#quotemode[hidden]{display:none}
+#quotemode input{flex:none;width:17px;height:17px;margin:0;accent-color:var(--sea)}
+#quotemode{margin:6px 0 9px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0 12px}
+.compact article{padding:17px 0 11px}
+.compact .subtopic,.compact .test,.compact .evidence,.compact .result,.compact .comparison,.compact .setting{display:none}
+#guide{margin-top:14px;max-width:920px;font:15px/1.45 var(--ui);color:var(--dim)}
+#group{margin:8px 0;max-width:100%}
+.group{margin-top:12px;font:600 15px/1.4 var(--ui)}
+.running{font:18px/1.3 var(--text);margin:7px 0;color:var(--rust)}
+@media print{.running{display:none}}
+.return{display:block;margin:17px 0 0;font:14px/1.4 var(--ui)}
+@media print{.return{display:none}}
+#status{margin-right:auto}
+.toolbar{gap:0 22px}
+@media print{#guide,.toolbar,#overview{display:none}}
+.compact .review{margin-bottom:8px}
+#overview{margin:0 0 16px}
+#overview summary{color:var(--sea);font:600 15px/1.5 var(--ui);cursor:pointer}
+#overview table{border-collapse:collapse;width:100%;margin:10px 0;font:15px/1.4 var(--ui)}
+#overview th,#overview td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+#overview th{background:#eaf3ef}
+#overview td:first-child{width:17%;font-weight:600}
+#overview td:nth-child(2){width:22%}
+#overview td small{display:block;font:14px/1.4 var(--ui);color:var(--dim);margin-top:3px}
+#overview td:last-child{font:18px/1.4 var(--text)}
+@media screen and (max-width:730px){#overview tr{display:block;border-bottom:1px solid var(--line);padding:10px 0}#overview thead{display:none}#overview td,#overview td:first-child,#overview td:nth-child(2){display:block;width:100%;padding:2px 0;border:0}#overview td:first-child{font-size:13px;color:var(--rust)}#overview td small{display:inline;margin-left:10px}}
+@media print{#quotemode{display:none}}
+strong{color:var(--rust)}
+footer{border-top:1px solid var(--line);padding:17px 0 26px}
+@media(max-width:990px){select{margin-left:0}nav{gap:7px 14px}article{grid-template-columns:165px minmax(0,1fr);gap:20px}}
+@media(max-width:730px){article{grid-template-columns:1fr;gap:10px}aside a{font-size:14px;margin:4px 0}article p,header p{font-size:18px}.eyebrow{margin-top:16px}input{flex:1 1 140px}nav a{font-size:14px;padding:3px 0}.source{font-size:11px}}
+@media print{nav,.eyebrow a,footer{display:none}article{break-inside:avoid;display:block;padding:10pt 0}article p{font-size:11pt}h1{font-size:26pt}h2{font-size:16pt}aside a{margin:2pt 0 6pt}a{text-decoration:none}}
+</style>
+<body>
+<header>
+<div class="eyebrow"><span>LLM quantization &nbsp; / &nbsp; Books I and II</span><span><a href="post-training.html#negatives">Post-training</a> &nbsp; · &nbsp; <a href="qat-finetuning.html#negatives">Training and fine-tuning</a></span></div>
+<h1>Negative results in quantization</h1>
+<p id="intro">When does a promising idea stop working? Each case pairs a reported result with a comparison that could change which method you choose.</p>
+</header>
+<nav aria-label="Filter cases">
+<a href="#all">All cases</a><a href="#icml">ICML</a><a href="#neurips">NeurIPS</a><a href="#iclr">ICLR reviews</a><a href="#emnlp">EMNLP</a><a href="#preprint">Preprint</a>
+<select id="book" aria-label="Choose a book"><option value="">Both books</option><option value="I">I · Post-training</option><option value="II">II · QAT and fine-tuning</option></select>
+<input type="search" id="search" placeholder="Search method, test or year" aria-label="Search cases">
+</nav>
+<div id="guide" hidden>These studies follow each idea from the reason to try it through the experiments and the review discussion. We chose the primary and secondary benchmarks from the papers. Weight estimates exclude overhead. The highlighted excerpts link to the original reviews.</div>
+<div class="toolbar"><div id="status" role="status"></div><select id="group" aria-label="Primary benchmark group" hidden></select><label id="quotemode" hidden><input type="checkbox" id="compact">Show just the idea and the review</label></div>
+<details id="overview" hidden><summary>Compare findings by benchmark</summary>
+<table><thead><tr><th scope="col">Primary benchmark</th><th scope="col">Idea and model</th><th scope="col">What changed the conclusion?</th></tr></thead><tbody></tbody></table></details>
+<main></main>
+<footer>One paper can inform several cases. The experiments come from the linked studies. Each reviewer excerpt links to its OpenReview note. Highlighting is editorial. <a href="https://huggingface.co/datasets/nielsr/iclr-2027-reviews/tree/9327bcfeb5c759588e93a604557e80a186d9e612">Review archive</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+<script>
+const cases=@CASES@;
+const $=s=>document.querySelector(s),tabs=[...document.querySelectorAll('nav a')];
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const inline=s=>esc(s).replace(/\[([^\]]+)\]\((https:\/\/[^)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>');
+const norm=s=>s.normalize('NFKD').toLowerCase().replace(/[\u2010-\u2015]/g,'-');
+@CASE_RENDERER@
+const intro=$('#intro').textContent;
+$('#group').innerHTML='<option value="">All primary benchmarks</option>'+[...new Set(cases.map(x=>caseGroup(x.body)).filter(Boolean))].sort().map(g=>'<option>'+esc(g)+'</option>').join('');
+function render(){
+ const key=tabs.find(a=>a.hash===location.hash.split('/')[0])||tabs[0];
+ for(const a of tabs)a.setAttribute('aria-current',String(a===key));
+ const v=key.hash.slice(1),b=$('#book').value,words=norm($('#search').value.trim()).split(/\s+/);
+ $('#quotemode').hidden=v!=='iclr';
+ $('#group').hidden=$('#guide').hidden=v!=='iclr';
+ const group=v==='iclr'?$('#group').value:'';
+ $('main').classList.toggle('compact',v==='iclr'&&$('#compact').checked);
+ $('#intro').textContent=v==='iclr'?'When two experiments seem to disagree, which one would you trust? A model that has learned to predict prose again can still fail to copy an eight-digit code.':intro;
+ const order=['icml','neurips','iclr','emnlp','preprint'];
+ const venue=x=>x.venue.split(' ')[0].toLowerCase();
+ const list=cases.filter(x=>(v==='all'||venue(x)===v)&&(!b||x.volume===b)&&(!group||caseGroup(x.body)===group)&&words.every(w=>norm([x.venue,x.title,x.label,x.body,x.brief?.method,x.brief?.model].join(' ')).includes(w)));
+ // Lead with scale, transfer and deployment failures in the cross-venue reading path.
+ const lead=['saxena25b.html','0d781fa5f639bf2caf728a68e9678362','9a16935bf54c4af233e25d998b7f4a2c','zhang26eq.html'];
+ function priority(x){
+   const i=lead.findIndex(s=>x.body.includes(s));
+   return i<0?lead.length+order.indexOf(venue(x)):i;
+ }
+ if(v==='all')list.sort((x,y)=>priority(x)-priority(y));
+ $('#status').textContent=list.length ? list.length+' of '+cases.length+' cases · '+(v==='all'?'ICML and NeurIPS first':'Grouped by book and chapter') : 'No matching cases. Try clearing the search or choosing both books.';
+ $('#overview').hidden=v!=='iclr'||!list.length;
+ const rows=v==='iclr'?list.map(x=>x.brief).filter(Boolean):[];
+ rows.sort((a,b)=>a.group.localeCompare(b.group)||a.method.localeCompare(b.method));
+ $('#overview tbody').innerHTML=rows.map(t=>'<tr><td>'+esc(t.group)+'</td><td><a href="#iclr/'+t.forum+'">'+esc(t.method)+'</a><small>'+esc(t.model)+'</small></td><td>'+esc(t.finding)+'</td></tr>').join('');
+ $('main').innerHTML=list.map(x=>'<article'+(x.brief?' id="iclr/'+x.brief.forum+'"':'')+'><aside><div class="source">'+esc(x.venue)+'</div>'+(caseGroup(x.body)?'<div class="group">'+esc(caseGroup(x.body))+'</div>'+ (x.brief?'<div class="running">'+esc(x.brief.method)+'</div>':''):'')+'<a href="'+x.folder+'.html#negatives/'+x.chapter+'">Book '+x.volume+' · '+x.chapter+'. '+esc(x.title)+'</a>'+(v==='iclr'?'<a class="return" href="#iclr">↑ All ICLR cases</a>':'')+'</aside><div><h2>'+esc(x.label)+'</h2>'+caseBody(x.body)+'</div></article>').join('');
+}
+function navigate(){
+ render();
+ const id=location.hash.slice(1);
+ if(id.startsWith('iclr/'))document.getElementById(id)?.scrollIntoView();
+ else window.scrollTo(0,0);
+}
+$('main').addEventListener('click',e=>{
+ if(e.target.closest('.return')){
+   $('#group').value=$('#book').value=$('#search').value='';
+   $('#overview').open=true;
+   if(location.hash==='#iclr'){render();window.scrollTo(0,0)}
+ }
+});
+addEventListener('hashchange',navigate);
+$('#book').addEventListener('change',render);
+$('#group').addEventListener('change',render);
+$('#compact').addEventListener('change',render);
+$('#search').addEventListener('input',render);
+navigate();
+</script>
+</body></html>

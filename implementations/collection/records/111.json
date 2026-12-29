@@ -1,0 +1,18 @@
+{
+  "row": 111,
+  "id": "Q070",
+  "repo": "https://github.com/Aaronhuang-778/BiLLM",
+  "revision": "dc137ebbf62d4b31e8a82ba6bf9e18a51a298dcb",
+  "checkout": "ptq/codebases/BiLLM",
+  "status": "local-code",
+  "evidence": "https://github.com/Aaronhuang-778/BiLLM/blob/dc137ebbf62d4b31e8a82ba6bf9e18a51a298dcb/README.md",
+  "method": "BiLLM allocates a second residual sign approximation to selected salient weights. The ordinary weights receive one sign approximation, with separate fits for the central mass and the tails. Each group has its own fitted offset and amplitude, so the decoded values depend on the mask as well as the sign. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v235/main/assets/huang24q/huang24q.pdf#page=4).\n\n`high_order_residual` subtracts the reconstruction accumulated so far, masks nonmembers out of the row statistics and computes the residual mean. It adds the mean plus the sign of the centered residual times its mean absolute deviation. Repeating that procedure fits the second order to the remaining error. Empty groups contribute zero, and an exactly centered value has `torch.sign` equal to zero. [Implementation](https://github.com/Aaronhuang-778/BiLLM/blob/dc137ebbf62d4b31e8a82ba6bf9e18a51a298dcb/binary.py#L16-L37).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/huang24q/huang24q.pdf#page=4",
+    "https://github.com/Aaronhuang-778/BiLLM/blob/dc137ebbf62d4b31e8a82ba6bf9e18a51a298dcb/binary.py#L16-L37",
+    "https://github.com/Aaronhuang-778/BiLLM",
+    "data/quant_conferences/070.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

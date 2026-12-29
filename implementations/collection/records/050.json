@@ -1,0 +1,14 @@
+{
+  "row": 50,
+  "id": "Q186",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The anonymously named GSRQ repository describes two figure reproductions. Authorship and a full KV-cache implementation remain unverified.",
+  "method": "Vector quantization replaces a cached vector with a representative learned from a cluster of examples. GSRQ separates how long a vector is from which direction it points when fitting those representatives. It then subtracts the chosen approximation and applies another codebook to the remaining error. The stored sequence of code indices describes the sum of those corrections.\n\nThe codebook fit assigns different weights to tokens according to the gradient of the language-model loss with respect to each vector. The algorithm scales the gradient norms relative to their sample median and takes the logarithm of one plus the result. The same token weights apply to each successive residual, so the initial sensitivity measurement influences every code assigned to a vector. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bf/kim26bf.pdf#page=1)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bf/kim26bf.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/kim26bf/kim26bf.pdf"
+  ]
+}

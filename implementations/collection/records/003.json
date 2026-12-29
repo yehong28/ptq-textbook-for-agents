@@ -1,0 +1,23 @@
+{
+  "row": 3,
+  "id": "Q249",
+  "repo": "https://github.com/yy9301/ProjQ",
+  "revision": "ddbdbaf1121d69129d2a0078079283fe60d4b6ac",
+  "checkout": "ptq/codebases/git-clones/yy9301/ProjQ/ddbdbaf1121d69129d2a0078079283fe60d4b6ac",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bs/yu26bs.pdf",
+  "method": "A low-rank adapter can change a layer’s output in a limited set of directions. ProjQ estimates such a subspace from the layer’s output error and updates the quantized weights to reduce the error outside it. The procedure alternates these steps, then initializes the adapter to compensate for the part of the error that remains inside the selected subspace.\n\nThe residual used for subspace selection is the difference between original and rounded weights multiplied by calibration activations. The authors take a truncated singular value decomposition of that product and build a projection from its leading right singular vectors. Holding the projection fixed, they remove the corresponding directions from the calibration inputs and solve the next discrete weight update on these projected inputs. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bs/yu26bs.pdf#page=1)\n\n**Implementation.** `ProjQ_GPTQ` obtains the right singular vectors of the calibration-output residual `(W−Q)Xᵀ`. Their projector acts on sample coordinates. Multiplying the calibration inputs by its complement produces a new Hessian for GPTQ. The loop measures both projected loss and full output loss, which makes clear what the discrete weights are charged for and what the adapter may recover. [Source lines](https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L660-L704) The [initial call](https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L629-L651) and the projected solves reuse a working matrix. With no permutation, [cross-block compensation](https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L874-L885) can change its trailing columns in place. The next residual can therefore be measured against already modified weights.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bs/yu26bs.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yu26bs/yu26bs.pdf",
+    "https://github.com/yy9301/ProjQ",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L660-L704",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L666-L682",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L686-L700",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L703-L733",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L629-L651",
+    "https://github.com/yy9301/ProjQ/blob/ddbdbaf1121d69129d2a0078079283fe60d4b6ac/gptqmodel/quantization/projq_gptq.py#L874-L885"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

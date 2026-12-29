@@ -1,0 +1,30 @@
+# Rate-Adaptive Quantization — A Multi-Rate Codebook Adaptation for Vector Quantized Models
+
+Coverage | Paper: pp. 1–27 of 27 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 4/4 | Discussion: all 11 author replies and 2 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=hXmKg7K1if#page=1) · [ICLR 2026 discussion](https://openreview.net/forum?id=hXmKg7K1if) · [Chair](https://openreview.net/forum?id=hXmKg7K1if&noteId=GkjR8aVlmy) · [Reject](https://openreview.net/forum?id=hXmKg7K1if&noteId=0azVx3oXkD)
+
+## When a chair’s objection targets a different information flow
+
+Rate-Adaptive Quantization aims to support several rates with one image encoder and decoder. In §3.1, an LSTM reads a base embedding table and emits a requested number of vectors. During training, it alternates between base vectors and its own outputs for the first twice-base-length positions, then uses only its outputs. Equation 5 jointly trains this generator with the underlying model across sampled sizes. Section 3.2 and Appendix A.2 describe a separate post-hoc clustering route, with sensitive initialization when expanding. On CelebA from 128 to 2,048 entries, Table 17 reports 27.91 dB for learned generation, 22.77 for post-hoc adaptation and 28.26 for a dedicated model.
+
+[BnV4](https://openreview.net/forum?id=hXmKg7K1if&noteId=wfopkkbtVf) argues the generated codebook cannot create information after training and [presses the point](https://openreview.net/forum?id=hXmKg7K1if&noteId=L16pfoVvGD). The [chair](https://openreview.net/forum?id=hXmKg7K1if&noteId=GkjR8aVlmy) agrees on data processing grounds. The [authors](https://openreview.net/forum?id=hXmKg7K1if&noteId=UZqMU2az5s) correctly include the generator in the stored information. Both sides leave a simpler distinction underdeveloped. In Equation 1 **the input itself selects a fresh index** using the requested table. A shared deterministic rule can generate a four-level grid. A new measurement with four possible source values can then send two bits using that grid, even if the original grid had two levels. If only a previously transmitted one-bit index survives, the finer distinctions cannot be recovered. Rate selection before encoding and retrospective enhancement of an existing stream require different evidence.
+
+The [first answer](https://openreview.net/forum?id=hXmKg7K1if&noteId=HCJZflog83) explicitly limits the learned model to the trained size range. Compare genuine held-out rates separately. BnV4’s complaint about missing generation experiments overlooks Tables 10–11 with PixelCNN and minGPT, identified in the [second answer](https://openreview.net/forum?id=hXmKg7K1if&noteId=6dV51PoGiZ). The [single-index argument](https://openreview.net/forum?id=hXmKg7K1if&noteId=3XGZCzIIxf) explains a design benefit over residual VQ without quantifying it against a variable-stage competitor.
+
+## The inexpensive control may already fit
+
+[CdVo](https://openreview.net/forum?id=hXmKg7K1if&noteId=sZ9RuZxz5B) notices differences in metrics, resolution and checkpoint availability. The [protocol](https://openreview.net/forum?id=hXmKg7K1if&noteId=uppnV38v06) and [new SimVQ results](https://openreview.net/forum?id=hXmKg7K1if&noteId=ZG5UsDyZGn) support within-backbone comparisons. As the [follow-up](https://openreview.net/forum?id=hXmKg7K1if&noteId=CsOh9jlB4v) stresses, the stronger control is switching between learned tables with one shared encoder and decoder. The authors [object to storage](https://openreview.net/forum?id=hXmKg7K1if&noteId=HF8sk6YYqY) and [reiterate that concern](https://openreview.net/forum?id=hXmKg7K1if&noteId=KjsimycPOA). Yet Table 4’s seven CIFAR sizes sum to 2,032 vectors of dimension 64, just 130,048 parameters versus 263,700 for the generator alone. This comparison covers seven discrete rates. A much denser menu could reverse the calculation.
+
+[FBj6](https://openreview.net/forum?id=hXmKg7K1if&noteId=3pClLE9mkb) elicits [the schedule, kernel and convergence details](https://openreview.net/forum?id=hXmKg7K1if&noteId=75SFCw3ocm). At similar epochs Table 7’s adaptive model costs 514.97 seconds per epoch versus 58.16 for all three fixed-rate runs combined. Table 9’s cached setup cost is separate. [1QeA](https://openreview.net/forum?id=hXmKg7K1if&noteId=2tCTI5KiqZ) asks about geometry and tiny tables. The [manifold explanation](https://openreview.net/forum?id=hXmKg7K1if&noteId=muCtGCHp6e) remains a hypothesis. The [trade-off reply](https://openreview.net/forum?id=hXmKg7K1if&noteId=D7SKzSDDT3) concedes a single small target can favor specialization. Measure actual coded bytes, distortion and switch frequency to identify where the generator pays off.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [CdVo](https://openreview.net/forum?id=hXmKg7K1if&noteId=sZ9RuZxz5B) | 80 | substantive | Checks what pretrained weights were available, challenges the cost explanation after new results and specifies the shared-backbone alternative. Common data across all architectures is less critical for within-model effects. |
+| [1QeA](https://openreview.net/forum?id=hXmKg7K1if&noteId=2tCTI5KiqZ) | 60 | mixed | Isolates the small-table failure and asks for a geometric explanation. Infers semantic consistency from reconstruction and generation alone. |
+| [BnV4](https://openreview.net/forum?id=hXmKg7K1if&noteId=wfopkkbtVf) | 70 | mixed | Secures a meaningful concession about extrapolation and returns to the data flow. Conflates information in a shared table with information in freshly assigned indices. |
+| [FBj6](https://openreview.net/forum?id=hXmKg7K1if&noteId=3pClLE9mkb) | 60 | substantive | Connects Table 7 to time to convergence and obtains concrete kernel and decay choices. Treats the forcing ratio as globally fixed. |
+
+<!-- checked pages=1-27 reviews=all discussion=all -->

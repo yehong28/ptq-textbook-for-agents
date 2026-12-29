@@ -1,0 +1,14 @@
+{
+  "row": 47,
+  "id": "XBZnOHUDxC",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "A project labeled hayatequant-repro surfaced in repository search. Its attribution to the authors remains unresolved.",
+  "method": "HayateQuant encodes pairs of coordinates from a rotated, normalized key or value. At three bits per coordinate, for example, one pair can select any of 64 two-dimensional points. The authors fit these points offline by Lloyd iterations on synthetic samples from a projected sphere or a Gaussian approximation. The same codebooks serve different models. At up to two bits they use a dense random orthogonal transform. At higher rates they combine a signed Hadamard transform and independent rotations of small blocks into one matrix offline.\n\nFor each incoming pair, a grid lookup returns a shortlist of codewords. Clipping affects the lookup address only. Distances to the candidates use the original pair. One scale then adjusts the concatenated codewords for the whole head vector. Keys preserve the original norm before scale rounding. For values the encoder fits a least-squares scale, reassigns codes with that scale and fits it once more. [Manuscript](https://openreview.net/pdf?id=XBZnOHUDxC#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=XBZnOHUDxC#page=3",
+    "https://openreview.net/pdf?id=XBZnOHUDxC"
+  ]
+}

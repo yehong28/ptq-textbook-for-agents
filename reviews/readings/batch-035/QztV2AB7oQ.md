@@ -1,0 +1,34 @@
+# Fidelity Is Not Selection: Low-Bit Optimizer States Across Codebooks and Bit Widths
+Coverage | Paper: archived extracted text pp. 1–24 of 24 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 8 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=QztV2AB7oQ) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=QztV2AB7oQ&noteId=SMeIXSUgIZ)
+
+## A selection test that can fail even when the numerical ranking reproduces
+
+[Sections 2–3](https://openreview.net/pdf?id=QztV2AB7oQ#page=2) ask which representation to use for Adam's two moments before paying for training. The authors score one update against the exact optimizer on a reference trajectory. Plain stores the first moment directly. Pre divides it by a denominator using the exact second moment before quantization, post uses its quantized counterpart. Both decode with the quantized second moment. The experiment simulates low-bit states in fp32. It commits to a choice, then trains every candidate with matched seed and data order. There are two endpoints. Lowest validation loss gives an ordinal rank. A material cost relative to plain must also clear 0.01 nats plus a control buffer, subject to an identity and arithmetic-order qualification test.
+
+[Table 1](https://openreview.net/pdf?id=QztV2AB7oQ#page=4) and [Tables 5–9](https://openreview.net/pdf?id=QztV2AB7oQ#page=16) show why both endpoints matter. At 130M, 4,000 steps, 3+3 bits and learning rate 0.0007, pre always minimizes the update error. Over twelve paired units pre trains best under uniform U, middle under floating F and never best under dynamic-exponent N. Under N all six first-set losses exceed plain materially but several second-set outcomes remain unresolved. At 4+4 bits the material penalty disappears. Counting other learning rates as fresh independent seeds would overstate replication.
+
+[Tables 10–11](https://openreview.net/pdf?id=QztV2AB7oQ#page=19) and [Appendix D](https://openreview.net/pdf?id=QztV2AB7oQ#page=20) separate quality and stability. Changing N's block scale from absolute to signed maximum removes every measured excursion in paired tests at 350M (18/18 to zero) and 1B (12/12 to zero). At 1B all six quality controls fail. At 350M a different idempotent scale still leaves 3/6 post runs unstable. Re-encoding shows greatest extra decay for plain, against the proposed mechanism for pre's penalty. Neither a stable rank nor this diagnostic identifies the causal feature.
+
+## What the reviews changed
+
+[Jn2B](https://openreview.net/forum?id=QztV2AB7oQ&noteId=Ihh964Nsmx) found competing names, late definitions, an unclear abstract and a bit-width claim resting on one small exception. They suspected AI writing. [Page 10](https://openreview.net/pdf?id=QztV2AB7oQ#page=10) discloses language help, with scientific content attributed to the authors. The [presentation reply](https://openreview.net/forum?id=QztV2AB7oQ&noteId=Ln988uvVnI) describes a rewrite. More important, the [width test](https://openreview.net/forum?id=QztV2AB7oQ&noteId=HncFves3gP) keeps seven bits total. Under N, pre loses to plain by 0.015–0.034 nats in all six 3+4 units and beats it by 0.009–0.019 in the same 4+3 comparison. On another 4+4 set post still wins four tiny rank differences. Thus first-moment precision locates a threshold in this regime.
+
+[Vu4Y](https://openreview.net/forum?id=QztV2AB7oQ&noteId=YniX0Y8p9T) wanted actionable prediction, a better quantizer and extension to vectors. The [authors](https://openreview.net/forum?id=QztV2AB7oQ&noteId=BC8Zhuyydn) report that 4+3 beats 3+4 for every representation under U and N. Their [scope reply](https://openreview.net/forum?id=QztV2AB7oQ&noteId=RKmLe1RvLY) limits this to scalar methods and proposes checking stability and revalidating any changed setting. No general selector follows.
+
+[EcxR](https://openreview.net/forum?id=QztV2AB7oQ&noteId=uL83fxb6zB) challenged the short horizon, scale mechanism, development cost and mixing norm with direction. The praise for a named stochastic-rounding innovation appears misplaced. The [40,000-step rerun](https://openreview.net/forum?id=QztV2AB7oQ&noteId=oFiDSTWRAv) makes pre best in all six U and five F units. The N verdict becomes inconclusive and every N run shows excursions. The [decomposition](https://openreview.net/forum?id=QztV2AB7oQ&noteId=GQxk1tpCSu) assigns at most 1.5% of squared 3-bit error to magnitude. Direction always agrees with aggregate selection. This rules out a hidden directional winner on these probes but leaves trajectory-dependent step sizes open. The [revision summary](https://openreview.net/forum?id=QztV2AB7oQ&noteId=9IoJvvqhfX) and reply numbers are separate from the archived manuscript.
+
+## Textbook consequence
+
+[Appendix E](https://openreview.net/pdf?id=QztV2AB7oQ#page=22) shows that beating a default and picking the best option require different evidence. In external SOLO at 40,000 steps the error rule improves on the shorter-budget default six times but wins once. A quarter-training pilot wins six, as does a retrospective target-budget development choice. The [cost reply](https://openreview.net/forum?id=QztV2AB7oQ&noteId=ud768bXtv5) counts 4.71 A100-hours for codec development, 0.03 per error selection and 0.694 per pilot. The codec pilot uses the development choice as fallback. Its quoted incremental cost cannot establish a standalone one-off policy unless the fallback is already available. The [chair](https://openreview.net/forum?id=QztV2AB7oQ&noteId=WcZjPhFbHG) credits the locked test but finds prevalence and actionable guidance limited. For PTQ, re-run the selection experiment against a fixed recipe learned at the target budget and charge its construction once per actual reuse group. This paper directly tests optimizer states. Transfer to inference codecs remains a hypothesis.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [Jn2B](https://openreview.net/forum?id=QztV2AB7oQ&noteId=Ihh964Nsmx) | 60 | substantive | Pinpoints the narrow 4+4 exception and specific definition gaps. The AI concern addresses the paper and provides no independent provenance evidence for the review. |
+| [Vu4Y](https://openreview.net/forum?id=QztV2AB7oQ&noteId=YniX0Y8p9T) | 50 | mixed | Separates vector methods from the scalar tests but requests several new methods without a falsifiable choice among them. |
+| [EcxR](https://openreview.net/forum?id=QztV2AB7oQ&noteId=uL83fxb6zB) | 60 | substantive | Derives a testable norm-versus-direction question from the advantage over AdamW and specifies a budget rerun. The unrelated rounding claim weakens confidence in attribution. |
+
+<!-- checked pages=1-24 reviews=all discussion=all -->

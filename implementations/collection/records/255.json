@@ -1,0 +1,25 @@
+{
+  "row": 255,
+  "id": "LWMS4pk2vK",
+  "repo": "https://github.com/shadowpa0327/Palu",
+  "revision": "bb22666e2ef96707e8dd21d93fc00146c2e0d615",
+  "checkout": "ptq/codebases/git-clones/shadowpa0327/Palu/bb22666e2ef96707e8dd21d93fc00146c2e0d615",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=LWMS4pk2vK#page=1",
+  "method": "Palu factors the learned key and value projections before inference and caches the intermediate coordinates for each token. The first factor maps the hidden state to a lower dimension and the second expands it into the original head coordinates. Factoring each head separately precludes sharing a direction across heads. A joint decomposition over all heads permits sharing but makes every head read the entire latent. By default, Palu applies a truncated singular value decomposition to groups of four heads. Its optional rank search assigns more dimensions to matrices with higher summed Fisher information.\n\nThe value expansion is linear, so the authors combine it with the output projection offline. Attention can then sum low-dimensional values directly. The analogous fusion into the query projection requires care for keys. With rotary position embeddings each position needs a different rotation between key expansion and scoring. A fused kernel reconstructs keys in shared memory, applies the rotation and computes the scores.\n\nLeading singular directions can dominate the range of a token’s latent. Before asymmetric integer quantization, the authors multiply the first factor by a Walsh–Hadamard matrix and the second by its transpose. They cancel before rounding, while each cached coordinate now mixes directions with different magnitudes. [pp. 4–7](https://openreview.net/pdf?id=LWMS4pk2vK#page=4)\n\n**Released implementation.** `compress_model_whiten` first gathers scales using the model, tokenizer and calibration settings. It then looks up each selected projection, builds a `HeadwiseLowRankModule` from the original linear map and the individual head ranks, and replaces the original child module. The rank allocation and the activation-derived whitening factors are separate inputs to conversion. [palu/decomposition.py, lines 193–226](https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/palu/decomposition.py#L193-L226)",
+  "sources": [
+    "https://openreview.net/pdf?id=LWMS4pk2vK",
+    "tmp/ptq_papers/LWMS4pk2vK.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/shadowpa0327/Palu",
+    "https://openreview.net/pdf?id=LWMS4pk2vK#page=1",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/palu/decomposition.py#L193-L226",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/compress.py#L16-L26",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/compress.py#L122-L128",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/palu/model/modules/svd_linear.py#L6-L34",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/palu/model/modules/svd_linear.py#L171-L204",
+    "https://github.com/shadowpa0327/Palu/blob/bb22666e2ef96707e8dd21d93fc00146c2e0d615/palu/model/modules/svd_linear.py#L84-L139"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

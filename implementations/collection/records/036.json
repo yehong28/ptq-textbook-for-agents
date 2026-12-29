@@ -1,0 +1,21 @@
+{
+  "row": 36,
+  "id": "Q477",
+  "repo": "https://github.com/Heliulu/LiftQuant",
+  "revision": "72b3875c770e4579639931fed89dc95e4067edac",
+  "checkout": "ptq/codebases/git-clones/Heliulu/LiftQuant/72b3875c770e4579639931fed89dc95e4067edac",
+  "status": "local-code",
+  "evidence": "https://github.com/Heliulu/LiftQuant",
+  "method": "LiftQuant represents a block of d weights by D signs. A learned linear map projects a sign vector back into the original d dimensions. For example, 24 signs for ten weights cost 2.4 bits per weight before scales and transforms. The authors initialize the map with orthonormal rows and train it on standard Gaussian samples to minimize distance to the nearest projected sign vector. A pseudoinverse and auxiliary signs yield candidates for local search, whose cost grows exponentially with the difference between the dimensions.\n\nTo prepare actual weights, each layer learns two diagonal scalings around a Kronecker product of two mixing matrices. Fitting uses a uniform proxy quantizer and minimizes output error after inverting the transform. The authors then encode standardized weight blocks by searching the projected sign vectors. At inference the projection and inverse transform act together on activations before multiplication by the binary weights and output scaling. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26z/he26z.pdf#page=3)\n\n**Implementation.** `benchmark_mse_scalar` forms the projected binary grid as `Y @ M.T` and finds exact nearest neighbors for Gaussian test vectors. During training, a soft minimum over squared distances supplies gradients to the projection matrix `M` under Adam. This stage learns the grid offline from synthetic vectors; it is distinct from fitting an LLM weight block to that grid. [Source lines](https://github.com/Heliulu/LiftQuant/blob/72b3875c770e4579639931fed89dc95e4067edac/lattice_generator.py#L30-L81)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26z/he26z.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26z/he26z.pdf",
+    "https://github.com/Heliulu/LiftQuant",
+    "https://github.com/Heliulu/LiftQuant/blob/72b3875c770e4579639931fed89dc95e4067edac/lattice_generator.py#L30-L81",
+    "https://github.com/Heliulu/LiftQuant/blob/72b3875c770e4579639931fed89dc95e4067edac/quantize/tmplinear.py#L134-L167",
+    "https://github.com/Heliulu/LiftQuant/blob/72b3875c770e4579639931fed89dc95e4067edac/quantize/tmplinear.py#L217-L266",
+    "https://github.com/Heliulu/LiftQuant/blob/72b3875c770e4579639931fed89dc95e4067edac/quantize/tmplinear.py#L168-L196"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

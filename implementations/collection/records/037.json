@@ -1,0 +1,21 @@
+{
+  "row": 37,
+  "id": "Q159",
+  "repo": "https://github.com/ChenMnZ/INT_vs_FP",
+  "revision": "cc9a2d174e495b81c04f72246140eab26ab8a57c",
+  "checkout": "ptq/codebases/git-clones/ChenMnZ/INT_vs_FP/cc9a2d174e495b81c04f72246140eab26ab8a57c",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26fa/chen26fa.pdf",
+  "method": "The 256 codes of a signed eight-bit integer usually run from −128 to 127. Since zero occupies one code, the two sides of the range differ by one level. The paper examines the effect of that extra negative level on gradients during training, especially when many small groups each choose their own scale.\n\nIn the symmetric version the final clamp uses a lower bound equal to the negative of the upper bound. The most negative representable result then has the same magnitude as the most positive one even if the division used before rounding slightly exceeds the nominal range. The scale calculation still uses the maximum absolute input within each group. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26fa/chen26fa.pdf#page=1)\n\n**Implementation.** `fp_quant` supports several power-of-two scale choices, including floor, ceiling, nearest exponent and an OCP-style rule from the block maximum. Another route quantizes the scales to E4M3 under a tensor-level scale. Consequently comparisons labeled with the same data format can implement different grids if their scale policies differ. [Source lines](https://github.com/ChenMnZ/INT_vs_FP/blob/cc9a2d174e495b81c04f72246140eab26ab8a57c/quant/quant_func.py#L48-L74)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26fa/chen26fa.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26fa/chen26fa.pdf",
+    "https://github.com/ChenMnZ/INT_vs_FP",
+    "https://github.com/ChenMnZ/INT_vs_FP/blob/cc9a2d174e495b81c04f72246140eab26ab8a57c/quant/quant_func.py#L48-L74",
+    "https://github.com/ChenMnZ/INT_vs_FP/blob/cc9a2d174e495b81c04f72246140eab26ab8a57c/quant/quant_func.py#L132-L160",
+    "https://github.com/ChenMnZ/INT_vs_FP/blob/cc9a2d174e495b81c04f72246140eab26ab8a57c/quant/quant_func.py#L161-L192",
+    "https://github.com/ChenMnZ/INT_vs_FP/blob/cc9a2d174e495b81c04f72246140eab26ab8a57c/cal_qsnr.py#L13-L34"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

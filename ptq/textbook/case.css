@@ -1,0 +1,37 @@
+.review{border-left:4px solid #b37810;background:#fff8e5;padding:14px 19px;margin:16px 0;break-inside:avoid;color:#203337}
+.review div{font:21px/1.45 Cambria,Georgia,serif}
+.review mark{background:#ffe293;color:inherit;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.review mark strong{font-weight:bold;color:#2b270f}
+.review cite,.evidence{display:block;font:14px/1.48 "Segoe UI",system-ui,sans-serif;margin-top:8px;color:#555a58}
+.review cite a{font-weight:600}
+.evidence{margin-top:12px}
+.case .test,article .test{border-left:3px solid var(--line);padding-left:15px;margin:14px 0 0;color:#294249}
+.case p.result strong,article p.result strong{color:var(--ink)}
+.case{padding:22px 0}
+.case h3{font-weight:600}
+.paper-title{margin:6px 0 13px;font:15px/1.42 "Segoe UI",system-ui,sans-serif}
+.paper-title a{color:var(--dim)}
+.setting{display:grid;grid-template-columns:148px minmax(0,1fr);gap:14px;padding:10px 0;border-top:1px solid var(--line);font:17px/1.43 Cambria,Georgia,serif}
+.setting b{font:600 14px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--accent,var(--sea))}
+.case .idea,article .idea{margin-bottom:19px}
+.comparison{max-width:100%;overflow-x:auto;margin:17px 0 13px;break-inside:avoid}
+.comparison table{width:100%;border-collapse:collapse;font:15px/1.4 "Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.comparison td,.comparison th{padding:8px 9px;text-align:right;border-bottom:1px solid var(--line)}
+.comparison thead{background:#eaf3ef;color:#154d43}
+.comparison th:first-child{text-align:left}
+.comparison tbody th{font-weight:500}
+@media screen and (max-width:700px){.setting{display:block;padding:8px 0;font-size:17px}.setting b{display:block;margin:0 0 2px;font-size:13px}.comparison table{font-size:13px}.comparison td,.comparison th{padding:7px 5px}.paper-title{font-size:14px}}
+@media print{.paper-title{font-size:9pt;line-height:1.33;margin:4pt 0 9pt}.setting{display:grid;grid-template-columns:86pt minmax(0,1fr);gap:8pt;font-size:10.8pt;line-height:1.29;padding:5.5pt 0}.setting b{font-size:8.5pt;line-height:1.5}.comparison{margin:8pt 0;overflow:visible}.comparison table{font-size:9.6pt;line-height:1.26}.comparison td,.comparison th{padding:4.5pt 6pt}article .idea{margin-bottom:9pt}}
+@media screen and (max-width:700px){.review{padding:12px 14px}.review div{font-size:19px}.review cite,.evidence{font-size:13px}}
+@media print{.review{print-color-adjust:exact;background:#fff9e9;border-left-width:2pt;padding:5pt 9pt;margin:6pt 0}.review div{font-size:11.5pt;line-height:1.3}.review cite,.evidence{margin-top:4pt;font-size:8.7pt;line-height:1.3}}
+
+article .subtopic,.case .subtopic{font:600 22px/1.22 Cambria,Georgia,serif;letter-spacing:0;text-transform:none;margin:1.25em 0 .48em;color:var(--accent,var(--sea));break-after:avoid}
+@media screen{
+  article:has(.review)>div{max-width:730px}
+  article:has(.review) p,.case:has(.review) p{font:20px/1.57 Cambria,Georgia,serif;margin:0.84em 0}
+  article:has(.review) aside{align-self:start}
+  .case .review,article .review{margin:1.45em 0}
+}
+@media screen and (min-width:991px){article:has(.review) aside{position:sticky;top:16px}}
+@media screen and (max-width:730px){article:has(.review) p,.case:has(.review) p{font-size:18px;line-height:1.53}}
+@media print{article:has(.review){break-inside:auto}article .setting{break-inside:avoid}article p{orphans:3;widows:3}}

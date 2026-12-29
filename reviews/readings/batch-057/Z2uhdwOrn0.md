@@ -1,0 +1,32 @@
+# SPARQ — Outlier-free SpeechLM with Fast Adaptation and Robust Quantization
+
+Coverage | Paper: pp. 1–23 of 23 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 4/4 | Discussion: all 17 author replies and 4 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=Z2uhdwOrn0#page=1) · [ICLR 2025 discussion](https://openreview.net/forum?id=Z2uhdwOrn0) · [Chair](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=RN4I5wXnVd) · [Reject](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=QPfaYo5ukV)
+
+## Which function does the explanation describe?
+
+SpARQ adapts text-only OPT models to joint speech and text sequences. It replaces attention softmax before training, then evaluates low-rank adaptation and post-training quantization (PTQ) in separate experiments. The attraction is being able to retain pretrained weights and improve robustness to both interventions. The main PTQ result starts from full-rank fine-tuning of a changed architecture (§4.1, p. 6).
+
+[RFsE](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=FivsUSfR9V) asks for a definition, an argument for Eq. 3.2 and a direct measurement independent of downstream scores. The [definition](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=ubRfTcU8h0) concerns low-information tokens with disproportionate influence. The [measurements](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=n0o85ytQwi) include lower maximum activation norms and kurtosis (Fig. 3, Appendix F). Those statistics leave the information content of affected tokens unknown.
+
+The [argument](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=tHZHPLc2wg) says sending all scores to large negative values lets attention mass vanish. Check the exact function on p. 5. If m is the row maximum and Z is the sum of exp(score − m), at least one exponential is one. Hence the total mass Z/(1 + Z) is at least half. Equal negative logits always give each token weight 1/(1 + sequence length). The argument works for the unshifted denominator with an added one. The paper’s max shift changes that function. Compared with ordinary softmax at fixed logits, it rescales every weight in a row by the same factor. A learned change in relative attention remains possible. [RFsE was satisfied](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=Nh5Y69yB5k), illustrating why the reviewer’s question and acceptance of the answer deserve separate evaluation.
+
+## Check what the baseline actually did
+
+[H2gv](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=BTtIYtGIE9) requests percentile scale selection, investigates the collapse of the larger LoRA baselines and questions speed. The [clipping results](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=Ke8c3BpEXA) show vanilla W8A8 degradation rising from 0.46% to 71.30% with 5% clipping. A [follow-up](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=ariRUnYps3) elicits an [implementation clarification](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=1qv55uaND4) that both attention and quantization-scale clipping were applied. Table 9’s weight-clipping label obscures the second intervention. Test both in isolation. The [rank reply](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=DFsIPHbAKF) says 128 as does §4.2, while Appendices B and E say 256. [Lower-bit QLoRA runs](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=wuXOdBsqX5) retain the advantage. Table 3 times full fine-tuning at 84 versus 63 minutes per epoch. Appendix C.1’s conditional lower bound for approximate LoRA gradients cannot explain that timing.
+
+[pfFh](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=zi26EepUp7) asks what is new beyond the Hopfield layer, and for [attention alternatives](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=WdS5TqeuCS), [shift and generalization tests](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=DgNcv0Q2cA), [full-rank context](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=D1L4VIaWIa) and [PTQ after adaptation](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=vjThB4Cqdd). Table 8 gives OPT-350M speech recognition error of 18.52 → 28.32 with SpARQ versus 93.91 → 97.24 for vanilla LoRA under four-bit SmoothQuant. Better final performance coexists with a larger incremental loss. The vanilla FP16 row’s four relative increases average 381%, agreeing with Table 8 but conflicting with Table 2’s 233.98%. [The rating rose](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=Ktbit3ynj2) while [scope concerns remained](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=d1En2ciUGb) after [clarification](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=sbpQELkoyU).
+
+[Pk8X](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=iyVTrasFi1) questions scaling, implementation and bias. The [reply](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=HGL4WsU9VL) invokes conditional representability, which establishes neither optimization at larger sizes nor subgroup outcomes. Table 1’s 45% headline compares average degradation of 165.33% versus 90.68% for OPT-1.3B W4A4 AffineQuant. It is a reduction in deterioration across mixed metrics. The [chair](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=RN4I5wXnVd) acknowledges [new experiments](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=pxjPav5Np6) while retaining concerns over clipping, generalization and bias.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [RFsE](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=FivsUSfR9V) | 70 | substantive | Separates construct, theory and measurement with an equation-specific request. Accepts an explanation that omits the max shift. |
+| [H2gv](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=BTtIYtGIE9) | 80 | substantive | Interprets anomalous baseline results and obtains a material implementation clarification. The effect of scale selection alone remains unknown. |
+| [pfFh](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=zi26EepUp7) | 70 | substantive | Identifies several controls, including the missing combined pipeline, and differentiates validation from originality. Does not audit the combined degradation numbers. |
+| [Pk8X](https://openreview.net/forum?id=Z2uhdwOrn0&noteId=iyVTrasFi1) | 50 | mixed | Asks about alternative normalizations but mostly revisits stated limitations and treats reduced degradation as accuracy gain. No archived follow-up. |
+
+<!-- checked pages=1-23 reviews=all discussion=all -->

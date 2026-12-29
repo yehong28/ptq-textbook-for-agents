@@ -1,0 +1,15 @@
+{
+  "row": 198,
+  "id": "Q161",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "MXFP4 uses a four-bit floating-point grid whose largest finite magnitude is six. The standard scaling rule places a block’s largest magnitude between four and eight before rounding, so some peaks exceed the grid. Overflow-aware scaling shifts this interval to above three and a half and at most seven, changing the balance between clipping peaks and resolving smaller values.\n\nThe algorithm begins with six divided by the block maximum and drops mantissa bits from this multiplier. If that puts the largest magnitude between 3 and 3.5, doubling the multiplier moves it into the saturation region. For example, 3.3 rounds to 3, whereas 6.6 saturates at 6. Dividing back by the respective multipliers gives the same reconstructed peak in both cases. [Manuscript, pp. 4–5, 8–9](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chhugani26a/chhugani26a.pdf#page=4)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chhugani26a/chhugani26a.pdf",
+    "data/quant_conferences/161.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

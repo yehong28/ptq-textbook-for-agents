@@ -1,0 +1,37 @@
+# Topology Matters — Evaluating Topological Fidelity in CAD Generation
+
+Coverage | Paper: pp. 1–23, all extracted text including references, through Appendix G. Later revision details come from the discussion | Reviews: 4/4 | Discussion: 8/8 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · x94ZH5nOgP](https://openreview.net/pdf?id=x94ZH5nOgP) · [Reject](https://openreview.net/forum?id=x94ZH5nOgP&noteId=FfxioGz2yk)
+
+## Distinguish measuring failure from assigning its cause
+
+An almost invisible gap can split one solid into two. This paper asks what ordinary CAD validity and geometric distances miss. It extracts counts of components, tunnels and cavities from solids and their welded boundaries [§3.1](https://openreview.net/pdf?id=x94ZH5nOgP#page=4), tests their recovery on known examples and checks a second homology implementation on 646 cases [Appendix A](https://openreview.net/pdf?id=x94ZH5nOgP#page=14). Keeping the three counts allows detection of compensating errors invisible to Euler characteristic [Tables 6–7](https://openreview.net/pdf?id=x94ZH5nOgP#page=19). Matching counts still permits moving a hole to the wrong place.
+
+The cleanest intervention occurs before inference. [Appendices F–G](https://openreview.net/pdf?id=x94ZH5nOgP#page=21) reconstruct the same design from its original program and its independently rounded 8-bit parameters. Of 7,590 successfully labeled pairs, 762 change signature. Of those, 621 gain structure. Restricting to the 6,828 stable references shifts DeepCAD's under-to-over error ratio from 0.4 to 1.01 [Table 8](https://openreview.net/pdf?id=x94ZH5nOgP#page=22). The three text models still disproportionately omit structure. This is a persuasive alternative explanation for one direction of error, although restricting the sample can also change its difficulty.
+
+## Four tests and one change of mind
+
+- [GeKr](https://openreview.net/forum?id=x94ZH5nOgP&noteId=KBcyUK2UNr) notices that DeepCAD falls from first to third when invalid outputs count as failures [Table 1](https://openreview.net/pdf?id=x94ZH5nOgP#page=6). Could rejecting the hard examples explain its apparent lead? The [authors](https://openreview.net/forum?id=x94ZH5nOgP&noteId=4RClxZ3iTv) add a stricter CAD validity check, restrict to 5,106 jointly valid cases out of 7,925 and still find DeepCAD highest at 93.09%. An independent boundary representation extractor agrees on 50,574 of 50,751 valid samples. This answers the differential-filtering objection on common support. It retains only 64.43% of cases. The response denominator also differs by one from the [7,924 Text2CAD prompts](https://openreview.net/pdf?id=x94ZH5nOgP#page=23).
+- After the [chair's request](https://openreview.net/forum?id=x94ZH5nOgP&noteId=vlrCPsecVI), [GeKr accepts those checks](https://openreview.net/forum?id=x94ZH5nOgP&noteId=ZEaCGar3Cy) but identifies the information available at input. Reconstructing from true codes is easier than generating from text. The [new pipeline](https://openreview.net/forum?id=x94ZH5nOgP&noteId=NjA5DEwPgI) feeding Text2CAD sequences to DeepCAD construction scores 79.56%, near Text2CAD's 80.37% and below DeepCAD reconstruction's 88.85%. This is a different intervention from the suggested point-cloud encoder, yet it supports separating the tasks. No changed rating is stated.
+- [ugYf](https://openreview.net/forum?id=x94ZH5nOgP&noteId=S4uosd5eJJ) asks how often equal counts hide local errors and whether construction novelty merely tracks difficulty or quantization sensitivity. The [reply](https://openreview.net/forum?id=x94ZH5nOgP&noteId=flkxEzDqWs) leaves local discrepancies uncounted. Finer within-stratum length quintiles retain gaps of 6.7–16.1 points versus the [original 9.8–23.2](https://openreview.net/pdf?id=x94ZH5nOgP#page=7). The authors say quantization cannot alter fingerprint assignment. That does not answer whether it alters outcomes more often for novel cases. Matching within the stable subset remains open. [Table 4](https://openreview.net/pdf?id=x94ZH5nOgP#page=17) also excludes incompatible pretraining data for Cadrille.
+- [kjQV](https://openreview.net/forum?id=x94ZH5nOgP&noteId=ffYUxvK1Kg) asks for explanations and expert-level descriptions. The [new test](https://openreview.net/forum?id=x94ZH5nOgP&noteId=vXW0AV8Ubf) adds detail to suffixes, getting one success in 60 additions and none in 60 removals. [yYBH](https://openreview.net/forum?id=x94ZH5nOgP&noteId=SyxCznwVQz) requests coherent rewrites and a topology-aware training intervention. The [authors](https://openreview.net/forum?id=x94ZH5nOgP&noteId=HX7s0EGItS) defend the narrower incremental-edit and diagnostic objectives. No training improvement is demonstrated.
+
+## The missing positive control
+
+[Page 8](https://openreview.net/pdf?id=x94ZH5nOgP#page=8) reports 0–1.7% edit success on previously correct cases. A model ignoring every suffix could retain topology under nearly every neutral instruction. As [ugYf requested](https://openreview.net/forum?id=x94ZH5nOgP&noteId=S4uosd5eJJ), verify an active geometric edit first, then compare it with a matched topology edit. The [reply](https://openreview.net/forum?id=x94ZH5nOgP&noteId=flkxEzDqWs) reports 41 of 600 original Text2CAD prompts truncated and zero successes among the rest. It does not reconcile the original 0.3% per direction or give truncation for the detailed suffixes.
+
+The [revision summary](https://openreview.net/forum?id=x94ZH5nOgP&noteId=ybsO3ZeWuU) describes separated tasks, finer matching and longer suffixes. The [chair](https://openreview.net/forum?id=x94ZH5nOgP&noteId=5ffOYIuIpZ) conditionally accepts the validity work and keeps the local-error, intervention and mechanism objections. For PTQ, run the reference through preprocessing alone, report both all-case and jointly valid denominators, then check that the uncompressed model can execute the intervention. A detector of one failure type can be useful before its coverage of all failures is known.
+
+[Author disclosure](https://openreview.net/pdf?id=x94ZH5nOgP#page=10) includes AI assistance with study design, implementation, cleaning and reformatting data, code edits and prose. It expressly excludes translation and interpretation.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer GeKr](https://openreview.net/forum?id=x94ZH5nOgP&noteId=KBcyUK2UNr) | 80 | substantive | Identifies a rank reversal, specifies independent validity and extraction tests, accepts the new results and revises the alternative explanation. The narrowed subset still selects cases. |
+| [Reviewer ugYf](https://openreview.net/forum?id=x94ZH5nOgP&noteId=S4uosd5eJJ) | 70 | substantive | Separates receiving an instruction from acting on it and specifies a verified positive control. A comprehensive frequency for all local discrepancies would need a defined error taxonomy. |
+| [Reviewer kjQV](https://openreview.net/forum?id=x94ZH5nOgP&noteId=ffYUxvK1Kg) | 60 | mixed | Recognizes the representation audit as more explanatory than the other findings and identifies a prompt mismatch. The requested explanation remains broad. |
+| [Reviewer yYBH](https://openreview.net/forum?id=x94ZH5nOgP&noteId=SyxCznwVQz) | 50 | mixed | Distinguishes usefulness for training from diagnosis and requests coherent edits. A training method is an extension of the stated evaluation goal. |
+
+<!-- checked pages=1-23 reviews=all discussion=all -->

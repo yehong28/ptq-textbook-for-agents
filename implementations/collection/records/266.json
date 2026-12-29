@@ -1,0 +1,15 @@
+{
+  "row": 266,
+  "id": "rS9IUWWuiX",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "Block-GTQ budgets keys in pairs of coordinates that rotate together under rotary position embeddings (RoPE). Rotation preserves length, so the magnitude of each pair’s contribution to logit error is bounded by its query norm times its key reconstruction error norm. For each layer and cache head, the authors estimate a static importance score by averaging the mean squared query and key norms of the pair. The query statistic includes every query head sharing the key.\n\nWith the TurboQuant mean squared error codec (TQ-MSE), the assigned penalty is the score divided by four to the power of the bit width. Each pair begins at one bit per coordinate. Repeatedly increasing the width of the pair with the largest penalty reduction spends two code bits per increment, up to eight bits per coordinate. The marginal gain for the chosen pair falls fourfold. Equal costs and diminishing gains make this greedy rule optimal for the additive penalty.\n\nAfter RoPE, pairs assigned the same width are concatenated, normalized and randomly rotated as a group. A scalar quantizer uses Gaussian Lloyd–Max centroids. Decoding restores each group’s norm after renormalizing its direction. Values use one uniform width. [p. 2](https://openreview.net/pdf?id=rS9IUWWuiX#page=2) · [pp. 4–5](https://openreview.net/pdf?id=rS9IUWWuiX#page=4) · [p. 17](https://openreview.net/pdf?id=rS9IUWWuiX#page=17)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=rS9IUWWuiX",
+    "tmp/ptq_papers/rS9IUWWuiX.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

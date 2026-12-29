@@ -1,0 +1,24 @@
+{
+  "row": 177,
+  "id": "Q314",
+  "repo": "https://github.com/wimh966/outlier_suppression",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf",
+  "method": "A learned multiplier in layer normalization can amplify a few feature channels before the activation tensor is rounded. The authors move that multiplication into subsequent operations that can absorb the scale while preserving the original floating-point calculation. They then use the distribution of values across tokens to choose clipping thresholds.\n\nThe multiplier moved out of layer normalization is shared by all tokens. The authors incorporate it into the weights of the following linear operation and use a normalization output without that scaling at the rounding point. To choose a clipping interval they summarize extreme values per token, search candidate ranges and refine the step size using squared distance between the compressed and original model outputs. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=1) · [pp. 5–6](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=5) · [pp. 8–9](https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=8)\n\n**Released implementation.** The [GLUE driver](https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/ptq_glue_quant.py#L227-L245) captures floating-point targets before applying optional gamma migration and calibrating weight ranges on the first batch. For BERT and RoBERTa, [migration](https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/gamma_migration.py#L55-L76) copies the normalization gain to the residual branch and multiplies it into the [next attention or feedforward projections](https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/gamma_migration.py#L8-L20). With a pruning min-max observer, the [percentile sweep](https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/token_wise_clipping.py#L50-L69) recalibrates each candidate, measures output error under fake quantization, and keeps the first candidate on an exact tie. The [ratio is shared](https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/token_wise_clipping.py#L12-L19) across activation observers, even though each observes its own distribution.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf",
+    "https://github.com/wimh966/outlier_suppression",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=5",
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/6f6db140de9c9f111b12ef8a216320a9-Paper-Conference.pdf#page=8",
+    "https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/ptq_glue_quant.py#L227-L245",
+    "https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/gamma_migration.py#L55-L76",
+    "https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/gamma_migration.py#L8-L20",
+    "https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/token_wise_clipping.py#L50-L69",
+    "https://github.com/wimh966/outlier_suppression/blob/ae5b5b48e781cd55631128d8ecd746198e6839e4/quant_transformer/solver/token_wise_clipping.py#L12-L19"
+  ],
+  "revision": "ae5b5b48e781cd55631128d8ecd746198e6839e4",
+  "checkout": "ptq/codebases/git-clones/wimh966/outlier_suppression/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

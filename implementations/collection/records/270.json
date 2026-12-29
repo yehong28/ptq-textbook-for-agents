@@ -1,0 +1,23 @@
+{
+  "row": 270,
+  "id": "Q154",
+  "repo": "https://github.com/abdelfattah-lab/xKV",
+  "revision": "05d91ecb0d698279aa4220fda5d7a5108036d692",
+  "checkout": "ptq/codebases/git-clones/abdelfattah-lab/xKV/05d91ecb0d698279aa4220fda5d7a5108036d692",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/chang26d/chang26d.pdf#page=1",
+  "method": "xKV groups neighboring layers and uses a singular value decomposition to find directions they share in their cached keys and values. Each layer keeps coefficients in that basis. Sharing a basis still permits distinct vectors for the same token in different layers. The selective reconstruction variant expands only the entries chosen for the current attention calculation.\n\nDuring prompt processing, the algorithm concatenates the matrices for a window of layers along the feature axis. With L tokens, width d per layer and retained rank r, it stores L times r numbers once and r times d numbers per layer. Dense decoding multiplies these factors for every token. Selective decoding takes the required rows of the shared factor before multiplying. [Manuscript, pp. 1, 3–4, 7, 16](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chang26d/chang26d.pdf#page=1)\n\n**Released implementation.** `FakeLayerMergingCache.grouped_layer_merging` concatenates heads from the selected layer group and independently approximates keys and values with their configured ranks. Hadamard preprocessing and an optional quantizer enter `fake_svd`. This route restores tensors for evaluating approximation quality. Its tensor sizes should not be interpreted as a packed runtime footprint. [xKV/customized_cache/fake_layer_merge_dynamic_cache.py, lines 206–270](https://github.com/abdelfattah-lab/xKV/blob/05d91ecb0d698279aa4220fda5d7a5108036d692/xKV/customized_cache/fake_layer_merge_dynamic_cache.py#L206-L270)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chang26d/chang26d.pdf",
+    "data/quant_conferences/154.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/abdelfattah-lab/xKV",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chang26d/chang26d.pdf#page=1",
+    "https://github.com/abdelfattah-lab/xKV/blob/05d91ecb0d698279aa4220fda5d7a5108036d692/xKV/customized_cache/fake_layer_merge_dynamic_cache.py#L206-L270",
+    "https://github.com/abdelfattah-lab/xKV/blob/05d91ecb0d698279aa4220fda5d7a5108036d692/xKV/customized_cache/fake_layer_merge_dynamic_cache.py#L206-L242",
+    "https://github.com/abdelfattah-lab/xKV/blob/05d91ecb0d698279aa4220fda5d7a5108036d692/efficiency/models/kv_cache.py#L531-L550",
+    "https://github.com/abdelfattah-lab/xKV/blob/05d91ecb0d698279aa4220fda5d7a5108036d692/efficiency/models/kv_cache.py#L498-L529"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

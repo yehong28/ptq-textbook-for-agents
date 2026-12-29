@@ -1,0 +1,37 @@
+# QT-DoG — Quantization-Aware Training for Domain Generalization
+
+Coverage | Paper: pp. 1–24, all extracted text including references, through Figure 10. The extracted GradCAM pages contain captions, so spatial claims are not independently assessed | Reviews: 4/4 | Discussion: 15/15 archived responses and comments, chair report and decision
+
+[ICLR 2025 manuscript · EXnDAXyVxw](https://openreview.net/pdf?id=EXnDAXyVxw) · [Reject](https://openreview.net/forum?id=EXnDAXyVxw&noteId=J1AE7hXsVh)
+
+## Does quantization help because it changes the training trajectory?
+
+QT-DoG takes an existing quantizer and asks if introducing it partway through training improves generalization to an unseen domain. [Appendix I](https://openreview.net/pdf?id=EXnDAXyVxw#page=19) specifies learned per-channel scales, the final layer exempt, validation within source domains, and switches at 2,000 of 5,000 steps or 8,000 of 15,000 on DomainNet. [Equation 6](https://openreview.net/pdf?id=EXnDAXyVxw#page=7) combines predictions of independently trained models. This differs from averaging weights into a single model, despite the model-soup description in discussion.
+
+[Table 2](https://openreview.net/pdf?id=EXnDAXyVxw#page=9) is a useful warning about importing the result into PTQ. PACS held-out accuracy is 84.7 for ERM, 83.7 with OBC after training, and 87.4 and 87.8 with INQ and LSQ during training, all quantizers at seven bits. This suggests that exposure during optimization matters. It also changes the quantizer. [Tables 7–8](https://openreview.net/pdf?id=EXnDAXyVxw#page=16) show a peak at seven bits and [losses at four and below](https://openreview.net/pdf?id=EXnDAXyVxw#page=17). The effect varies by target. On Terra L43 the single quantized model falls from 57.1 to 55.2 against the authors' ERM, even as the mean improves. Use 47.2 as that table's ERM mean, distinct from 46.2 in [Table 1](https://openreview.net/pdf?id=EXnDAXyVxw#page=8).
+
+## What changed in review
+
+- [Rbwh](https://openreview.net/forum?id=EXnDAXyVxw&noteId=trCRJ1PJvv) questioned novelty, requested an actual flatness inequality, pointed out the unsuccessful PTQ row, and asked for WILDS, scale selection and clearer stability evidence. [The authors](https://openreview.net/forum?id=EXnDAXyVxw&noteId=4U2CY56lhr) emphasized exposure to the perturbation during training and [added WILDS and switch-time results](https://openreview.net/forum?id=EXnDAXyVxw&noteId=HhnMMM6XNE), also in [Table 11](https://openreview.net/pdf?id=EXnDAXyVxw#page=18). Amazon's tenth-percentile accuracy rose 53.8 to 55.9. [After checking the revision](https://openreview.net/forum?id=EXnDAXyVxw&noteId=pnqbAYirdY) Rbwh maintained opposition because a Taylor expansion still could not establish the claim. [The authors conceded the proof gap](https://openreview.net/forum?id=EXnDAXyVxw&noteId=qXzm9n1PQX) and relabeled the explanation an analytical perspective. The archived manuscript includes that change.
+- [SqJY](https://openreview.net/forum?id=EXnDAXyVxw&noteId=L0nvBnB5IK) saw potential novelty but challenged equal absolute perturbation radii across networks with different weight scales. [The response](https://openreview.net/forum?id=EXnDAXyVxw&noteId=FYhFUcsAqX) reports similar norms without numbers and 87.8 versus 86.3 OOD accuracy with channelwise versus layerwise scales. The standard error on the layerwise row differs slightly from Table 12. Scale granularity matters even at fixed bit count. Relative flatness remains open despite [continued support](https://openreview.net/forum?id=EXnDAXyVxw&noteId=ncuCZKzraE) and [planned clarification](https://openreview.net/forum?id=EXnDAXyVxw&noteId=r7rwaUltTd).
+- [NxQN](https://openreview.net/forum?id=EXnDAXyVxw&noteId=wNTfOsrDWD) challenged novelty and asked why ordinary uniform weight noise would not suffice. [Four noise amplitudes](https://openreview.net/forum?id=EXnDAXyVxw&noteId=jgc619Rnu8) reach at most 85.4 on PACS versus 84.7 vanilla and 87.8 LSQ. These bounds are global. Learned per-channel quantization has evolving, weight-dependent errors. This is a useful first control, short of equalizing perturbation strength.
+- [Wsn5](https://openreview.net/forum?id=EXnDAXyVxw&noteId=iYBOswpvBl) distinguished loss sensitivity from convergence, and asked about cost, independent initialization and switch time. [The authors](https://openreview.net/forum?id=EXnDAXyVxw&noteId=cc3xRgy5yp) give the PACS sweep, confirm independent seeds from the beginning and describe little change in single-model training time. [Support held](https://openreview.net/forum?id=EXnDAXyVxw&noteId=eDoq4snt56). The CPU latency comparison is one INT8 network at 21.02 ms versus one full-precision network at 34.28 ms. Table 1's five-member seven-bit ensemble occupies an estimated 1.1× and requires five predictions. Its claimed single-model compute cost remains untested.
+
+## What to retain
+
+The [chair](https://openreview.net/forum?id=EXnDAXyVxw&noteId=K6ElwEOBqj) emphasized limited novelty and the missing link from flatness to generalization in the [rejected submission](https://openreview.net/forum?id=EXnDAXyVxw&noteId=J1AE7hXsVh). [Equation 4](https://openreview.net/pdf?id=EXnDAXyVxw#page=5) prices one perturbation along its actual direction. [Equation 5](https://openreview.net/pdf?id=EXnDAXyVxw#page=6) averages random perturbations around a solution. Neither shows that training selects flatter solutions or that flatness mediates transfer.
+
+Start every arm from the same switch checkpoint. Match the remaining updates, compare one quantizer used during training versus only at export, and shuffle the real quantization residuals within each channel as a third training arm. Freeze bit width and switch time using source domains alone. If shuffling preserves transfer, the grid-specific explanation weakens. If transfer survives without a change in scale-normalized flatness, keep the recipe and retire the proposed mediator.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer Rbwh](https://openreview.net/forum?id=EXnDAXyVxw&noteId=trCRJ1PJvv) | 80 | substantive | Rechecks the revision and pins the missing result to a particular inequality and formal definitions. Calls the prediction ensemble a model soup. |
+| [Reviewer SqJY](https://openreview.net/forum?id=EXnDAXyVxw&noteId=L0nvBnB5IK) | 70 | substantive | Identifies a scale confound and separates the bit count from learned channel scales. Accepts clarification without a normalized flatness result. |
+| [Reviewer NxQN](https://openreview.net/forum?id=EXnDAXyVxw&noteId=wNTfOsrDWD) | 60 | substantive | Proposes uniform noise as an alternative explanation and questions generalization via sharpness. Leaves the matching procedure open. |
+| [Reviewer Wsn5](https://openreview.net/forum?id=EXnDAXyVxw&noteId=iYBOswpvBl) | 60 | substantive | Separates local loss from optimization, model cost from storage and seed from switch time. Gives the wrong DomainNet switch example. |
+
+Additional thread records · [Authors 11](https://openreview.net/forum?id=EXnDAXyVxw&noteId=wV9ItGBvmi) · [Authors 14](https://openreview.net/forum?id=EXnDAXyVxw&noteId=kHh0MpO1Mz) · [Authors 15](https://openreview.net/forum?id=EXnDAXyVxw&noteId=iG3vOSlTpy) · [Authors 18](https://openreview.net/forum?id=EXnDAXyVxw&noteId=P4Iumqh36T) · [Authors 19](https://openreview.net/forum?id=EXnDAXyVxw&noteId=zBICk9WF9t)
+
+<!-- checked pages=1-24 reviews=all discussion=all -->

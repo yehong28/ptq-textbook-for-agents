@@ -1,0 +1,33 @@
+# Fine-Tuning Low-Bit Models with Gradients in Quantized Code Space
+
+Coverage | Paper: pp. 1–18, all extracted text including references and appendices | Reviews: 3/3 | Discussion: 14/14 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · zgzxPkapxR](https://openreview.net/pdf?id=zgzxPkapxR) · [Reject](https://openreview.net/forum?id=zgzxPkapxR&noteId=7pKPnlFsqx)
+
+## When a proof covers a proposal
+
+GradCodeS wants adaptation without leaving a floating-point adapter at deployment. A one-level move has a different weight cost depending on scale and which neighboring value lies downhill. Multiply the weight gradient by that directional gap and scale, take a continuous step in code coordinates and search around it. Evaluate actual decoded weights. On Llama-3.2-1B GSM8K, keeping a QLoRA adapter scores 38.21%, merging and requantizing scores 24.79%, and GradCodeS rank eight scores 41.50% [Table 1, p. 7](https://openreview.net/pdf?id=zgzxPkapxR#page=7).
+
+[Definition 1 and Proposition 1, p. 4](https://openreview.net/pdf?id=zgzxPkapxR#page=4) are about a local continuous surrogate and the exact **linear term** for aligned one-level moves at fixed scales. [Proposition 2, pp. 5–6](https://openreview.net/pdf?id=zgzxPkapxR#page=5) needs probability mass near an improving full-objective step. [Appendix F, p. 17](https://openreview.net/pdf?id=zgzxPkapxR#page=17) shows that even with nonzero gradient the set can be empty. Actual training changes scales with AdamW and selects on the guiding batch. The rank-eight product can change many codes by multiple levels [Appendices A.3 and G](https://openreview.net/pdf?id=zgzxPkapxR#page=12) [p. 18](https://openreview.net/pdf?id=zgzxPkapxR#page=18). Keeping the current state ensures the measured batch objective cannot rise during code selection at the new scales. This is a much narrower result.
+
+## Three objections, three partial resolutions
+
+* [cDzN](https://openreview.net/forum?id=zgzxPkapxR&noteId=JjZ3dDtpMf) liked the clean deployment constraint but questioned shared-batch selection, test peeking, compute, metadata, novelty relative to Guided ES and JacQuant, and the theory. [Configurations and budgets](https://openreview.net/forum?id=zgzxPkapxR&noteId=v8egVZRsJE) and an [independent selection control](https://openreview.net/forum?id=zgzxPkapxR&noteId=5vJagEV8uR) help. Shared versus independent batches score 41.57 versus 41.49, with a third probe improving on average. The authors say validation selected checkpoints despite [Figure 3's best test curve, p. 8](https://openreview.net/pdf?id=zgzxPkapxR#page=8). Metadata lifts four bits to 4.500 on targeted weights and 6.945 overall. Theoretical size 1,023 MiB even exceeds double-quantized QLoRA's 980 MiB. Native latency remains unmeasured. The [proposal comparison](https://openreview.net/forum?id=zgzxPkapxR&noteId=JQisvJBDrT) supports better probe loss. The [extended bound](https://openreview.net/forum?id=zgzxPkapxR&noteId=y5WXXBYzg1) adds a mismatch term for actual multilevel moves. [cDzN held](https://openreview.net/forum?id=zgzxPkapxR&noteId=no754BaFdn) because its uncontrolled size limits both explanation and claimed novelty.
+* [3XiQ](https://openreview.net/forum?id=zgzxPkapxR&noteId=IuE1TxGeIK) asked for useful throughput, missing baselines and judge sensitivity. [At 48 GPU-hours](https://openreview.net/forum?id=zgzxPkapxR&noteId=xEAlxxmnOM), two evaluated states with no random draws already score 39.03 against PV-Tuning's 37.17. Eight reach 41.19 versus 41.57 for sixteen while processing 207.7 versus 153.6 useful response tokens/s. A [144 GPU-hour cap and second judge](https://openreview.net/forum?id=zgzxPkapxR&noteId=v0OvWBLnzu) support the 3B GSM8K advantage and preference over PV-Tuning, with inconclusive preference versus 16-bit LoRA. [Theory clarification](https://openreview.net/forum?id=zgzxPkapxR&noteId=B0RGcT1I0c) and [scope reduction](https://openreview.net/forum?id=zgzxPkapxR&noteId=c0HSTzGhdd) leave [3XiQ at 2](https://openreview.net/forum?id=zgzxPkapxR&noteId=59PX4ZV3So) on stochastic training, breadth and human validation.
+* [JqrA](https://openreview.net/forum?id=zgzxPkapxR&noteId=0NqxS8hZL9) asked about parameter dependence and scaling. [Splitting proposed changes into attention and MLP](https://openreview.net/forum?id=zgzxPkapxR&noteId=cLXuPT0RO9) exposes nonzero interactions even while guide/probe rank correlations stay positive. The [16-bit reference is rank-eight LoRA](https://openreview.net/forum?id=zgzxPkapxR&noteId=M8rQpsJo7w). Its reversal at larger data scale also changes training distribution. [Update counts](https://openreview.net/forum?id=zgzxPkapxR&noteId=JtzxJmS8Nv) price the search, yet [JqrA held](https://openreview.net/forum?id=zgzxPkapxR&noteId=NH9ogvx9Wp) pending harder tasks and larger models. The [chair](https://openreview.net/forum?id=zgzxPkapxR&noteId=tn8rUmUQSq) accepts the stated local scope and finds the empirical case too narrow.
+
+## Test whether the proof describes any accepted updates
+
+Log actual merged code displacement, fraction satisfying Proposition 1, linear prediction error, curvature remainder and independent probe gain separately. Check the sampler itself. With the [0.5 displacement cap](https://openreview.net/pdf?id=zgzxPkapxR#page=12), rounding back to the incumbent is inevitable below the cap. At an exact half step two neighboring integers tie. Either has probability at most one half under [Appendix E](https://openreview.net/pdf?id=zgzxPkapxR#page=17), so two such coordinates make the stated joint incumbent probability of one half unattainable under independent draws. Report saturation, tie handling, achieved incumbent mass and distinct candidates before treating nominal sample count as coverage.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [JqrA](https://openreview.net/forum?id=zgzxPkapxR&noteId=0NqxS8hZL9) | 70 | substantive | Tracks parameter interactions through the added split experiments and identifies what remains unknown at scale. |
+| [3XiQ](https://openreview.net/forum?id=zgzxPkapxR&noteId=IuE1TxGeIK) | 70 | substantive | Connects compute-matched alternatives to useful throughput and identifies a remaining evaluation concern after the reply. |
+| [cDzN](https://openreview.net/forum?id=zgzxPkapxR&noteId=JjZ3dDtpMf) | 70 | substantive | Pursues batch reuse and configuration selection through discussion and considers the code release. |
+
+<!-- checked pages=1-18 reviews=all discussion=all -->

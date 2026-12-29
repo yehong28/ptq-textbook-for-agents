@@ -1,0 +1,22 @@
+{
+  "row": 75,
+  "id": "V85HbymBLW",
+  "repo": "https://github.com/logart-lab/logart",
+  "revision": "c6a9da547da1415895660df9be85552c914f84d5",
+  "checkout": "ptq/codebases/git-clones/logart-lab/logart/c6a9da547da1415895660df9be85552c914f84d5",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=V85HbymBLW",
+  "method": "LogART represents each weight by a sign and a discrete exponent. Powers of two cover a wide range with few codes, but consecutive large values can be far apart. The dynamic quantizer uses powers of the square root of two for finer spacing at large magnitudes and powers of two to reach smaller magnitudes. Allocating more codes to either region changes the threshold at which the base switches.\n\nThe authors use each channel’s positive and negative extremes to identify codes that a symmetric range would leave unused. They adjust the bounds to allocate different numbers of codes to the two signs. Calibration then searches for a clipping scale and a split between the two bases for each channel, scoring candidate settings by the squared output error of a whole block. [Manuscript](https://openreview.net/pdf?id=V85HbymBLW#page=3)\n\n**Implementation.** `get_code_map` assigns the available magnitude codes between two exponent grids. Its extreme cases use either rounded log₂ values or rounded twice-log₂ values, corresponding to powers of two or of √2. Mixed allocations give the two ranges separate bounds. The symmetry switch determines whether unequal positive and negative maxima influence the grid offset. [Source lines](https://github.com/logart-lab/logart/blob/c6a9da547da1415895660df9be85552c914f84d5/LogART-LLM/quantizer.py#L9-L72)",
+  "sources": [
+    "https://openreview.net/pdf?id=V85HbymBLW#page=3",
+    "https://openreview.net/pdf?id=V85HbymBLW",
+    "https://github.com/logart-lab/logart",
+    "https://github.com/logart-lab/logart/blob/c6a9da547da1415895660df9be85552c914f84d5/LogART-LLM/quantizer.py#L9-L72",
+    "https://github.com/logart-lab/logart/blob/c6a9da547da1415895660df9be85552c914f84d5/LogART-LLM/quantize.py#L50-L59",
+    "https://github.com/logart-lab/logart/blob/c6a9da547da1415895660df9be85552c914f84d5/LogART-LLM/quantizer.py#L46-L76",
+    "https://github.com/logart-lab/logart/blob/c6a9da547da1415895660df9be85552c914f84d5/LogART-LLM/quantizer.py#L291-L315",
+    "https://openreview.net/pdf?id=V85HbymBLW#page=6"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

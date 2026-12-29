@@ -1,0 +1,20 @@
+{
+  "row": 114,
+  "id": "Q454",
+  "repo": "https://github.com/CAS-CLab/DartQuant",
+  "revision": "afe54583f23162b7d231ca576642f25afb45968f",
+  "checkout": "ptq/codebases/git-clones/CAS-CLab/DartQuant/afe54583f23162b7d231ca576642f25afb45968f",
+  "status": "local-code",
+  "evidence": "https://github.com/CAS-CLab/DartQuant/blob/afe54583f23162b7d231ca576642f25afb45968f/README.md",
+  "method": "DartQuant learns an orthogonal change of basis from the distribution of calibration activations. Transforming the weights consistently leaves the unquantized linear response invariant, while rounding in the new coordinates can reduce activation error. The optimization runs on recorded features rather than backpropagating a full model loss for every rotation update. [Manuscript, pp. 3–5](https://proceedings.neurips.cc/paper_files/paper/2025/file/d40d7cbe7210f8a13ea0149eeae9c6de-Paper-Conference.pdf#page=3).\n\n`R1_QR.forward` obtains the orthogonal factor by QR of its trainable square matrix and multiplies the activation on the right. Training reshapes sampled activations into hidden-width rows and minimizes the mean row sum of `exp(-abs(xR))`, divided by the configured gradient-accumulation count. Only the matrix behind the QR step is optimized. [Implementation](https://github.com/CAS-CLab/DartQuant/blob/afe54583f23162b7d231ca576642f25afb45968f/calibrater/r1_base_qr.py#L32-L105).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/d40d7cbe7210f8a13ea0149eeae9c6de-Paper-Conference.pdf#page=3",
+    "https://github.com/CAS-CLab/DartQuant/blob/afe54583f23162b7d231ca576642f25afb45968f/calibrater/r1_base_qr.py#L32-L105",
+    "https://github.com/CAS-CLab/DartQuant",
+    "data/quant_conferences/454.txt",
+    "https://github.com/CAS-CLab/DartQuant/blob/afe54583f23162b7d231ca576642f25afb45968f/fake_quant/rotation_utils.py#L311-L340",
+    "https://github.com/CAS-CLab/DartQuant/blob/afe54583f23162b7d231ca576642f25afb45968f/fake_quant/rotation_utils.py#L121-L152"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

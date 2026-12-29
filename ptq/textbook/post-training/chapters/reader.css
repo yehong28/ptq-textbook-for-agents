@@ -1,0 +1,128 @@
+:root{--ink:#132f39;--text:#162c32;--teal:#00695e;--rust:#9f411e;--dim:#455e67;--line:#cbdad7;--shade:#edf6f2;--serif:Cambria,Georgia,serif;--title:Constantia,Georgia,serif;--sans:"Segoe UI",Arial,sans-serif;--nav:306px}
+*{box-sizing:border-box}
+html{scroll-padding-top:28px}
+body{margin:0;color:var(--text);background:#fffefa;font:19.5px/1.56 var(--serif)}
+a{color:var(--teal);text-decoration:underline;text-decoration-thickness:.06em;text-underline-offset:.15em;text-decoration-color:#7aafa3}
+a:hover{color:var(--rust);text-decoration-color:currentColor}
+main{margin-left:var(--nav);padding:0 5vw 12vh}
+article,#contents{max-width:740px;margin:0 auto;padding-top:54px}
+h1,h2,h3,h4{color:var(--ink);font-family:var(--title);line-height:1.17;text-wrap:balance;letter-spacing:-.012em;font-weight:bold}
+h1{font-size:2.25em;margin:.25em 0 .7em}
+h2{border-top:2px solid var(--teal);margin:1.65em 0 .8em;padding-top:.37em;font-size:1.9em;color:var(--teal)}
+h3{font-size:1.44em;margin:1.6em 0 .5em}
+h2+h3{margin-top:.35em}
+h4{font:650 1em/1.32 var(--sans);margin:1.45em 0 .45em}
+p{margin:.72em 0;hanging-punctuation:first last}
+header+p{font-size:1.09em}
+.kicker,.legend{text-transform:uppercase;font:650 .66em/1.2 var(--sans);letter-spacing:.14em;color:var(--rust)}
+#contents{padding-bottom:60px}
+#contents h1{font-size:2.52em;margin:.36em 0 .9em}
+.legend{margin:0;color:var(--dim);border-bottom:2px solid var(--teal);padding-bottom:.75em}
+section{border-bottom:1px solid var(--line);padding:1em 0 1em 68px;position:relative}
+section a{color:var(--ink);text-decoration:none;display:block}
+section b{position:absolute;left:0;top:.59em;color:var(--teal);font:normal 1.78em/1.12 var(--title)}
+section strong{font:bold 1.18em/1.26 var(--title)}
+section p{color:var(--dim);margin:.12em 0;font-size:.96em;line-height:1.35}
+.jump a{display:inline-block;margin:.65em 1.6em 0 0;color:var(--teal);font:600 .74em/1.25 var(--sans);text-decoration:underline}
+footer,.companion{font:normal .8em/1.45 var(--sans);color:var(--dim);margin-top:1.65em}
+.companion{border-top:1px solid var(--line);padding-top:.85em}
+.review{border-left:4px solid #b37810;background:#fff8e5;margin:1em 0;padding:.65em 1em;break-inside:avoid}
+.review mark{color:inherit;background:#ffe293}
+.review cite{display:block;font:normal .76em/1.4 var(--sans);color:var(--dim);margin-top:6px}
+#toggle{display:none}
+nav{position:fixed;left:0;top:0;bottom:0;width:var(--nav);padding:34px 20px;background:#eff5f1;overflow:auto;overscroll-behavior:contain;border-right:1px solid #dae5df;color:var(--ink);font:14px/1.31 var(--sans);scrollbar-width:thin}
+nav a{display:block;color:var(--dim);text-decoration:none}
+nav a:hover,summary:hover{color:var(--rust)}
+nav .home{font:bold 24px/1.1 var(--title);color:var(--ink);margin:0 0 25px 8px}
+details{border-top:1px solid var(--line);padding:3px 0}
+details[open]{padding-bottom:12px}
+summary{cursor:pointer;list-style:none;display:flex;font:600 15px/1.26 var(--sans);padding:11px 4px 11px 8px;gap:12px}
+summary b{color:var(--teal);font-weight:650;font-variant-numeric:tabular-nums}
+details a{padding:4.5px 6px 4.5px 34px;border-left:2px solid transparent}
+details .l2{color:var(--teal);font-weight:650}
+details .l3{padding-left:44px}
+details [aria-current]{color:var(--teal);background:#daeae2;border-color:var(--teal)}
+.table,.eq,.drawing,pre{max-width:100%;overflow-x:auto;scrollbar-width:thin}
+.table,pre,figure{margin:1.35em 0}
+table{border-collapse:collapse;width:100%;font:.81em/1.33 var(--sans);font-variant-numeric:tabular-nums;text-align:left}
+th,td{border-bottom:1px solid var(--line);padding:.48em .65em;vertical-align:middle}
+th{font-weight:600;color:var(--ink);background:var(--shade);border-top:1.5px solid var(--teal)}
+.number{text-align:right}
+code{font:.88em/1.4 Consolas,monospace;color:var(--ink);background:#eff4f3}
+pre{font:normal .82em/1.37 Consolas,monospace;padding:.9em 1.05em;background:#f1f5f3;border-left:2px solid var(--teal)}
+pre code{font:inherit;background:none}
+.katex{font-size:1.018em}
+.katex-display{margin:.45em 0}
+.eq{padding:.12em 0}
+@media screen{
+ .eq,.drawing,.table,pre,p{position:relative}
+ .eq .katex-display{width:max-content;margin:.45em auto}
+}
+figure{padding:.75em 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+figure img{width:100%;max-width:680px;min-width:445px;display:block;height:auto;margin:auto}
+figcaption{font:.78em/1.4 var(--sans);margin:.7em 0 0;color:var(--dim)}
+figcaption b{color:var(--rust);font-weight:650}
+@media screen and (max-width:990px){
+ html{scroll-padding-top:58px}
+ main{margin-left:0;padding:0 5vw 10vh}
+ body{font-size:18.5px}
+ #toggle{position:sticky;display:block;top:0;width:100%;padding:13px 5vw;color:white;font:600 15px/1.3 var(--sans);text-align:left;border:none;background:var(--ink);z-index:20;cursor:pointer}
+ nav{display:none;z-index:10;max-width:100%;top:45px}
+ nav.show{display:block;box-shadow:10px 0 30px #122e3626}
+ article,#contents{padding-top:28px}
+ #contents h1,h1{font-size:1.9em}
+ section{padding-left:46px}
+ section b{font-size:1.45em;top:.79em}
+ #contents{padding-bottom:15px}
+ h2{font-size:1.62em}
+ h3{font-size:1.32em}
+ p{overflow-wrap:anywhere}
+ .table table{font-size:.77em;min-width:390px}
+}
+@page{
+ size:7.5in 10in;
+ margin:.72in .74in .72in;
+ @top-left{content:"POST-TRAINING QUANTIZATION";color:#00695e;font:600 7.4pt "Segoe UI",sans-serif;letter-spacing:.75pt}
+ @top-right{color:#455e67;font:8.2pt "Segoe UI",sans-serif}
+ @bottom-right{content:counter(page);font:10pt Cambria,serif;color:#18363f}
+}
+@page:first{@top-left{content:none}@bottom-right{content:none}}
+@media print{
+ body{font-size:11.5pt;line-height:1.37;print-color-adjust:exact;background:white;color:#16252b}
+ nav,#toggle,.web{display:none}
+ .jump a{margin:.45em 1.5em 0 0;font-size:9pt;text-decoration:none}
+ .jump .folio{font-weight:400;color:var(--dim);margin-left:4pt}
+ main{padding:0;margin:0;width:6.02in}
+ article,#contents{margin:0;padding:0;max-width:none}
+ #contents{padding-top:22pt}
+ #contents h1{font-size:27pt;margin:.45em 0 1.28em}
+ section{padding:11pt 0 11pt 42pt}
+ section b{top:.53em}
+ section strong{font-size:1.3em}
+ section p{margin-top:4pt;line-height:1.32;font-size:1.03em}
+ footer{margin-top:22pt}
+ article{break-before:page}
+ header,h1,h2,h3,h4{break-inside:avoid;break-after:avoid}
+ h1{font-size:24pt}
+ h2{font-size:18pt;margin:16pt 0 9pt}
+ h3{font-size:15pt;margin:16pt 0 6pt}
+ h4{font-size:11.7pt;margin:13pt 0 4.5pt}
+ h2+h3{margin-top:4pt}
+ h2[id$="-negative-results"]{break-before:page;margin-top:0}
+ h2[id$="-negative-results"]~p{font-size:10.9pt;line-height:1.31}
+ h2[id$="-negative-results"]~.table{margin:9pt 0}
+ .review{font-size:10.8pt;line-height:1.27;margin:6pt 0;padding:5pt 9pt;border-left-width:2pt}
+ .review cite{margin-top:3pt;font-size:8.3pt}
+ p{margin:.57em 0;widows:2;orphans:2}
+ a{color:#005f55;text-decoration:none}
+ .companion{break-inside:avoid;break-before:avoid}
+ .table,.eq,pre,figure,.drawing{overflow:visible;break-inside:avoid}
+ .table,pre,figure{margin:.94em 0}
+ th,td{padding:.4em .53em}
+ figure{padding:.6em 0}
+ figure img{width:100%;min-width:0}
+ .eq{break-before:avoid;padding:.05em 0}
+ .katex-display{margin:.28em 0}
+ .katex{font-size:1em}
+ pre{font-size:9.3pt;line-height:1.29;padding:.7em .84em}
+}

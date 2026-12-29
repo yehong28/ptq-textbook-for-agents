@@ -1,0 +1,22 @@
+{
+  "row": 10,
+  "id": "ZU8OdDLTts",
+  "repo": "https://github.com/ZHITENGLI/ARB-LLM",
+  "revision": "55701970b9d881238b45bdf3cc6daf0a96a89f7e",
+  "checkout": "ptq/codebases/git-clones/ZHITENGLI/ARB-LLM/55701970b9d881238b45bdf3cc6daf0a96a89f7e",
+  "status": "local-code",
+  "evidence": "https://openreview.net/pdf?id=ZU8OdDLTts",
+  "method": "In ordinary row binarization the row mean sets the threshold. Each weight is replaced by that mean plus or minus the average absolute deviation. If the two signs occur with different frequencies, the reconstructed row can have a different mean. Alternating Refined Binarization (ARB) adds the mean residual to the offset, refits the scale by least squares using the current signs and then recomputes signs around the new offset. These steps repeat on the same source weights.\n\nARB-X uses the Gram matrix of calibration activations to measure squared output error. It fixes the discrete signs while alternating the offset and scale updates under this metric. ARB-RC drops the offset and gives each weight a magnitude equal to a row factor times a column factor. It alternates least-squares updates of these two vectors using squared weight error. [Manuscript](https://openreview.net/pdf?id=ZU8OdDLTts#page=4)\n\n**Implementation.** `high_order_residual_alternating_order1_rc_nomean` extracts signs on a mask and initializes per-row and per-column magnitudes. Each refinement fixes the signed masked column factor to solve for row scales, then fixes the row factor to solve for column scales. The division uses a small denominator offset, and the mask defines which weights contribute to both fits. [Source lines](https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L253-L294)",
+  "sources": [
+    "https://openreview.net/pdf?id=ZU8OdDLTts#page=4",
+    "https://openreview.net/pdf?id=ZU8OdDLTts",
+    "https://github.com/ZHITENGLI/ARB-LLM",
+    "https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L253-L294",
+    "https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L446-L471",
+    "https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L75-L95",
+    "https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L97-L119",
+    "https://github.com/ZHITENGLI/ARB-LLM/blob/55701970b9d881238b45bdf3cc6daf0a96a89f7e/binary_arb.py#L253-L292"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

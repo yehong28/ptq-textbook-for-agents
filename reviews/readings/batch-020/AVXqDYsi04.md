@@ -1,0 +1,27 @@
+# CRAFT — Coupled Rotation-Aware Action-Field Caching and Two-Bit Quantization for Vision-Language-Action Models
+
+Coverage | Paper: pp. 1–31 of 31 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 3/3 | Discussion: all 21 author replies and 6 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=AVXqDYsi04#page=1) · [ICLR 2027 discussion](https://openreview.net/forum?id=AVXqDYsi04) · [Chair](https://openreview.net/forum?id=AVXqDYsi04&noteId=WgiSjUnzhc) · [Accept](https://openreview.net/forum?id=AVXqDYsi04&noteId=iu5agy1HyC)
+
+## When can familiar parts make a discovery?
+
+CRAFT aims to cut repeated action-head evaluations and the bytes required per evaluation. Equations 3, 6–9 on pp. 3–6 choose rotation from weight tails, quantize eight weights per lattice index and keep advancing the solver using the last predicted field between fixed evaluations. In Table 11 on p. 20, fourteen of sixteen model–gate combinations pick a single schedule across calls. Proposition 4 on p. 29 separates field errors only at matched states. Closed-loop success requires measuring the interaction separately. All task evaluations here are simulations. Authors disclose AI use for writing, coding and running experiments (p. 10).
+
+[aeLW](https://openreview.net/forum?id=AVXqDYsi04&noteId=cgNt0iDQNv) asks whether W2 still matters once only two evaluations remain. Appendix C.2, pp. 16–17 expands codes to INT4 at load. Storage is 3.14 bits per weight including rotation (p. 22). [Uniform accounting](https://openreview.net/forum?id=AVXqDYsi04&noteId=EH0iBjxfW6) puts rotated heads at 3.08–3.66. A [Hadamard alternative](https://openreview.net/forum?id=AVXqDYsi04&noteId=yu3hw5GAnU) saves about one bit on GR00T N1.5 with similar success. [Stage timings](https://openreview.net/forum?id=AVXqDYsi04&noteId=B9Wn1x10pK) on RTX 4090 take this model from 51.79 to 35.67 ms via caching, to 29.24 with the integer backbone and **up** to 29.77 with the compressed head. W2 saves storage. The reviewer [holds negative](https://openreview.net/forum?id=AVXqDYsi04&noteId=StqV9DRTuk) over novelty and marginal benefits despite the [defense](https://openreview.net/forum?id=AVXqDYsi04&noteId=v7r7dGzjWi).
+
+[mBz2](https://openreview.net/forum?id=AVXqDYsi04&noteId=wpc15fohW9) asks why π0 and CogACT fail, whether precision fixes them and whether the kernels work. [π0](https://openreview.net/forum?id=AVXqDYsi04&noteId=veBP4Xl3zA) goes from 26.4 to 96.8% changing W2 to W3 at A8. [CogACT](https://openreview.net/forum?id=AVXqDYsi04&noteId=5D3DJjyN9B) instead loses 22.9 points when cached at W2, 8.3 at W4 and 0.8 at FP16. [Kernel results](https://openreview.net/forum?id=AVXqDYsi04&noteId=j9SxhnRP2z) secure a [raise](https://openreview.net/forum?id=AVXqDYsi04&noteId=7oibsjcXRg) with physical validation outstanding. The [strongest replication](https://openreview.net/forum?id=AVXqDYsi04&noteId=d36lluGZrl) is InternVLA-M1. W2 alone preserves 97.2%, two evaluations alone 90.8% against 99.4%. Together they deliver 19.8% versus 88.6% predicted by additive losses. W4 and three evaluations reach 95.0%.
+
+[uuTH](https://openreview.net/forum?id=AVXqDYsi04&noteId=5EzDry9B6J) catches the weight-only versus W4A4 backbone discrepancy between success and timing. [Matched artifacts](https://openreview.net/forum?id=AVXqDYsi04&noteId=K1ugIjnuSN) give GR00T N1.5 at W4A8 backbone 98.07% and 1.76× on RTX 4090. The task/run interval includes zero difference. [Cost tables](https://openreview.net/forum?id=AVXqDYsi04&noteId=Z0Pb5WFcmP) separate implementation overhead. The [selection](https://openreview.net/forum?id=AVXqDYsi04&noteId=ICqY82nh7g) and [independence](https://openreview.net/forum?id=AVXqDYsi04&noteId=lx2rlh0naP) follow-ups uncover [retrospective thresholds](https://openreview.net/forum?id=AVXqDYsi04&noteId=YX94svXFAn) and [overlap](https://openreview.net/forum?id=AVXqDYsi04&noteId=kwhlbuCSe8) of screening and evaluation. Excluding screen and calibration episodes leaves a positive 1.33 points on 300 GR00T episodes. InternVLA’s third node came after failure. [Raised](https://openreview.net/forum?id=AVXqDYsi04&noteId=wVP09Pluap).
+
+The [chair](https://openreview.net/forum?id=AVXqDYsi04&noteId=WgiSjUnzhc) credits the combined evaluation. The transferable result is the precision-dependent cost of reuse. A rule inferred from that interaction still needs prospective testing.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [aeLW](https://openreview.net/forum?id=AVXqDYsi04&noteId=cgNt0iDQNv) | 70 | substantive | Computes the small residual traffic saving after caching and identifies the stored rotation budget. Gives little detail on why the interaction remains insufficient. |
+| [mBz2](https://openreview.net/forum?id=AVXqDYsi04&noteId=wpc15fohW9) | 60 | substantive | Names both failed policies and asks for deployment kernels as a feasible substitute for robot testing. The response leaves the physical gap. |
+| [uuTH](https://openreview.net/forum?id=AVXqDYsi04&noteId=5EzDry9B6J) | 80 | substantive | Tracks the appendix mismatch through new deployments and presses twice on selection independence. The resulting rule has limited held-out testing. |
+
+<!-- checked pages=1-31 reviews=all discussion=all -->

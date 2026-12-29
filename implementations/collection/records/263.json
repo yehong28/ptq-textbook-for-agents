@@ -1,0 +1,15 @@
+{
+  "row": 263,
+  "id": "Pzd6dgwKKE",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "RDKV gives each attention head a storage budget after prompt processing. For values, the unit of storage is a token. Deleting one position redistributes its attention mass among the survivors. The authors sum the mass each token receives from the last 32 query positions and the associated query heads, then smooth the scores over five positions. For keys, the unit is a channel. Its score is the product of the squared norms of the corresponding query and key columns, proportional to the squared change in attention logits when that channel disappears.\n\nFor each candidate width of 0, 2, 4, 8 or 16 bits, RDKV multiplies the score by a normalized distortion estimate. The authors calibrate the intermediate widths on 32 LongBench prefixes of up to 4,096 tokens. Removal costs one unit of normalized distortion and full precision costs zero. The solver adds a charge proportional to bit width and chooses the cheapest option for each unit. It adjusts the price per bit by bisection.\n\nHalf the budget goes to values. A zero-bit value removes the entire token, so the remaining half buys key channels only across surviving positions. The decoder reads packed segments grouped by width and appends newly generated keys and values in FP16. [pp. 3–6](https://openreview.net/pdf?id=Pzd6dgwKKE#page=3) · [p. 16](https://openreview.net/pdf?id=Pzd6dgwKKE#page=16) · [pp. 18–19](https://openreview.net/pdf?id=Pzd6dgwKKE#page=18) · [p. 30](https://openreview.net/pdf?id=Pzd6dgwKKE#page=30)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=Pzd6dgwKKE",
+    "tmp/ptq_papers/Pzd6dgwKKE.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

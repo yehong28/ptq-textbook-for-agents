@@ -1,0 +1,24 @@
+{
+  "row": 254,
+  "id": "Q184",
+  "repo": "https://github.com/BirdChristopher/SALE",
+  "revision": "4ff3703e0917b7f527ef4026cf4f8150e0a47c6a",
+  "checkout": "ptq/codebases/git-clones/BirdChristopher/SALE/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/ji26m/ji26m.pdf#page=1",
+  "method": "SALE divides attention over a long prompt into a selection step and an output calculation. It first estimates the importance of query and key pairs with four-bit dot products. The estimates define a mask over blocks of the attention matrix. It then recomputes scores at eight bits inside the selected regions before using them to combine values.\n\nA block is skipped when all estimated entries fall below a threshold calibrated for its head. Calibration starts from a relatively high threshold, then progressively lowers it while measuring the absolute difference between approximate and full attention outputs, summed and divided by sequence length. At runtime a thread group processes one query block and checks successive blocks of keys. [Manuscript, pp. 1, 4–5, 19–20](https://raw.githubusercontent.com/mlresearch/v306/main/assets/ji26m/ji26m.pdf#page=1)\n\n**Released implementation.** `flash_attn_func_int4_skip` has an explicit short-prompt fallback. At length 1,024 or below it calls PyTorch’s dense flash attention instead of the sparse estimator. The longer path is parameterized by query/key block size, local window and quantization granularity. A timing run below the threshold measures a different execution path. [int4_flash_attn/flash_attn_int4_skip.py, lines 228–282](https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L228-L282)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ji26m/ji26m.pdf",
+    "data/quant_conferences/184.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/BirdChristopher/SALE",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/ji26m/ji26m.pdf#page=1",
+    "https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L228-L282",
+    "https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L228-L256",
+    "https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L260-L275",
+    "https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L285-L304",
+    "https://github.com/BirdChristopher/SALE/blob/4ff3703e0917b7f527ef4026cf4f8150e0a47c6a/int4_flash_attn/flash_attn_int4_skip.py#L76-L88"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

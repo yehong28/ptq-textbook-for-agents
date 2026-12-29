@@ -1,0 +1,24 @@
+{
+  "row": 260,
+  "id": "Q136",
+  "repo": "https://github.com/goodevening13/aquakv",
+  "revision": "e744183f2f3a4a90381f20a6975456871fd1ae29",
+  "checkout": "ptq/codebases/git-clones/goodevening13/aquakv/e744183f2f3a4a90381f20a6975456871fd1ae29",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 2: https://raw.githubusercontent.com/mlresearch/v267/main/assets/shutova25a/shutova25a.pdf#page=2",
+  "method": "AQUA-KV uses linear regression to predict the next layer’s keys from the previous layer’s reconstructed keys. It then predicts values from the previous values and the newly reconstructed keys. For each prediction it stores a quantized version of the remaining error. A competing method, KVSharer, assigns two layers a common cache.\n\nAt calibration time the first layer supplies the initial pair of key and value matrices. At each later layer the regression targets come from an ordinary forward pass. For the inputs to the next regression, the algorithm first encodes and decodes the residuals with the chosen quantizer and adds the predictions back. During generation, the reconstruction proceeds in the same layer order and only one layer needs to be expanded at a time. [Manuscript, pp. 1, 3–7](https://raw.githubusercontent.com/mlresearch/v267/main/assets/shutova25a/shutova25a.pdf#page=1)\n\n**Released implementation.** `predict_next_key_states` feeds the previous layer’s reconstructed key into the key predictor. `predict_next_value_states` uses the current reconstructed key concatenated with the previous reconstructed value. When predictors are disabled the corresponding prediction is zero. This makes the intended decoder dependency explicit: encoding residuals against pristine earlier states would give the decoder different inputs. [aquakv/cache_utils.py, lines 159–214](https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L159-L214)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/shutova25a/shutova25a.pdf",
+    "data/quant_conferences/136.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/goodevening13/aquakv",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/shutova25a/shutova25a.pdf#page=2",
+    "https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L159-L214",
+    "https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L198-L211",
+    "https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L229-L242",
+    "https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L159-L180",
+    "https://github.com/goodevening13/aquakv/blob/e744183f2f3a4a90381f20a6975456871fd1ae29/aquakv/cache_utils.py#L243-L269"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

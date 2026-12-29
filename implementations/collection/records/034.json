@@ -1,0 +1,14 @@
+{
+  "row": 34,
+  "id": "bITW1JwxpG",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "XOR-Trellis uses a two-bit code to select one of four floating-point values. The preceding 14 bits determine which four values are available. The authors distribute the 16 four-bit floating-point encodings among four palettes. Each palette contains distinct numerical values, including both signs. One example offers −6, −1.5, 0 and 2. A branch choice affects later choices because its bits enter the next history.\n\nThe decoder combines selected history bits by exclusive OR. Two resulting bits choose a palette and two more permute the branch labels within it. This lets the decoder recover the value with a fixed four-by-four table. The encoder searches paths through these changing choices using Viterbi dynamic programming. [Manuscript](https://openreview.net/pdf?id=bITW1JwxpG#page=4)",
+  "sources": [
+    "https://openreview.net/pdf?id=bITW1JwxpG#page=4",
+    "https://openreview.net/pdf?id=bITW1JwxpG"
+  ]
+}

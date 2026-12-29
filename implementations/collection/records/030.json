@@ -1,0 +1,18 @@
+{
+  "row": 30,
+  "id": "Q457",
+  "repo": "https://github.com/FujitsuResearch/qep",
+  "revision": "344329a688a10774903a4bd84234de99fe4dd70f",
+  "checkout": "ptq/codebases/qep",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/df2034a516cbd617a96492cc476276c9-Paper-Conference.pdf",
+  "method": "When a layer is rounded, its outputs become the inputs to the next layer. QEP measures the difference between those inputs and the ones produced by the original network. It passes a controlled fraction of the discrepancy into the objective used when fitting the next layer.\n\nThe authors run calibration inputs through the original prefix and the partially quantized prefix of the model. A layer therefore receives two versions of the input. One target measures only the error introduced by rounding that layer on its current input. The other also includes the difference inherited from the earlier layers. A coefficient controls how much of that inherited error the current approximation is asked to offset. The paper examines how the error grows through successive blocks. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/df2034a516cbd617a96492cc476276c9-Paper-Conference.pdf#page=1)\n\n**Implementation.** `run_awq_with_QEP` hooks the current block and its full-precision counterpart, visits matching calibration samples, and passes both sets of layer inputs into `add_batch_qep`. It then calls `run_weight_correct` with independently configurable damping and correction strength. `mlp.down_proj` bypasses both collection and correction in this AWQ path. [Source lines](https://github.com/FujitsuResearch/qep/blob/344329a688a10774903a4bd84234de99fe4dd70f/src/qep_awq.py#L277-L302)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/df2034a516cbd617a96492cc476276c9-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/df2034a516cbd617a96492cc476276c9-Paper-Conference.pdf",
+    "https://github.com/FujitsuResearch/qep",
+    "https://github.com/FujitsuResearch/qep/blob/344329a688a10774903a4bd84234de99fe4dd70f/src/qep_awq.py#L277-L302"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

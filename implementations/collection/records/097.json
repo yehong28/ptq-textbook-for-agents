@@ -1,0 +1,20 @@
+{
+  "row": 97,
+  "id": "Q482",
+  "repo": "https://github.com/bobby-he/simplified_transformers",
+  "revision": "8d4ea7965f61c61259123a37ff06cdef636845c0",
+  "checkout": "ptq/codebases/git-clones/bobby-he/simplified_transformers/8d4ea7965f61c61259123a37ff06cdef636845c0",
+  "status": "local-code",
+  "evidence": "https://github.com/bobby-he/simplified_transformers/blob/8d4ea7965f61c61259123a37ff06cdef636845c0/README.md",
+  "method": "Measure each channel’s RMS across tokens, then take the fourth moment of those RMS values divided by the squared second moment. Multiplying every activation by a common constant leaves this statistic unchanged. The authors vary block normalization, skip connections and optimizer to study when energy concentrates in a few channels. This is a training intervention evaluated later by quantizing the resulting checkpoints. [Manuscript, pp. 3–6](https://proceedings.neurips.cc/paper_files/paper/2024/file/986292a930c3692168b177a770025ab3-Paper-Conference.pdf#page=3).\n\nIn `myGPT2Block`, the attention and MLP branches each have independent residual and skip gains. Testing whether each configured skip gain is zero decides whether to add that skip path. The presence of a scalar gain in the model config therefore changes the computation that an outlier comparison is holding fixed. [Implementation](https://github.com/bobby-he/simplified_transformers/blob/8d4ea7965f61c61259123a37ff06cdef636845c0/simplified_transformers/model_utils.py#L97-L119).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/986292a930c3692168b177a770025ab3-Paper-Conference.pdf#page=3",
+    "https://github.com/bobby-he/simplified_transformers/blob/8d4ea7965f61c61259123a37ff06cdef636845c0/simplified_transformers/model_utils.py#L97-L119",
+    "https://github.com/bobby-he/simplified_transformers",
+    "tmp/combined/482.txt",
+    "https://github.com/bobby-he/simplified_transformers/blob/8d4ea7965f61c61259123a37ff06cdef636845c0/simplified_transformers/train_utils.py#L130-L147",
+    "https://github.com/bobby-he/simplified_transformers/blob/8d4ea7965f61c61259123a37ff06cdef636845c0/README.md#L45-L48"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

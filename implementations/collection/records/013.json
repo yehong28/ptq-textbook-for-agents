@@ -1,0 +1,21 @@
+{
+  "row": 13,
+  "id": "Q122",
+  "repo": "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ",
+  "revision": "d6bd2e41e9abc8f22a76d6ea789c450b6c143ced",
+  "checkout": "ptq/codebases/git-clones/Intelligent-Computing-Lab-Panda/GPTAQ/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dn/li25dn.pdf",
+  "method": "GPTQ rounds weights in sequence and adjusts the remaining weights to limit the change in a layer’s output on calibration text. After earlier layers have been quantized, the input reaching the next layer has already changed. GPTAQ uses that altered input on the compressed side while taking its target output from a separate pass through the full-precision network.\n\nThe weight update has two contributions. One accounts for the error in the column just rounded. The other accounts for the difference between the inputs arriving from the original and compressed networks. A triangular factorization of the inverse input second-moment matrix lets the implementation reuse submatrices as columns are fixed. The authors also precompute a matrix for the part of the update associated with input drift. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dn/li25dn.pdf#page=1)\n\n**Implementation.** `GPTAQ.add_batch` pairs each compressed-prefix input with the next cached floating-point input, accumulates the input Gram matrix, and also accumulates `(X_fp − X_q) X_qᵀ`. The cross moment retains the direction of upstream error. This pairing assumes both streams have matching order, and each cached FP entry is consumed after the update. [Source lines](https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ/blob/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced/fake_quant/gptaq_utils.py#L28-L48)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dn/li25dn.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25dn/li25dn.pdf",
+    "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ",
+    "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ/blob/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced/fake_quant/gptaq_utils.py#L28-L48",
+    "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ/blob/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced/fake_quant/gptaq_utils.py#L28-L46",
+    "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ/blob/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced/fake_quant/gptaq_utils.py#L85-L102",
+    "https://github.com/Intelligent-Computing-Lab-Panda/GPTAQ/blob/d6bd2e41e9abc8f22a76d6ea789c450b6c143ced/fake_quant/gptaq_utils.py#L118-L129"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

@@ -1,0 +1,23 @@
+{
+  "row": 288,
+  "id": "Q361",
+  "repo": "https://github.com/thunlp/Delta-CoMe",
+  "revision": "646a1fbf3443295c4b04aba27334c6bc5aa3df4f",
+  "checkout": "ptq/codebases/git-clones/thunlp/Delta-CoMe/646a1fbf3443295c4b04aba27334c6bc5aa3df4f",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2024/file/37664246a1e07e212ddacea6e5a523f2-Paper-Conference.pdf#page=1",
+  "method": "Delta-CoMe stores the original language model once. For each task it subtracts the base weights from the fine-tuned weights and decomposes each matrix of differences into singular vectors and singular values. The vectors associated with larger singular values receive more bits. The comparison method, BitDelta, stores the sign of each weight change with a shared magnitude.\n\nFor a selected range of singular values, the authors first round the corresponding vectors on the input side of the layer using example inputs. They pass those examples through the rounded vectors and multiply by the singular values. The resulting activations become the calibration inputs for the vectors on the output side. The compression settings specify the rank interval and number of bits for each group. Both sets of vectors contribute to the budget. [Manuscript, pp. 1, 5–7](https://proceedings.neurips.cc/paper_files/paper/2024/file/37664246a1e07e212ddacea6e5a523f2-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `load_model` subtracts the base projection from its fine-tuned counterpart, computes an SVD in float32 and saves truncated factors in BF16. Attention uses `dim_attn`, while the displayed MLP path scales this rank by 1.45. These are intermediate factors for later mixed-precision compression. Their BF16 size is not the final advertised delta storage. [load_delta.py, lines 14–48](https://github.com/thunlp/Delta-CoMe/blob/646a1fbf3443295c4b04aba27334c6bc5aa3df4f/load_delta.py#L14-L48)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/37664246a1e07e212ddacea6e5a523f2-Paper-Conference.pdf",
+    "data/quant_conferences/361.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/thunlp/Delta-CoMe",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/37664246a1e07e212ddacea6e5a523f2-Paper-Conference.pdf#page=1",
+    "https://github.com/thunlp/Delta-CoMe/blob/646a1fbf3443295c4b04aba27334c6bc5aa3df4f/load_delta.py#L14-L48",
+    "https://github.com/thunlp/Delta-CoMe/blob/646a1fbf3443295c4b04aba27334c6bc5aa3df4f/llama.py#L339-L376",
+    "https://github.com/thunlp/Delta-CoMe/blob/646a1fbf3443295c4b04aba27334c6bc5aa3df4f/llama.py#L55-L84",
+    "https://github.com/thunlp/Delta-CoMe/blob/646a1fbf3443295c4b04aba27334c6bc5aa3df4f/llama.py#L627-L665"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

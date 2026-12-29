@@ -1,0 +1,21 @@
+{
+  "row": 160,
+  "id": "Q519",
+  "repo": "https://github.com/VITA-Group/Junk_DNA_Hypothesis",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24b/yin24b.pdf",
+  "method": "Yin and colleagues ask whether two kinds of weight compression impair difficult versions of a task first. Starting from Vicuna-7B, they apply one-shot magnitude pruning to remove small weights or GPTQ to reduce precision across the linear layers. Each experiment changes one property of the question while keeping the source benchmark and model fixed.\n\nOn MMLU, the authors present a question with two, three or four answer options. The prompt contains five example question–answer pairs, and the model returns the symbol associated with its choice. On TriviaQA, they locate the answer in a selected document and retain a window around it, keeping sentences intact. A short window still contains the answer. Longer windows require finding it among more tokens. A final closed-book condition removes external evidence altogether.\n\nThe authors calculate the compressed score minus the dense score, divided by the dense score for that condition. They also use Spearman rank correlation to measure how consistently impairment grows as compression becomes more severe. [pp. 3–6](https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24b/yin24b.pdf#page=3)\n\n**Released implementation.** The [GLUE pruning driver](https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/Glue_prune_oneshot.py#L455-L471) passes one minus the requested sparsity as the target density. The [unstructured mask](https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/sparse/sparse_core.py#L214-L233) pools absolute weights across eligible tensors and keeps entries strictly above the smallest member of the global top-k set. Even a unique cutoff drops the kth entry, and ties remove additional weights. During fine-tuning the [two mask flags](https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/Glue_prune_oneshot.py#L716-L723) distinguish forcing excluded entries to zero from [restoring their saved values in the non-half branch](https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/sparse/sparse_core.py#L541-L598).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24b/yin24b.pdf",
+    "https://github.com/VITA-Group/Junk_DNA_Hypothesis",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24b/yin24b.pdf#page=3",
+    "https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/Glue_prune_oneshot.py#L455-L471",
+    "https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/sparse/sparse_core.py#L214-L233",
+    "https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/Glue_prune_oneshot.py#L716-L723",
+    "https://github.com/VITA-Group/Junk_DNA_Hypothesis/blob/849d842ca4f711ace6e60bfacbec88ade157e165/True_GEM/sparse/sparse_core.py#L541-L598"
+  ],
+  "revision": "849d842ca4f711ace6e60bfacbec88ade157e165",
+  "checkout": "ptq/codebases/git-clones/VITA-Group/Junk_DNA_Hypothesis/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

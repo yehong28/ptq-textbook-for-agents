@@ -1,0 +1,33 @@
+# Spend Bits Where the Pattern Bends — Corner-Based Coding of Sewing-Pattern Boundaries
+
+Coverage | Paper: pp. 1–13, all extracted text including references. The file ends with references. Submitted appendices A–K cited in the text are absent. The later revised PDF and expanded Appendix K are also outside this extraction | Reviews: 3/3 | Discussion: 10/10 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · 5ZId9onlW5](https://openreview.net/pdf?id=5ZId9onlW5) · [Reject](https://openreview.net/forum?id=5ZId9onlW5&noteId=mbFvsKzTf8)
+
+## The scientific question hidden in a codec
+
+How much comes from where a representation puts its degrees of freedom and how much from how it encodes them? [Sections 3.1–3.3](https://openreview.net/pdf?id=5ZId9onlW5#page=3) detect corners and straight runs on a 512-sample boundary. A straight run costs vertex and flag bits. A curve also needs residual K-means indices for deviations from its chord in normalized coordinates. [Equation 3](https://openreview.net/pdf?id=5ZId9onlW5#page=4) counts 104 frame and count bits, 25 per segment and 8 per curved segment per level, excluding shared codebooks. The encoding is variable-rate. The [worst public example](https://openreview.net/pdf?id=5ZId9onlW5#page=9) gets just 253 bits and misses by 5.14 mm at its worst point.
+
+[Table 1](https://openreview.net/pdf?id=5ZId9onlW5#page=6) shows 75% of public test panels within 2 mm everywhere versus 1% for the 480-bit fixed-support coder. [Table 2](https://openreview.net/pdf?id=5ZId9onlW5#page=7) holds vertices and curve bits fixed. At Coarse 16 bits per curve the mean point-to-curve distance is 0.121 mm versus 0.176 for the learned control. Conversely, replacing the partition while keeping the coder yields 1.134 versus 0.088 mm on public validation, at 480 versus 437 nominal bits. The support change is the larger result. [Table 3](https://openreview.net/pdf?id=5ZId9onlW5#page=8) separates exact parser readback from the geometric error already encoded.
+
+## What each review bought
+
+- [uevt](https://openreview.net/forum?id=5ZId9onlW5&noteId=frQJWLeWCH) presses on classical optimized contour coders, original geometry and whether the advertised coordinates actually fit. The [first answer](https://openreview.net/forum?id=5ZId9onlW5&noteId=40bmZf92iw) finds a crossover on validation. At equal distortion the classical alternatives need roughly 4–12% more bits below about 410, approach parity near 430, then a reduced-search spline needs 32–33% fewer bits on Fine. [The second answer](https://openreview.net/forum?id=5ZId9onlW5&noteId=9UZuL8JNLR) acknowledges out-of-range coordinates on 10.6% and 17.8% of Coarse validation vertices. With 13-bit fields the public and industrial held-out points become 416 and 334 bits, replacing 397 and 322. Expanding the frame to enclose every vertex restores exact 12-bit accounting in a validation experiment. Standalone decoding starts at a transmitted corner. Reversing traversal degrades accuracy. The additional frozen-model test audit reports exact native vertex readback and 0.119 and 0.179 mm errors to original geometry at Coarse L=2, subject to missing industrial arc bulges.
+- [Xe9K](https://openreview.net/forum?id=5ZId9onlW5&noteId=UL5G2ShyYG) asks how to stabilize rate under noisy digitization. [The reply](https://openreview.net/forum?id=5ZId9onlW5&noteId=6zYYlCfxDa) smooths before partitioning but codes unsmoothed samples. At 0.2 mm independent jitter, public validation drops from 500 to 409 bits at the price of 0.195 to 0.241 mm error. The local estimate sees only 4–9% of the scale of correlated errors. Neither simulation establishes behavior on actual noisy scans.
+- [rnrp](https://openreview.net/forum?id=5ZId9onlW5&noteId=q4t03D6u95) asks why compress an already parametric file, requests visual and downstream tests and raises a concern about LLM drafting. [Page 10](https://openreview.net/pdf?id=5ZId9onlW5#page=10) discloses writing, language polishing and generated code with author verification. [The response](https://openreview.net/forum?id=5ZId9onlW5&noteId=Frs2LBo9Mf) says industrial exchange files arrive as polylines with a median 58 vertices. [Seam recovery](https://openreview.net/forum?id=5ZId9onlW5&noteId=FcLZGQyLdG) tests known seams over four rules, with 7–21% mis-split against 6–20% uncompressed and 80–96% with fixed supports. [The nesting experiment](https://openreview.net/forum?id=5ZId9onlW5&noteId=UkuqqdBz4B) places true outlines at the locations chosen for their reconstructions. Avoiding overlap for 95% of industrial layouts requires 3.1 mm versus 11.4 for same-partition Bézier. [The follow-up](https://openreview.net/forum?id=5ZId9onlW5&noteId=kO89klBiyc) asks if that resolves the question. No reviewer answer is archived.
+
+[The summary](https://openreview.net/forum?id=5ZId9onlW5&noteId=vBm11PNx1A), [readability pass](https://openreview.net/forum?id=5ZId9onlW5&noteId=FHZkCgjm8x) and [figure renumbering](https://openreview.net/forum?id=5ZId9onlW5&noteId=MZOYPYdGvS) describe later versions. [rHEC](https://openreview.net/forum?id=5ZId9onlW5&noteId=2jyySUKVmF) counts two positive recommendations and one negative, sides with the original writing objection and attributes a fairness concern about rewriting to the negative reviewer. That last view appears only in the chair report.
+
+## What survives
+
+Keep the low-rate advantage with the corrected bit ledger. Remove the unrestricted claim against adaptive coding. The most useful test in this discussion measures how a decision taken on compressed data fares against the original. In PTQ, select an action with the compressed model and price the resulting mistake on a common external outcome.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer uevt](https://openreview.net/forum?id=5ZId9onlW5&noteId=frQJWLeWCH) | 70 | substantive | Spots the field-width problem and separates native geometry, phase and classical rate optimization. No reaction to the repaired stream is archived. |
+| [Reviewer rnrp](https://openreview.net/forum?id=5ZId9onlW5&noteId=q4t03D6u95) | 60 | mixed | Challenges the need for compression given vector inputs and elicits downstream tests. The prose concern cannot establish how much author revision occurred. |
+| [Reviewer Xe9K](https://openreview.net/forum?id=5ZId9onlW5&noteId=UL5G2ShyYG) | 60 | substantive | Identifies the failure of a noise adjustment and asks for rate stability alongside geometry. Does not propose a direct real-scan protocol. |
+
+<!-- checked pages=1-13 reviews=all discussion=all -->

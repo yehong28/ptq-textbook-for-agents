@@ -1,0 +1,15 @@
+{
+  "row": 113,
+  "id": "utXuOW0dBw",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://openreview.net/pdf?id=utXuOW0dBw",
+  "method": "LoPRo removes a low-rank approximation in activation-scaled coordinates before quantizing the residual. It ranks residual columns by Hessian diagonal divided by mean absolute residual, protects the leading columns from rotation, and permutes the others before blockwise Hadamard mixing. The input and covariance must follow those same transformations for compensation. Its rank-one sketches subtract the approximation after reducing factor precision. [Manuscript, pp. 4–5](https://openreview.net/pdf?id=utXuOW0dBw#page=4).\n\nThe manuscript identifies an [anonymous source release](https://anonymous.4open.science/r/LoPRo-8C83). A public author GitHub URL was not verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=utXuOW0dBw#page=4",
+    "tmp/ptq_papers/utXuOW0dBw.txt",
+    "https://anonymous.4open.science/r/LoPRo-8C83"
+  ]
+}

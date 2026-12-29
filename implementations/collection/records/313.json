@@ -1,0 +1,20 @@
+{
+  "row": 313,
+  "id": "lHSeDYamnz",
+  "repo": "https://github.com/zzwjames/FailureLLMUnlearning",
+  "evidence": "https://openreview.net/pdf?id=lHSeDYamnz",
+  "method": "Zhang and colleagues start with a model fine-tuned on two sets of documents. One set should be forgotten, while the other should remain useful. They compare the edited checkpoint with a model trained only on the retained documents. To edit the checkpoint they either use gradient ascent on the prediction loss on the forget set or treat those examples as negatives in a preference objective. Either update can be paired with ordinary training on the retain set or a penalty for changing the original next-token distribution there.\n\nThe authors then round the edited weights. When a group shares a scale, two nearby weights can land in the same interval, erasing their difference. To make the edit survive coarse rounding, their Saliency-Based Unlearning with a Large Learning Rate (SURE) computes a norm of the forget-loss gradient for each module at the original checkpoint. A percentile threshold selects the modules to update. The optimizer takes larger steps on the combined loss there and freezes the rest. [pp. 4–5](https://openreview.net/pdf?id=lHSeDYamnz#page=4) · [pp. 7–9](https://openreview.net/pdf?id=lHSeDYamnz#page=7)\n\n**Released implementation.** The [evaluation loop](https://github.com/zzwjames/FailureLLMUnlearning/blob/10131ae25f55f1d8feb744eabb235ffc3f094b1b/eval.py#L187-L200) loads each unlearned model anew. In the [loader](https://github.com/zzwjames/FailureLLMUnlearning/blob/10131ae25f55f1d8feb744eabb235ffc3f094b1b/utils.py#L92-L116) the 4-bit branch takes precedence if both flags equal one. It requests bfloat16 for the model alongside BitsAndBytesConfig. The 8-bit branch leaves the dtype unspecified. With both switches off, the comparison model is explicitly loaded in bfloat16. The external quantizer determines the remaining grid details.",
+  "sources": [
+    "https://openreview.net/pdf?id=lHSeDYamnz",
+    "https://github.com/zzwjames/FailureLLMUnlearning",
+    "https://openreview.net/pdf?id=lHSeDYamnz#page=4",
+    "https://openreview.net/pdf?id=lHSeDYamnz#page=7",
+    "https://github.com/zzwjames/FailureLLMUnlearning/blob/10131ae25f55f1d8feb744eabb235ffc3f094b1b/eval.py#L187-L200",
+    "https://github.com/zzwjames/FailureLLMUnlearning/blob/10131ae25f55f1d8feb744eabb235ffc3f094b1b/utils.py#L92-L116"
+  ],
+  "revision": "10131ae25f55f1d8feb744eabb235ffc3f094b1b",
+  "checkout": "ptq/codebases/git-clones/zzwjames/FailureLLMUnlearning/HEAD",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

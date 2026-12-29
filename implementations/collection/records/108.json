@@ -1,0 +1,18 @@
+{
+  "row": 108,
+  "id": "Q381",
+  "repo": "https://github.com/AozhongZhang/MagR",
+  "revision": "be9f784deca5d6f1ba78e8d25f19cfe50c7e624e",
+  "checkout": "ptq/codebases/MagR",
+  "status": "local-code",
+  "evidence": "https://github.com/AozhongZhang/MagR/blob/be9f784deca5d6f1ba78e8d25f19cfe50c7e624e/README.md",
+  "method": "MagR reduces quantization range before rounding. For each output channel it trades squared calibration-output error against the largest absolute weight in the channel. A proximal step can move several large entries at once, including when clipping only the largest entry would move another entry into first place. The preprocessing preserves the deployed layer structure. [Manuscript, pp. 4–5](https://proceedings.neurips.cc/paper_files/paper/2024/file/9a987c98a7f36cc83f9065df3ca4f9e0-Paper-Conference.pdf#page=4).\n\n`linfty_proximal` computes the infinity-norm proximal map by subtracting a rescaled projection onto the unit L1 ball. `W_proximal_preprocess` takes an SVD of the calibration input matrix, then alternates its calibrated response-error update with this proximal map. The per-channel defaults are `alpha=0.001` and 200 iterations. [Implementation](https://github.com/AozhongZhang/MagR/blob/be9f784deca5d6f1ba78e8d25f19cfe50c7e624e/MagR.py#L49-L93).",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/9a987c98a7f36cc83f9065df3ca4f9e0-Paper-Conference.pdf#page=4",
+    "https://github.com/AozhongZhang/MagR/blob/be9f784deca5d6f1ba78e8d25f19cfe50c7e624e/MagR.py#L49-L93",
+    "https://github.com/AozhongZhang/MagR",
+    "data/quant_conferences/381.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

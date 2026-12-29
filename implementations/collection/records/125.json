@@ -1,0 +1,22 @@
+{
+  "row": 125,
+  "id": "Q207",
+  "repo": "https://github.com/huawei-csl/SINQ",
+  "revision": "42ca83edf8fe1afc48c40fca6acc973c5d2bb59f",
+  "checkout": "ptq/codebases/git-clones/huawei-csl/SINQ/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f",
+  "status": "local-code",
+  "evidence": "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/README.md",
+  "method": "SINQ seeks a two-sided channel scaling that makes row and column weight distributions more balanced before rounding. It derives this conversion from the weight matrix, enabling a calibration-free path. The diagonal factors must be restored, absorbed or applied around the quantized map to express outputs in the original units. [Manuscript, pp. 3–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/muller26a/muller26a.pdf#page=3).\n\n`sinkhorn_log` operates in float32, keeps row and column scales in log space, and evaluates the ratio of the largest to smallest row-or-column standard deviation. It records the factors from the best observed iteration. The optional rising-imbalance gate can stop further effective updates, so taking the last iterate blindly changes this solver. [Implementation](https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/sinkhorn.py#L7-L63).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/muller26a/muller26a.pdf#page=3",
+    "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/sinkhorn.py#L7-L63",
+    "https://github.com/huawei-csl/SINQ",
+    "data/quant_conferences/207.txt",
+    "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/dual_shift.py#L143-L173",
+    "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/sinkhorn.py#L21-L48",
+    "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/sinkhorn.py#L50-L79",
+    "https://github.com/huawei-csl/SINQ/blob/42ca83edf8fe1afc48c40fca6acc973c5d2bb59f/sinq/dual_shift.py#L195-L203"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/121-136.jsonl"
+}

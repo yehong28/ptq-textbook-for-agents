@@ -1,0 +1,23 @@
+{
+  "row": 68,
+  "id": "Q148",
+  "repo": "https://github.com/Evans-Z/GANQ",
+  "revision": "176a87701fd0e07aea1ccd4f3faff84871d79f44",
+  "checkout": "ptq/codebases/git-clones/Evans-Z/GANQ/176a87701fd0e07aea1ccd4f3faff84871d79f44",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25ae/zhao25ae.pdf",
+  "method": "GANQ learns a set of allowed weight values for each layer. Those values can be unevenly spaced, and a GPU lookup table maps the stored indices to values during multiplication. The paper also tests two ways of assigning weights to an evenly spaced grid. Direct rounding picks the closest level, while GPTQ uses calibration activations to adjust remaining weights as each choice is made.\n\nFor a fixed row of codebook values, the authors minimize error in the linear layer’s output on calibration inputs. A triangular factor of the input second-moment matrix gives an order for assigning the indices. The last weight takes its nearest code. Moving backward through the row, each subsequent decision includes the weighted residuals of the assignments already made. [Manuscript](https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25ae/zhao25ae.pdf#page=1)\n\n**Implementation.** `GANQ.add_batch` flattens input tokens and accumulates their unnormalized Gram matrix. `fasterquant` passes that matrix and a floating-point copy of the weights to `LUTQuant` along with bit width, iteration limit and sparsity options. It writes the resulting weight tensor back in the original dtype. This path measures a reconstructed layer and does not itself establish a packed checkpoint size. [Source lines](https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/ganq.py#L31-L65)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25ae/zhao25ae.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhao25ae/zhao25ae.pdf",
+    "https://github.com/Evans-Z/GANQ",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/ganq.py#L31-L65",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/ganq.py#L31-L56",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/lut_quant.py#L41-L64",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/lut_quant.py#L111-L125",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/lut_quant.py#L127-L138",
+    "https://github.com/Evans-Z/GANQ/blob/176a87701fd0e07aea1ccd4f3faff84871d79f44/lut_quant.py#L140-L163"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

@@ -1,0 +1,37 @@
+# Improve MXFP4 Quantization via Inter-block Permutation and Micro-block Givens Rotation
+
+Coverage | Paper: pp. 1–16, all extracted text including references and appendices. Some mathematical tables and figures have scrambled columns | Reviews: 4/4 | Discussion: 17/17 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · BZAhEGxrVx](https://openreview.net/pdf?id=BZAhEGxrVx) · [Reject](https://openreview.net/forum?id=BZAhEGxrVx&noteId=AwoQ8iBChj)
+
+## A real numerical opportunity with a weak downstream margin
+
+[Figure 1, p. 2](https://openreview.net/pdf?id=BZAhEGxrVx#page=2) shows why shrinking a peak need not improve MXFP4 reconstruction. An E2M1 codebook shares an exponent-only scale across 32 elements. The paper uses an additional 3/4 scaling factor. [Appendix B.2, p. 15](https://openreview.net/pdf?id=BZAhEGxrVx#page=15) separately illustrates clipping without that adjustment. Moving an extreme value changes both the selected scale and where values land on the grid.
+
+[Equations 9–12, p. 5](https://openreview.net/pdf?id=BZAhEGxrVx#page=5) place each high-peak channel with 31 low-importance channels selected from the remainder. [Equations 13–19, p. 6](https://openreview.net/pdf?id=BZAhEGxrVx#page=6) construct rotations distributing an isolated component of magnitude A over n coordinates at absolute magnitude A/√n. Background values perturb that idealization. [Algorithm 2, p. 13](https://openreview.net/pdf?id=BZAhEGxrVx#page=13) tries n from 1 through 32 on calibration activations and minimizes reconstruction error. Other blocks use Hadamard. The hardware scale group stays fixed. [Figures 5–8, p. 16](https://openreview.net/pdf?id=BZAhEGxrVx#page=16) show different optimal n for illustrative maximum-containing blocks. The argument about exactly representable values motivates the search. It is not an additional loss term.
+
+## The controls change what can be claimed
+
+- [TvXW](https://openreview.net/forum?id=BZAhEGxrVx&noteId=d3e0HWAVur) wanted nearby DuQuant++, PeRQ and TORQ distinguished and a matched GPU comparison. The [authors](https://openreview.net/forum?id=BZAhEGxrVx&noteId=gQFSSxEiGQ) distinguish adaptive support size from peak suppression, balancing activation mass and codebook occupancy. Within DuQuant++ at equal search steps on LLaMA3-8B-Instruct the six-task score rises from 64.10 to 64.77 when just the objective changes to MSE and to 65.11 after allowing smaller supports. Credit 0.34 of the 1.01 points to the latter contrast. [Synthetic operator timing](https://openreview.net/forum?id=BZAhEGxrVx&noteId=L4EiPAKUqE) leaves end-to-end performance and matched quality against the other two methods open.
+- [rWG8](https://openreview.net/forum?id=BZAhEGxrVx&noteId=60LyHo63gT) asked about format transfer, cross-family results and contradictory component gains. The [expanded comparisons](https://openreview.net/forum?id=BZAhEGxrVx&noteId=BtbeA7cmKp) show higher task means on six Qwen configurations, even when perplexity worsens. The [NVFP4 extension](https://openreview.net/forum?id=BZAhEGxrVx&noteId=rFP96A5KLO) transfers permutation alone. The [ablation reply](https://openreview.net/forum?id=BZAhEGxrVx&noteId=xDGTcSusFU) adds C4 perplexity of 16.38 with both components versus 17.13 and 17.50 separately. Its accompanying statement about the accuracy ordering conflicts with [Table 3, p. 9](https://openreview.net/pdf?id=BZAhEGxrVx#page=9), where both score 63.05 versus 63.22 for permutation and 63.38 for rotation. A [parallel reply](https://openreview.net/forum?id=BZAhEGxrVx&noteId=o0H1iQSeDE) labels these same C4 numbers GPTQ. Keep the RTN accuracy and added perplexity findings separate.
+- [zWHP](https://openreview.net/forum?id=BZAhEGxrVx&noteId=nYGzjfux5B) requested Givens alone, the link to output decisions and actual costs. The [component response](https://openreview.net/forum?id=BZAhEGxrVx&noteId=qfZLIMeCsG) points to rank changes near answer boundaries, a plausible explanation still needing paired margins. The [cost response](https://openreview.net/forum?id=BZAhEGxrVx&noteId=TmrM7jgma9) reports Qwen3-8B GPTQ calibration at 28.63 versus 10.33 minutes, and emulated operator time at width 4096 of 0.152 versus 0.121 ms including permutation. A [follow-up](https://openreview.net/forum?id=BZAhEGxrVx&noteId=3fZlKPt1eb) prompted a [correction](https://openreview.net/forum?id=BZAhEGxrVx&noteId=PmWUjJpT6N) to the Givens-only RTN WikiText result, now 11.29. [Acknowledgment](https://openreview.net/forum?id=BZAhEGxrVx&noteId=svSHBCeuoC) supplies no score change.
+- [Ttue](https://openreview.net/forum?id=BZAhEGxrVx&noteId=Z8KuWjkLn1) calculated a mean gain of 0.03 across the six Hadamard comparisons in [Table 1, p. 8](https://openreview.net/pdf?id=BZAhEGxrVx#page=8), questioned significance and caught inconsistent pseudocode. The [correction and restoration experiment](https://openreview.net/forum?id=BZAhEGxrVx&noteId=4rwMn1OpHA) specify product importance and cosine 1/√r, sine √((r−1)/r). The 10/4096 fraction refers to channels. Retaining their **whole blocks** in FP16 for both operands protects 3.12–7.85% of blocks by layer. In that separate LLaMA2-7B run, accuracy is 63.03 versus 61.68 for equal-count random protection and 61.56 with Hadamard. This demonstrates headroom under a more generous format. The [DuQuant++ reply](https://openreview.net/forum?id=BZAhEGxrVx&noteId=IToie8Idmz) asks what the feasible transform recovers.
+
+## Test significance against doing nothing
+
+The [uncertainty results](https://openreview.net/forum?id=BZAhEGxrVx&noteId=LDInZcnY8z) are decisive for the [chair](https://openreview.net/forum?id=BZAhEGxrVx&noteId=clEtpjYO6w). On Qwen3-8B RTN, the paired gain against Hadamard is 1.11 points [0.21, 2.00], against identity 0.26 [−0.66, 1.15]. GPTQ means over five calibration subsets differ by only 0.03. The RTN interval does not resolve the 0.07 GPTQ margin against MR-GPTQ in Table 2. Keep the positive restoration result, the numerical insight and the much narrower evidence for the deployable intervention distinct.
+
+Additional thread records · [Reviewer zWHP 10](https://openreview.net/forum?id=BZAhEGxrVx&noteId=yWMuHamI5t) · [Authors 20](https://openreview.net/forum?id=BZAhEGxrVx&noteId=e5LrHqrqFv) · [Authors 21](https://openreview.net/forum?id=BZAhEGxrVx&noteId=eqdjN11BS4)
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [TvXW](https://openreview.net/forum?id=BZAhEGxrVx&noteId=d3e0HWAVur) | 60 | substantive | Identifies nearby transformation methods and asks for a GPU comparison. No independent hardware measurement. |
+| [rWG8](https://openreview.net/forum?id=BZAhEGxrVx&noteId=60LyHo63gT) | 60 | substantive | Finds conflicting component gains and asks whether improvements survive changes of format and family. Process evidence is limited. |
+| [zWHP](https://openreview.net/forum?id=BZAhEGxrVx&noteId=nYGzjfux5B) | 70 | substantive | Requests a Givens-only comparison and revisits the corrected table and discrepancy between accuracy and perplexity. |
+| [Ttue](https://openreview.net/forum?id=BZAhEGxrVx&noteId=Z8KuWjkLn1) | 70 | substantive | Computes the mean across six Hadamard comparisons and catches inconsistent pseudocode. Both checks are specific and reproducible. |
+
+<!-- checked pages=1-16 reviews=all discussion=all -->

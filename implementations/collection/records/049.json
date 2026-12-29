@@ -1,0 +1,25 @@
+{
+  "row": 49,
+  "id": "Q227",
+  "repo": "https://github.com/Qualcomm-AI-research/fptquant",
+  "revision": "830eca19ba6e086ea1301c01c4e9142cd40a9e82",
+  "checkout": "ptq/codebases/git-clones/Qualcomm-AI-research/fptquant/830eca19ba6e086ea1301c01c4e9142cd40a9e82",
+  "status": "local-code",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/van-breugel26a/van-breugel26a.pdf",
+  "method": "An invertible change of coordinates on one side of a matrix product can be paired with a compensating transformation on the other side. FPTQuant uses this property to redistribute extreme values before rounding while preserving the original computation. It transforms queries and keys before their positional rotation, applies a separate transformation to values and adjusts scales for individual tokens.\n\nThe dynamic scale uses the magnitude of the residual entering a transformer block. The authors compute its reciprocal norm from the preceding scaled residual and the scale already applied there. This allows the factor to extend into the intermediate feedforward activations. Figure 2 follows the same unusually large token positions across the first two blocks before and after this rescaling. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/van-breugel26a/van-breugel26a.pdf#page=1)\n\n**Implementation.** `_apply_prerope` reshapes keys by KV head, multiplies by learned paired-coordinate scales and rotates the two halves together. Its query path repeats each KV head’s parameters across corresponding query heads and divides by the scales. Both paths validate the head dimension and restore the original dtype. This pairing explains where grouped-query attention enters the transform. [Source lines](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/nn/transforms/fptquant.py#L86-L119) The [documented example](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/README.md#L31-L38) disables the fused loss. Its [ordinary logits path](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/lm_tools/utils/train/kd_trainer.py#L123-L134) selects a [symmetric average of forward and reverse KL](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/lm_tools/utils/train/kd_trainer.py#L67-L71) for the label `jsd`. Equation (10) calls for Jensen–Shannon divergence, which instead uses the mixture distribution as the second argument of both KL terms. The [range-setting call](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/pipeline.py#L124-L131) also omits the batch cap. With static activation quantizers the [fallback](https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/quant_tools/range_setting/core.py#L64-L67) uses the full calibration loader.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/van-breugel26a/van-breugel26a.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/van-breugel26a/van-breugel26a.pdf",
+    "https://github.com/Qualcomm-AI-research/fptquant",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/nn/transforms/fptquant.py#L86-L119",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/nn/transforms/fptquant.py#L55-L83",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/nn/transforms/fptquant.py#L94-L119",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/README.md#L31-L38",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/lm_tools/utils/train/kd_trainer.py#L123-L134",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/lm_tools/utils/train/kd_trainer.py#L67-L71",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/fasttransforms/pipeline.py#L124-L131",
+    "https://github.com/Qualcomm-AI-research/fptquant/blob/830eca19ba6e086ea1301c01c4e9142cd40a9e82/packages/quant_tools/range_setting/core.py#L64-L67"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

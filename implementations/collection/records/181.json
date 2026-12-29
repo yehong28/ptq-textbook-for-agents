@@ -1,0 +1,22 @@
+{
+  "row": 181,
+  "id": "Q080",
+  "repo": "https://github.com/htqin/ir-qlora",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf",
+  "method": "IR-QLoRA changes both the compressed base model and the trainable low-rank adapter. It calibrates blocks of weights by searching for an offset that increases the entropy of their quantized values. The adapter uses fixed grouping and repetition operations to carry input features through the low-rank transformation.\n\nCalibration starts the offset search at the median weight in each block. Inside the adapter the authors group the incoming features using the greatest common divisor of the input width and the adapter rank. They average groups and repeat the resulting values to match the width of the first projection. The second projection uses a corresponding expansion. Learned scalar coefficients control the contribution of these fixed transformations. [pp. 1–2](https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf#page=1) · [pp. 4–8](https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf#page=4)\n\n**Released implementation.** The [fine-tuning entry point](https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/irlora.py#L394-L409) loads another copy of the base model so that the replacement layers can calibrate from the original weights. The [offset search](https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L50-L83) centers candidates around each block median, measures entropy from the two four-bit codes packed in each byte, and retains the earliest maximizer on a tie. The [packing routine](https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L39-L47) subtracts the selected offset before quantization, then compresses 256 offsets against a shared absolute maximum. The [adapter and decoder](https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L114-L155) restore these offsets when reconstructing the base projection and add grouped means and repeated features through two trainable scalars initialized to zero.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf",
+    "https://github.com/htqin/ir-qlora",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/qin24b/qin24b.pdf#page=4",
+    "https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/irlora.py#L394-L409",
+    "https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L50-L83",
+    "https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L39-L47",
+    "https://github.com/htqin/ir-qlora/blob/5095825be67ba2237895cc3a486c3b2f6a76404f/utils.py#L114-L155"
+  ],
+  "revision": "5095825be67ba2237895cc3a486c3b2f6a76404f",
+  "checkout": "ptq/codebases/git-clones/htqin/ir-qlora/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

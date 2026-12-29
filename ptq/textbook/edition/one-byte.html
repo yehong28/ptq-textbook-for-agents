@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which byte should we keep? · Quantization workbook</title>
+<style>
+:root {
+  color-scheme: light;
+  --paper: #fcfaf5;
+  --ink: #122f35;
+  --quiet: #435e62;
+  --teal: #007065;
+  --clay: #aa401e;
+  --line: #c8d6d1;
+  --mint: #e4f1eb;
+  --serif: Georgia, Cambria, "Times New Roman", serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1rem/1.45 "Segoe UI", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+main { width: min(67rem, 92%); margin: 0 auto; padding: 1.6rem 0 2.6rem; }
+button, select, input { font: inherit; color: inherit; cursor: pointer; }
+button { background: transparent; }
+button, select { border: 1px solid var(--line); border-radius: 4px; }
+button:hover, select:hover { border-color: var(--teal); background: var(--mint); }
+:focus-visible { outline: 3px solid var(--clay); outline-offset: 3px; }
+.spread, .bar { display: flex; justify-content: space-between; align-items: center; gap: .8rem; }
+.bar {
+  color: var(--teal);
+  font-size: .75rem;
+  font-weight: 650;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--teal);
+  padding-bottom: .85rem;
+}
+.bar span:last-child { flex: none; }
+h1, h2, h3, p { margin: 0; }
+h1, h2 { font-family: var(--serif); font-weight: normal; line-height: 1.14; }
+h1 { font-size: clamp(2.05rem, 5vw, 3.25rem); letter-spacing: -.035em; }
+h2 { font-size: clamp(1.47rem, 2.45vw, 1.85rem); letter-spacing: -.025em; }
+h3 { font-size: .96rem; font-weight: 650; }
+i { font-family: var(--serif); font-size: 1.1em; }
+.intro { margin: 1.7rem 0 2rem; }
+.intro p { margin-top: .65rem; font: 1.15rem/1.45 var(--serif); color: var(--quiet); }
+.action {
+  flex: none;
+  padding: .55rem .2rem;
+  color: var(--teal);
+  border: none;
+  font-weight: 650;
+  font-size: .91rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.pages { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
+.chapter-title { min-height: 2.75rem; }
+.presets { display: flex; gap: .35rem; }
+.presets button { min-width: 2.6rem; height: 2.6rem; font: bold 1.1rem var(--serif); }
+.presets [aria-pressed=true] { color: white; background: var(--teal); border-color: var(--teal); }
+.presets [data-byte="7"][aria-pressed=true] { background: var(--clay); border-color: var(--clay); }
+table { border-collapse: collapse; table-layout: fixed; width: 100%; }
+th, td { padding: .52rem .3rem; text-align: right; }
+th { color: var(--quiet); font-size: .83rem; line-height: 1.4; font-weight: 600; }
+tr > :first-child { text-align: left; padding-left: 0; }
+tr > :last-child { padding-right: 0; }
+tbody tr { border-bottom: 1px solid var(--line); }
+thead tr { border-bottom: 1px solid var(--ink); }
+.editor { margin: .85rem 0 1.55rem; }
+.editor tr { border: 0; }
+.editor th { width: 19%; padding-left: .55rem; }
+.editor td { text-align: center; padding: .4rem .15rem; }
+.editor tr:last-child { background: var(--mint); }
+.editor tr:last-child td { color: var(--teal); font: bold 1.2rem/1.4 var(--serif); }
+.choice { position: relative; display: block; margin: 0 auto; max-width: 5.2rem; }
+.choice:after {
+  content: ""; position: absolute; right: 13%; top: 42%;
+  width: .35rem; height: .35rem;
+  border: solid var(--teal); border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg); pointer-events: none;
+}
+select {
+  width: 100%; min-height: 2.75rem; appearance: none;
+  padding: .45rem 26% .45rem 8%; background: white;
+  font: bold 1.2rem/1.3 Consolas, "Liberation Mono", monospace;
+  text-align: center; letter-spacing: .06em;
+}
+.results { margin-top: .35rem; }
+.results tr > :first-child { width: 38%; }
+.results td:first-child { font-family: var(--serif); white-space: nowrap; }
+.formula { color: var(--quiet); font: 1rem/1.4 var(--serif); margin-top: .9rem; }
+.formula b { color: var(--ink); }
+#mix { font-size: 1.12rem; font-weight: 600; white-space: nowrap; }
+.chart { margin: 1rem 0 0; }
+.chart figcaption { font-size: .88rem; font-weight: 600; color: var(--quiet); }
+svg { width: 100%; height: auto; display: block; overflow: visible; }
+svg text { font: 13px "Segoe UI", system-ui, sans-serif; fill: var(--quiet); }
+svg .name { font: bold 18px var(--serif); }
+svg .a, .a { color: var(--teal); fill: var(--teal); }
+svg .b, .b { color: var(--clay); fill: var(--clay); }
+#rule { stroke: var(--ink); stroke-width: 1.2; stroke-dasharray: 3 3; }
+/* The centers of the end stops line up with x = 42 and x = 416 in the plot. */
+.slider { width: calc(85% + 22px); margin: 0 0 0 calc(9.54545% - 11px); }
+input[type=range] {
+  display: block; width: 100%; height: 2.25rem; margin: 0; padding: 0;
+  border: 0; appearance: none; background: transparent; accent-color: var(--teal);
+}
+input[type=range]::-webkit-slider-runnable-track { height: 4px; background: #abc5bc; }
+input[type=range]::-webkit-slider-thumb {
+  appearance: none; width: 22px; height: 22px; margin-top: -9px;
+  background: var(--ink); border: 2px solid var(--paper); border-radius: 50%;
+}
+input[type=range]::-moz-range-track { height: 4px; background: #abc5bc; }
+input[type=range]::-moz-range-thumb {
+  width: 18px; height: 18px; border: 2px solid var(--paper);
+  border-radius: 50%; background: var(--ink);
+}
+.slider label { display: block; text-align: center; font-size: .88rem; color: var(--quiet); cursor: pointer; }
+.scores { margin-top: .85rem; }
+.scores td { font-size: 1.1rem; font-weight: 550; }
+.scores td:first-child, .scores th:first-child { color: var(--teal); }
+.verdict { margin-top: .45rem; min-height: 3.1rem; }
+.verdict p { font-size: .91rem; }
+.probe {
+  margin-top: 1.85rem; padding: 1.45rem 0; border-top: 1px solid var(--teal);
+  display: grid; grid-template-columns: 1fr 1fr; align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+.probe p { max-width: 33rem; font: 1.07rem/1.5 var(--serif); margin-top: .55rem; }
+.probe h2 { font-size: 1.5rem; }
+.probe tr > :first-child { width: 27%; }
+.probe tr > :last-child { color: var(--teal); }
+.probe tbody th { font-weight: 500; }
+.probe thead th:last-child { white-space: nowrap; }
+.probe strong { font-weight: 600; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
+@media (max-width: 55rem) {
+  main { max-width: 34rem; }
+  .pages, .probe { grid-template-columns: 1fr; }
+  .pages { gap: 1.75rem; }
+  .probe { gap: .8rem; margin-top: 1.3rem; }
+  .intro { margin: 1.35rem 0; }
+  .editor { margin-bottom: 1.2rem; }
+  .pages > section + section { border-top: 1px solid var(--line); padding-top: 1.1rem; }
+  .spread.intro { align-items: flex-start; }
+}
+@media (max-width: 25rem) {
+  .bar { letter-spacing: .07em; font-size: .65rem; }
+  .presets button { min-width: 2.25rem; height: 2.45rem; }
+  td { font-size: .92rem; }
+  th { font-size: .77rem; }
+  .editor th { width: 22%; padding-left: .2rem; }
+  .scores td { font-size: .96rem; }
+  .scores th:last-child { width: 29%; }
+  .verdict .action { font-size: .82rem; }
+  .probe thead th:last-child { white-space: normal; }
+  select { font-size: 1.03rem; }
+}
+@media (forced-colors: active) {
+  select { appearance: auto; padding: 0; }
+  .choice:after { display: none; }
+  .presets [aria-pressed=true] { outline: 2px solid Highlight; }
+  input[type=range] { appearance: auto; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="bar"><span>Quantization workbook</span><span>Chapter 01</span></div>
+    <div class="spread intro">
+      <div>
+        <h1>Which byte should we keep?</h1>
+        <p>Start at the tie. Swap A for B, then change one of the ten inputs.</p>
+      </div>
+      <button class="action" id="reset" type="button">Reset</button>
+    </div>
+  </header>
+  <noscript>Enable JavaScript to try the 256 bytes in this offline exercise.</noscript>
+  <div class="pages">
+    <section aria-labelledby="weights-title">
+      <div class="spread chapter-title">
+        <h2 id="weights-title">Choose a byte</h2>
+        <div role="group" aria-label="Load an example byte" class="presets">
+          <button type="button" data-byte="23" aria-pressed="true">A</button>
+          <button type="button" data-byte="7" aria-pressed="false">B</button>
+          <button type="button" data-byte="22" aria-pressed="false">C</button>
+        </div>
+      </div>
+      <table class="editor" aria-label="Edit the two-bit code below each original weight">
+        <tbody>
+          <tr><th scope="row">Original</th><td>−1</td><td>−0.40</td><td>0.25</td><td>2</td></tr>
+          <tr>
+            <th scope="row">Code</th>
+            <td><span class="choice"><select aria-label="Code for weight 1"></select></span></td>
+            <td><span class="choice"><select aria-label="Code for weight 2"></select></span></td>
+            <td><span class="choice"><select aria-label="Code for weight 3"></select></span></td>
+            <td><span class="choice"><select aria-label="Code for weight 4"></select></span></td>
+          </tr>
+          <tr id="decoded"><th scope="row">Decoded</th><td></td><td></td><td></td><td></td></tr>
+        </tbody>
+      </table>
+      <h3>Two dot products</h3>
+      <table class="results" aria-label="Outputs and squared errors for the selected byte">
+        <thead><tr><th scope="col">Input</th><th scope="col">Original</th><th scope="col">Yours</th><th scope="col">Error²</th></tr></thead>
+        <tbody>
+          <tr><td><i>u</i> = (1, 1, 1, 1)</td><td>0.85</td><td id="out-u"></td><td id="err-u"></td></tr>
+          <tr><td><i>v</i> = (1, 1, <b class="b">−1</b>, 1)</td><td>0.35</td><td id="out-v"></td><td id="err-v"></td></tr>
+        </tbody>
+      </table>
+      <p class="formula" id="formula"></p>
+    </section>
+
+    <section aria-labelledby="mix-title">
+      <div class="spread chapter-title">
+        <h2 id="mix-title">Change the mix</h2>
+        <span id="mix"><span id="u-count">3</span> <i>u</i> + <span id="v-count">7</span> <i>v</i></span>
+      </div>
+      <figure class="chart">
+        <figcaption>Mean squared output error for A and B</figcaption>
+        <svg viewBox="0 0 440 147" role="img" aria-label="A rises and B falls. They tie at 0.3025 for seven copies of v. Below seven A wins. Above seven B wins.">
+          <path d="M42 12H416 M42 64H416 M42 116H416" fill="none" stroke="#c8d6d1"/>
+          <g text-anchor="end"><text x="34" y="17">0.8</text><text x="34" y="69">0.4</text><text x="34" y="121">0</text></g>
+          <g id="ticks" text-anchor="middle"></g>
+          <line id="rule" y1="9" y2="118"/>
+          <path id="curve-a" stroke="#007065" stroke-width="2.5" fill="none"/>
+          <path id="curve-b" stroke="#aa401e" stroke-width="2.5" stroke-dasharray="7 4" fill="none"/>
+          <text x="423" y="67" class="name a">A</text>
+          <text x="423" y="106" class="name b">B</text>
+          <circle id="marker-a" r="5.5" fill="#007065" stroke="#fcfaf5" stroke-width="1.5"/>
+          <circle id="marker-b" r="5.5" fill="#aa401e" stroke="#fcfaf5" stroke-width="1.5"/>
+        </svg>
+        <div class="slider">
+          <input id="count" type="range" min="0" max="10" step="1" value="7">
+          <label for="count">Copies of <i>v</i> among ten inputs</label>
+        </div>
+      </figure>
+      <table class="scores" aria-label="Mean squared output errors for this mix">
+        <thead><tr><th scope="col">Your byte</th><th scope="col">A</th><th scope="col">B</th><th scope="col">Best of 256</th></tr></thead>
+        <tbody><tr><td id="loss"></td><td id="loss-a"></td><td id="loss-b"></td><td id="best"></td></tr></tbody>
+      </table>
+      <div class="spread verdict">
+        <p id="verdict"></p>
+        <button type="button" class="action" id="next">Try another winner</button>
+      </div>
+    </section>
+  </div>
+
+  <section class="probe" aria-labelledby="probe-title">
+    <div>
+      <h2 id="probe-title">An input we held back</h2>
+      <p>Try B, then C. They agree on <i>u</i> and <i>v</i>. The new input <strong><i>x</i> = (0, 1, 0, 0)</strong> reads the second weight alone. Which byte comes closer?</p>
+    </div>
+    <table aria-label="Held-out prediction and absolute error">
+      <thead><tr><th scope="col">On <i>x</i></th><th scope="col">Original</th><th scope="col">B</th><th scope="col">C</th><th scope="col">Your byte</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Output</th><td>−0.40</td><td>−1</td><td>0</td><td id="probe-out"></td></tr>
+        <tr><th scope="row">Distance</th><td>0</td><td>0.60</td><td>0.40</td><td id="probe-gap"></td></tr>
+      </tbody>
+    </table>
+  </section>
+  <div class="sr-only" role="status" aria-live="polite" aria-atomic="true" id="summary"></div>
+</main>
+<script>
+"use strict";
+// Work in twentieths so 0.85, 0.35 and every squared error are exact.
+// Compare integer totals across ten inputs. Divide only for display.
+function examine(byte) {
+  const weights = [6, 4, 2, 0].map(shift => ((byte >> shift) & 3) - 1);
+  const [a, b, c, d] = weights;
+  const u = a + b + c + d, v = a + b - c + d;
+  return {weights, u, v, probe: b, du: (17 - 20*u)**2, dv: (7 - 20*v)**2};
+}
+const bytes = Array.from({length:256}, (_, byte) => examine(byte));
+function compare(n) {
+  const totals = bytes.map(row => (10 - n)*row.du + n*row.dv);
+  const best = Math.min(...totals);
+  const winners = [];
+  totals.forEach((score, byte) => { if (score === best) winners.push(byte); });
+  return {totals, best, winners};
+}
+const mixes = Array.from({length:11}, (_, n) => compare(n));
+const A = 0x17, B = 0x07;
+const loss = total => (total / 4000).toFixed(4);
+const number = value => String(value).replace("-", "−");
+const byId = id => document.getElementById(id);
+const put = (id, text) => { byId(id).textContent = text; };
+const choices = Array.from(document.querySelectorAll("select"));
+const decoded = document.querySelectorAll("#decoded td");
+const presets = document.querySelectorAll("[data-byte]");
+const count = byId("count");
+const x = n => 42 + 37.4*n;
+const y = total => 116 - 130*total/4000;
+let current = A;
+
+function plot() {
+  const ticks = byId("ticks");
+  mixes.forEach((_, i) => {
+    const tick = document.createElementNS("http://www.w3.org/2000/svg", "text");
+    tick.setAttribute("x", x(i));
+    tick.setAttribute("y", 139);
+    tick.textContent = i;
+    ticks.appendChild(tick);
+  });
+  for (const [id, byte] of [["curve-a", A], ["curve-b", B]]) {
+    byId(id).setAttribute("d", "M" + mixes.map((mix, i) => x(i) + " " + y(mix.totals[byte])).join(" L"));
+  }
+}
+function moveMarkers(n, totals) {
+  byId("rule").setAttribute("x1", x(n));
+  byId("rule").setAttribute("x2", x(n));
+  for (const [id, byte] of [["marker-a", A], ["marker-b", B]]) {
+    byId(id).setAttribute("cx", x(n));
+    byId(id).setAttribute("cy", y(totals[byte]));
+  }
+  const tie = totals[A] === totals[B];
+  byId("marker-a").setAttribute("fill", tie ? "#122f35" : "#007065");
+  byId("marker-b").setAttribute("visibility", tie ? "hidden" : "visible");
+}
+function render(byte) {
+  current = byte;
+  const row = bytes[byte], n = Number(count.value);
+  const {totals, best, winners} = mixes[n];
+  presets.forEach(button => button.setAttribute("aria-pressed", Number(button.dataset.byte) === byte));
+  choices.forEach((select, i) => {
+    select.value = row.weights[i] + 1;
+    decoded[i].textContent = number(row.weights[i]);
+  });
+  put("out-u", number(row.u));
+  put("out-v", number(row.v));
+  const errU = (row.du/400).toFixed(4), errV = (row.dv/400).toFixed(4);
+  put("err-u", errU);
+  put("err-v", errV);
+  put("u-count", 10 - n);
+  put("v-count", n);
+  count.setAttribute("aria-valuetext", n + " copies of v and " + (10 - n) + " of u");
+  put("formula", "(" + (10 - n) + " × " + errU + " + " + n + " × " + errV + ") / 10 = " + loss(totals[byte]));
+  put("loss", loss(totals[byte]));
+  put("loss-a", loss(totals[A]));
+  put("loss-b", loss(totals[B]));
+  put("best", loss(best));
+  const won = totals[byte] === best;
+  const verdict = winners.length + " bytes tie for first." +
+    (won ? " Yours is one of them." : " Yours is " + loss(totals[byte] - best) + " above the minimum.");
+  put("verdict", verdict);
+  put("next", won ? "Try another winner" : "Try a winner");
+  put("probe-out", number(row.probe));
+  put("probe-gap", (Math.abs(-8 - row.probe*20)/20).toFixed(2));
+  moveMarkers(n, totals);
+  put("summary", "Weights " + row.weights.join(", ") + ". Outputs " + row.u + " and " + row.v +
+    ". Mean squared error " + loss(totals[byte]) + ". " + verdict + " Held-out output " + row.probe + ".");
+}
+choices.forEach(select => {
+  for (let code = 0; code < 4; code++) {
+    const option = new Option(code.toString(2).padStart(2, "0"), code);
+    option.setAttribute("aria-label", option.text + ", weight " + (code - 1));
+    select.add(option);
+  }
+  select.addEventListener("change", () => render(choices.reduce((value, part) => 4*value + Number(part.value), 0)));
+});
+presets.forEach(button => button.addEventListener("click", () => render(Number(button.dataset.byte))));
+count.addEventListener("input", () => render(current));
+byId("next").addEventListener("click", () => {
+  const {winners} = mixes[Number(count.value)];
+  render(winners.find(candidate => candidate > current) ?? winners[0]);
+});
+byId("reset").addEventListener("click", () => { count.value = 7; render(A); });
+plot();
+render(A);
+</script>
+</body>
+</html>

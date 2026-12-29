@@ -1,0 +1,19 @@
+{
+  "row": 320,
+  "id": "gLARhFLE0F",
+  "repo": "https://github.com/naver-aics/lut-gemm",
+  "evidence": "https://openreview.net/pdf?id=gLARhFLE0F",
+  "method": "LUT-GEMM uses the repetition of binary weight patterns across output rows to reuse arithmetic during single-request generation. Binary-coding quantization represents a weight vector as a sum of scaled sign vectors, one for each bit. The authors add an offset so the same representation can accommodate asymmetric grids. Independent scales allow nonuniform levels, while scales in powers of two times a common factor encode uniformly spaced levels.\n\nThe kernel divides the current FP16 activation vector into short segments. For each segment it builds a lookup table of all signed sums. With eight activations there are 256 entries. Eight packed signs from a weight row now index one entry, giving that segment’s partial dot product. Threads working on other rows reuse the same tables in GPU shared memory. The kernel sums the selected entries, applies the relevant scale and accumulates across bit planes without expanding each weight to FP16.\n\nThe number of weights sharing scales can vary independently of the table width. Shorter groups give the quantizer more local freedom but increase the number of FP16 scales the kernel must load. [pp. 3–6](https://openreview.net/pdf?id=gLARhFLE0F#page=3)\n\n**Released implementation.** The FP16 [matrix–vector kernel](https://github.com/naver-aics/lut-gemm/blob/647d49fcf0b054b6dafee04b5ce1c8c2adb047e5/lutGEMM/src/cuda/kernels/mv_fp16.hpp#L25-L62) builds a shared table of 256 signed sums per eight input values. Flipping one sign from negative to positive adds twice the corresponding activation, so threads can fill new entries from earlier ones. For each bit plane the [lookup loop](https://github.com/naver-aics/lut-gemm/blob/647d49fcf0b054b6dafee04b5ce1c8c2adb047e5/lutGEMM/src/cuda/kernels/mv_fp16.hpp#L64-L97) splits a 32-bit packed weight word into four byte indices and multiplies the sum of their table entries by the group coefficient. It accumulates pairs of output rows with atomic additions, so the result also depends on the output buffer’s initial contents.",
+  "sources": [
+    "https://openreview.net/pdf?id=gLARhFLE0F",
+    "https://github.com/naver-aics/lut-gemm",
+    "https://openreview.net/pdf?id=gLARhFLE0F#page=3",
+    "https://github.com/naver-aics/lut-gemm/blob/647d49fcf0b054b6dafee04b5ce1c8c2adb047e5/lutGEMM/src/cuda/kernels/mv_fp16.hpp#L25-L62",
+    "https://github.com/naver-aics/lut-gemm/blob/647d49fcf0b054b6dafee04b5ce1c8c2adb047e5/lutGEMM/src/cuda/kernels/mv_fp16.hpp#L64-L97"
+  ],
+  "revision": "647d49fcf0b054b6dafee04b5ce1c8c2adb047e5",
+  "checkout": "ptq/codebases/git-clones/naver-aics/lut-gemm/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

@@ -1,0 +1,23 @@
+{
+  "row": 191,
+  "id": "Q050",
+  "repo": "https://github.com/robotseye/FlexRound_LRQ",
+  "evidence": "https://proceedings.mlr.press/v202/lee23h/lee23h.pdf",
+  "method": "FlexRound learns both the spacing of a layer’s rounding grid and a separate divisor for each pretrained weight. Adjusting the divisor changes where that weight lands on the shared grid. The authors fit these parameters by minimizing the difference between the original and quantized outputs on calibration data.\n\nA weight is divided by the product of the grid spacing and its learned adjustment before rounding. Only the common spacing scales the resulting integer back to a real value. The adjustment can include a factor shared within a channel. Under the straight-through approximation the derivative with respect to that adjustment contains the original weight, so two entries receiving the same output gradient can move differently. [p. 1](https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=1) · [pp. 3–6](https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=3) · [pp. 8–9](https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=8)\n\n**Released implementation.** The [Llama 2 7B recipe](https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/scripts/FlexRound/Llama-2-7b-hf-FlexRound-w4a16.sh#L1-L42) uses channel-wise four-bit weights, 512 C4 examples and 5,000 reconstruction steps per block. FlexRound [initializes](https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/UniformAffineQuantizer.py#L67-L73) the log grid spacing from the weight range and gives both the per-weight and per-row offsets an initial value of zero. The [forward pass](https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/UniformAffineQuantizer.py#L109-L119) exponentiates their sum to form the divisor, then uses only the grid spacing to decode the clipped codes. An offset can thus move a weight across a rounding threshold without changing the distance between decoded levels. The [block optimizer](https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/REM_fast.py#L216-L273) collects the nonempty delta parameters and updates them together with Adam and a cosine schedule.",
+  "sources": [
+    "https://proceedings.mlr.press/v202/lee23h/lee23h.pdf",
+    "https://github.com/robotseye/FlexRound_LRQ",
+    "https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=1",
+    "https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=3",
+    "https://proceedings.mlr.press/v202/lee23h/lee23h.pdf#page=8",
+    "https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/scripts/FlexRound/Llama-2-7b-hf-FlexRound-w4a16.sh#L1-L42",
+    "https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/UniformAffineQuantizer.py#L67-L73",
+    "https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/UniformAffineQuantizer.py#L109-L119",
+    "https://github.com/robotseye/FlexRound_LRQ/blob/59d4665145e340c0dd69627467799c53009f0833/quant/REM_fast.py#L216-L273"
+  ],
+  "revision": "59d4665145e340c0dd69627467799c53009f0833",
+  "checkout": "ptq/codebases/git-clones/robotseye/FlexRound_LRQ/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/172-192.jsonl"
+}

@@ -1,0 +1,24 @@
+{
+  "row": 244,
+  "id": "yjr2jX41qO",
+  "repo": "https://github.com/cxiliao/ChanMix",
+  "revision": "29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6",
+  "checkout": "ptq/codebases/git-clones/cxiliao/ChanMix/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=yjr2jX41qO#page=1",
+  "method": "ChanMix assigns precision using two measurements made before deployment. First, the authors record each key channel’s maximum minus minimum over profiling tokens. For uniform rounding, the largest rounding error within range is half a quantization step, so a broad range raises the possible error at a fixed width. They cluster these ranges into three groups by k-means initialized at low, middle and high values.\n\nThe second measurement tests copying across distant positions. A synthetic prompt repeats an unrelated sequence of about 100 tokens roughly 30 times. A mask excludes nearby tokens and attention sinks when the authors sum attention scores by head. The channels of high-scoring retrieval heads receive four bits. In the remaining allocation, normal channels use two bits and outliers use three. For each outlier the method lowers one narrow-range channel to one bit, leaving surplus narrow-range channels at the ordinary width.\n\nChanMix groups keys along tokens for each channel and values across channels for each token. The implementation stores scale and offset parameters in eight-bit floating point. A kernel combines channel reordering with byte-aligned storage, and another reverses the ordering during dequantization before conventional attention. [pp. 4–7](https://openreview.net/pdf?id=yjr2jX41qO#page=4)\n\n**Released implementation.** `cluster_k_cache_2bit` fits three one-dimensional clusters to profiled key channels, starting at the minimum, midpoint and maximum. The caller ranks eligible channels, caps the transferred count at a tenth of the layer width, then subtracts one bit from the low end and adds it to the high end. Previously assigned channels are excluded from this redistribution. [method/ChanMix/chanmix_utils.py, lines 87–146](https://github.com/cxiliao/ChanMix/blob/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6/method/ChanMix/chanmix_utils.py#L87-L146)",
+  "sources": [
+    "https://openreview.net/pdf?id=yjr2jX41qO",
+    "tmp/ptq_papers/yjr2jX41qO.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/cxiliao/ChanMix",
+    "https://openreview.net/pdf?id=yjr2jX41qO#page=1",
+    "https://github.com/cxiliao/ChanMix/blob/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6/method/ChanMix/chanmix_utils.py#L87-L146",
+    "https://github.com/cxiliao/ChanMix/blob/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6/method/ChanMix/chanmix_utils.py#L174-L188",
+    "https://github.com/cxiliao/ChanMix/blob/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6/method/ChanMix/chanmix_utils.py#L54-L80",
+    "https://openreview.net/pdf?id=yjr2jX41qO#page=5",
+    "https://github.com/cxiliao/ChanMix/blob/29d7b4d6ec92dbc8a083ee69dfc2b26e924e77c6/method/ChanMix/chanmix_utils.py#L102-L141"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

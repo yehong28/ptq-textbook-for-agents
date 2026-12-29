@@ -4,6 +4,8 @@ Fix the decoded base `U`. To minimize `‖(W−U−AB)X‖²_F` with rank r, fac
 
 **First check.** Compare equal-rank corrections on identical inputs. If L is singular, solve on the observed span and test unseen directions separately. Check the correction’s sign and any adapter multiplier after decoding.
 
+**In the code.** Fit the residual against what the consumer actually decodes. For [GEAR](../implementations/traces/GEAR.md), verify the packed backbone first, then compare the recovered low-rank terms for two different members of the same batch.
+
 ## Evidence
 
 - [ZeroQuant-V2, PDF p. 8, LoRC steps I–II](https://arxiv.org/abs/2303.08302v3) — LoRC adds a truncated SVD approximation of the original weight minus its decoded quantization.

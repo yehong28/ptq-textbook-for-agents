@@ -1,0 +1,24 @@
+{
+  "row": 7,
+  "id": "HWi9uA3nEe",
+  "repo": "https://github.com/liza-babaoglu/Drop-by-Drop",
+  "revision": "e1d5412dfe40a924125446eaef07f5971f202ffb",
+  "checkout": "ptq/codebases/git-clones/liza-babaoglu/Drop-by-Drop/HEAD",
+  "status": "local-code",
+  "evidence": "The released model card links the authors’ code. README identifies paper, authors and arXiv 2606.12876. https://huggingface.co/Drop-by-Drop/gemma-2b-DbyD-234W-2to4-FT",
+  "method": "In the five-table version of Drop-by-Drop, the additive quantizer splits each output row into groups of eight weights. For each group it stores an eight-bit index into each of five tables, each containing 256 vectors of length eight. Summing the selected vectors reconstructs the group. Using the first three tables costs three index bits per weight. Ordinary additive quantization can let the last two vectors cancel errors in the first three, so removing them changes the approximation in a way the fit never measured.\n\nDrop-by-Drop makes the order matter during fitting. It initializes by k-means and forms partial sums up to each supported prefix. For a prefix, the loss is the mean squared difference between the original linear outputs and those reconstructed on calibration inputs. The input Gram matrix lets the algorithm evaluate this cost without replaying every token. It updates codebook entries by gradient descent on a weighted sum of losses and uses beam search to choose index assignments. The 35W variant puts half the weight on three tables and half on five. An optional signed block Hadamard transform rotates both weights and the input statistics before fitting. [Manuscript](https://openreview.net/pdf?id=HWi9uA3nEe#page=4)\n\n**Released implementation.** The [35W preset](https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/main.py#L39-L44) gives equal weight to prefixes of three and five codebooks. The [loss loop](https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/aq_engine.py#L224-L235) skips zero-weight prefixes. The [Hadamard path](https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/aq_engine.py#L101-L114) starts with zeros and fills only diagonal blocks of the transformed second moment. With multiple blocks, correlations between blocks drop out of the fitted loss. The [ordinary loader](https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/hf/dbyd_hf.py#L88-L102) can still select four loaded levels at inference.",
+  "sources": [
+    "https://openreview.net/pdf?id=HWi9uA3nEe#page=4",
+    "https://openreview.net/pdf?id=HWi9uA3nEe",
+    "https://huggingface.co/Drop-by-Drop/gemma-2b-DbyD-234W-2to4-FT",
+    "https://github.com/liza-babaoglu/Drop-by-Drop",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/README.md#L1-L13",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/scripts/quantize.sh#L19-L27",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/main.py#L39-L44",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/aq_engine.py#L101-L114",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/aq_engine.py#L224-L235",
+    "https://github.com/liza-babaoglu/Drop-by-Drop/blob/e1d5412dfe40a924125446eaef07f5971f202ffb/hf/dbyd_hf.py#L88-L102"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

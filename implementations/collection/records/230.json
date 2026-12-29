@@ -1,0 +1,23 @@
+{
+  "row": 230,
+  "id": "Q098",
+  "repo": "https://github.com/enyac-group/Quamba",
+  "revision": "c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+  "checkout": "ptq/codebases/git-clones/enyac-group/Quamba/c474646a922d176f0c6bca0d54cf0fcda8cf9c65",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/README.md",
+  "method": "Quamba2 compresses a state space language model whose internal state evolves as tokens arrive. It sorts and clusters the channels entering the recurrence and quantizes the input-dependent parameters in groups of states. The implementation also allows different layers to retain different activation precisions.\n\nThe authors group heads and then cluster channels within each head group. Reordering the corresponding weights offline lets each channel group use its own scale without sorting activations on every token. A Hadamard transform also mixes features entering the output projection, with the quantization scale folded into the transform. A separate search assigns the precision of the activation path at block level. [Manuscript, pp. 1–2, 4, 6–8](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chiang25a/chiang25a.pdf#page=1)\n\n**Released implementation.** `W4A8QMamba2.from_fp16` copies the original state dimension, head dimension, groups, time-step limits and scan chunk size into the converted mixer. It builds the input projection with its own calibrated input scale and exposes the Hadamard transform as a separate option. A four-bit weight setting alone is insufficient to reconstruct the mixer or its scan geometry. [quamba/qMamba2.py, lines 827–882](https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMamba2.py#L827-L882)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chiang25a/chiang25a.pdf",
+    "data/quant_conferences/098.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/enyac-group/Quamba",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/README.md",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMamba2.py#L827-L882",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/reorder_utils.py#L86-L107",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/reorder_utils.py#L108-L124",
+    "https://github.com/enyac-group/Quamba/blob/c474646a922d176f0c6bca0d54cf0fcda8cf9c65/quamba/qMamba2.py#L853-L902"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

@@ -1,0 +1,22 @@
+{
+  "row": 277,
+  "id": "Q191",
+  "repo": "https://github.com/aiha-lab/ReQAT",
+  "revision": "55038ae6ac807a33f9192a25a03f54a03789d21e",
+  "checkout": "ptq/codebases/git-clones/aiha-lab/ReQAT/55038ae6ac807a33f9192a25a03f54a03789d21e",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26an/lee26an.pdf#page=1",
+  "method": "ReQAT focuses on positions where a reasoning model originally put most of its probability on one token, often a digit or an operator. The method revisits the same reasoning traces under four-bit arithmetic and penalizes uncertainty at selected positions. It also calibrates the starting representation before quantization-aware training.\n\nCalibration first pairs channels that mix under rotary position encoding. It initializes their scales from key magnitudes and searches for reciprocal changes to queries and keys, along with a shift of keys after the rotary transformation. During training the token loss receives an additional weighted entropy term. The weight diminishes for positions where the reference prediction was already uncertain. [Manuscript, pp. 1, 4–5, 17–18](https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26an/lee26an.pdf#page=1)\n\n**Released implementation.** The ReQAT `sft.py` entry point dequantizes an initially MXFP4 checkpoint when its Hugging Face config identifies that format. Enabling key shifting requires a separate path to shift parameters. Enabling `sem` selects `SEMTrainer` and supplies the entropy threshold and loss weight explicitly. These flags change both initialization and training, so four-bit format alone does not specify the experiment. [training/reqat/sft.py, lines 105–152](https://github.com/aiha-lab/ReQAT/blob/55038ae6ac807a33f9192a25a03f54a03789d21e/training/reqat/sft.py#L105-L152)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26an/lee26an.pdf",
+    "data/quant_conferences/191.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/aiha-lab/ReQAT",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/lee26an/lee26an.pdf#page=1",
+    "https://github.com/aiha-lab/ReQAT/blob/55038ae6ac807a33f9192a25a03f54a03789d21e/training/reqat/sft.py#L105-L152",
+    "https://github.com/aiha-lab/ReQAT/blob/55038ae6ac807a33f9192a25a03f54a03789d21e/training/reqat/sft.py#L127-L146",
+    "https://github.com/aiha-lab/ReQAT/blob/55038ae6ac807a33f9192a25a03f54a03789d21e/training/reqat/custom_trainer.py#L23-L63"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/275-296.jsonl"
+}

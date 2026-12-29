@@ -1,0 +1,15 @@
+{
+  "row": 267,
+  "id": "sUzaZTsvLQ",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "ROKI changes selected rotary position embedding (RoPE) frequencies so that a rotation can redistribute large key coordinates across several pairs and still fold into the projection weights. For each layer and cache head, the search chooses a seed pair with a large average key norm from the low-frequency half. It adds neighbors in order of frequency distance and assigns them the seed frequency. A random compatible rotation tests each candidate. The search accepts an improving group with the lowest mean squared error between its quantized attention output and the original full-precision output.\n\nThe authors discard the trial rotations. With the groups fixed, they fit shared query and key rotations on WikiText-2 for 1,024 steps. Untied pairs rotate individually. The group rotations preserve dot products under the modified frequencies. The loss still uses the original frequencies for its reference.\n\nThe mean squared contribution of each transformed pair to query–key dot products determines placement in two- or four-bit key blocks. ROKI permutes queries, keys and frequencies together, then fits reciprocal query and key scales for another 1,024 steps. The projection weights absorb the rotations, permutation and scales. [pp. 5–7](https://openreview.net/pdf?id=sUzaZTsvLQ#page=5) · [p. 25](https://openreview.net/pdf?id=sUzaZTsvLQ#page=25)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=sUzaZTsvLQ",
+    "tmp/ptq_papers/sUzaZTsvLQ.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-manuscript-drafts.jsonl"
+  ]
+}

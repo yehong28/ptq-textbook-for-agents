@@ -1,0 +1,22 @@
+{
+  "row": 12,
+  "id": "Q490",
+  "repo": "https://github.com/luuyin/OWL",
+  "revision": "dddb7a4bffe27c73e4c8cf692b3a5e36401532c8",
+  "checkout": "ptq/codebases/git-clones/luuyin/OWL/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8",
+  "status": "local-code",
+  "evidence": "https://github.com/luuyin/OWL",
+  "method": "Outlier Weighed Layerwise Sparsity (OWL) starts from the same score Wanda uses to rank individual weights. Each absolute weight is multiplied by the Euclidean norm of its input feature over all sampled tokens. Every weight connected to a particular input channel therefore shares the same activation factor. The authors compute a mean score within each layer and count the fraction of entries exceeding a multiple of that mean. They describe multipliers of five or seven as useful for tracing how this fraction varies with depth.\n\nFor pruning, OWL assigns a smaller removal fraction to blocks with more outliers. The allocation is proportional to one minus the outlier fraction, with deviations bounded around the requested average sparsity. The pruning algorithm then chooses individual entries to remove within each budget. Appendix B.3 reuses the outlier ranking for a different decision. Layers with more high-scoring entries receive greater numerical precision when several bit widths are available. [Manuscript](https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24e/yin24e.pdf#page=4)\n\n**Implementation.** `check_outlier_mean` compares each score with the tensor mean multiplied by a supplied threshold and returns the percentage above it. The threshold is therefore relative to the current score tensor. This is the statistic used by the pruning implementation. The quantization extension and its bit assignments have separate manuscript evidence. [Source lines](https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L139-L155)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24e/yin24e.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/yin24e/yin24e.pdf",
+    "https://github.com/luuyin/OWL",
+    "https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L139-L155",
+    "https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L924-L951",
+    "https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L139-L154",
+    "https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L962-L968",
+    "https://github.com/luuyin/OWL/blob/dddb7a4bffe27c73e4c8cf692b3a5e36401532c8/lib/prune_all.py#L1049-L1094"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

@@ -1,0 +1,14 @@
+{
+  "row": 101,
+  "id": "Q181",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hwang26a/hwang26a.pdf",
+  "method": "PsumQuant replaces wide intermediate accumulators between matrix-multiply tiles with quantized partial sums. For a tile with input vector x it predicts the scale from the absolute inner product of x with a learned tile vector plus a bias. Reusing that predictor across token positions still gives token-dependent scales. Training gives more gradient weight to partial-sum vectors with large peak-to-RMS ratios. The language-model experiment uses eight-bit weights, activations and stored partial sums, with INT32 accumulation as a comparison. [Manuscript, pp. 6–7](https://raw.githubusercontent.com/mlresearch/v306/main/assets/hwang26a/hwang26a.pdf#page=6).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/hwang26a/hwang26a.pdf#page=6",
+    "data/quant_conferences/181.txt"
+  ]
+}

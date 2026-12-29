@@ -1,0 +1,40 @@
+# QuantForge: Discovering Residual Decompositions for MXFP4 Post-Training Quantization
+Coverage | Paper: archived extracted text pp. 1–41 of 41 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 0 author responses, 1 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=zgXd84JH28) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=zgXd84JH28&noteId=UpE1zhWwx7)
+
+## Which discovery is under test?
+
+[Sections 3–4](https://openreview.net/pdf?id=zgXd84JH28#page=3) separate a useful program from the explanation proposed for its success. QuantForge registers competing predictions, selects controls that make them disagree, records which explanation survived and checks that the next executable actually acts on that result. A gain can survive even when its predicted mediator fails. The [example on p. 39](https://openreview.net/pdf?id=zgXd84JH28#page=39) is unusually teachable. A function-preserving permutation of down-projection inputs and inverse weight permutation keep the overall tensor range fixed but change membership in the 32-element blocks sharing an exponent. The fraction of blocks with maximum-to-median ratio over 32 rises from 7.2% to 41.5%. The down/up input MSE ratio rises from 3.1 to 4.6. Selecting channels by their influence on the shared exponent for compensating rescaling lowers visible perplexity from 11.42 to 11.19. Widening scale search gives 11.44. The control rules out the proposed block-insensitive account here. Several distinct block-dependent mechanisms could still fit.
+
+[Appendix A.1](https://openreview.net/pdf?id=zgXd84JH28#page=14) describes two experiments with different starting points, objectives and information access.
+
+- HiRes development starts at GPTQ. It uses Qwen3-4B and an aggregate acceptance signal from Llama-3.1-8B. Fit-3 weighs mean and worst relative damage equally over two perplexities and ARC-Challenge.
+- The framework comparison starts at RTN and optimizes visible WikiText-2 perplexity. The Llama-3.1-8B probe every 20 calls cannot influence selection. [Tables 30–37](https://openreview.net/pdf?id=zgXd84JH28#page=36) give median transfer perplexity 7.80 versus ReflectMem 8.09, with 6 versus 3 of eight paired runs reaching 8.00 or better. QuantForge trades 99 of 240 calls for controls and implementation checks. The 48 same-evidence replays in [Tables 38–40](https://openreview.net/pdf?id=zgXd84JH28#page=39) yield 28 improving **visible** successors versus 15 with free reflection. These are six transitions from each of eight trajectories. Their result addresses how agents use evidence, while the held-out trial measures search outcomes.
+
+## What the fixed algorithm establishes
+
+[Section 5](https://openreview.net/pdf?id=zgXd84JH28#page=5) and [Appendix B](https://openreview.net/pdf?id=zgXd84JH28#page=16) combine block transforms and diagonal balancing, weight reconstruction followed by at most one activation code edit per fixed-exponent block, then value-path affine recovery and three MLP correction coefficients per layer. The edit criterion accounts for the weight error actually realized. [Tables 19–20](https://openreview.net/pdf?id=zgXd84JH28#page=29) show why. On Qwen3-8B, sensitivity-only selection reduces its own normalized error to 0.912 but raises mismatch to 1.043 and worsens Fit-7 from 0.040086 to 0.042128. The full rule tolerates sensitivity error 0.947, lowers mismatch to 0.918 and reaches 0.032409. The ordering holds across both models and three seeds.
+
+[Tables 25–27](https://openreview.net/pdf?id=zgXd84JH28#page=33) hold the correction form fixed. Fitting after activation encoding reduces deployed MSE 9.52% on Qwen and 8.49% on Llama at seed zero, versus 0.019% and 0.012% fitting before encoding. Separately, remeasuring MLP statistics after attention recovery improves each Fit-3 endpoint in all six paired runs. [Tables 16–17](https://openreview.net/pdf?id=zgXd84JH28#page=28) add the same refinement and recovery to WUSH and then change geometry. Both steps improve mean Fit-7, though Qwen’s five-task mean accuracy declines slightly. [Tables 1 and 12](https://openreview.net/pdf?id=zgXd84JH28#page=8) give six of seven model wins on Fit-7, with Qwen3-4B the exception. [Table 12](https://openreview.net/pdf?id=zgXd84JH28#page=25) has a different exception for mean classification accuracy, Qwen3-8B.
+
+## Reading the decision
+
+- [gYRP](https://openreview.net/forum?id=zgXd84JH28&noteId=X9gZsvtymN) credits paired trials and replay but asks whether exclusion among registered rivals identifies truth, whether validity checks alone explain the gain, and whether this survives stronger evolutionary agents, another proposer or task, or native hardware. [Tables 41–43](https://openreview.net/pdf?id=zgXd84JH28#page=40) test control selection and checker precision. A matched alternative with the same filtering and a separately verified cause would answer a stronger question.
+- [Cqss](https://openreview.net/forum?id=zgXd84JH28&noteId=Iw2IDTTPtD) values the remeasurement and geometry controls. They request discovery histories, provenance of borrowed components, human input, access to prior work, actual harness boundaries and a matched base agent. The [AI statement](https://openreview.net/pdf?id=zgXd84JH28#page=10) and [ReflectMem prompt](https://openreview.net/pdf?id=zgXd84JH28#page=35) only partly supply these. The request for cost-matched accuracy also stands. [Tables 28–29](https://openreview.net/pdf?id=zgXd84JH28#page=34) include 10,304 auxiliary bytes per input block and show 1.87–2.61% more static storage and 3.97–4.49% longer full forwards than BF16 in a decoded implementation. [Table 22](https://openreview.net/pdf?id=zgXd84JH28#page=30) times only the incremental edit in a different decoding setup.
+- [zoRH](https://openreview.net/forum?id=zgXd84JH28&noteId=EZ58ju23SW) credits breadth but challenges undefined search terms, overloaded symbols, unexplained metrics, figure and algorithm clarity, and whether nominally INT4 methods share a format. [Appendix C.1](https://openreview.net/pdf?id=zgXd84JH28#page=19) specifies MXFP4 W4A4 adaptations, including unresolved BRQ sign and sharing choices. This is a common-format comparison of ports.
+- The [chair reminder](https://openreview.net/forum?id=zgXd84JH28&noteId=eabRITbOJL) and [metareview](https://openreview.net/forum?id=zgXd84JH28&noteId=r67SduFh8N) refer to rebuttals absent from the archive. Only the chair reports the 56-round trace, checked reflection comparison and 4/8 versus 1/8 full hierarchy recovery. Table 34 itself omits ReflectMem. The chair accepts numerical gains but flags the starting-point mismatch, uneven practical margins, absent reasoning and coding results and native throughput.
+
+**Textbook implication.** Teach the measured-state intervention independently of the discovery claim. Replay search from GPTQ with identical transfer feedback, Fit-3, available primitives, execution checks and cost. Freeze champions before testing unseen models. Count both rediscovery and endpoint advantage. A method can reliably reproduce a structure without improving on the best alternative search.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [gYRP](https://openreview.net/forum?id=zgXd84JH28&noteId=X9gZsvtymN) | 70 | substantive | Distinguishes exclusion among registered alternatives from identifying truth and asks whether validity filtering explains the gain. |
+| [Cqss](https://openreview.net/forum?id=zgXd84JH28&noteId=Iw2IDTTPtD) | 60 | substantive | Requests discovery history and human intervention records to separate search from borrowed design choices. |
+| [zoRH](https://openreview.net/forum?id=zgXd84JH28&noteId=EZ58ju23SW) | 60 | mixed | Flags ambiguity about actual integer formats alongside several presentation concerns. No independent implementation check visible. |
+
+<!-- checked pages=1-41 reviews=all discussion=all -->

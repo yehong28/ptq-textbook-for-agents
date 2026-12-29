@@ -1,0 +1,23 @@
+{
+  "row": 227,
+  "id": "Q146",
+  "repo": "https://github.com/thu-ml/SageAttention",
+  "revision": "eed55afe8c3213a2e32a7d6aec150fd79d6e49f5",
+  "checkout": "ptq/codebases/git-clones/thu-ml/SageAttention/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ae/zhang25ae.pdf#page=1",
+  "method": "An attention score is the dot product of a query and a key. Large channel averages can occupy much of the range available to a four-bit quantizer. SageAttention2 subtracts a sequence-wide mean vector from the keys and a separate mean vector from the queries in each block. It quantizes these centered vectors and computes their matrix product with four-bit integers.\n\nThe two subtractions have different consequences. For a given query, the removed key mean contributes the same offset to every score, which cancels in softmax. The removed query mean gives a different contribution for each key. Preprocessing computes its dot product with every centered key once per block. The attention kernel adds this shared vector to each row after rescaling the integer product. [Manuscript, pp. 1, 4, 9](https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ae/zhang25ae.pdf#page=1)\n\n**Released implementation.** `quant_query_per_thread_int4_kernel` groups strided token positions by thread and head, computes their absolute maximum over the selected block, divides by seven and rounds signed scaled values. It stores the result in an int8 buffer and writes a separate scale. A four-bit quantization range in this stage does not by itself imply two packed numbers per stored byte. [sageattention/triton/quant_per_thread.py, lines 101–152](https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_thread.py#L101-L152)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ae/zhang25ae.pdf",
+    "data/quant_conferences/146.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/thu-ml/SageAttention",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ae/zhang25ae.pdf#page=1",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_thread.py#L101-L152",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L149-L162",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/core.py#L796-L815",
+    "https://github.com/thu-ml/SageAttention/blob/eed55afe8c3213a2e32a7d6aec150fd79d6e49f5/sageattention/triton/quant_per_thread.py#L185-L204"
+  ],
+  "coverage": "partial",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

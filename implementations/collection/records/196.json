@@ -1,0 +1,23 @@
+{
+  "row": 196,
+  "id": "LzPWWPAdY4",
+  "repo": "https://github.com/yxli2123/LoftQ",
+  "revision": "ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3",
+  "checkout": "ptq/codebases/git-clones/yxli2123/LoftQ/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=LzPWWPAdY4#page=1",
+  "method": "LoftQ initializes the frozen quantized weights and the trainable low-rank adaptation (LoRA) matrices together. For each pretrained matrix, it minimizes the Frobenius norm of the difference between the original and the sum of two components, a decoded low-bit matrix and a rank-limited product. This initialization needs the original weights and can be reused across downstream tasks.\n\nThe product starts at zero. The first step quantizes the original matrix and computes a singular value decomposition of the remaining error. Keeping the leading components and splitting each singular value’s square root between the two factors gives the initial adapter. A further iteration subtracts that adapter from the original weights before quantizing again. It then refits the adapter to the new residual. With one iteration the backbone matches ordinary QLoRA, while the adapter already corrects part of the discrepancy.\n\nDuring task training the integer indices stay frozen. A lookup table reconstructs the backbone for the forward pass, and only the low-rank factors receive gradients and optimizer state. [pp. 4–5](https://openreview.net/pdf?id=LzPWWPAdY4#page=4)\n\n**Released implementation.** `quantize_and_save` chooses the projections by model family. For Llama it targets Q, K, V, output and the three MLP matrices. `LoftQConfig` carries the requested bit width and number of alternations into PEFT, while the adapter rank is a separate argument. That distinction matters when comparing initialization quality at a fixed adaptation budget. [quantize_save.py, lines 124–176](https://github.com/yxli2123/LoftQ/blob/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3/quantize_save.py#L124-L176)",
+  "sources": [
+    "https://openreview.net/pdf?id=LzPWWPAdY4",
+    "tmp/ptq_papers/LzPWWPAdY4.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/yxli2123/LoftQ",
+    "https://openreview.net/pdf?id=LzPWWPAdY4#page=1",
+    "https://github.com/yxli2123/LoftQ/blob/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3/quantize_save.py#L124-L176",
+    "https://github.com/yxli2123/LoftQ/blob/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3/quantize_save.py#L152-L168",
+    "https://github.com/yxli2123/LoftQ/blob/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3/quantize_save.py#L170-L199",
+    "https://github.com/yxli2123/LoftQ/blob/ae33fd4fd05fd4ba146555cd77c13d307eb4e9b3/train_clm.py#L461-L511"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

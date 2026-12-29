@@ -1,0 +1,21 @@
+{
+  "row": 150,
+  "id": "Q532",
+  "repo": "https://github.com/horseee/LLM-Pruner",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf",
+  "method": "LLM-Pruner follows dependencies through the network to find dimensions that have to disappear together. Starting from a candidate neuron, it adds dependent neurons and repeats the search from each newly added member until the group stops growing. For example, removing an attention head entails removing the corresponding outputs of the query, key and value projections and the matching inputs to the attention output projection.\n\nMa and colleagues estimate how much removing each group would change next-token loss. For LLaMA they use ten random BookCorpus samples truncated to 128 tokens. One estimate takes the absolute inner product between a weight vector and its gradient. An elementwise variant takes magnitudes before aggregating, and a second-order version uses squared per-example gradients to estimate diagonal curvature. The authors rank the coupled groups and remove low-scoring ones until they reach the pruning target.\n\nFor recovery they freeze the remaining weights and train pairs of low-rank factors whose product adds an update to each linear projection. Their rank-eight adapters train for two epochs on about 50,000 cleaned Alpaca examples and can be folded into the projections. [pp. 3–6](https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf#page=3) · [p. 16](https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf#page=16)\n\n**Released implementation.** LLM-Pruner’s [block-wise Llama driver](https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/hf_prune.py#L95-L121) selects query and gate projections as pruning roots and groups consecutive query channels by head width. In Taylor mode it [backpropagates on 64-token samples](https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/hf_prune.py#L125-L157), accumulating squared per-example gradients for the mixed and second-order variants before the batch pass. The [linear-channel scorer](https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/LLMPruner/pruner/hf_llama_pruner.py#L265-L292) takes an absolute value after summing signed contributions in vector mode, but sums their magnitudes in the parameter modes. A channel with large opposing first-order terms can therefore rank low under the vector score and high under the first-order parameter score.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf",
+    "https://github.com/horseee/LLM-Pruner",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf#page=3",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/44956951349095f74492a5471128a7e0-Paper-Conference.pdf#page=16",
+    "https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/hf_prune.py#L95-L121",
+    "https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/hf_prune.py#L125-L157",
+    "https://github.com/horseee/LLM-Pruner/blob/128a07d977f9b205d60ab14cfbc6a78f8a8e39d2/LLMPruner/pruner/hf_llama_pruner.py#L265-L292"
+  ],
+  "revision": "128a07d977f9b205d60ab14cfbc6a78f8a8e39d2",
+  "checkout": "ptq/codebases/git-clones/horseee/LLM-Pruner/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "row": 91,
+  "id": "Q356",
+  "repo": "https://github.com/SqueezeAILab/KVQuant",
+  "revision": "57a238357f0ffe50084670fcd5781c9848f80ea2",
+  "checkout": "ptq/codebases/KVQuant",
+  "status": "local-code",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/028fcbcf85435d39a40c4d61b42c99a4-Paper-Conference.pdf",
+  "method": "KVQuant changes how a language model stores the attention keys and values for earlier tokens. It rounds keys by channel before applying the positional rotation. Each layer gets its own set of quantization levels, with large outlying entries stored separately. The attention calculation then reads from this compressed history as the model generates more text.\n\nThe authors inspect the same key coordinates across successive tokens. Before positional rotation, some channels repeatedly contain large values. After rotation the large coordinates move between paired channels. The implementation therefore stores the compressed key before rotation and applies the position information when reading it. For values the quantization ranges follow individual tokens. Entries outside the dense range are recorded separately, with their positions, and contribute to the storage estimate. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2024/file/028fcbcf85435d39a40c4d61b42c99a4-Paper-Conference.pdf#page=1)\n\n**Released implementation.** The [LLaMA simulation recipe](https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/README.md#L25-L37) fits four-bit nonuniform levels with Fisher information from 16 windows of 2,048 tokens and enables a sparse tail at threshold 0.99. [Calibration](https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/llama_simquant.py#L259-L284) supplies each layer's gradient statistic. The [save and evaluation branches](https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/llama_simquant.py#L469-L503) serialize quantizers in a pickle and reload them into separate per-channel and per-token paths. This file holds calibration state. A packed cache requires additional operations.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/028fcbcf85435d39a40c4d61b42c99a4-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/028fcbcf85435d39a40c4d61b42c99a4-Paper-Conference.pdf",
+    "https://github.com/SqueezeAILab/KVQuant",
+    "https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/README.md#L25-L37",
+    "https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/llama_simquant.py#L259-L284",
+    "https://github.com/SqueezeAILab/KVQuant/blob/57a238357f0ffe50084670fcd5781c9848f80ea2/quant/llama_simquant.py#L469-L503"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/082-096.jsonl"
+}

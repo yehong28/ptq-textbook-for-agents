@@ -4,6 +4,8 @@ With original weights `W`, decoded weights `U`, teacher inputs `X` and deployed 
 
 **First check.** Pair token IDs and positions. For a linear preactivation with unchanged bias, the minimum per-token squared error over all real weights is `‖WX(I−Z⁺Z)‖²_F / n`. Recompute the bound if the target changes. If the measured loss is already near this floor, improving the code search alone has little room to help on these tokens.
 
+**In the code.** [BRECQ’s single-GPU example](../implementations/traces/BRECQ.md) uses unweighted reconstruction despite the paper’s Fisher objective. [QEP](../implementations/traces/qep.md) uses separate damping for the correction and rounding, and skips correction on the down projection. Log the resolved settings for each stage.
+
 ## Evidence
 
 - [AdaRound, Eq. 25](https://arxiv.org/abs/2004.10568v2) — AdaRound compares the original post-activation output with a candidate evaluated on inputs from already quantized preceding layers.

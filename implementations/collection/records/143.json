@@ -1,0 +1,29 @@
+{
+  "row": 143,
+  "id": "Q459",
+  "repo": "https://github.com/Yeyke/HBLLM",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf",
+  "method": "HBLLM applies a Haar wavelet transform to separate averages and differences in a weight matrix. It represents the resulting coefficients with binary values and scale parameters. One version groups values within rows according to the frequency band. A second uses the norms of the columns to decide which receive separate treatment.\n\nThe column version first ranks columns using their Euclidean norms. It sets aside the selected columns before transforming the remainder. For neighboring entries the Haar transform produces one low-frequency component representing their common level and a high-frequency component representing their difference. Quantization groups within a band can share a mean. The selected columns follow a separate quantization path. The row version places its groups within individual rows of the transformed representation. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=1) · [pp. 4–7](https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=4) · [pp. 9–10](https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=9)\n\n**Released implementation.** [§3.2, Figure 2 and Algorithm 1, pp. 4–5](https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=5) separate salient columns, fill their positions before a row Haar transform, and add a column-transformed correction. The [Llama-2-7B shared-mean example](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/README.md#L31-L36) requests C4, 128-column blocks and L2 selection. [The block driver](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/bigptq.py#L76-L102) computes the upper Cholesky factor of the damped inverse Hessian. [The saliency input](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/structure.py#L7-L12) divides squared weights by squared factor diagonals. [The search](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/autosearch.py#L11-L43) takes column L2 norms of this score matrix, tests 1 through 49 selected columns and minimizes reconstruction MSE on the scores using two residual orders. The winning count comes from this proxy before Haar coding. [The row branch](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/haarbinary.py#L19-L36) calls [a seven-column neighborhood fill](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/split_search.py#L17-L41). [The shared-mean routine](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/haar_search.py#L49-L66) codes the low band first, takes the high band from the remaining error and adds a [columnwise salient correction](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/split_search.py#L218-L232). [The driver](https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/bigptq.py#L122-L162) quantizes each block once, applies inverse-factor feedback only to later blocks and writes dense reconstructed weights. This path does not establish packed one-bit inference.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf",
+    "https://github.com/Yeyke/HBLLM",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=9",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/e1b45fc5715c2b2ba878ea744b5ef267-Paper-Conference.pdf#page=5",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/README.md#L31-L36",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/bigptq.py#L76-L102",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/structure.py#L7-L12",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/autosearch.py#L11-L43",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/haarbinary.py#L19-L36",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/split_search.py#L17-L41",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/haar_search.py#L49-L66",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/utils/split_search.py#L218-L232",
+    "https://github.com/Yeyke/HBLLM/blob/0134c29c182534239bac98aaf76f7d6b6edbc5e6/bigptq.py#L122-L162"
+  ],
+  "revision": "0134c29c182534239bac98aaf76f7d6b6edbc5e6",
+  "checkout": "ptq/codebases/collection/Yeyke/HBLLM/0134c29c182534239bac98aaf76f7d6b6edbc5e6",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

@@ -1,0 +1,20 @@
+{
+  "row": 201,
+  "id": "hheFYjOsWO",
+  "repo": "https://github.com/Aaronhuang-778/MC-MoE",
+  "revision": "7aa062c251f9992d03e86ead7a63eb0c11d2c1f4",
+  "checkout": "ptq/codebases/MC-MoE",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=hheFYjOsWO#page=1",
+  "method": "Mixture Compressor makes one decision before loading Mixtral and another for each token during inference. For the first, the authors run the original model on calibration text and record each expert’s access frequency and average routing weight. They also quantize each expert in isolation at one, two and three bits and measure the Frobenius norm of the resulting output change. These errors, weighted by the two routing statistics, supply the costs for an integer program.\n\nWithin each block the program selects one precision per expert while enforcing a target mean and retaining at least one two-bit and one three-bit expert. GPTQ encodes the selected weights. Attention and gating weights use four bits.\n\nAt inference, Mixtral ordinarily chooses two experts. If the weaker routing weight divided by the stronger falls below the layer’s calibration median, the system can skip the weaker expert. It exempts the top 2% of tokens ranked by their representation’s absolute-value sum multiplied by an average of the attention they receive. [pp. 4–7](https://openreview.net/pdf?id=hheFYjOsWO#page=4)\n\n**Released implementation.** `experts_ilp` combines recorded activation counts, router weights and precision-dependent losses into a cost for each expert. Its binary program selects exactly one width per expert, caps their sum and requires at least one two-bit and one three-bit expert. The code raises both the count and the quantization loss to `alpha`. Changing `gama` in the displayed constructor does not change that expression. [precision_solver.py, lines 8–59](https://github.com/Aaronhuang-778/MC-MoE/blob/7aa062c251f9992d03e86ead7a63eb0c11d2c1f4/precision_solver.py#L8-L59)",
+  "sources": [
+    "https://openreview.net/pdf?id=hheFYjOsWO",
+    "tmp/ptq_papers/hheFYjOsWO.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/Aaronhuang-778/MC-MoE",
+    "https://openreview.net/pdf?id=hheFYjOsWO#page=1",
+    "https://github.com/Aaronhuang-778/MC-MoE/blob/7aa062c251f9992d03e86ead7a63eb0c11d2c1f4/precision_solver.py#L8-L59"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/193-216.jsonl"
+}

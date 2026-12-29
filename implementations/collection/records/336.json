@@ -1,0 +1,22 @@
+{
+  "row": 336,
+  "id": "Q334",
+  "repo": "https://github.com/pilancilab/matrix-compressor",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf",
+  "method": "A low-rank approximation writes each column of a large matrix as a weighted sum of a smaller set of basis vectors. The authors quantize both the basis and the coefficients needed to reconstruct those columns. They obtain the basis either with randomized projections or with a singular value decomposition.\n\nThe randomized version multiplies the original matrix by a narrower matrix of Gaussian entries. It rounds that sketch first, then solves a least-squares problem for the coefficients using the rounded sketch as the design matrix. Only after fitting does it round the coefficients. In the SVD experiments the authors also apply a Gaussian transformation to the leading left singular vectors before quantizing this basis. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=1) · [p. 4](https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=4) · [pp. 8–10](https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=8)\n\n**Released implementation.** LPLR [casts the input to FP32](https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L26-L66) and defaults to a Gaussian sketch with entries scaled by the inverse square root of the requested rank. Optional [power iterations](https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L70-L89) act on the sketch before the first quantization. The second factor fits the original matrix through the pseudoinverse of that rounded first factor, so changing the first bit budget also changes the least-squares problem. The [return path](https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L89-L107) rounds the second factor, multiplies the pair and casts the dense reconstruction to the input dtype. Measuring that return tensor alone cannot establish the storage cost of packed factors.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf",
+    "https://github.com/pilancilab/matrix-compressor",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2023/file/3bf4b55960aaa23553cd2a6bdc6e1b57-Paper-Conference.pdf#page=8",
+    "https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L26-L66",
+    "https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L70-L89",
+    "https://github.com/pilancilab/matrix-compressor/blob/2d53a4faad42e0f58af2bae4625d01db1b054d3b/src/lplr/compressors.py#L89-L107"
+  ],
+  "revision": "2d53a4faad42e0f58af2bae4625d01db1b054d3b",
+  "checkout": "ptq/codebases/git-clones/pilancilab/matrix-compressor/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

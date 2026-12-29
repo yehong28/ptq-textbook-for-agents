@@ -1,0 +1,36 @@
+# PQ-HSA: Reusing Product-Quantized Scores for Hybrid Sparse-Approximate Attention
+Coverage | Paper: archived extracted text pp. 1–19 of 19 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 10 author responses, 2 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=RD4AuUSDQJ) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=uwd7p8LX30)
+
+## A ranking can be good enough for selection and poorly calibrated for the tail
+
+[Equations 1–5](https://openreview.net/pdf?id=RD4AuUSDQJ#page=4) give the construction. Keep the entire KV cache resident. Index each key direction with an inverted list plus eight four-bit residual codes, retaining its norm separately. Scan all lists for every query. Recompute exact logits and gather original values for selected tokens, sink and recent window. Keep approximate logits for the rest under the **same** softmax, summing their mass per list and multiplying by each list's mean value. This saves reads at the cost of an additional index. Four code bytes per token per KV head exclude the list ID, norm, means and original KV.
+
+[Section 4.3](https://openreview.net/pdf?id=RD4AuUSDQJ#page=7) has an unusually useful sequence of controls. First hold truncation fixed and scan all lists instead of 128. Then hold the resulting selector and exact-token budget fixed and add the approximate background. On Llama-3.1-8B at 1%, the submitted five-task contrasts are +0.160 and +0.120 respectively. [Appendix B](https://openreview.net/pdf?id=RD4AuUSDQJ#page=15) separates list means from a global mean and tests removing selected values from those means. That last change adds only 0.001 with interval [−0.010, 0.010]. These contrasts depend on the tested protocol.
+
+**Correction.** The [authors](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=mbmAHrtrmc) discovered that the evaluation fed the last prompt token twice. Replace [Table 1](https://openreview.net/pdf?id=RD4AuUSDQJ#page=6)'s 0.9-point InfiniteBench deficit with 4.5 points for the submitted index, 60.3 versus 64.8. Their revised method changes three things together, using a query-aware four-stage residual quantizer, a sampled threshold and group-shared retrieval. It scores 59.8 here. Treat original mechanism numbers as submitted estimates unless explicitly rerun. Neither the revised speeds nor the new quality comparisons can be silently assigned to the paper's original algorithm.
+
+## What the reviewers uncovered
+
+[5X5j](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=f6WaYjfeTb) observed that a 64-token timing window cannot contain a 256-step index refresh and asked for score error and alternatives to PQ. The [first reply](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=oS2wfzdYky) estimates 8.8% background mass against 10.7% true mass with the revised index. The more expensive ten-iteration codebooks yield 0.029 relative output error against 0.103 for truncation. Adding a variance term motivated by exponentiating noisy logits improves error to 0.020 but changes RULER by −2.5 points [−5.2, 0.0]. Better calibration alone offers no established quality gain.
+
+After the [quantizer sweep](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=x5htZ25RKl), [5X5j](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=WjKiuXh3VP) asks why recall counts tokens just above the cutoff as much as dominant ones. The [new comparison](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=TBXTVlslfO) finds the four-byte residual code and 16-byte one-bit-per-channel scalar code retain 89.3% and 89.1% of dense mass at a 1% budget, with errors 0.029 and 0.027. The authors lack matched task and end-to-end scalar results. The [final reviewer comment](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=SzfiDHevmu) infers near-equal model performance and interchangeability. That inference exceeds the measurements. Equal mass can represent different facts, and equivalent rankings can assign different softmax weights.
+
+[MrXd](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=u7D4SenKbN) requested direct comparison to other tail estimators, task breakdowns and matched efficiency. SparQ quality was already in [Table 9](https://openreview.net/pdf?id=RD4AuUSDQJ#page=19). The [response](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=hFjSkJwFjI) compares centroid-only scoring and official alternatives. The [task breakdown](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=smhkXcjnNx) reveals how improved common-word extraction masks a drop in QA on RULER. On InfiniteBench the revised system falls from dense 62 to 40 on Math.Find and 88 to 80 on Retrieve.KV.
+
+[MA4X](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=mKv7xoilwj) pressed for comparable memory, cold requests, concurrent loads and other GPUs. [Tables 5–7](https://openreview.net/pdf?id=RD4AuUSDQJ#page=17) time mostly the attention segment. The [cold-request reply](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=mZUltKCFDB) includes construction and updates. On an H20 at 126K with 4,096 generated tokens, the revised 0.5% setting takes 118.4 versus 133.0 seconds, recovering setup after about 820 outputs. The [detailed response](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=HWCygFVDFp) reports the original 1% system losing at 137.0 versus 133.1 seconds and the revised system losing at 126K on H200. It also shows a 117 versus 260 microsecond attention win over RetroInfer coexisting with a 17.0 versus 16.4 millisecond whole-step loss in different stacks. No common memory cap was imposed. [MA4X](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=bvz4RjR5gZ) and [MrXd](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=KrbA2Vjx2G) received further requests for feedback.
+
+## Textbook consequence
+
+The [chair](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=CS8UtTFMsz) credits the substantial new measurements while questioning selection design and system tradeoffs. Run two independent swaps. First freeze selected rows and change only the background estimator. Then fix the estimator and change which rows receive exact attention. Compare retained mass, listwise calibration and task errors together. At matched quality, measure peak memory and latency across output lengths, including index setup and refresh. This answers the strongest reviewer question without assuming the reviewer's proposed replacement wins.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [5X5j](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=f6WaYjfeTb) | 80 | substantive | Catches the missing refresh interval and redirects the authors from recall to retained mass across two follow-ups. The final leap to equal downstream quality lacks direct measurements. |
+| [MrXd](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=u7D4SenKbN) | 60 | mixed | Asks for per-task and cost comparisons to related tail estimators. Overlooks the submitted SparQ quality row. |
+| [MA4X](https://openreview.net/forum?id=RD4AuUSDQJ&noteId=mKv7xoilwj) | 70 | substantive | Connects index amortization to output length, device and memory residency while distinguishing existing timings. No matched-memory result follows. |
+
+<!-- checked pages=1-19 reviews=all discussion=all -->

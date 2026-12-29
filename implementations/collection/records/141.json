@@ -1,0 +1,21 @@
+{
+  "row": 141,
+  "id": "m8YL42U0m0",
+  "repo": "https://github.com/JosepPeiro/2PTC",
+  "evidence": "https://openreview.net/pdf?id=m8YL42U0m0",
+  "method": "A compensation sweep rounds one column and changes later columns to offset its output error. Consequently the values reaching a four-level codebook near the end of a two-bit sweep can differ from the weights used to place those levels. Two-pass trajectory calibration records each column immediately before rounding, after all corrections from earlier columns.\n\nThe authors first apply QEP, a correction to the starting weights for the difference between full-precision inputs and inputs from previously quantized layers. They fit a separate one-dimensional codebook per output row by weighted k-means initialized at row quantiles. Column weights come from the diagonal of the calibration input Gram matrix. The exact decomposition of squared output error uses conditional pivots from a triangular factorization. The implementation uses the simpler diagonal approximation.\n\nThe first sweep’s indices are discarded. The same fitting algorithm now uses the recorded columns, and a second sweep starts from the original QEP-corrected weights with the new levels. This repeats compensation under the new rounding decisions. Only the final indices and second codebook are deployed. [pp. 3–5](https://openreview.net/pdf?id=m8YL42U0m0#page=3)\n\n**Released implementation.** In 2PTC’s [GPTQ branch](https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/pipeline.py#L141-L157), the starting matrix can already include a correction for errors from earlier layers. The [first sweep](https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L132-L158) records each column after previous updates and just before its own rounding. The [second sweep](https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L201-L234) restarts from the same input weights with a grid fitted to that recorded trajectory. When the optional two-pass decision rule is enabled, it retains the first result on ties and accepts the second only for a strict decrease in the [damped layer objective](https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L169-L185).",
+  "sources": [
+    "https://openreview.net/pdf?id=m8YL42U0m0",
+    "https://github.com/JosepPeiro/2PTC",
+    "https://openreview.net/pdf?id=m8YL42U0m0#page=3",
+    "https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/pipeline.py#L141-L157",
+    "https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L132-L158",
+    "https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L201-L234",
+    "https://github.com/JosepPeiro/2PTC/blob/805475b6d86ac4f3a8856ea3444cbdc09b942f5f/twoptc/engine.py#L169-L185"
+  ],
+  "revision": "805475b6d86ac4f3a8856ea3444cbdc09b942f5f",
+  "checkout": "ptq/codebases/git-clones/JosepPeiro/2PTC/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

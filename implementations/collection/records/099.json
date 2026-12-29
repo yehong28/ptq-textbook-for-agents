@@ -1,0 +1,21 @@
+{
+  "row": 99,
+  "id": "BifeBRhikU",
+  "repo": "https://github.com/hahnyuan/PB-LLM",
+  "revision": "fe85da943d9df48ab6455d698f75406bb0bfefbc",
+  "checkout": "ptq/codebases/git-clones/hahnyuan/PB-LLM/fe85da943d9df48ab6455d698f75406bb0bfefbc",
+  "status": "local-code",
+  "evidence": "https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/README.md",
+  "method": "PB-LLM represents the ordinary weights with a binary code and preserves a small salient subset at higher precision. Its PTQ variant uses calibration activations to compensate rounding errors in later columns. Its QAT variant freezes the salient weights while learning the ordinary binary part. The high-precision subset and its selection mask count toward the representation cost. [Manuscript, pp. 5–7](https://openreview.net/pdf?id=BifeBRhikU#page=5).\n\n`LowHighGPT.fasterquant` ranks entries inside each low-precision group. It uses either absolute weight or squared weight divided by the squared diagonal of a damped inverse-Cholesky factor. Entries at or below the threshold enter the low-bit mask, including ties. The low-bit group size must be divisible by the GPTQ block size. With `disable_gptq`, the code applies both quantizers and chooses their outputs with the same mask. [Implementation](https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/gptq_pb/gptq.py#L85-L126).",
+  "sources": [
+    "https://openreview.net/pdf?id=BifeBRhikU#page=5",
+    "https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/gptq_pb/gptq.py#L85-L126",
+    "https://github.com/hahnyuan/PB-LLM",
+    "tmp/ptq_papers/BifeBRhikU.txt",
+    "https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/gptq_pb/gptq.py#L129-L157",
+    "https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/gptq_pb/gptq.py#L158-L168",
+    "https://github.com/hahnyuan/PB-LLM/blob/fe85da943d9df48ab6455d698f75406bb0bfefbc/gptq_pb/gptq.py#L118-L127"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

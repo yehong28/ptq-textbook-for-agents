@@ -1,0 +1,24 @@
+{
+  "row": 272,
+  "id": "Q425",
+  "repo": "https://github.com/dhjoo98/mustafar",
+  "revision": "86fa14d6f19ea6cad46567827c209f9d402336f3",
+  "checkout": "ptq/codebases/git-clones/dhjoo98/mustafar/86fa14d6f19ea6cad46567827c209f9d402336f3",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://proceedings.neurips.cc/paper_files/paper/2025/file/6ea69f8116b7c01e3c3e43b62e6868fc-Paper-Conference.pdf#page=1",
+  "method": "A language model uses attention keys to calculate the weights assigned to past tokens and combines their values using those weights. MUSTAFAR removes individual coordinates from these vectors. It records the positions of the remaining coordinates with a bitmap that its attention kernel can use directly.\n\nThe representation divides the cache into tiles of 64 elements. A 64-bit mask marks which positions in each tile survived pruning. The stored numerical array contains only the surviving values. A separate offset identifies where each tile’s values begin. The attention kernel uses the mask and offset together to associate the compact array with the original positions. The implementation performs pruning and packing as cache entries are produced. [Manuscript, pp. 1, 4–5, 7–8](https://proceedings.neurips.cc/paper_files/paper/2025/file/6ea69f8116b7c01e3c3e43b62e6868fc-Paper-Conference.pdf#page=1)\n\n**Released implementation.** `calculate_bitmap_key_batched` reads tiles of 64 key elements, turns nonzero entries into bits and uses positional shifts to make a support bitmap. It separately counts survivors and rounds their storage count to the packing alignment. Sparsity determines both the kernel’s reconstruction pattern and the padded size of each tile. [kernel/compression.py, lines 9–55](https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/kernel/compression.py#L9-L55)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/6ea69f8116b7c01e3c3e43b62e6868fc-Paper-Conference.pdf",
+    "data/quant_conferences/425.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/dhjoo98/mustafar",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/6ea69f8116b7c01e3c3e43b62e6868fc-Paper-Conference.pdf#page=1",
+    "https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/kernel/compression.py#L9-L55",
+    "https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/models/llama_mustafar_kernel.py#L407-L445",
+    "https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/models/llama_mustafar_kernel.py#L77-L113",
+    "https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/models/llama_mustafar_kernel.py#L117-L153",
+    "https://github.com/dhjoo98/mustafar/blob/86fa14d6f19ea6cad46567827c209f9d402336f3/kernel/compression.py#L30-L54"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

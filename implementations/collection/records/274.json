@@ -1,0 +1,24 @@
+{
+  "row": 274,
+  "id": "lWUM9JOGww",
+  "repo": "https://github.com/mscheong01/TaSQ",
+  "revision": "28532bc03266a87c4e079e2c3da52dab257c115a",
+  "checkout": "ptq/codebases/git-clones/mscheong01/TaSQ/28532bc03266a87c4e079e2c3da52dab257c115a",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/README.md",
+  "method": "TaSQ learns key codebooks before rotary position embeddings (RoPE). The authors first rotate calibration queries back into each causal key position’s coordinates. They average the resulting outer products and retain the diagonal. Multiplying each key channel by the square root of that diagonal entry makes squared reconstruction error approximate the channel’s contribution to squared attention-logit error. One FP16 root mean square scale normalizes the weighted key across all heads at a token.\n\nWithin each head, TaSQ estimates the covariance of normalized keys. A candidate group costs the geometric mean of its regularized covariance eigenvalues. Starting with intact RoPE pairs, the authors repeatedly find a minimum-cost perfect matching and merge matched groups until each has eight channels. They fit 1,024 centroids per layer, head and group by weighted k-means, weighting each example by the sum of squared language-model loss gradients for that group.\n\nThe key projection absorbs channel weighting and reordering. Decoder codebooks undo the weighting, and the query projection and frequencies follow the same permutation. The attention kernel uses the stored index to look up the centroid, restores scale and applies RoPE. Values use contiguous groups with standard vector quantization. [pp. 4–6](https://openreview.net/pdf?id=lWUM9JOGww#page=4) · [p. 13](https://openreview.net/pdf?id=lWUM9JOGww#page=13)\n\n**Released implementation.** `match_groups` starts with atomic rotary coordinate pairs and repeatedly computes a minimum-weight matching, doubling group sizes each round. `det_cost` uses a regularized covariance submatrix’s geometric mean determinant and rejects a numerically nonpositive determinant. The grouping is a heuristic balanced partition and preserves the pairs required for decoder-local rotation. [codebooks/make_tasq.py, lines 276–329](https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L276-L329)",
+  "sources": [
+    "https://openreview.net/pdf?id=lWUM9JOGww",
+    "tmp/ptq_papers/lWUM9JOGww.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/mscheong01/TaSQ",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/README.md",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L276-L329",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L191-L220",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L244-L249",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L258-L280",
+    "https://github.com/mscheong01/TaSQ/blob/28532bc03266a87c4e079e2c3da52dab257c115a/codebooks/make_tasq.py#L284-L324"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/255-274.jsonl"
+}

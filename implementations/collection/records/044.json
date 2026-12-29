@@ -1,0 +1,14 @@
+{
+  "row": 44,
+  "id": "dMu09wVQ9Y",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "An author-attributed GitHub release has not been verified from the paper and public repository search.",
+  "method": "BitLift assigns precision to the rank an expert occupies for a token. The schedule stays fixed across layers and tokens, while the router determines which expert fills each slot. Each routed expert weight has a two-bit affine base and two one-bit signed corrections. Reading the base alone, adding the first correction or adding both gives three possible reconstructions. A zero-bit assignment skips the expert.\n\nThe authors fit all three reconstructions jointly. They tie the scales in an 8 to 2 to 1 ratio and choose the overall scale to minimize a weighted sum of calibration output errors for the three precisions. A calibration sweep under the intended schedule sets those weights. As each column is rounded, a weighted combination of its three errors drives the GPTQ update to the remaining columns. [Manuscript](https://openreview.net/pdf?id=dMu09wVQ9Y#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=dMu09wVQ9Y#page=3",
+    "https://openreview.net/pdf?id=dMu09wVQ9Y"
+  ]
+}

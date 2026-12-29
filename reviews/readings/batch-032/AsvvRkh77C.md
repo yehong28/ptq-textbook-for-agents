@@ -1,0 +1,31 @@
+# Learning Administrative Boundary-Aware Location Encoders via Reverse Geocoding
+
+[ICLR 2027 submission](https://openreview.net/pdf?id=AsvvRkh77C#page=1) · [Rejected](https://openreview.net/forum?id=AsvvRkh77C&noteId=yzGXNkreVx) · All 14 pages of extracted text, three reviews and 13 other archived notes. A parent response and the new supplementary file are unavailable. Figures via captions and text only.
+
+## What did the coordinate encoder learn?
+
+The authors want to transfer a signal that imagery can miss, such as an administrative border, into a model that needs only coordinates at inference. A nearest-place lookup supplies five fields. A frozen language model embeds the names. The learned encoder passes through a residual quantizer during training to reconstruct that target. Downstream probes read the **continuous representation before quantization** ([§§3–4](https://openreview.net/pdf?id=AsvvRkh77C#page=4), [§6.2](https://openreview.net/pdf?id=AsvvRkh77C#page=8)). The maps of semantic IDs use a special 1,000-epoch run and codebooks of sizes 8, 32, 128 and 256. The [ordinary recipe](https://openreview.net/pdf?id=AsvvRkh77C#page=12) gives four books of 32. Evidence from the first cannot automatically explain the second.
+
+[Table 1](https://openreview.net/pdf?id=AsvvRkh77C#page=6) shows TextRQ beating its native counterpart in 16 of 28 comparisons. Combining both wins 24. The extra backbone costs capacity, and a coordinate within an administrative unit may have very different weather, elevation or housing costs from its neighbors. [Appendix F](https://openreview.net/pdf?id=AsvvRkh77C#page=14) finds 224 million distinct coordinates reduced to 94,473 target strings in one dataset. Preserve the information that predicts differences *inside* those groups. A near match in mean accuracy between contrastive training and residual quantization on SatCLIP in [Table 5](https://openreview.net/pdf?id=AsvvRkh77C#page=13) also limits the case for discrete codes as the cause.
+
+## Three comparisons that sound alike
+
+- [meqg](https://openreview.net/forum?id=AsvvRkh77C&noteId=7yku3omnfp) asks about categorical alternatives, individual attributes and geographic bias. A [hierarchical-ID baseline](https://openreview.net/forum?id=AsvvRkh77C&noteId=KxWVa1De7X) reaches .669 mean R² and .676 accuracy, behind RevGeoRQ at .835 and .841. The [attribute reply](https://openreview.net/forum?id=AsvvRkh77C&noteId=B2E7ycIZfY) contrasts about 250 country targets with 21,000 full strings. That counts available distinctions. The requested per-field training ablation remains open. [The trade-off discussion](https://openreview.net/forum?id=AsvvRkh77C&noteId=XJBshLHkGl) partly restates existing evidence.
+- [UcKT](https://openreview.net/forum?id=AsvvRkh77C&noteId=57mI1CtwZt) asks to preserve hierarchy while replacing place names by identifiers **inside the same procedure**. This isolates what naming contributes. The [visible continuation](https://openreview.net/forum?id=AsvvRkh77C&noteId=7OTxEqFwBA) and [parallel account](https://openreview.net/forum?id=AsvvRkh77C&noteId=5kNY8BFyOW) show that the frozen teacher associates languages with selected cities. The information may exist in the teacher without causing the downstream gain. The archived reply chain skips at least one earlier message. [The reviewer](https://openreview.net/forum?id=AsvvRkh77C&noteId=IoYdNWflpz) holds the score without explaining why, even after a [request for clarification](https://openreview.net/forum?id=AsvvRkh77C&noteId=fjiomsE4DE).
+- [eaf9](https://openreview.net/forum?id=AsvvRkh77C&noteId=N6D9l3JIPb) points out that the nearest populated place imposes its own partition. Points near borders can inherit the wrong region. The [authors acknowledge this](https://openreview.net/forum?id=AsvvRkh77C&noteId=YODRNmFjiz). Adding [another location encoder trained on London](https://openreview.net/forum?id=AsvvRkh77C&noteId=wYiNOWCrxC) and [smaller text encoders](https://openreview.net/forum?id=AsvvRkh77C&noteId=EcdSQBYIXz) cannot establish boundary fidelity. The [follow-up](https://openreview.net/forum?id=AsvvRkh77C&noteId=S4hmp7HcJ0) asks why a deployment should learn this mapping when one could store the polygons and the teacher vectors. The direct Qwen baseline already tests related predictive value, but it uses the smaller teacher on nearest-place labels. The relative storage and a matched polygon lookup remain open.
+
+The [chair](https://openreview.net/forum?id=AsvvRkh77C&noteId=No0NPgtqCY) reports all three ratings held. Only two reviewers' final positions appear directly. Author assistance disclosed on [page 10](https://openreview.net/pdf?id=AsvvRkh77C#page=10) concerns code, figures and literature.
+
+## Transfer
+
+When a teacher provides a rich target, test three claims separately. Can its own embeddings answer the probe? Does training the student on them work better than training it on matched anonymous identifiers? Does the student beat serving the teacher outputs from a lookup table under the intended memory and latency constraints? For a boundary claim add matched pairs at equal distance, half across independently verified borders and half within them. Compare places where the nearest-site labels and the polygons disagree. Average region accuracy will hardly notice those points.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [meqg](https://openreview.net/forum?id=AsvvRkh77C&noteId=7yku3omnfp) | 60 | substantive | Separates attribute granularity from categorical encoding. The trade-off already appears in part in Appendix F and no direct final assessment is visible. |
+| [eaf9](https://openreview.net/forum?id=AsvvRkh77C&noteId=N6D9l3JIPb) | 80 | substantive | Infers the partition from the label generator, then follows the authors' concession to an alternative deployment. The storage claim needs measurement. |
+| [UcKT](https://openreview.net/forum?id=AsvvRkh77C&noteId=57mI1CtwZt) | 70 | substantive | Designs a specific substitution to preserve the hierarchy and remove name meaning. The score confirmation leaves the response evaluation opaque. |
+
+<!-- checked pages=1-14 reviews=all discussion=all -->

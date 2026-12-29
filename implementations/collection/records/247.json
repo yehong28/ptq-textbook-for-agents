@@ -1,0 +1,24 @@
+{
+  "row": 247,
+  "id": "xL7T2h9rE4",
+  "repo": "https://github.com/MorrisZJ/BellowsKV",
+  "revision": "31a0d2efab0b0be87fdf0d3a35a1fab9fa433848",
+  "checkout": "ptq/codebases/git-clones/MorrisZJ/BellowsKV/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/README.md",
+  "method": "BellowsKV exploits a difference between neighboring transformer layers. Their hidden states can be similar even when their keys and values point in different directions. The authors stack the hidden states of consecutive layers at each position and project the stack to two shared vectors, one for keys and one for values. Each layer has its own maps back from those vectors.\n\nOffline calibration collects the second moments of the stacked inputs, including correlations across layers, over 32 windows of 2,048 tokens split evenly between WikiText-2 and code. The authors multiply the block-diagonal key map by the square root of the second-moment matrix, truncate its singular value decomposition, and undo that weighting on the input side. This minimizes squared reconstruction error on the calibration outputs. Both factors absorb square roots of the retained singular values. Values undergo an independent fit.\n\nPrefill uses exact attention and adds a sequence-specific rank-32 correction to the key approximation. BellowsKV-Quant stores each shared vector at the width of one layer’s projection, with one scale per 128 coordinates. At decode, layers reconstruct keys for rotary encoding. They can apply the value expansion after the weighted sum. The first four positions, last 64 prompt tokens and generated tokens stay exact. [pp. 3–6](https://openreview.net/pdf?id=xL7T2h9rE4#page=3) · [pp. 24–25](https://openreview.net/pdf?id=xL7T2h9rE4#page=24)\n\n**Released implementation.** `quantize` groups latent-cache coordinates, computes their endpoints and rounds the affine scale and lower endpoint to float16 before rounding the data. `pack_int4` interleaves pairs into the low and high nibble of an unsigned byte. Reusing the stored rounded metadata at encode and decode keeps both sides on the same grid. [bellowskv/codec.py, lines 7–44](https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/codec.py#L7-L44)",
+  "sources": [
+    "https://openreview.net/pdf?id=xL7T2h9rE4",
+    "tmp/ptq_papers/xL7T2h9rE4.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/MorrisZJ/BellowsKV",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/README.md",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/codec.py#L7-L44",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/runtime.py#L383-L408",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/runtime.py#L340-L353",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/config.py#L21-L29",
+    "https://github.com/MorrisZJ/BellowsKV/blob/31a0d2efab0b0be87fdf0d3a35a1fab9fa433848/bellowskv/runtime.py#L245-L275"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

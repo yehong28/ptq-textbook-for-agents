@@ -1,0 +1,35 @@
+# NeUQI — Near-Optimal Uniform Quantization Parameter Initialization
+
+Coverage | Paper: pp. 1–25, all extracted text including references, through Appendix G in the revised text. Mathematical typography and table columns partly scrambled | Reviews: 4/4 | Discussion: 13/13 archived responses and comments, chair report and decision
+
+[ICLR 2026 manuscript · KraMpsli1q](https://openreview.net/pdf?id=KraMpsli1q) · [Reject](https://openreview.net/forum?id=KraMpsli1q&noteId=UpZFXHAR4Z)
+
+## What does a better starting point buy?
+
+The paper separates choosing the affine quantizer from subsequent weight compensation. [Eqs. 2–5, pp. 3–4](https://openreview.net/pdf?id=KraMpsli1q#page=3) put a real-valued zero-point inside rounding and minimize diagonally weighted error. For fixed scale, each threshold changes one quadratic in the sum. Sorting thresholds permits an exact interval sweep in principle. The fast approximation uses a smoothed objective to locate a narrow interval, restores the true loss there, then searches scale on a coarse and locally refined grid [pp. 5–6](https://openreview.net/pdf?id=KraMpsli1q#page=5). GPTQ-style compensation follows [pp. 16–20](https://openreview.net/pdf?id=KraMpsli1q#page=16). Optional distillation updates scales, offsets and RMSNorm. The exact sweep argument gives no joint optimality guarantee for the restricted window, scale grid or diagonal surrogate.
+
+[Table 3, p. 9](https://openreview.net/pdf?id=KraMpsli1q#page=9) is the important comparison. For LLaMA 2 7B W2 channel-wise, switching from same-loss integer search to NeUQI improves Wiki2 perplexity 26.26 to 17.14 and accuracy 43.85 to 47.24. Equalizing approximate storage in Table 4 changes group size. NeUQI G128 wins on accuracy against GPTAQ G64, 51.33 to 49.73, but loses on both perplexities. [Table 12, p. 25](https://openreview.net/pdf?id=KraMpsli1q#page=25) compares different model sizes at similar main-body memory. Neither test establishes universal improvement.
+
+## Resolve disagreements at the right level
+
+- [krwb, 6](https://openreview.net/forum?id=KraMpsli1q&noteId=eoPMkBUsSy) asked whether hardware supports fractional offsets, whether classical starts fare as well and whether adaptation erases the advantage. The [reply](https://openreview.net/forum?id=KraMpsli1q&noteId=SvQ31rA2FG) names a BitBLAS mode and reports EfficientQAT. Feasibility leaves actual decoding costs open. Even if a search includes a classical candidate, selecting the proxy minimum need not select the best start for subsequent training.
+- [cpcn, 2](https://openreview.net/forum?id=KraMpsli1q&noteId=qumRYayctq) challenged notation, threshold logic, accumulation and runtime. The [initial clarifications](https://openreview.net/forum?id=KraMpsli1q&noteId=TfqpU1qApl) and [algorithm and timing reply](https://openreview.net/forum?id=KraMpsli1q&noteId=XzFV6xcpN6) distinguish transitions from candidate minimizers. The [follow-up](https://openreview.net/forum?id=KraMpsli1q&noteId=ishmxxzI9z) asked again why the increment uses the same z twice. The [final answer](https://openreview.net/forum?id=KraMpsli1q&noteId=qH7wlOncnq) is mathematically sound. Subtracting adjacent polynomial expressions updates coefficients at a common symbolic argument. Evaluating at two different points would lose that identity. Still test the implementation. As printed [Algorithm 2, p. 15](https://openreview.net/pdf?id=KraMpsli1q#page=15) adds the quadratic minus the plateau upon entry despite starting in the quadratic region. That sign appears reversed. Algorithm 3 ends at infinity instead of the stated right edge. Check tiny groups by direct evaluation before relying on pseudocode.
+- [2BFd, 4](https://openreview.net/forum?id=KraMpsli1q&noteId=qH7rcqjkIj) questioned persistence after tuning across architectures and activation precisions. The [added experiment](https://openreview.net/forum?id=KraMpsli1q&noteId=1J94CrjYmw) reports EfficientQAT accuracy 59.50 to 60.01 and 59.37 to 60.68 on two LLaMAs. [Table 6, p. 10](https://openreview.net/pdf?id=KraMpsli1q#page=10) marks the controls as published values. Rerun both with identical schedules and offsets allowed to vary in both arms. [Table 2, p. 8](https://openreview.net/pdf?id=KraMpsli1q#page=8) covers W2A4 with Hadamard but leaves the tuning interaction open.
+- [gwSK, 6](https://openreview.net/forum?id=KraMpsli1q&noteId=zOt6eraIPH) sought clearer scope, a floating-offset ablation, and MoE applicability. The [reply](https://openreview.net/forum?id=KraMpsli1q&noteId=z5zwL5gXoV) locates the existing integer comparison, confirms Table 3 excludes distillation and explains the later weight step. Linear-layer applicability alone leaves sparse expert calibration untested.
+
+## Check the comparison the chair inferred
+
+The [chair](https://openreview.net/forum?id=KraMpsli1q&noteId=RXGCg8yaAj) accepted most revisions but inferred longer runtime than fine-tuning from the [A40 table](https://openreview.net/forum?id=KraMpsli1q&noteId=XzFV6xcpN6). It reports **quantization** times. At 7B, NeUQI takes 29.75 minutes versus GPTQ 8.75, GPTAQ 14.35 and MagR 21.87. At 70B MagR takes longer. Neither EfficientQAT nor PV-tuning appears. The valid lesson is to plot quality against cumulative compute, allowing each baseline to spend the extra search minutes on tuning. The claimed empirical ordering against fine-tuning is unsupported by that table. [Revision notice](https://openreview.net/forum?id=KraMpsli1q&noteId=PcvzFvC5ko) and [author summary](https://openreview.net/forum?id=KraMpsli1q&noteId=9ADMMcud0F) identify added material. [Appendix F, p. 20](https://openreview.net/pdf?id=KraMpsli1q#page=20) discloses LLM polishing of the manuscript only.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer krwb](https://openreview.net/forum?id=KraMpsli1q&noteId=eoPMkBUsSy) | 60 | substantive | Asks whether downstream learning erases the starting advantage. The hardware objection is broad and supplies no measured limitation. |
+| [Reviewer cpcn](https://openreview.net/forum?id=KraMpsli1q&noteId=qumRYayctq) | 70 | mixed | Revisits the revised transition equation with a specific competing interpretation and elicits timing data. Confuses polynomial updates with function differences. |
+| [Reviewer 2BFd](https://openreview.net/forum?id=KraMpsli1q&noteId=qH7rcqjkIj) | 60 | substantive | Identifies adaptation as a rival explanation and asks for weight-activation transfer. Gives no concrete matched budget. |
+| [Reviewer gwSK](https://openreview.net/forum?id=KraMpsli1q&noteId=zOt6eraIPH) | 60 | mixed | Separates initial optimization, weight updates and distillation. Overlooks the existing integer control and gives no MoE test. |
+
+Additional thread records · [Authors 11](https://openreview.net/forum?id=KraMpsli1q&noteId=VXfk2zklu3) · [Authors 12](https://openreview.net/forum?id=KraMpsli1q&noteId=srMEdmluGr) · [Authors 13](https://openreview.net/forum?id=KraMpsli1q&noteId=idIqGONz5b) · [Authors 14](https://openreview.net/forum?id=KraMpsli1q&noteId=1jtIjCaQr7)
+
+<!-- checked pages=1-25 reviews=all discussion=all -->

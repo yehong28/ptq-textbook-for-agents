@@ -1,0 +1,31 @@
+# Functional Subspace Watermarking for Large Language Models
+
+Coverage | Paper: pp. 1–29 of 29 in the archived text extraction, including references and any supplementary sections. Figure images omitted. The extraction flattens equations and table columns | Reviews: 3/3 | Discussion: all 20 author replies and 2 other comments, chair report and decision
+
+[Manuscript](https://openreview.net/pdf?id=mdXHKyhjvR#page=1) · [ICLR 2027 discussion](https://openreview.net/forum?id=mdXHKyhjvR) · [Chair](https://openreview.net/forum?id=mdXHKyhjvR&noteId=WJbyTHQFsT) · [Reject](https://openreview.net/forum?id=mdXHKyhjvR&noteId=DCapW8nBQM)
+
+## Separate each use of the word recovery
+
+FSW asks whether a model owner with access to internal activations can detect a predeclared mark. It estimates directions with high language-loss sensitivity relative to modeled representation drift, selects a spectral band and fits a marked model with a consistency penalty (pp. 3–5). All five original marked models recover all eight bits (Table 1, p. 6). A low false-alarm probability, a high fraction of correctly read bits, a complete message and acceptable model utility are four different outcomes.
+
+[PfZA](https://openreview.net/forum?id=mdXHKyhjvR&noteId=xCJDADBr3h) distinguishes those outcomes despite misdescribing the representation subspace as a parameter subspace and referring to images. The most important correction concerns Equation 13. Centering representations on the calibration set need not center the score on a different set of challenges. A high AUC says little about performance at the specified threshold. The 42 controls in Table 8 (p. 20) were separate checks, contrary to the review’s description of them as the source of the threshold.
+
+[Recalibrating Qwen](https://openreview.net/forum?id=mdXHKyhjvR&noteId=WGHZUbX6ME) gives a background mean of 0.8355 and a predictive threshold of 4.6184 at a nominal one in a million. Across four groups of 500 inputs, no clean groups and all four marked groups exceed that threshold. [Three further clean groups](https://openreview.net/forum?id=mdXHKyhjvR&noteId=Z7WPWmxI6o) and [three marked groups](https://openreview.net/forum?id=mdXHKyhjvR&noteId=3GuIQHu92G) also separate. The trial is a group. Even pooling all seven clean groups under independent identical conditions, zero events gives a one-sided 95% binomial upper bound of about 35%. The new threshold also needs application to the modified models before earlier pass decisions can be carried over.
+
+[The channel calculation](https://openreview.net/forum?id=mdXHKyhjvR&noteId=Ql7jiyWz9B) adds an assumption-dependent capacity estimate, leaving finite-message reliability to measurement. [Score retention](https://openreview.net/forum?id=mdXHKyhjvR&noteId=THCKRdMyCJ) can exceed 100% because it divides two signed scores. A decision on a mean also differs from the fraction of runs passing, a problem when comparing eight-bit FSW with 64-bit SEAL (Table 3, p. 7). [PfZA raises to at least 2](https://openreview.net/forum?id=mdXHKyhjvR&noteId=oiUWR38aF6) but retains the group-count objection. [The authors narrow the claim](https://openreview.net/forum?id=mdXHKyhjvR&noteId=oFFF1RIYIP) to detecting a known mark. The [chair rejects](https://openreview.net/forum?id=mdXHKyhjvR&noteId=WJbyTHQFsT) on false-positive calibration.
+
+## Which design questions survive the rebuttal?
+
+[aYeN](https://openreview.net/forum?id=mdXHKyhjvR&noteId=ch6orj8URx) distinguishes the [surrogate optimum](https://openreview.net/forum?id=mdXHKyhjvR&noteId=PbJ8lxF3ir) from justification of the final choice. [A threshold sweep](https://openreview.net/forum?id=mdXHKyhjvR&noteId=LQ65PpduF5) counts selected directions. [The robustness reply](https://openreview.net/forum?id=mdXHKyhjvR&noteId=sFnEhzK36b) covers a particular test whose overlap was near chance. [aYeN holds at 2](https://openreview.net/forum?id=mdXHKyhjvR&noteId=eF9LtuUiTL). The final [rationale](https://openreview.net/forum?id=mdXHKyhjvR&noteId=IDzwkAkYC4), [strategy comparison](https://openreview.net/forum?id=mdXHKyhjvR&noteId=ZMiyDn5Wr6) and [scope clarification](https://openreview.net/forum?id=mdXHKyhjvR&noteId=AZS6jGZqf6) support a limited claim. Table 11 (p. 22) favors adaptive selection on score retention, 95.90% versus 80.77% for top-k. Two other bands recover more bits. Tables 19–20 (p. 27) also leave unclear why the chosen Qwen and DeepSeek dimensions fall short of the highest listed retention.
+
+[BayH](https://openreview.net/forum?id=mdXHKyhjvR&noteId=F1AyLTPq1P) asks how calibration data, thresholds and new modifications affect results. [Four calibration settings](https://openreview.net/forum?id=mdXHKyhjvR&noteId=g1wpJA1Vuj) provide enough candidates and [the selection counts](https://openreview.net/forum?id=mdXHKyhjvR&noteId=5InTVSnAkJ) show feasibility. They leave downstream variability open. [Mistral perplexity](https://openreview.net/forum?id=mdXHKyhjvR&noteId=hwbvPmLDY4) is 17.23 originally, 16.68 after clean tuning and 17.25 with FSW. [DeepSeek](https://openreview.net/forum?id=mdXHKyhjvR&noteId=ZB0TiRWICF) instead rises from 59.52 after clean tuning to 77.31 with FSW. No BayH reassessment is archived. Keep both reference points and the worst model in any utility claim. Page 10 reports author AI language editing.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+| --- | ---: | --- | --- |
+| [aYeN](https://openreview.net/forum?id=mdXHKyhjvR&noteId=ch6orj8URx) | 70 | substantive | Identifies that the new sweep tests which directions change without measuring the downstream effect. Initially overlooks the existing restricted robustness test. |
+| [BayH](https://openreview.net/forum?id=mdXHKyhjvR&noteId=F1AyLTPq1P) | 60 | mixed | Elicits a useful three-way baseline and calibration check but conflates three construction operators with the broader evaluations. |
+| [PfZA](https://openreview.net/forum?id=mdXHKyhjvR&noteId=xCJDADBr3h) | 80 | substantive | Challenges centering, decision granularity and finite-message evidence. Revisits the new capacity calculation critically. Several initial method details are inaccurate. |
+
+<!-- checked pages=1-29 reviews=all discussion=all -->

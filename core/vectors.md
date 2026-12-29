@@ -4,6 +4,8 @@ Decode an index into a vector. With additive codes, sum one selected vector from
 
 **First check.** After refitting a table, rerun the assignment and feedback path. An improvement on cached intermediate targets can disappear when an early code changes later targets. Charge the table, indices and scales to the same storage budget.
 
+**In the code.** [AQLM’s two designs](../implementations/allocation.md#start-with-a-projection-that-fits-on-paper) use equal index bits. With a shared FP16 table and FP16 row scales, the 16-bit book needs at least 147 rows of width 4,096 to beat storing FP16 weights in the worked example.
+
 ## Evidence
 
 - [AQLM, §§3.1–3.3, Alg. 1](https://arxiv.org/abs/2401.06118v4) — AQLM sums one learned vector per codebook for each row segment and alternates discrete beam search with continuous codebook updates.

@@ -1,0 +1,18 @@
+{
+  "row": 25,
+  "id": "Q496",
+  "repo": "https://github.com/ironartisan/CGSVD",
+  "revision": "2aafa3f5a8f58daf8432618deeee1fba83406614",
+  "checkout": "ptq/codebases/collection/ironartisan/CGSVD/2aafa3f5a8f58daf8432618deeee1fba83406614",
+  "status": "repo-only",
+  "evidence": "https://github.com/ironartisan/CGSVD",
+  "method": "Cascaded Granular Singular Value Decomposition (CGSVD) distributes a parameter budget first across transformer blocks and then across their projections. The authors estimate each projection’s input second moment on calibration text, add a small diagonal term and take a Cholesky factor. They multiply the weight matrix by this factor before decomposition so that singular values reflect how strongly the calibration inputs excite different directions.\n\nThe first allocation adjusts a block’s retention fraction according to the angle between its input and output vectors at the last token. Blocks with larger angles retain more parameters. Within the block, each projection’s squared singular values are normalized to sum to one. A higher entropy of this distribution indicates that energy is spread over more directions and increases the assigned fraction. Both adjustments use limits of 5% and 95% retention. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26ge/chen26ge.pdf#page=3)\n\n**Repository coverage.** The [CGSVD README](https://github.com/ironartisan/CGSVD/blob/2aafa3f5a8f58daf8432618deeee1fba83406614/README.md#L1-L2) identifies the paper. The pinned tree has no executable implementation of the retention search, matrix decomposition or low-rank replacement.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26ge/chen26ge.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26ge/chen26ge.pdf",
+    "https://github.com/ironartisan/CGSVD",
+    "https://github.com/ironartisan/CGSVD/blob/2aafa3f5a8f58daf8432618deeee1fba83406614/README.md#L1-L2"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

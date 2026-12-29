@@ -1,0 +1,21 @@
+{
+  "row": 98,
+  "id": "Q225",
+  "repo": "https://github.com/Cornell-RelaxML/yaqa-quantization",
+  "revision": "f9508723251ad839f0162326569f17fe70486fcc",
+  "checkout": "ptq/codebases/git-clones/Cornell-RelaxML/yaqa-quantization/f9508723251ad839f0162326569f17fe70486fcc",
+  "status": "local-code",
+  "evidence": "https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/README.md",
+  "method": "YAQA fits a Kronecker-factor curvature approximation for the loss at the output of the model. The input factor captures dependence between input features and the output factor distinguishes directions downstream layers amplify. With only an input Gram, two equal-norm output errors in different channels would receive the same cost. [Manuscript, pp. 4–5](https://raw.githubusercontent.com/mlresearch/v306/main/assets/tseng26b/tseng26b.pdf#page=4).\n\n`LDLQ_2hess` traverses diagonals of weight tiles. It forms each target from the original tile plus corrections that apply `Lin` on the right, `Lout.T` on the left and both together to residuals of previously visited tiles. It batches the targets on a diagonal, quantizes them with the codebook and writes reconstructed tiles and indices separately. The kernel path permutes elements before lookup and reverses the permutation for `hatW`. [Implementation](https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/lib/algo/ldlq.py#L23-L57).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/tseng26b/tseng26b.pdf#page=4",
+    "https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/lib/algo/ldlq.py#L23-L57",
+    "https://github.com/Cornell-RelaxML/yaqa-quantization",
+    "data/quant_conferences/225.txt",
+    "https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/lib/algo/finetune.py#L154-L187",
+    "https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/lib/algo/finetune.py#L192-L205",
+    "https://github.com/Cornell-RelaxML/yaqa-quantization/blob/f9508723251ad839f0162326569f17fe70486fcc/lib/algo/finetune.py#L224-L235"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

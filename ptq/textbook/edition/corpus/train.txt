@@ -1,0 +1,365 @@
+someone has changed one bit in a compressed language model the weight it affects was originally the old version rounded that weight to zero the new version rounds it to
+would you accept the change
+you have a good reason to send it back the old weight was off by the new one is off by whoever changed the bit owes you an explanation
+let s give them four weights and one byte to make their case
+here is one row of weights from a tiny invented model
+a byte has eight bits divide it into four pairs one pair per weight each pair has four possible patterns so we need to agree on four numbers they can stand for for now take these
+the table tells us how to read a byte to write one we need a rule for picking a pair for each weight the simplest quantizer picks the nearest number on the list the two outer weights are already there both inner weights go to zero
+read the second pair in each row it changes from to that is the entire proposed edit both versions use the same eight bits of storage because the decoder already knows the four allowed values we will pay for that assumption in chapter
+what does the model do with the row it multiplies each weight by the input in the matching position and adds the four products that sum is one output of a linear layer
+a language model reads pieces of text called tokens a token might be a word or part of a word earlier layers have turned that token and its context into a list of numbers in our example the list has four entries
+for our first input put a in every position call this input u multiplying by changes nothing so we can just add
+a misses by b misses by so far the proposed change looks terrible
+now flip the sign of the third input before doing the arithmetic look at the third weight in a and b can either compressed output change
+both compressed rows have a zero in that position neither budges the original output though has moved from to now b is closer
+look again at the two weights that a rounded to zero on u their contributions partly cancel losing both costs just on v they pull in the same direction losing both costs b gets closer by making the second weight do some of the work of the missing third
+suppose you found eight copies of v and two of u among ten inputs to the layer b wins eight times is that enough a wins its two cases by a much larger margin
+we need to say how much a miss costs let s square the distance between the original and compressed outputs then average over inputs this is mean squared output error a miss twice as large costs four times as much
+for every u b costs an extra for every v it saves with two of the first and eight of the second we pay and save across ten inputs b saves in total or per input
+let p stand for the fraction of inputs like v then the fraction like u is p the same accounting gives us a rule for any mixture
+at seven copies of v the two bills are identical replace one v with a u and a wins replace one u with a v and b wins the weights never moved
+a and b were the only proposals on the table a byte has possible settings why settle for either of these two
+there is a tempting answer hiding in the last two tables on u we would like the output the closest integer to on v we would like the closest integer to find a byte that gives us the pair and we can have the best of both
+try to build it the two inputs differ only in position three if the third weight is or flipping that input takes or away from the output if the weight is flipping the input adds if the weight is zero nothing happens
+the output can only move by an even number in fact for any decoded row with weights a b c and d subtract the two sums
+our four allowed weights are integers the outputs must therefore be either both odd or both even the desired pair is impossible
+that little table settles all cases among the odd pairs a does as well as possible on each input separately among the even pairs b does every byte belongs to one of these two families whichever of a and b wins on the mixture is as good as any byte can be
+we have proved something quite strong on two inputs let s see how little it takes to break the tie between two equally good bytes
+here is a third byte c read it in pairs using the opening table
+b and c both produce zero on u and v b got there by lowering the second weight c left the second weight at zero and lowered the last one instead those two positions always had identical inputs we could never tell which one had changed by looking at the outputs
+now give the layer a new input x only the second weight gets a vote
+c wins a million more copies of u and v would have told us nothing about that difference one carefully chosen input did
+the examples we use to fit a quantized model are called calibration data we just saw two ways they can mislead us even if we have seen both kinds of input we can be wrong about how often each will occur and we can entirely miss an input that would distinguish two choices
+so what would you write back to the person who changed the bit
+that is a useful reply it says exactly what improved and gives the next experiment a purpose it also leaves one decision untouched who picked and as the four numbers we could store
+a colleague has found a better way to store the row you ask for the new byte she sends you the one you already have
+read each pair as a number the four codes are and to recover the weights multiply each code by the same positive number s we call it the step or scale the four numbers we can recover our levels are s s and s
+you chose a step of that puts the top level exactly at your colleague chose her largest weight comes out a quarter too small
+who did better this time we have only the weights let s square the distance from each original weight to its replacement and add the four squares
+your colleague cut the total error by a quarter all three small weights got a little closer to
+her choice puts outside the range of the grid an encoder that picks the nearest level has to stop at we call this clipping here we did it on purpose
+how did she know where to stop
+keep the byte fixed each of the three small weights would like a step of the large weight would like a step of try averaging those four requests you get well short of the your colleague chose
+to see what the average missed increase the step by a hundredth each of the first three weights grows by a hundredth the last grows by three hundredths when we square the distances that factor of three becomes nine
+write down the total squared weight error for any step
+now the three small weights have three votes between them the large weight has nine take that weighted average
+we can check that this really is the best step expand the squares in the first line then gather all the terms containing s into a single square
+at the square vanishes every move away from costs something even the price of a mistake is right there in the formula miss by a tenth and you pay an extra
+that settles the choice of step for this byte change a code and you change how many votes that weight gets
+try to store the first weight of our old row multiplying any positive step by or will never give us
+give code the job of representing zero code can now stand for one step below it the code we assign to zero is called the zero point written z for a stored code c the rule becomes
+the first line recovers chapter s grid is a good step for byte a its codes are subtract from each and we get the middle two weights will decode to zero whatever step we pick only the outer weights get a vote both ask for exactly
+here is a shortcut for any fixed byte and zero point write q for each code after subtracting z a nonzero q asks for a step of w q and gets q votes multiplying the two gives wq
+use this rule when the denominator and the resulting step are positive if every q is zero changing the step does nothing
+both grids on the last page can give us the second also gives us quite close to unfortunately its highest level is we still have a to store
+what if we used that second line for just the first two weights
+divide the row into groups each group gets its own scale and zero point keep every bit of a in place
+you can see the gain in a single entry the second weight used to miss by now it misses by the third weight still misses by the total squared weight error falls from to
+now send the row to someone who knows the group size and needs the decoding instructions give each scale bits and each zero point two bits both steps here fit exactly in half precision floating point count the bits before any padding
+that one improved weight cost us eighteen bits what did we gain at the output of the layer
+bring back the inputs u and v our new row gives on both try to match those outputs with a single scale
+byte a used to give on both inputs halve its scale and both outputs halve here are the two offers side by side
+it s worth pausing over how good that common answer is take the sample where a and b tied three copies of u and seven of v the original outputs average to
+any row with a zero third weight must give the same answer on both inputs call that answer a we can use the same trick with squares we used to fit the step
+both rows do as well as any constant answer can we can save the eighteen bits on this sample
+look at the last weight cutting it in half should have lowered every output by changes to the first two weights hid the entire loss which changes in a row can our calibration inputs see how would we find the ones they miss
+bytes b and c agreed on every input in chapter s sample would they still agree on the next million the engineer running the model offers to try both rows and send you a single number
+what would you ask her to send
+here are the rows again along with their outputs when we test the second and fourth weights separately
+suppose she sees each of these inputs half a million times if you ask for the average difference she ll send back zero the two rows disagree every single time
+ask her to square each difference before averaging now she ll send back a zero would guarantee that b and c agreed on every input she tried even one disagreement would leave a positive contribution that nothing else could cancel
+there s a catch tomorrow you might want to compare two other bytes by then she ll have discarded the inputs
+what could she save today that would let you check any pair of rows tomorrow
+take a pair of rows that differ only in positions two and four call the differences in their weights a and b on an input x the difference in their outputs is
+for b and c a is and b is leave the letters in place for a moment and square the expression
+the weights stay fixed while the inputs go by so we can average the three products of inputs now and fill in a and b later
+for b and c the first and last columns of numbers each contribute the middle one gets multiplied by read down the table and you get mean squared differences of and
+looking at either column of squares alone you couldn t tell these samples apart everything we learned about the difference between b and c came from observing the two positions together
+give each input position a row and a column in a table in cell i j write the average product of inputs at those two positions here is the table for two copies of u and eight of v
+check the entry in row column the product is twice and eight times its average is
+this table is the input second moment matrix write each input x as a column its transpose x is the same list written across a row the product xx fills the table for one input
+let e be the original row of weights minus a compressed row the signed output error is the single number ex multiplying it by its transpose squares it
+on the right only the product xx changes from one input to the next averaging gives
+we can score every byte against the original row with this one table we can also substitute b minus c for e to measure their disagreement
+look at rows and of h they re identical multiplying on the left by b minus c or subtracts row from row we get a row of zeros
+the sample is blind to that change in the weights move any amount from the second weight to the fourth every sampled output stays put
+chapter s bit row minus its bit row gives subtract half of row and half of row from row again we get zeros
+now compare a and b with the original row both keep the outer weights exact only positions and contribute to the error call the average product at those positions r
+for a the coefficient of r comes from multiplying at r a costs and b costs
+replace two copies of v with u now r a costs and b costs the race has reversed
+changing the frequency of familiar inputs can settle the choice between a and b either way what would it take to separate b and c
+we want the second and fourth inputs to differ let s give them opposite signs and turn everything else off
+before looking at the table predict which byte will come closer b kept the last weight exact c got the second weight closer
+b wins this test on the first input of the chapter c wins both tests expose the blind spot they favor different repairs
+add one copy of h to the original ten inputs b and c agreed ten times and differed by once their mean squared disagreement is now
+would you use that number to choose a byte for a language model we invented h because it would separate two rows we have no idea how often a real token would produce anything like it
+collect fresh inputs at the layer from text people actually use the average of x x measures the disagreement on that sample to choose between b and c score each against the original outputs on that text
+take one u and nine v now r we ve rounded the second weight from to zero the third weight is would you still round it to zero
+keep both outer weights exact call the error in the third weight b our formula for the two middle positions gives
+the square vanishes at b we d like to store the nearest allowed value is
+on nine inputs out of ten the third input has the opposite sign to the second raising the third weight undoes some of the damage from raising the second the average product told us how far to go
+we found the best third weight given that the second was already zero yet byte b with in the second position and zero in the third costs just
+we made the best repair we could and still lost in chapter we ll ask what happens if we round the weights in the other order
+you have two bits to store two weights and each weight has to become either or you have just written a zero in the first position
+both weights are closer to zero yet there is a good reason to write a into the second bit and an even better reason to wish you could take the first bit back
+suppose nine of our ten inputs are the last is on the first nine the layer adds the weights to get on the last it subtracts them to get
+cover the last column of the table which row do you expect to win
+the two middle rows do equally well on nine inputs the tenth breaks the tie a difference of is slightly closer to than is the winning row costs
+that was easy enough now imagine weights across a row every extra bit doubles the length of the table can we get a good answer by choosing one bit at a time
+keep the first zero for a moment let the second weight be any real number t on nine inputs our output is t on the tenth it is t
+to get the first nine answers right we would set t to to get the tenth right we would set it to what compromise should we make
+with squared error the best compromise is the average of the ten requests
+you can see why by moving a little to either side of that average at the first nine requests each want another the last wants us to give up those pulls balance exactly
+write h for the amount we move expand the squares and the terms linear in h cancel
+every move costs something we have found the best possible second weight given that the first is zero the trouble is that won t fit in a bit
+now round of the two legal values is closer to the second weight started at and ended at the first decision changed the number we needed to round
+try the same calculation from the other end start by rounding to zero the remaining weight now has to produce nine times and once this time the sign of the last request stays positive the first input coordinate is always
+that rounds to the finished row is exactly the one that won our four way contest
+why should order matter both routes began with a sensible choice both made the best possible repair while the other weight was free both finished with the best legal row available to them only one found the best row in the whole table
+this is the risk of a greedy decision once you write the first bit half the table disappears even a perfect calculation on what remains can miss the row you wanted
+we still have to explain how the second weight knew to move up by exactly repeating ten requests was manageable a layer may have thousands of weights left to adjust
+call the two input coordinates a and b when we round to zero the contribution we lose on any given input is a if we add to the second weight we get back b
+why divide the amount we added by the amount we lost the ratio is we were using b as a prediction of a
+let s find that prediction directly suppose we guess a with r times b averaging the squared misses gives
+the three averages are entries of the matrix h from chapter both squares average to the product is nine times and once so its average is
+the best multiplier is indeed for any sample in which b is sometimes nonzero the same completion of the square gives
+if the first rounding leaves a shortfall of e in the weight add e r to the second for our row we can work out r before we even see the weights
+that answers the question we left in chapter round to zero first there the multiplier was the shortfall of moves to which rounds to we get byte b and cut the error from to
+here is a case where we need two helpers read across each row to see one input to a layer with three weights
+neither b nor c can predict a perfectly by itself together they can on all three inputs a b c lose from the first weight and we can add to each of the others every output is restored
+what if we fitted the helpers separately the formula on the previous page gives for each multiplier on the third input we would predict instead of we counted some of the same information twice
+fit the multipliers together for guesses r and s write the part left unexplained as d a rb sc at the best fit two averages must vanish
+to see why change r by h the change in mean squared error is h mean bd h mean b if the first average were nonzero we could choose a sufficiently small step in the right direction and improve the fit the same argument applies to s
+imagine two rows in the same layer both see our original ten inputs we agree to round the left column first
+the rows need repairs in opposite directions they use the same multiplier every row in a layer can share that calculation if we leave the same columns free
+this is the saving at the heart of gptq choose a common column order for each column predict its input from those still to come each row rounds its current weight takes its own signed shortfall and multiplies it by the shared prediction coefficients add the resulting adjustments to the remaining weights
+why can we keep doing this after a repair the part we failed to predict has zero average product with every remaining input so it also has zero average product with every later repair when we square the total error the cross term with that earlier miss vanishes on average
+that gives us a fresh smaller version of the same problem at each step this cancellation holds for the unpenalized fit the next page introduces a penalty that can leave some of the correlation in the data
+for our original ten observations h has ones on the diagonal and off it we can split its inverse into a triangular matrix and its transpose h t t this is a cholesky factorization
+divide the first row by its diagonal entry you get the algorithm subtracts the shortfall times this row that sets the first weight to its code and adds times the shortfall to the other weight in a wider layer each successive row supplies the multipliers for another repair
+some samples leave whole directions unseen in our three column example a b c so h has no inverse gptq adds a small positive number to each diagonal entry before inversion this damping omitted in our walk through changes the repair problem measures it
+the middle layer of a network gives the original model gave we can change a single weight and get which is closer
+there s one layer left would you make the change
+our whole network consists of three multiplications feed in multiply by then by then by the fraction looks awkward but watch what it does to
+give each weight two bits the allowed values are and the first weight rounds to that s where the trouble starts
+the middle weight was already a perfectly good integer we re considering changing it because the layer now receives a smaller input by raising the weight we can make up some of what we lost
+you get to pick the last weight separately for each column try all four legal values which column lets you finish at
+here are all eight ways to finish each entry is the number that comes out of the last layer
+keeping the lets us hit the target exactly changing to leaves us with a choice among multiples of three the best we can do is stay at
+where did the original error go look at the final weight its original value was about increasing it to is just what we need to make up for the small input the middle layer had left us room for a useful error in the last one
+suppose we could pick any real number for that final weight an input of would call for an input of would call for both paths could reach the target the restriction on the next layer is what made a better middle answer dangerous
+in chapter we could judge a rounding decision by looking at the weights still free in the same row here our decision also changes what a later layer will receive before we try to look that far ahead we need to settle what it means to get one layer right
+run the same sentence through two copies of a language model pause them at the same layer at the same token one copy has all its original weights the other has already compressed the layers leading up to this point
+call the input in the original run x call the input that really arrives in the compressed run r let w be the original row and a a proposed replacement which two outputs should we compare
+try all three at the middle of our tiny network we have w x and r the first two comparisons give zero error if we keep the the third wants a as close to as possible so it picks
+we call the third comparison asymmetric reconstruction each side gets its own input to see the bargain we re offering the compressed layer add and subtract wr
+the first term is the error we inherited the second is what we add by changing the row for a the two terms are and their sum is squaring each term separately would hide the cancellation
+imagine that two tokens reach the layer their original inputs were and earlier rounding has turned both into with the original weight of we want outputs of and
+we can give the layer any real weight we like can we recover both answers
+the layer must give the same answer twice the best it can do is split the difference at an error of remains on each token even a much more expensive search for a weight would run into the same problem the input has lost the distinction the layer needs
+there s a way to measure this limit on any sample keep one input number per token and write y for that token s original output fit a real weight t to predict y from the arriving number r chapter gave us the rule
+each sum runs over the tokens we need at least one nonzero r at this fit the remaining miss d y tr has zero average product with r try replacing t with a legal weight a and expand the square
+the first term is the price of using this input and a single multiplier the second is the extra price of our choice of weight in the example those prices are and zero
+you saved two columns of numbers yesterday one holds the arriving inputs the other holds the outputs you want to recover each column has two entries the layer accepts both files without complaint
+the best real multiplier is the nearest legal value is
+now suppose you sorted the inputs by sentence length before saving them the reference outputs stayed in their original order the first input is now and the second is all four numbers look as familiar as ever
+the stored weight changes to on the correctly paired tokens the mean squared error rises from to every average you could compute from either file alone stayed the same
+keep a sentence identifier and a position with every saved vector check which positions were padding pick a few tokens and run them again through both models before trusting the files
+return to our three multiplications we know how to give the middle layer the closest possible output we also know exactly what that will cost us one layer later
+let s give the middle and last layers a joint assignment take the that comes out of the compressed first layer try a pair of weights score only the answer at the far end of the pair against the original
+we ve made a block the two layers inside it may have quite different intermediate answers from the original we judge them together by what they pass to the next part of the network
+four choices at each layer give sixteen pairs how many give an exact its positive integer factorizations are and our grid rules out the first and last the pair wins outright
+notice the change in what we had to save we need the actual input at the entrance to the block and the original target at its exit the old in the middle is free to change every time we try a new middle weight we must run the last layer on the new middle answer
+making the block longer lets more errors cancel it also makes a single trial more expensive with even a few dozen weights inside the block we already need a better way to choose which combinations to try
+take the middle layer s repaired weight of we could round down to or up to write the choice as h where h will eventually have to be or
+during fitting let h slide between those endpoints do the same for the last weight which lies between and now a tiny change to either choice moves the block output a little we can measure which way to move next
+there s a catch try leaving both temporary weights at their original targets for this repair
+perfect round each to the nearest level and try again
+the temporary answer gave us unwarranted confidence one remedy is to charge a penalty for leaving a decision halfway between the endpoints give the fit some freedom at first then push it toward definite choices always score the exported codes
+two copies of a model start with the same weight one team gets to learn how to round it the other gets to train the weight again both must eventually hand over two bits
+what can the second team do that the first can t
+take the last layer of a tiny model on a particular example the original layer received our compressed model sends it instead keep the earlier layers frozen we want to copy the original answer
+the allowed weights are and the arriving input is so we can read the output straight off the weight
+the first team must choose between rounding down to and up to it chooses no amount of practice will let it choose
+the second team can move the underlying weight if it can push that weight above the nearest level will be
+before we pay for training notice a third option given the freedom to test every code we could have read the winner straight off the table we ll come back to this inconvenient fact
+in the last chapter we gave a rounding decision a temporary value between and we could adjust it repeatedly using the same examples over and over we kept the original weight to tell us which two levels we were choosing between
+this is one form of post training quantization or ptq a different ptq procedure might fit the scale learn where to clip a row or refit a whole block some of these procedures use gradients the slopes that tell us how a small change would affect the loss
+in this chapter s quantization aware training or qat the model resumes training it makes predictions with quantization in effect we use the loss on those predictions to update a higher precision working copy of the model weights each time we make another prediction we quantize the updated weights again
+here s a useful question to ask about a training script after an update can the original weight itself have changed in our first run it stays at in the second we ll watch it move for a hybrid method ask the question separately at each stage and record the target used there
+write w for the working weight call the rounded value q take the nearest integer between and breaking ties in favor of the even integer
+start at move to did the prediction change what about
+all three give the true slope of the prediction with respect to the working weight is zero on every flat part of this staircase right at a jump there s no finite slope to follow
+suppose we could move q directly charge half the squared error so that the factor of two will cancel when we take the slope increase q by a small amount h
+the slope is the coefficient of h namely q y we have a direction we d like the output to move
+the straight through estimator gives that slope to the working weight during the forward calculation we round as usual on the way back we pretend that changing w by a little would change q by just as much our version uses this rule inside the range from to and passes zero slope outside it
+we ve deliberately used an approximate slope there s no promise that the next rounded prediction will improve we can check by making one
+take a quarter of a step against the approximate slope that fraction the learning rate tells us how much of the requested correction to apply our arriving input is we ll use the same target on every step
+on the first pass q add to and we have the new prediction is for the next few passes the request will be the same each time add a quarter of
+at update seven we finally reach the next pass sees an overshoot of so we give back at exactly the tie goes to one more update has made the exported model worse
+what should we save keep the working weight if we want to resume training for deployment we need the actual code if we want to choose among several saved versions score the codes on separate validation examples
+we got by asking the original model a model that supplies training targets is called a teacher training another model to match those targets is called distillation
+suppose somebody gives us a measured answer of for this example use it as the label and run the same four updates from the working weight visits and it now predicts the request for another change is zero our choice of supervision has changed both the speed and the stopping behavior
+what would a teacher give us in a language model imagine two possible next words east and west the text says east the teacher assigns probabilities and suppose the student gives east probability p
+both losses use cross entropy each possible word contributes its negative log probability weighted by the target probability here we use natural logarithms try the ln key on a calculator a probability of costs ln about as p approaches the observed word costs almost nothing the teacher s charge for west grows without bound
+take the versions from updates one and seven they store and we know that wins on the example we used to train
+on a fresh example the original last layer receives this time the compressed model also sends the teacher now wants the student has no way to tell these two cases apart
+one fresh example costs the larger weight an extra each example like our first one saves it it takes twelve of those savings to cover one such loss
+if the first kind accounts for of future cases should we deploy on nine examples like the first and one like the second we save and lose we should keep
+this is why it helps to keep a few old examples when training resumes on new ones a change that looks like a recovery of the teacher s behavior on one group can be a loss on another pick the mixture for validation before looking at which saved version it favors keep a separate sample for the final check
+for our single training example we can count the work exactly run the original model once and save its answer every method can reuse that one number
+the last line includes one prediction to check the exported code a backward pass starts with the slope of the loss and works back through the model to find the requested weight changes
+if someone offered you this training run on the strength of the first and last lines alone you d have a good reason to decline testing four levels gave the same answer our gain came from letting the weight reach another code
+for a row with a thousand weights testing every combination is out of the question we can still give a cheaper method a fair chance start from the same checkpoint fit on the same examples and match the format exactly try improving the rounding or the scale before paying for a full training run
+imagine a team with a quality requirement its four bit ptq model falls short two versions pass on the same held out tests an eight bit ptq model and a four bit model that resumed training either fits on one device
+here are invented costs for a full rollout the common cost of the original model has already been paid the training line includes generating examples running the teacher and checking the result
+take all the hours to be on the same device type at the same price we pay twelve extra hours up front and save a quarter of an hour per million requests we break even at million
+for ten million requests before the next model replaces this one choose the eight bit model for a hundred million the trained four bit model saves thirteen hours check how often you ll actually refresh the weights a service can have a long life and a very short run for any one checkpoint
+before we authorize training let s ask why the four bit version fell short suppose one of the numbers arriving at a layer an activation is unusually large fitting the grid to cover it forces every activation in its group to use widely spaced levels could we get a finer step by changing the way we write the very same multiplication
+someone offers to make the largest input to your layer half as big without changing a single answer it sounds like a good deal then you find out which weight has to double
+until now we could spend time choosing how to store a trained weight the numbers that arrive at a layer as a sentence passes through the model are called activations they change from token to token to multiply two low precision vectors we have to choose codes for these numbers too as they arrive
+try it on one input and one row of weights
+give each vector its own step take its largest absolute value divide by three and use these seven multiples of the step
+this fits in three bits per entry with one pattern unused round to the nearest level at a tie choose the even multiple an all zero vector stays zero
+the output falls to we saved the outlier exactly the entire loss came from the other input its nearest neighbors on the grid were and
+halve the first input and double its matching weight before rounding that pair still contributes
+the new input is its largest entry is so the step falls to the second entry still now rounds up to the new weights both land exactly on their grid
+we overshot but we missed by only instead of could we hit exactly think about which number should become the largest input for a step of
+at a divisor of we got lucky we could triple the first weight without increasing the largest weight in the row the input step fell from to while the weight step stayed at
+there is a small matter left to settle a linear layer can have thousands of rows they all read the same input
+give that same input to a second row the original output is
+try the unmodified input first the weight step is so the rounds up to we multiply by and recover exactly raising the first weight added to the answer losing the second input took away
+now halve the first input the weights of this row have to become with step both round to the new output is
+the original offer improved the first output and made the pair worse a divisor of wins among these three choices if we give the outputs equal weight if we wanted to choose a divisor for the entire layer we could repeat this test on each calibration input and average the last column
+look at how the loss moved in the last line the activations are exact the second row s weights came back as that last unit of error belongs entirely to the weights
+what if we divide both inputs by three and compensate in both weights the input becomes its step is now so the small entry still rounds to zero the first row becomes its step grows to the answer is back to
+we can predict this without repeating any arithmetic write q for the operation that fits our step rounds to a code and decodes multiply every number in a group by a positive factor k the largest magnitude grows by k so the step grows by k too the ratios used to choose codes stay fixed
+if an entire weight group grows by k while its matching activation group shrinks by k the factors cancel again in the rounded dot product even the errors have changed units together
+this argument assumes that we refit the steps and can store them exactly a frozen step from yesterday s traffic or rounding a newly fitted step to a few bits can spoil the equality
+we now know where to look for a useful change draw a boundary around each set of values sharing a step at least one boundary must enclose numbers that we plan to scale differently in our successful example the shrank while its neighbor stayed put
+the first coordinate might be on one token and on the next we would like to adjust the weights just once which divisor should we put in the model
+look down one input position across the calibration sample this position is often called a channel let a be its largest absolute activation in the matching column of the weight matrix let b be the largest absolute weight
+divide the channel by d and multiply the column by d the two peaks become a d and bd if both maxima are positive there is exactly one way to make them equal
+this is the midpoint choice in smoothquant the method uses a parameter called to decide how far to move the large values from one side to the other raise the product ab to the power then divide by b to obtain d three choices are particularly easy to calculate
+read across any row the two peaks still multiply to ab smoothquant gives us a way to split that product we still have to ask whether an even split gives us the most accurate answer
+go back to the first weight row alone and use as our whole calibration sample this gives us two pairs of channel peaks
+at the first channel gets a divisor of the second gets dividing by a number smaller than one enlarges that input now both vectors are
+before rounding both steps are both copies of round to so we get
+try the two ends of the table on the previous page
+in all three rows the largest activation times the largest weight is we couldn t have made that product any smaller the first input and its matching weight must still multiply to and each peak is at least as large as the corresponding first entry
+only the middle row balances the peaks it is also the only row that gets the answer wrong
+the peaks let us choose a spacing they tell us very little about what lands between the marks
+suppose the preceding layer makes the pair by multiplying a single number t by and by for any t the two layers together compute
+we can divide the first channel by once while preparing the model replace the in the preceding layer with a replace the that reads that channel in the next layer with a
+the new network performs the same number of multiplications we folded the division into a weight that was already there
+try adding another reader of that channel every reader needs a matching change including the second row from earlier if the channel also goes straight into an addition the path to that addition needs attention too there may be no weight there to edit
+there is another way to make the largest coordinate smaller we can mix the two inputs while keeping the length of the vector fixed which of the operations between layers will let us do that
+draw an arrow from the origin to its tip sits close to the horizontal axis turn the arrow until it points almost halfway between the two axes both coordinates are now smaller than could we use that trick on the numbers going into our layer
+the arrow has kept its length to make the arithmetic convenient choose an angle from a right triangle with sides and our rotation r sends a horizontal unit arrow to it sends a vertical one to
+build any input from those two arrows take a copies of the first and b copies of the second after turning their sum is
+apply this to the numbers from chapter
+check the dot product before we got now we get
+we managed to shrink the largest input without making the largest weight in this row any bigger let s see what survived rounding
+keep the seven levels from chapter the step for each vector is its largest magnitude divided by three the new input step is the second coordinate rounds to
+the miss shrank from to how did the second row fare
+the original weights turn into before rounding check that still gives now use a weight step of the first weight disappears
+that row used to give exactly we made the pair of inputs much easier to represent we also created a pair of weights with an awkward small entry next to a very large one
+when someone shows you that a rotation brought the tallest peak down ask to see what happened to the weights that read it the same turn acts on both
+try to turn our original input until both coordinates are at most in magnitude the largest possible squared length would be we need no angle can do it
+in fact the best split puts exactly units of squared length on each axis the smallest possible peak is about we got close with
+for a vector with d coordinates call the largest magnitude m the sum of the squares is at most d times m rearranging gives a useful limit
+there is a simple way to reach that limit for an input concentrated entirely in one coordinate in two dimensions use a sum and a difference scaled to preserve length
+this hadamard transform takes to apply it again and it takes those equal entries straight back to add the squares of the two outputs and the terms involving ab cancel we get a b just as we started
+the same operation can flatten one vector and concentrate another if an entire token has unusually large length turning it cannot change that length what we can change is how much of it falls on any one coordinate
+on the first page we turned the input and the weight in what looked like the same direction why didn t we have to turn one of them back
+write an input as a column x and a weight as a row w to turn the coordinates of that row as we did in the table multiply it on the right by the transpose of the rotation the new dot product is
+the columns of r have length one and dot product zero that makes r r the identity for any square matrix with this property the transpose is the inverse such a matrix is called orthogonal rotations and our normalized hadamard transform both qualify
+suppose a linear layer a writes a vector and the next linear layer b reads it we can store ra in the first and b r in the second the intermediate vector arrives already turned the next layer already knows how to read it
+for example a first layer that produces t t would instead produce t t the row in the next layer becomes for every value of t the result is still t before rounding
+we have quietly assumed that every path from the first layer to the second runs through those two matrices what if one path goes around them
+in a residual connection a block computes a change and adds it to a copy of its input let the incoming vector be and the change be the sum is
+turn the incoming vector after adjusting the matrices inside the block suppose we can still compute the original change should we add directly to
+the next layer expects to read the turned version of that is check both options
+we have to turn the change too addition works coordinate by coordinate so the two paths must agree on what each coordinate means
+here f is the part of the block that computes the change its first matrix can undo the turn on the way in its last matrix can restore the turn on the way out the copied input now needs no extra work
+this is why choosing a new angle independently inside every block can get expensive the copy travels straight through changing its coordinates between blocks requires doing something to that path
+some operations treat positive and negative entries differently take the simplest example a function that replaces each negative entry by zero this is the rectified linear unit or relu
+start with the change from the last page try doing the turn and the rectification in both orders
+the first order lets the influence how much survives in the first coordinate in the second order it has already disappeared by the time the coordinates mix
+suppose we want a rotated vector immediately after relu right where we intend to quantize it moving the rotation into the preceding weight matrix would put us on the wrong line of the table
+we can still get the vector we want run relu first apply the rotation to its output while the model is running fold the inverse into the following matrix the full precision answer is preserved and we now have an extra operation to time
+there is a handy test for any proposed shortcut write down the two possible orders and try a vector with mixed signs one disagreement rules the shortcut out to use the shortcut on every input we need a reason the two orders always agree
+many language models divide a vector by its root mean square with a small positive constant added inside the square root ignoring the learned gains for a moment this gives
+rotating x leaves the sum of squares and the number of entries unchanged the divisor is a single number identical before and after the turn we can pull it through the matrix multiplication
+what about the learned part of rmsnorm it multiplies each normalized coordinate by its own gain different gains need not pass through a rotation if a linear layer reads the result multiply each column of its weight matrix by the matching gain first do this for every reader now the normalization itself only divides by a shared number
+quarot uses this distinction it folds a shared change of coordinates into the matrices around the residual stream inside the feed forward block it also performs a hadamard transform after a nonlinear gate while the model runs
+we have been changing which axes the grid follows next we will change the grid itself what could we represent if a single code chose both coordinates together
+you have one byte to describe two neighboring weights you could give four bits to each weight or you could use all eight bits to name a pair
+either way the byte has settings how can the second arrangement buy you anything
+shrink the problem to two bits give each weight a choice of or the two bits together pick one of four corners of a square
+now suppose the pairs in our layer tend to lie along a diagonal we can put all four choices there instead
+try encoding the nearest corner is add the two squared misses and you get the nearest diagonal pair costs just
+try the corners get it exactly the two nearest diagonal pairs each cost
+the right column is a codebook a dictionary that tells the decoder which pair to write down for each code choosing a whole vector with one code is called vector quantization
+we placed those entries by eye how would we learn them from the layer
+here are eight pairs from an invented layer start a dictionary with the four pairs in the first column for each of the other four find the nearest entry by adding the two squared misses
+look at the third row both pairs will have to accept the same first coordinate if we give them t their combined bill for that coordinate is
+the best choice is their average the other coordinate is already taking the average in each position gives the centroid of the assigned pairs
+repeat two steps give every pair its nearest entry then move each occupied entry to the average of its pairs this is the familiar k means procedure with k here
+the average squared distance per pair falls from to try assigning the pairs again nobody moves
+each step has a useful guarantee the previous choice is still available so the step can only improve the score or leave it alone remember what stayed fixed in this argument we kept asking about the same eight pairs
+our dictionary contains and a new row has weights which entry should we write
+if we care about the weights themselves the first entry wins suppose instead this row will see two inputs equally often and work out the original outputs first they are and
+we ve reversed the choice an error in the second weight gets doubled on both inputs squaring multiplies its cost by four the average product of the inputs is zero so the two weight errors have no cross term on this sample
+for an error pair a b chapter s table gives
+use that distance when choosing an entry if every pair sees the same factor of four each coordinate still wants its ordinary average during the fitting step multiplying everyone s bill by four leaves the best compromise unchanged
+something more delicate happens when the two inputs tend to have the same sign chapter taught us how to use the first rounding mistake to adjust the second weight which values should we put into the average then
+take the smallest dictionary that can expose the problem each entry now holds one number either s or s both weights in the row must use this dictionary
+we ll see three times and once both input squares average to their product averages to call the two decoded weights q and t and write a q for the first error
+read the last square as a request once we choose q the second weight would like to become a it can repair some of the first mistake that leaves the first error with a multiplier of
+for a first guess fit a shared magnitude to the original numbers with those multipliers just as we averaged the pairs we take a weighted average of their magnitudes
+round to the remaining shortfall is so we add to the second weight the number we actually present for rounding is it rounds to
+the first pass costs we fitted the dictionary to the wrong second number surely we can improve it now
+fit the shared magnitude again this time to the two numbers we actually rounded
+on those numbers the new dictionary costs a small improvement would you keep it
+start again at now we round to this leaves to repair half of is so the second number we round has moved to
+check the last line directly on three inputs the original output is and the compressed output is zero on the fourth they are and
+keep the first pass both passes chose the same two signs the guarantee for fixed data ran out when the new first entry changed the number we gave the second lookup
+the same question arises with pairs if rounding one pair moves a later pair replay the whole row before accepting a new dictionary
+return to the byte that opened this chapter it names one of pairs give each coordinate a bit floating point slot a dictionary costs bytes
+we have a projection with output rows and weights per row each row contains adjacent pairs the codes alone take bytes what happens if we let each row choose its own dictionary
+in the middle arrangement consecutive blocks of eight rows share a dictionary the row number identifies the block we need no extra field to say which dictionary to use the entries already contain the decoded weights so there s no separate scale
+chapter will give two more ways to spend exactly bytes before choosing we have a question about the rest of the model could some other layer put those dictionary bytes to better use
+a captioning program has lost most of its periods it still prints every word it just runs one sentence into the next
+you can afford to give one of its layers an extra bit per weight you try two repairs on the same twenty places where a sentence might end
+here are the results from a small model we ll build in this chapter layer a reads timing cues layer b reads clues in the words
+with a we recover five decisions for two bytes with b we get seven for three a buys correct decisions per extra byte b buys about
+if you have exactly three bytes to spare and the sole aim is to get as many decisions right as possible which offer would you take
+take b a gives better value per byte but its leftover byte can t buy a third of b we have to upgrade a whole layer at a time
+there s another question hiding in the table what exactly did we measure when we said that b recovered seven decisions let s run the program by hand
+three small linear layers run in parallel each turns a list of numbers into one score a reads timing b reads words and c reads pitch add their scores print a period when the total exceeds
+in each layer the first weight is its input is when a particular clue is present and otherwise all remaining weights are we ve made the example this regular so that we can follow every change
+each format uses nearest rounding the program already knows both grids upgrading a layer gives an extra bit to every weight even though only one decoded weight changes
+of twenty test positions five need no period and have all inputs zero three have a strong signal worth from an unchanged weight and need a period all versions get those eight right
+twelve positions remain each needs a period each has at least one of the three clues and no other signal the original weights contribute per clue enough to print the period after two bit rounding every clue contributes zero
+upgrade b alone and a word clue is worth again seven of the twelve positions have that clue we ve just reproduced the last line of the table
+look inside one layer before running the classifier the first weight s error changes from to its squared error falls by every other weight stays exact
+for a the mean squared weight error falls by for b it falls by a looks like the better place to spend a bit by that measure
+the program gets more answers back with b the word clue occurs more often its contribution also happens to carry every one of those seven scores across the decision threshold
+let s give sensitivity a precise meaning for this problem start with the same compressed model each time swap in one higher precision layer leave the others alone and count the change in correct decisions now include c which has weights
+the three layers together have weights packed at two bits each they occupy bytes suppose the writer now has permission to use which upgrades should fill the six extra bytes
+for the next page make a prediction assume we can add the gains in the table we ll come back and test that assumption
+start with the best return per byte take a then b we expect twelve more correct decisions one byte remains the only upgrade left costs three
+what if we pass up a b and c fit exactly their predicted gain is thirteen that would bring us to twenty one correct answers out of twenty
+that impossible number tells us something about our predictions first let s make sure we understand the arithmetic of choosing upgrades here s a way to solve the problem for any number of layers if the gains add
+each cell holds the best predicted gain at or below that budget to fill the last cell either skip c and copy the just above or pay three bytes for c and add its to the in the previous row at three bytes
+this is dynamic programming once we ve solved the smaller budgets each new layer poses a choice between two answers we can calculate the table solves our arithmetic exactly which decisions did it count twice
+here are the twelve missing periods each line groups places where the same clues appear together an upgraded layer can restore a period wherever its letter appears
+read down the table for b one place has b alone two have a and b and four have b and c that makes seven as promised
+now add c of its six possible successes four are already in b s count c adds just two more the two upgrades recover nine periods together
+choose a and c for these twenty positions c had the smallest gain per byte yet every period it recovered was one that a missed the winning pair leaves a byte unused
+we can finally say where the last missing period went it occurs at the one place where the words alone told us to stop give the program another two bytes and we can afford b as well
+keep a installed if we now swap in b we recover five more periods if we swap in c we recover six the choice between b and c depends on what we ve already done
+there s a way to get the opposite surprise too suppose a new input has two weak clues each of size an upgraded layer contributes one upgrade accomplishes nothing both together take us past the threshold keeping a list of individual successes would miss this possibility
+for a larger model use the individual swaps to choose a few promising combinations keep the examples paired so you can inspect what changed run the combinations including one that your prediction says should lose reserve fresh text to check the choice you make
+carry the byte counts along an extra bit per weight in chapter s projection would cost bytes before any change to the dictionaries chapter holds that projection to bytes what can we afford within that limit

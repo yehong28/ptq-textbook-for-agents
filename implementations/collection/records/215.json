@@ -1,0 +1,15 @@
+{
+  "row": 215,
+  "id": "Q306",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "MREM divides a pretrained Transformer into modules. During calibration, the original model supplies intermediate outputs that the compressed modules are trained to reproduce. MREM-S fits modules sequentially. MREM-P trains modules in parallel using intermediate information supplied by the teacher. The authors use 2,000 optimization steps per module on GLUE.\n\nIn parallel training a module draws inputs from queues containing both the original and compressed outputs of its predecessor. The algorithm feeds the module a weighted average of these tensors. At one extreme it receives exactly the teacher’s representation. At the other it receives the output of the preceding compressed module. The authors vary this coefficient during training and fit each module on its own device. [Manuscript, pp. 1, 4–8](https://proceedings.neurips.cc/paper_files/paper/2022/file/096347b4efc264ae7f07742fea34af1f-Paper-Conference.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2022/file/096347b4efc264ae7f07742fea34af1f-Paper-Conference.pdf",
+    "data/quant_conferences/306.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

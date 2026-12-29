@@ -1,0 +1,14 @@
+{
+  "row": 60,
+  "id": "T2sw3QfYe5",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "The manuscript identifies the anonymous review release https://anonymous.4open.science/r/iclr_2027-EFBA. A public GitHub release remains unverified.",
+  "method": "Bits Under ZK-LLM studies how much language-model quality is lost when inference uses arithmetic suitable for zero-knowledge proofs. The numerical specification includes the rescaling rules and the ranges and sizes of lookup tables for nonlinear functions. In the static setting these choices are fixed before the prompt arrives. The study varies weight precision, activation precision, scale representation, symmetry, calibration and the address width of each type of table.\n\nFor the quality sweep, the authors simulate bounded integers in PyTorch by quantizing and dequantizing tensors at designated boundaries, including projections, normalization and residual additions. They can separately substitute tables for the activation function, the inverse square root in normalization, and the exponential and reciprocal in softmax. Attention score computation and context aggregation remain in floating point in this evaluator. For selected configurations they also use DeepProve to measure proof generation time, verification time and proof size. [Manuscript](https://openreview.net/pdf?id=T2sw3QfYe5#page=3)",
+  "sources": [
+    "https://openreview.net/pdf?id=T2sw3QfYe5#page=3",
+    "https://openreview.net/pdf?id=T2sw3QfYe5"
+  ]
+}

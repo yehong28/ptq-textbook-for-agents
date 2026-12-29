@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantization paper write-ups</title>
+<style>
+:root{font:16px/1.5 system-ui,sans-serif;color:#222c30;background:#faf9f5;--line:#cccfca;--accent:#185c60}
+*{box-sizing:border-box}body{margin:0}main{max-width:1100px;margin:auto;padding:2rem clamp(1rem,4vw,3rem)}
+h1{font:500 clamp(2.2rem,5vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:0 0 1.5rem}
+form{padding:1.2rem;background:#eef1ea;border:1px solid var(--line);border-radius:8px}
+.pair,.condition,.controls,.pager,.links{display:flex;gap:.65rem;align-items:end;flex-wrap:wrap}
+label{display:grid;gap:.2rem;font-size:.85rem;font-weight:600}.pair label:first-child,.condition label:first-child,.condition label:nth-child(3){flex:1;min-width:12rem}
+input,select,button{font:inherit;color:inherit;background:white;border:1px solid #a8b2ac;border-radius:4px;padding:.46rem .6rem;min-height:2.35rem;max-width:100%}
+button{cursor:pointer}button:hover{background:#e0e9e4}button:disabled{opacity:.5}
+button.primary{background:var(--accent);color:white;border-color:var(--accent)}:focus-visible{outline:3px solid #217a9a;outline-offset:2px}
+.condition{margin:.7rem 0}.controls{margin-top:.8rem}#count{margin:1.2rem 0 .35rem;font-weight:650}
+.paper{border-top:1px solid var(--line);padding:.7rem 0}.paper summary{cursor:pointer;padding:.25rem 0;color:var(--accent)}
+.paper summary strong{font:600 1.06rem/1.4 system-ui,sans-serif}.meta{font-size:.85rem;color:#515f60;margin-left:1rem}
+.links{align-items:center;margin:.6rem 0}a{color:var(--accent);overflow-wrap:anywhere}h2{font:500 1.25rem Georgia,serif;margin:1rem 0 .3rem}
+dl{display:grid;grid-template-columns:minmax(8rem,25%) 1fr;margin:.4rem 0 1rem;font-size:.9rem;border-top:1px solid var(--line)}
+dt,dd{padding:.3rem .4rem;border-bottom:1px solid #dee3dd;overflow-wrap:anywhere}dt{font-weight:600}dd{margin:0}.pager{margin-top:1rem;align-items:center}
+@media(max-width:600px){.pair,.condition{align-items:stretch}.pair label,.condition label{width:100%}.meta{display:block;margin-left:1.25rem}dl{grid-template-columns:1fr}dt{border:0}dd{padding-top:0}}
+.excerpt{display:block;max-width:78ch;margin:.4rem 0 .5rem 1.2rem;color:#334044;font:1.02rem/1.55 Georgia,serif}
+.written{max-width:80ch;margin:.8rem 0 1.4rem}.written p,.written li{font:1rem/1.6 Georgia,serif}
+.written h3{font-size:1.04rem;margin:1rem 0 .3rem}.written pre{overflow:auto;white-space:pre-wrap}
+.written.walkthrough{max-width:94ch;overflow-wrap:anywhere}
+.written.walkthrough pre{padding:.85rem 1rem;border:1px solid var(--line);border-radius:.4rem;white-space:pre;line-height:1.45;font-size:.88rem}
+.written.walkthrough h3{border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem}
+.written table{border-collapse:collapse;font-size:.9rem}.written td,.written th{border:1px solid var(--line);padding:.35rem;text-align:left}
+.written .scroll-table{overflow:auto}.written blockquote{border-left:3px solid var(--line);margin-left:0;padding-left:1rem}
+.display-math{display:block;max-width:100%;overflow-x:auto;padding:.3em 0}
+math{font-family:math,"Cambria Math",serif}
+.reader{display:grid;grid-template-columns:minmax(13rem,16rem) minmax(0,1fr);gap:clamp(1.2rem,3vw,3rem);align-items:start}
+#filters{display:grid;gap:.8rem;background:#f3f4ef}
+#filters select,#filters input,#query{width:100%;min-width:0}
+#advanced{border-top:1px solid var(--line);padding-top:.65rem}
+#advanced summary{cursor:pointer;color:var(--accent);font-weight:600}
+#advanced[open]>label{margin:.7rem 0}
+.condition{display:grid;border-top:1px solid var(--line);padding-top:.7rem}
+.condition label:first-child,.condition label:nth-child(3){min-width:0}
+#clear{justify-self:start;background:transparent;border:none;color:var(--accent);padding:.15rem 0;min-height:1.8rem;text-decoration:underline}
+.paper>summary>.meta{display:block;margin:.15rem 0 0 1.2rem}
+.paper[open]>summary>.excerpt{display:none}
+[hidden]{display:none!important}
+@media(max-width:760px){.reader{grid-template-columns:minmax(0,1fr)}#filters{grid-template-columns:repeat(2,minmax(0,1fr))}#filters>label:first-child,#advanced{grid-column:1/-1}}
+</style></head><body><main><h1>Quantization paper write-ups</h1>
+<div class="reader"><form id="filters" aria-label="Filter papers">
+<label>Chapter<select id="chapter"><option value="">All chapters</option></select></label>
+<label>Paper type<select id="type"><option value="">All paper types</option></select></label>
+<label>Venue<select id="venue"><option value="">All venues</option></select></label>
+<label>Year<select id="year"><option value="">All years</option></select></label>
+<details id="advanced"><summary>More filters</summary>
+<label>Write-up kind<select id="kind"><option value="">All write-ups</option></select></label>
+<label>Collection<select id="scope"><option value="writeups">Papers with write-ups</option><option value="indexed">Textbook chapters and workbook reading list</option><option value="chapters">For-AI chapter index</option><option value="reading-list">Workbook reading list</option><option value="reading-notes">Saved paper and review readings</option><option value="all">All records, including screened candidates</option></select></label>
+<div id="conditions"></div><button type="button" id="add">Add spreadsheet filter</button></details>
+<button type="button" id="clear">Reset filters</button></form>
+<section aria-label="Paper results"><label>Search papers and write-ups<input id="query" type="search" placeholder="Title, method or phrase"></label>
+<p id="count" role="status"></p><div id="results"></div>
+<nav class="pager" aria-label="Result pages"><button id="prev">Previous</button><span id="page"></span><button id="next">Next</button></nav>
+</section></div></main><script id="paper-data" type="application/json">{{PAPER_DATA}}</script>
+<script>{{KATEX}}</script>
+<script>
+"use strict";
+const index = JSON.parse(document.getElementById("paper-data").textContent);
+const byId = id => document.getElementById(id);
+const size = 30;
+let page = 0, found = [], sequence = 0;
+const valueCache = new Map();
+const commonFields = {type:"Type",venue:"Venue",year:"Year"};
+function element(tag, text) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  return node;
+}
+function control(label, input) {
+  const node = element("label", label);
+  node.append(input);
+  return node;
+}
+function scopeMatches(paper) {
+  switch (byId("scope").value) {
+    case "writeups": return paper.writeups.length>0;
+    case "chapters": return Boolean(paper.tables.Chapter);
+    case "reading-list": return Boolean(paper.tables["Reading list"]);
+    case "reading-notes": return Boolean(paper.reading);
+    case "all": return true;
+    default: return Boolean(paper.tables.Chapter || paper.tables["Reading list"]);
+  }
+}
+function paperMatches(p,q) {
+  return !q || [p.id,p.title,p.label,p.url,...(p.tables.Chapter || []).flatMap(c=>[c.Paper,c.Aliases,c["Source URL"]])].some(s=>s.toLowerCase().includes(q));
+}
+function selectedNotes(p) {
+  const chapter=byId("chapter").value, kind=byId("kind").value;
+  const q=byId("query").value.trim().toLowerCase(), named=paperMatches(p,q);
+  return p.writeups.filter(n=>(!chapter || n.chapters.includes(chapter)) &&
+    (!kind || n.kind===kind) && (named || n.body.toLowerCase().includes(q)));
+}
+function addCondition(initialField) {
+  const row = element("div"); row.className = "condition";
+  const field = element("select"), op = element("select"), value = element("input");
+  for (const [sheet, cols] of Object.entries(index.fields)) {
+    const group = element("optgroup"); group.label = sheet;
+    for (const col of cols) group.append(new Option(col, JSON.stringify([sheet,col])));
+    field.append(group);
+  }
+  field.value = JSON.stringify(initialField);
+  for (const [name,key] of [["Equals","="],["Contains","~"],["At least",">="],["At most","<="],["Greater than",">"],["Less than","<"],["Is blank","blank"]]) op.add(new Option(name,key));
+  const list = element("datalist"); list.id = "choices-" + sequence++; value.setAttribute("list",list.id);
+  function refreshChoices() {
+    const [sheet,col] = JSON.parse(field.value);
+    const key = field.value;
+    if (!valueCache.has(key)) {
+      const vals = new Set();
+      for (const p of index.papers) for (const r of p.tables[sheet] || []) if (r[col]) vals.add(r[col]);
+      valueCache.set(key, Array.from(vals).sort((a,b)=>a.localeCompare(b,undefined,{numeric:true})));
+    }
+    const needle = value.value.toLowerCase();
+    const options = valueCache.get(key).filter(v=>v.toLowerCase().includes(needle)).slice(0,100);
+    list.replaceChildren(...options.map(v=>new Option(v,v)));
+  }
+  const remove = element("button","Remove"); remove.type="button"; remove.onclick=()=>{row.remove(); filter();};
+  field.onchange=()=>{value.value=""; refreshChoices(); filter();};
+  op.onchange=()=>{value.disabled=op.value==="blank"; filter();};
+  value.oninput=()=>{refreshChoices(); filter();};
+  row.append(control("Spreadsheet field",field),control("Match",op),control("Value",value),list,remove);
+  byId("conditions").append(row); refreshChoices();
+}
+function test(actual, op, expected) {
+  if (op==="blank") return actual==="";
+  if (op==="=") return actual.toLowerCase()===expected.toLowerCase();
+  if (op==="~") return actual.toLowerCase().includes(expected.toLowerCase());
+  if (!actual.trim()) return false;
+  const a=Number(actual), b=Number(expected);
+  if (!Number.isFinite(a) || !Number.isFinite(b)) return false;
+  return {">":a>b, "<":a<b, ">=":a>=b, "<=":a<=b}[op];
+}
+function filter() {
+  const groups = new Map();
+  const common=[];
+  for(const [id,col] of Object.entries(commonFields)){
+    const value=byId(id).value;
+    if(value) common.push([col,value==="__missing__"?"blank":"=",value]);
+  }
+  if(common.length) groups.set("Paper metadata",common);
+  for (const r of byId("conditions").children) {
+    const [field,op] = r.querySelectorAll("select");
+    const [sheet,col] = JSON.parse(field.value);
+    const value = r.querySelector("input").value.trim();
+    if (!value && op.value!=="blank") continue;
+    if (!groups.has(sheet)) groups.set(sheet,[]);
+    groups.get(sheet).push([col,op.value,value]);
+  }
+  const query = byId("query").value.trim().toLowerCase();
+  found = index.papers.filter(p=>{
+    if (!scopeMatches(p)) return false;
+    if ((byId("chapter").value || byId("kind").value || !paperMatches(p,query)) && !selectedNotes(p).length) return false;
+    for (const [sheet,tests] of groups) {
+      const rows = p.tables[sheet] || [{}];
+      if (!rows.some(r=>tests.every(([col,op,v])=>test(r[col] || "",op,v)))) return false;
+    }
+    return true;
+  });
+  const extra=Array.from(byId("conditions").children).filter(row=>
+    row.querySelector("input").value.trim() || row.querySelectorAll("select")[1].value==="blank").length +
+    Number(byId("scope").value!=="writeups") + Number(Boolean(byId("kind").value));
+  byId("advanced").querySelector("summary").textContent=extra ? "More filters ("+extra+" active)" : "More filters";
+  page=0; render();
+}
+function link(label, url) {
+  const a=element("a",label); a.href=url; return a;
+}
+// Replace complete equations with opaque tokens before Markdown splits lines or table cells.
+// Fenced code, inline code and Markdown link destinations are literal.
+function protectMath(source) {
+  let prefix="\uE000";
+  while(source.includes(prefix)) prefix+="\uE000";
+  const equations=[];
+  const spans=/^[ \t]*```[^\n]*\n[\s\S]*?(?:^[ \t]*```[^\n]*$|(?![\s\S]))|`[^`\n]*`|(?<=\]\()[^\s)]+(?=\))|(?<!\\)\$\$([\s\S]+?)(?<!\\)\$\$|(?<!\\)\\\[([\s\S]+?)\\\]|(?<!\\)\\\(([\s\S]+?)\\\)|(?<!\\)\$(?!\s)((?:\\.|[^\\\n$])+?)(?<!\s)\$/gm;
+  const text=source.replace(spans,(original,display,brackets,parens,dollars)=>{
+    const tex=display ?? brackets ?? parens ?? dollars;
+    if(tex===undefined) return original;
+    const id=equations.push({tex,block:display!==undefined || brackets!==undefined})-1;
+    return prefix+id+"\uE001";
+  });
+  return {text,equations,pattern:new RegExp(prefix+"(\\d+)\uE001","g")};
+}
+function appendMath(parent,text,math) {
+  let start=0;
+  for(const m of text.matchAll(math.pattern)){
+    parent.append(document.createTextNode(text.slice(start,m.index)));
+    const {tex,block}=math.equations[Number(m[1])];
+    const span=element("span");
+    if(block) span.className="display-math";
+    // The catalog contains unbraced operator subscripts and one joined title command.
+    const normalized=tex.replace(/([_^])\\(min|max)\b/g,"$1{\\$2}").replace(/\\textitIChing\b/g,"\\textit{IChing}");
+    katex.render(normalized,span,{output:"mathml",displayMode:block,trust:false,strict:"ignore",throwOnError:false});
+    parent.append(span);start=m.index+m[0].length;
+  }
+  parent.append(document.createTextNode(text.slice(start)));
+}
+function mathElement(tag,text) {
+  const node=element(tag), math=protectMath(text);
+  appendMath(node,math.text,math);return node;
+}
+function inline(parent, text, source, math) {
+  const tokens=/\[([^\]]+)\]\(([^)]+)\)|\*\*([^*]+)\*\*|`([^`]+)`/g;
+  let last=0;
+  for (const m of text.matchAll(tokens)) {
+    appendMath(parent,text.slice(last,m.index),math);
+    let item;
+    if (m[1]) {
+      try {
+        const base=new URL(source,location.href), url=new URL(m[2],base);
+        item=["http:","https:"].includes(url.protocol) || (url.protocol==="file:" && base.protocol==="file:" && !m[2].includes(":")) ? link("",url.href) : element("span");
+      } catch {item=element("span");}
+      appendMath(item,m[1],math);
+    } else if(m[3]) {item=element("strong");appendMath(item,m[3],math);}
+    else item=element("code",m[4]);
+    parent.append(item); last=m.index+m[0].length;
+  }
+  appendMath(parent,text.slice(last),math);
+}
+function writeupBody(note) {
+  const body=element("div"); body.className="written";
+  if(note.kind==="Method walkthrough") body.classList.add("walkthrough");
+  const source=note.bodySource || note.source;
+  const math=protectMath(note.body), lines=math.text.split(/\r?\n/);
+  for(let i=0;i<lines.length;) {
+    const line=lines[i++].trim();
+    if(!line) continue;
+    // Older local captions contain the file, range and revision without a hyperlink.
+    if(note.blobBase){
+      const ref=/^`([^`]+?)(?::L|` · L)(\d+)(?:[-–]L?(\d+))?`? · `([0-9a-f]{40})`$/.exec(line);
+      if(ref && note.blobBase.endsWith("/"+ref[4]+"/")){
+        const file=ref[1].split("/").map(encodeURIComponent).join("/");
+        const range="L"+ref[2]+(ref[3]?"-L"+ref[3]:"");
+        const p=element("p");
+        p.append(link(ref[1]+" "+range,note.blobBase+file+"#"+range),element("code"," · "+ref[4]));
+        body.append(p);continue;
+      }
+    }
+    if(line.startsWith("```")){
+      const code=[];while(i<lines.length && !lines[i].trim().startsWith("```")) code.push(lines[i++]); i++;
+      body.append(element("pre",code.join("\n")));continue;
+    }
+    if(line.startsWith("|") && i<lines.length && /^\s*\|[\s:|-]+\|\s*$/.test(lines[i])){
+      const wrap=element("div"),table=element("table");wrap.className="scroll-table";wrap.append(table);
+      const row=(v,tag)=>{const tr=element("tr"); for(const cell of v.trim().replace(/^\||\|$/g,"").split("|")){const td=element(tag);inline(td,cell.trim(),source,math);tr.append(td);}table.append(tr);};
+      row(line,"th");i++;while(i<lines.length && lines[i].trim().startsWith("|"))row(lines[i++],"td"); body.append(wrap);continue;
+    }
+    const list=line.match(/^(?:([-*])|(\d+)\.)\s+(.*)/);
+    if(list){const tag=list[1]?"ul":"ol";let ul=body.lastElementChild;
+      if(!ul || ul.tagName.toLowerCase()!==tag){ul=element(tag);body.append(ul);}
+      const li=element("li");inline(li,list[3],source,math);ul.append(li);continue;
+    }
+    const heading=/^#+\s+/.test(line), quote=line.startsWith("> ");
+    const el=element(heading?"h3":quote?"blockquote":"p");inline(el,line.replace(/^#+\s+|^>\s+/,""),source,math);body.append(el);
+  }
+  return body;
+}
+function showNotes(parent,p) {
+  selectedNotes(p).forEach((note,i)=>{
+    const block=element("details"); const name=note.chapters.map(c=>index.chapters[c][1]).join(" · ");
+    block.append(element("summary",[note.kind, note.evidenceStatus, name].filter(Boolean).join(" · ")));
+    const sourceLabel=note.kind==="Repository reading" ? "Repository at this revision" :
+      note.evidenceStatus || note.kind==="Chapter entry" ? "Paper source" : "Open original write-up";
+    const populate=()=>{if(block.open && block.children.length===1)block.append(writeupBody(note),link(sourceLabel,note.source));};
+    block.addEventListener("toggle",populate);block.open=i===0;populate();parent.append(block);
+  });
+}
+function fill(details,p) {
+  if (p.label!==p.title) details.append(mathElement("p",p.title));
+  showNotes(details,p);
+  const links=element("div"); links.className="links";
+  if (/^https?:\/\//i.test(p.url)) links.append(link("Paper source",p.url));
+  if (p.reading) links.append(link("Reading record",p.reading));
+  for (const row of p.tables.Chapter || []) {
+    links.append(link(row.Topic, row["Index passage"].split(":")[0]));
+  }
+  details.append(links);
+  for (const [sheet,rows] of Object.entries(p.tables)) {
+    const section=element("details"); section.append(element("summary",sheet+" · "+rows.length+(rows.length===1?" row":" rows")));
+    section.addEventListener("toggle",()=>{
+      if (!section.open || section.children.length>1) return;
+      for (const row of rows) {
+        const dl=element("dl");
+        for (const col of index.fields[sheet]) {
+          if (!row[col]) continue;
+          const dd=element("dd");
+          dd.append(/^https?:\/\//i.test(row[col]) ? link(row[col],row[col]) : mathElement("span",row[col]));
+          dl.append(element("dt",col),dd);
+        }
+        section.append(dl);
+      }
+    });
+    details.append(section);
+  }
+}
+function render() {
+  const pages=Math.ceil(found.length/size), start=page*size;
+  byId("count").textContent=found.length ? found.length.toLocaleString()+(found.length===1?" paper":" papers") : "No papers match these filters.";
+  byId("results").replaceChildren(...found.slice(start,start+size).map(p=>{
+    const d=element("details"); d.className="paper";
+    const note=selectedNotes(p)[0];
+    const summary=element("summary"), meta=element("span",[p.venue,p.year,p.tables["Paper metadata"][0].Type,note?.kind,note?.evidenceStatus==="Source-backed reading"?"":note?.evidenceStatus].filter(Boolean).join(" · "));
+    meta.className="meta"; summary.append(mathElement("strong",p.label),meta);
+    if(note){const excerpt=element("span"),math=protectMath(note.preview || note.body);inline(excerpt,math.text,note.source,math);excerpt.className="excerpt";summary.append(excerpt);}
+    d.append(summary);
+    d.addEventListener("toggle",()=>{if (d.open && d.children.length===1) fill(d,p);});
+    return d;
+  }));
+  byId("page").textContent=pages?"Page "+(page+1)+" of "+pages:"";
+  byId("prev").disabled=page===0; byId("next").disabled=page+1>=pages;
+  document.querySelector(".pager").hidden=pages<=1;
+}
+byId("filters").onsubmit=e=>e.preventDefault();
+byId("add").onclick=()=>{addCondition(["Paper metadata","Type"]); byId("conditions").lastElementChild.querySelector("select").focus();};
+byId("clear").onclick=()=>{byId("filters").reset(); byId("query").value=""; byId("conditions").replaceChildren(); filter();};
+byId("prev").onclick=()=>{page--;render();byId("count").scrollIntoView();};
+byId("next").onclick=()=>{page++;render();byId("count").scrollIntoView();};
+const chapterGroups=new Map();
+for(const [key,[group,title]] of Object.entries(index.chapters)){
+  if(!chapterGroups.has(group)){const opt=element("optgroup");opt.label=group;chapterGroups.set(group,opt);byId("chapter").append(opt);}
+  chapterGroups.get(group).append(new Option(title,key));
+}
+byId("query").oninput=filter; byId("scope").onchange=filter; byId("chapter").onchange=filter;
+for(const [id,col] of Object.entries(commonFields)){
+  const values=new Set(index.papers.map(p=>p.tables["Paper metadata"][0][col] || ""));
+  const missing=values.delete("");
+  const sorted=[...values].sort((a,b)=>id==="year" ? Number(b)-Number(a) : a.localeCompare(b));
+  for(const v of sorted) byId(id).add(new Option(v,v));
+  if(missing) byId(id).add(new Option("Unspecified","__missing__"));
+  byId(id).onchange=filter;
+}
+const kinds=new Set(index.papers.flatMap(p=>p.writeups.map(n=>n.kind)));
+for(const kind of [...kinds].sort()) byId("kind").add(new Option(kind,kind));
+byId("kind").onchange=filter;
+filter();
+</script></body></html>

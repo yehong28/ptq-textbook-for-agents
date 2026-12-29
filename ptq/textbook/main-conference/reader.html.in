@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantization of language models · Conference papers</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#202e31;--dim:#536364;--rule:#ccd6d1;--accent:#126455;--rust:#90482d;--paper:#fffefa;--ui:"Segoe UI",Arial,sans-serif;--body:Georgia,"Times New Roman",serif}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.54 var(--ui);overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration:underline;color:var(--rust)}
+h1,h2,h3,h4{font:normal 2em/1.18 var(--body);margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(35px,4.7vw,55px)}
+header{padding:35px 4% 24px;border-bottom:1px solid var(--rule)}
+header>div{max-width:1190px;margin:auto}
+.top,.folio{display:flex;justify-content:space-between;gap:8px 18px;flex-wrap:wrap;color:var(--rust);align-items:baseline}
+.top{margin-bottom:16px}
+.eyebrow,.top,.folio{font:600 13px/1.5 var(--ui);color:var(--rust);letter-spacing:.085em;text-transform:uppercase}
+header p{max-width:890px;margin:.7em 0 .5em}
+.jump{display:flex;gap:7px 17px;flex-wrap:wrap;letter-spacing:0;text-transform:none;font-size:15px;font-weight:500}
+details{font-size:.92em;color:var(--dim);max-width:930px}
+summary{cursor:pointer;color:var(--accent)}
+.layout{display:grid;grid-template-columns:minmax(255px,310px) minmax(0,800px);gap:clamp(28px,6vw,80px);width:92%;max-width:1190px;margin:auto}
+aside{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:24px 15px 36px 0;font-size:15px;scrollbar-width:thin}
+.tools{position:sticky;top:-25px;padding:20px 0 12px;margin-top:-20px;background:var(--paper);border-bottom:1px solid var(--rule);z-index:3}
+input,select,button{font:inherit;color:var(--ink);background:white;border:1px solid #abbeb8;border-radius:4px;padding:8px;min-width:0}
+#q{width:100%}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:7px 0}
+select{flex:1}
+label{display:flex;align-items:center;gap:5px}
+input[type=checkbox]{accent-color:var(--accent);width:16px;height:16px}
+#status{font-size:13px;color:var(--dim);display:flex;justify-content:space-between;margin-top:5px}
+button{cursor:pointer;color:var(--accent);padding:0;border:none;background:none;text-decoration:underline}
+#toc h2{font:600 16px/1.4 var(--ui);margin:22px 0 7px;color:var(--rust)}
+#toc h2 small{margin-left:6px}
+#toc a{display:grid;grid-template-columns:22px 1fr 21px;gap:8px;line-height:1.3;padding:7px 4px;font-size:14px;border-bottom:1px solid #e3e8e5;text-decoration:none}
+#toc a:hover,#toc a.current{background:#e9f3ee}
+#toc b,#toc small{font-weight:400;color:var(--dim);text-align:right;font-variant-numeric:tabular-nums}
+main{min-width:0}
+.book>h2{font:600 14px/1.35 var(--ui);color:var(--accent);letter-spacing:.05em;margin:32px 0 8px}
+.chapterhead{border-top:2px solid var(--accent);padding:25px 0 12px}
+.chapterhead h3{margin:6px 0 14px;font-size:2.2em}
+.chapterhead nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:15px;padding-bottom:5px}
+article{padding:32px 0 36px;border-top:1px solid var(--rule);scroll-margin-top:0}
+article:target{border-top:2px solid var(--rust)}
+.folio a{text-decoration:none;color:inherit}
+article h4{font-size:clamp(25px,3.1vw,36px);margin:9px 0}
+.author{color:var(--dim);font:16px/1.45 var(--ui);margin:0 0 22px}
+article h5{font:600 17px/1.4 var(--ui);color:var(--accent);margin:22px 0 4px}
+article small{margin-left:7px;font-size:.83em;font-weight:400}
+article p{font:20px/1.56 var(--body);margin:.38em 0 .65em;max-width:76ch}
+blockquote{border-left:3px solid #9fbeb2;margin:22px 0;padding:0 19px;color:#255c4f}
+blockquote p{font-size:18px}
+.interpretation{background:#faf1e8;padding:16px 22px 9px;margin:24px 0 0;border-left:3px solid var(--rust)}
+.interpretation h5{color:var(--rust);margin:0}
+.interpretation p{font-size:19px}
+footer{display:flex;flex-wrap:wrap;gap:6px 20px;font:15px/1.5 var(--ui);margin-top:20px}
+[hidden],.reporting .interpretation{display:none!important}
+#menu,#back{display:none}
+@media(max-width:860px){
+ .layout{display:block;max-width:735px;width:90%}
+ aside{height:auto;position:static;padding:16px 0}
+ .tools{position:static}
+ #menu{display:inline-block;margin-top:10px}
+ #toc{display:none}
+ #toc.open{display:block}
+ #back{display:block;position:fixed;bottom:12px;right:12px;background:var(--accent);color:white;border-radius:40px;text-decoration:none;padding:5px 13px;font:14px/1.7 var(--ui)}
+ header{padding:23px 5% 18px}
+ .book>h2{margin-top:0}
+ .chapterhead h3{font-size:1.7em}
+ article p,.interpretation p{font-size:18px}
+ .author{font-size:15px}
+ .folio{font-size:12px}
+ .interpretation{padding:14px}
+ .top{font-size:12px}
+ .jump{font-size:14px}
+ input,select{font-size:16px}
+}
+@media print{aside,header,#back,.offline,.chapterhead nav{display:none!important}.layout{display:block;width:100%}article{break-before:page}article p{font-size:12pt}h4,h5{break-after:avoid}}
+</style>
+<header id="top"><div>
+<div class="top"><span>Quantization of language models</span><div class="jump"><a href="post-training.html">Book I</a><a href="qat-finetuning.html">Book II</a><a href="../data/quant_conferences/index.html">Library by number</a><a href="../ptq/textbook/main-conference/coverage.csv">Section index</a><a href="pdf/main-conference.pdf">Print edition</a></div></div>
+<h1>Conference papers</h1>
+<p>469 published papers from ICML and NeurIPS. Search by title, author or library number, or start with <a href="#paper-Q000">#000 on gradient error feedback</a>.</p>
+<details><summary>Sources, selection and reading depth</summary>
+<p>We used the 264 ICML papers (2018–2026) and 205 NeurIPS papers (2018–2025) in the local library. Of the 42,637 titles screened, 467 entered the library. Two additional NeurIPS papers came from separate searches.</p>
+<p>Book I covers 128 papers on post-training quantization and evaluation. Book II covers 37 on training and fine-tuning. Ten appendix chapters contain the other 304 studies, including distributed optimization, inference hardware, vision and generative models. Each paper appears once.</p>
+<p>We selected the chapter, comparison and passages for each paper. The method, experiment and reported results paraphrase selected manuscript sections. Page links count from the first PDF page. Green quotations are manuscript excerpts, with typography normalized and omissions marked by an ellipsis. The shaded passage gives our interpretation. Turning it off also removes it from search.</p>
+<p>These are section readings. We did not replicate the experiments or audit peer reviews. The local PDF link opens the archived copy in the library.</p>
+</details></div></header>
+<div class="layout"><aside><div class="tools">
+<input type="search" id="q" aria-label="Search papers" placeholder="Title, author, method or #000">
+<div class="filters"><select id="scope" aria-label="Book"><option value="">All chapters</option><option value="pt">Both books</option><option value="p">Book I</option><option value="t">Book II</option><option value="a">Appendix</option></select>
+<select id="venue" aria-label="Conference"><option value="">All venues</option><option>ICML</option><option>NeurIPS</option></select></div>
+<label><input type="checkbox" id="opinion" checked> Show our interpretation</label>
+<div id="status"><span id="count" role="status"></span><button id="reset">Clear filters</button></div>
+<button id="menu" aria-expanded="false" aria-controls="toc">Chapter list</button></div>
+<nav id="toc" aria-label="Chapters">@CONTENTS@</nav></aside>
+<main><p id="empty" hidden>No matches. Try another term or clear the filters.</p>@TEXT@</main></div><a href="#top" id="back">↑ Search</a>
+<script>
+const $=id=>document.getElementById(id),all=(s,e=document)=>[...e.querySelectorAll(s)];
+const clean=t=>t.toLowerCase().normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/[‐‑‒–—]/g,'-').replace(/\s+/g,' ');
+const chapters=all('.chapter').map(el=>{
+ const anchors=all('nav a',el),menu=document.querySelector('#toc a[href="#'+el.id+'"]');
+ const papers=all('article',el).map((a,i)=>({a,link:anchors[i],words:clean([el.id,el.querySelector('h3').textContent,a.id,...all('.folio,h4,.author,.method,.experiment,.reported,.additional,blockquote',a).map(x=>x.textContent)].join(' ')),idea:clean(a.querySelector('.interpretation').textContent)}));
+ return {el,menu,papers}
+});
+const books=all('.book'),bookTitles=all('#toc h2'),q=$('q'),scope=$('scope'),venue=$('venue'),op=$('opinion');
+function apply(){
+ const terms=clean(q.value.trim()).split(' ').filter(Boolean);let count=0;
+ document.body.classList.toggle('reporting',!op.checked);
+ for(const {el,menu,papers} of chapters){
+  let n=0;
+  for(const {a,link,words,idea} of papers){
+   const ok=(!scope.value||scope.value.includes(el.id[0]))&&(!venue.value||venue.value===a.dataset.venue)&&terms.every(w=>words.includes(w)||(op.checked&&idea.includes(w)));
+   if(ok)n++;
+   a.hidden=link.hidden=!ok;
+  }
+  menu.querySelector('small').textContent=n;
+  menu.hidden=el.hidden=!n;count+=n;
+ }
+ books.forEach((b,i)=>{
+  let n=b.querySelectorAll('article:not([hidden])').length;
+  b.hidden=bookTitles[i].hidden=!n;
+  bookTitles[i].querySelector('small').textContent=n;
+ });
+ $('count').textContent=count+(count===1?' paper':' papers');
+ $('empty').hidden=count>0;
+}
+function clear(){q.value=venue.value=scope.value='';apply()}
+function route(){
+ let t=$(location.hash.slice(1));if(!t)return;
+ if(t.hidden||t.closest('[hidden]'))clear();
+ if(t.id!=='top')t.scrollIntoView();
+}
+function filter(){apply();history.replaceState(null,'',location.pathname+location.search);if(innerWidth>860)window.scrollTo(0,0)}
+for(const el of [q,scope,venue])el.addEventListener('input',filter);
+op.addEventListener('change',()=>{let a=document.elementFromPoint(innerWidth*.6,Math.min(120,innerHeight*.3))?.closest('article');let y=a?.getBoundingClientRect().top;apply();if(a&&!a.hidden)window.scrollBy(0,a.getBoundingClientRect().top-y)});
+$('reset').onclick=()=>{clear();filter()};
+$('menu').onclick=()=>{$('menu').setAttribute('aria-expanded',$('toc').classList.toggle('open'))};
+$('toc').addEventListener('click',e=>{if(e.target.closest('a')){$('toc').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}});
+addEventListener('hashchange',route);apply();route();
+</script></html>

@@ -1,0 +1,22 @@
+{
+  "row": 159,
+  "id": "Q525",
+  "repo": "https://github.com/tada0347/PuDDing",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf",
+  "method": "A transformer block that matters to one task may have little effect on another. Prompt-routed Dynamic Depth Pruning (PuDDing) chooses a set of blocks to omit once per prompt and uses the same shortened model throughout generation. The base model’s weights stay fixed while the authors learn how to make that choice.\n\nFor each of five tasks, the authors greedily build two candidate sets of omitted blocks from sampled training examples. One criterion minimizes the mean negative log likelihood of just the answer tokens. The other subtracts the corresponding loss for an incorrect answer, rewarding candidates that separate the two. This yields ten alternatives at a given depth budget.\n\nTo train the router, the authors score the correct answer under all ten alternatives for each training prompt. They fine-tune BERT-base with a linear output layer to predict this entire vector of losses from the prompt using mean squared error. At inference the router selects the smallest predicted loss and the system loads the required blocks. Appendix B.5 combines the procedure with activation-aware weight quantization (AWQ). [pp. 3–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf#page=3) · [p. 13](https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf#page=13)\n\n**Released implementation.** PuDDing’s router [loads ten likelihoods per prompt](https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/3_train_BERT_likelihood_MSE.py#L33-L50) and [regresses its logits against the whole vector](https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/3_train_BERT_likelihood_MSE.py#L123-L143). At inference the [highest-scoring index selects a list of blocks from a CSV](https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/v23_adaptSLEB.py#L58-L89). The [wrapper](https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/v23_adaptSLEB.py#L112-L159) decodes only the first input in the batch, caches its choice under a shortened question and temporarily disables those blocks for the full model call. Distinct answer candidates can therefore share the first routing decision even when the router originally saw the full text.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf",
+    "https://github.com/tada0347/PuDDing",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf#page=3",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/wee25a/wee25a.pdf#page=13",
+    "https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/3_train_BERT_likelihood_MSE.py#L33-L50",
+    "https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/3_train_BERT_likelihood_MSE.py#L123-L143",
+    "https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/v23_adaptSLEB.py#L58-L89",
+    "https://github.com/tada0347/PuDDing/blob/1d80dabeba431d03e08949acf7ac4f26925ebaf8/v23_adaptSLEB.py#L112-L159"
+  ],
+  "revision": "1d80dabeba431d03e08949acf7ac4f26925ebaf8",
+  "checkout": "ptq/codebases/git-clones/tada0347/PuDDing/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

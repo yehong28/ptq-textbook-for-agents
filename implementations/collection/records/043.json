@@ -1,0 +1,22 @@
+{
+  "row": 43,
+  "id": "Q480",
+  "repo": "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE",
+  "revision": "490c9fdd84d06a7b5f07d737cf250ef32556e1b2",
+  "checkout": "ptq/codebases/git-clones/Supercomputing-System-AI-Lab/PuzzleMoE/490c9fdd84d06a7b5f07d737cf250ef32556e1b2",
+  "status": "local-code",
+  "evidence": "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE",
+  "method": "PuzzleMoE randomly pairs experts in each mixture-of-experts layer and builds one magnitude matrix for each pair. At corresponding positions, a relative difference in magnitude at or below the similarity threshold allows both experts to share the average magnitude. Each expert retains its own sign. For dissimilar entries, the selection score multiplies weight magnitude by the norm of that expert’s input channel on calibration examples. The winner retains its magnitude and the other expert receives zero.\n\nThe ordinary packed implementation stores both signs and two membership bits in a 16-bit word alongside the magnitude. It raises exponents below 112 to 112 and then subtracts 112 from every exponent, leaving five exponent bits and seven mantissa bits. A matrix multiplication kernel reads the chosen expert’s mask, restores the exponent and sign or returns zero, and uses the result immediately. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ay/zhao26ay.pdf#page=4)\n\n**Implementation.** The Mixtral forward path buckets token indices by original expert, gathers the two token lists for each merged pair, and passes them to `forward_dual`. It applies the original routing weights separately before adding both outputs back by token. Experts outside the merged set take `forward_single`. This preserves routing assignments even though a pair shares compressed weights. [Source lines](https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/models/modeling_mixtral/modeling_mixtral_puzzlemoe.py#L152-L194)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ay/zhao26ay.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhao26ay/zhao26ay.pdf",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/models/modeling_mixtral/modeling_mixtral_puzzlemoe.py#L152-L194",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/models/modeling_mixtral/modeling_mixtral_puzzlemoe.py#L136-L172",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/models/modeling_mixtral/modeling_mixtral_puzzlemoe.py#L82-L95",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/triton_kernel.py#L51-L93",
+    "https://github.com/Supercomputing-System-AI-Lab/PuzzleMoE/blob/490c9fdd84d06a7b5f07d737cf250ef32556e1b2/puzzlemoe/models/modeling_mixtral/modeling_mixtral_puzzlemoe.py#L174-L192"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/043-070.jsonl"
+}

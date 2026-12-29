@@ -1,0 +1,35 @@
+# Preserving Regularity in Finite-Precision Transformer Approximation
+
+Coverage | Paper: pp. 1–32, all extracted text including references and appendices A–F, with some equation glyphs damaged in extraction | Reviews: 3/3 | Discussion: 12/12 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · DQ8EGp92sS](https://openreview.net/pdf?id=DQ8EGp92sS) · [Reject](https://openreview.net/forum?id=DQ8EGp92sS&noteId=hfdysvcLAC)
+
+## Three different meanings of preservation
+
+A network can approximate values closely while exaggerating the change between nearby inputs. The authors construct a Transformer to approximate a Hölder function on a grid while bounding both coefficient storage and the output’s sensitivity. [Theorem 4.1, pp. 5–6](https://openreview.net/pdf?id=DQ8EGp92sS#page=5) and [Appendix C, pp. 18–22](https://openreview.net/pdf?id=DQ8EGp92sS#page=19) use zero query and key weights. Uniform attention gathers an ordered input encoded with position indicators. A shared ReLU network evaluates the Kuhn interpolant, and gates route each output to its token. All parameters are counted in a common format, although only the final sample coefficients require target-dependent rounding. The original stored-value count excludes structural indexing [on p. 7](https://openreview.net/pdf?id=DQ8EGp92sS#page=7).
+
+[Appendix D.2, pp. 24–26](https://openreview.net/pdf?id=DQ8EGp92sS#page=25) explains the distinction. If every coefficient changes by at most δ, the convex interpolation changes by at most δ. Two adjacent vertices can change in opposite directions over distance 1/N, costing up to 2δN^λ in the componentwise ℓ₁ Hölder seminorm. [Corollary 5.4, p. 8](https://openreview.net/pdf?id=DQ8EGp92sS#page=8) contracts by a factor 1−ρ before truncation, reserving a margin ρL at least that large. The sufficient schedule doubles the leading term in fractional bits to 2 log₂(1/ε), retaining the same asymptotic storage order. Three restrictions matter. The metric is ℓ₁, evaluation uses exact arithmetic, and [Remark 6.2, p. 9](https://openreview.net/pdf?id=DQ8EGp92sS#page=9) expressly exempts the learned empirical risk minimizer from the regularity guarantee.
+
+## What changed through review
+
+- [cxJN](https://openreview.net/forum?id=DQ8EGp92sS&noteId=hpsRAPjCSQ) requested theorem-level novelty accounting against prior interpolation and Transformer conversions, asked about adaptive attention, and challenged the change of metric and lack of an estimator guarantee. [Reply 1](https://openreview.net/forum?id=DQ8EGp92sS&noteId=SbPqSFLR0b) attributes the existing components, isolates gating, precision and sensitivity accounting, and leaves learned attention open. [Reply 2](https://openreview.net/forum?id=DQ8EGp92sS&noteId=M14anrVo5P) bounds the Euclidean constant by D^(λ/2)L and restricts exact risk minimization to a regular subclass with finer precision. A contracted witness lies inside, and the subclass has at most the enlarged finite class’s cardinality. The [oracle bound and class calculation, pp. 27–29](https://openreview.net/pdf?id=DQ8EGp92sS#page=29) explain why this retains the statistical rate. Efficient optimization remains open. [cxJN](https://openreview.net/forum?id=DQ8EGp92sS&noteId=WJaAkFE2GH) accepted this repair but retained 2 on novelty. [The authors acknowledged the distinction](https://openreview.net/forum?id=DQ8EGp92sS&noteId=B3MepEq8dP).
+- [Ujif](https://openreview.net/forum?id=DQ8EGp92sS&noteId=HEtgQAV2FL) saw a mismatch between deployment motivation and the construction, also requested constrained learning and asked whether tokens could reduce dimensional scaling. [The authors](https://openreview.net/forum?id=DQ8EGp92sS&noteId=qUf8ZDZ4en) argue a worst-case encoding lower bound for the general class, allowing prefactor improvements under symmetry but requiring more target structure to improve the exponent. After [an invitation](https://openreview.net/forum?id=DQ8EGp92sS&noteId=4G2D11p4bv), [Ujif](https://openreview.net/forum?id=DQ8EGp92sS&noteId=X0COMdhxD9) retained 2 because the construction omits adaptive attention. Uniform gathering does perform cross-token computation. [The final reply](https://openreview.net/forum?id=DQ8EGp92sS&noteId=ENM7XtkFNx) explains why its exact representation matters while conceding that extension.
+- [v4x1](https://openreview.net/forum?id=DQ8EGp92sS&noteId=6QGgqI0MFr) requested matched storage, unquantized references and rounded computation. [The experimental reply](https://openreview.net/forum?id=DQ8EGp92sS&noteId=9p0jqqmOj4) reports 609 violations in 1,068 one-dimensional settings for direct truncation and zero for contraction, but higher uniform error for contraction in 948 comparisons. For the quadratic target at 2,945 bits or less, the best scanned feasible direct model beats the best contracted one, 0.001383 vs 0.002133. In a separate three-token test, the contracted model’s error changes from 0.0876 to 0.0879 in FP16, yet the exact global Lipschitz constant of 0.9912 becomes a measured ratio of 1.0156 on at least one pair. That single pair disproves the runtime bound of one. A stronger contraction’s largest tested ratio of 0.9277 cannot certify it. [The reviewer](https://openreview.net/forum?id=DQ8EGp92sS&noteId=fCu9siIr82) retained 3 with concerns answered. [The authors](https://openreview.net/forum?id=DQ8EGp92sS&noteId=uWBx06AwtM) promised further detail.
+
+The [revision summary](https://openreview.net/forum?id=DQ8EGp92sS&noteId=a851ucuWWl) places constrained learning in a new Proposition 6.2 and the encoding discussion in Remark 5.5. These are reply-stage results absent from the archived manuscript. [The chair](https://openreview.net/forum?id=DQ8EGp92sS&noteId=u2EeP6Od5i) credits both the technical repair and the experiments while retaining the significance objections.
+
+## What travels to PTQ
+
+Test the property claimed, with the arithmetic that will run. Keep separate columns for approximation error, any violating pair and the mathematical guarantee. Include a simple method selected under the same storage cap and checked for feasibility afterward. This exposes the price of an advance guarantee and whether the gain survives arithmetic outside its proof.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [cxJN](https://openreview.net/forum?id=DQ8EGp92sS&noteId=hpsRAPjCSQ) | 70 | substantive | Maps the theorem to interpolation and conversion results and maintains a distinct novelty objection after the response. |
+| [v4x1](https://openreview.net/forum?id=DQ8EGp92sS&noteId=6QGgqI0MFr) | 70 | substantive | Asks for rounded arithmetic as well as equal storage and reconsiders after the reported violations. |
+| [Ujif](https://openreview.net/forum?id=DQ8EGp92sS&noteId=HEtgQAV2FL) | 60 | substantive | Separates a deployment motivation from the actual construction and asks how tokens might reduce scaling costs. |
+
+<!-- checked pages=1-32 reviews=all discussion=all -->

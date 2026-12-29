@@ -1,0 +1,23 @@
+{
+  "row": 138,
+  "id": "Q369",
+  "repo": "https://github.com/Cornell-RelaxML/qtip",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf",
+  "method": "QuIP# assigns a short block of weights to a vector in a table. QTIP represents a longer sequence of weights as a path through a trellis. At each position the decoder uses the current state and the next bits to recover a value and advance to another state. Many possible sequences share parts of the same path.\n\nTo encode the weights, the authors search the trellis for a path with low reconstruction error. For every state at the current position they keep the least costly route into it and record the preceding state. A final backward pass through these records recovers the sequence of choices. The decoder follows the stored choices going forward. The number of active states determines how many candidate histories the encoder must compare at a given position. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=1) · [pp. 3–6](https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=3) · [pp. 8–10](https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=8)\n\n**Released implementation.** QTIP’s [block LDL sweep](https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/algo/ldlq.py#L36-L67) corrects a tile using errors from columns already quantized to its right. The kernel path permutes the tile before trellis encoding, so its sequence order matters. The encoder runs [two searches](https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L283-L292), first on a circularly shifted sequence to choose the overlap bits, then on the original sequence with those bits constraining both ends of the [Viterbi path](https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L204-L259). The [packer](https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L294-L327) removes the redundant overlap and pads to a multiple of 16 bits. This gives the requested bit rate before word alignment without storing a separate starting state.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf",
+    "https://github.com/Cornell-RelaxML/qtip",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=3",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/file/6de2e84b8da47bb2eb5e2ac96c63d2b0-Paper-Conference.pdf#page=8",
+    "https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/algo/ldlq.py#L36-L67",
+    "https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L283-L292",
+    "https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L204-L259",
+    "https://github.com/Cornell-RelaxML/qtip/blob/e90c6688c8dfae326a3a81b5eb032db7c6680ec0/lib/codebook/bitshift.py#L294-L327"
+  ],
+  "revision": "e90c6688c8dfae326a3a81b5eb032db7c6680ec0",
+  "checkout": "ptq/codebases/git-clones/Cornell-RelaxML/qtip/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

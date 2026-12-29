@@ -1,0 +1,34 @@
+# PrivFusionNet: Mitigating Identity Re-Leakage in EEG–Eye Movement Fusion for Emotion Recognition
+Coverage | Paper: archived extracted text pp. 1–20 of 20 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 6 author responses, 3 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=OXbXgquphd) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=OXbXgquphd&noteId=3MmNH5FLrJ)
+
+## A representation can look private in isolation
+
+If a probe can barely identify a person from either input, what happens after combining both? The authors study EEG and eye movements. [Sections 3.3–3.4](https://openreview.net/pdf?id=OXbXgquphd#page=5) compare unprotected and separately suppressed representations under one fusion backbone. Their proposed model downweights low-rank interactions according to identity risk, attenuates a learned identity subspace and maps a normalized vector to one of 128 learned prototypes. A straight-through estimator, gradient reversal, task loss and code usage penalties train the system jointly. [Eqs. 39–41](https://openreview.net/pdf?id=OXbXgquphd#page=15) discourage subject-specific **soft** assignment frequencies. This is learned vector quantization within training, outside PTQ.
+
+[Table 1](https://openreview.net/pdf?id=OXbXgquphd#page=8) is the central result. On SEED-IV, separate suppression reduces identification from EEG to 4.90% and from eye features to 7.61%, yet the fused representation yields 28.30% against 25.33% before suppression. PrivFusionNet's released representation scores 7.57% against 6.67% uniform chance, while its intermediate EEG features score 55.00%. On SEED-V the final figure is 6.11% against 6.25% chance, with 81.95% from intermediate EEG. On [CL-Drive](https://openreview.net/pdf?id=OXbXgquphd#page=20) temporal blocks, identification drops from 35.74% to 13.94%, still well above 4.76% chance.
+
+The [protocols](https://openreview.net/pdf?id=OXbXgquphd#page=16) separate known subjects across sessions for identity testing and hold out individuals within sessions for emotion accuracy. The 84.23% and 88.30% in [Table 2](https://openreview.net/pdf?id=OXbXgquphd#page=9) therefore describe different splits and metrics from balanced accuracy of 71.49% and 66.35% alongside the privacy probe. [Pages 9–10](https://openreview.net/pdf?id=OXbXgquphd#page=9) disclose author use of LLMs for translation, editing and implementing four conventional baselines.
+
+## What changed in review
+
+- [2Se9](https://openreview.net/forum?id=OXbXgquphd&noteId=DEMvyAYTzh) asked for module additions as well as removals, rank and codebook size sensitivity, stronger probe controls, mechanistic evidence and the validation criterion. [Part one](https://openreview.net/forum?id=OXbXgquphd&noteId=GJiUFPdCp2) describes adding each module to fusion-level adversarial training and selecting hyperparameters on source data. [Part two](https://openreview.net/forum?id=OXbXgquphd&noteId=5zcDUEsLJu) specifies 13 training subjects and one validation subject before refitting all 14 for 80 epochs in one SEED-IV example. The notes leave the exact selection metric and sensitivity sweeps unclear. The authors concede that FPCB masking other effects is a possible explanation. The [reviewer follow-up](https://openreview.net/forum?id=OXbXgquphd&noteId=t4s26pIH2q) extends the paper's own logic to repeated releases. A single-window probe may miss information in code usage across windows. The [reply](https://openreview.net/forum?id=OXbXgquphd&noteId=pxqBJ6ggRA) cites the subject-conditional regularizer but provides no such measurement. Rating retained.
+- [8k1q](https://openreview.net/forum?id=OXbXgquphd&noteId=18ily8AoV9) asked whether concatenation alone reproduces the effect, which features are released, whether privacy transfers to new users, and how to interpret small margins over literature numbers. The [first reply](https://openreview.net/forum?id=OXbXgquphd&noteId=bT93owNkqz) reports adding alternative fusion and simpler baselines. The [second](https://openreview.net/forum?id=OXbXgquphd&noteId=TXxHbw803J) limits protection to the final output for participating subjects and disclaims statistical superiority to CMSLNet. Its roughly one-point gaps come from a fixed seed and published reference scores. [8k1q said they would raise their score](https://openreview.net/forum?id=OXbXgquphd&noteId=unAAnm3tf3), without giving a new number.
+- [W2c3](https://openreview.net/forum?id=OXbXgquphd&noteId=pZgm98Ve7N) called for a fusion-only gradient reversal baseline and stronger evidence for two modules. [Table 5](https://openreview.net/pdf?id=OXbXgquphd#page=18) shows SEED-IV identification rising by only 0.05 and 0.09 points when removing rank weighting or projection, versus 2.20 points without the codebook. The [authors](https://openreview.net/forum?id=OXbXgquphd&noteId=5N6OshY5bG) report adding single-module comparisons. Their expanded tables and the new Table 7 referred to by 2Se9 belong to a separate revision. The original contains Tables 1–6 and no numerical follow-up in the notes fills that gap.
+
+After a [discussion reminder](https://openreview.net/forum?id=OXbXgquphd&noteId=Dwv81QYWue), the [chair](https://openreview.net/forum?id=OXbXgquphd&noteId=UYPYapfSPM) valued the problem but cited incremental component design and insufficient evidence on repeated observations.
+
+## Textbook transfer
+
+Test the information surviving compression at the level of actual use. A one-window probe measures one observer and one sample size. The regularizer compares average soft assignments, whereas release uses hard nearest codes. In a controlled evaluation with consented data, vary the number of windows per evaluation unit and measure utility and leakage together. A fusion effect already present with simple concatenation would narrow the mechanism to joint exposure.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [2Se9](https://openreview.net/forum?id=OXbXgquphd&noteId=DEMvyAYTzh) | 80 | substantive | Uses the revised fusion control to derive an analogous repeated-release concern for the codebook. It remains an unmeasured possibility. |
+| [8k1q](https://openreview.net/forum?id=OXbXgquphd&noteId=18ily8AoV9) | 70 | substantive | Separates joint exposure from learned interaction and checks two incompatible generalization claims. The favorable follow-up does not identify which controls changed the assessment. |
+| [W2c3](https://openreview.net/forum?id=OXbXgquphd&noteId=pZgm98Ve7N) | 60 | substantive | Specifies the missing fusion-only adversary and quantifies tiny leave-one-out changes. No follow-up assesses the added controls. |
+
+<!-- checked pages=1-20 reviews=all discussion=all -->

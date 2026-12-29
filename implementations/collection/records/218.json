@@ -1,0 +1,20 @@
+{
+  "row": 218,
+  "id": "Q234",
+  "repo": "https://github.com/wmz-max/S-Quant",
+  "revision": "5b834b0725640bf145c26e451e9b540bc9b36407",
+  "checkout": "ptq/codebases/collection/wmz-max/S-Quant/5b834b0725640bf145c26e451e9b540bc9b36407",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lw/wang26lw.pdf#page=1",
+  "method": "S-Quant stores a recipe for reconstructing each block of a language model’s weights. A short seed initializes a linear feedback shift register, a circuit that generates a reproducible stream of bits. The decoder uses those bits to generate several basis matrices and combines them with coefficients specific to the block. Only the seed and coefficients need to be read for that reconstruction.\n\nThe encoder starts with two basis matrices and tries candidate seeds. For each seed it solves a least-squares problem for the coefficients, then measures the fraction of the original block’s squared magnitude explained by the reconstruction. If the best candidate falls below a threshold, the search repeats with one more basis matrix. Consecutive blocks share a scale when their coefficients are rounded to eight-bit integers. [Manuscript, pp. 1–8](https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lw/wang26lw.pdf#page=1)\n\n**Released implementation.** `Compressor._best` processes candidate seeds in chunks. For each block it projects onto each seed’s basis, reconstructs the block, and retains the smallest squared error and its coefficient vector. The CPU and torch paths implement the same comparison. Chunking changes search memory, whereas the list of candidate seeds changes the model class. [squant/codec.py, lines 104–133](https://github.com/wmz-max/S-Quant/blob/5b834b0725640bf145c26e451e9b540bc9b36407/squant/codec.py#L104-L133)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lw/wang26lw.pdf",
+    "data/quant_conferences/234.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/wmz-max/S-Quant",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lw/wang26lw.pdf#page=1",
+    "https://github.com/wmz-max/S-Quant/blob/5b834b0725640bf145c26e451e9b540bc9b36407/squant/codec.py#L104-L133"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

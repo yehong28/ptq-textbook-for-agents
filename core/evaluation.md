@@ -4,6 +4,8 @@ On the same n prompts, let L count correct answers lost and G count errors repai
 
 **First check.** Pair predictions by stable item ID and preserve the raw outputs. Resample independent problems with both models together. Keep variants or repeated generations from one problem in one cluster. Report failures and missing pairs before interpreting a small difference.
 
+**In the code.** Check the first scored target ID. The [IntactKV perplexity path](../implementations/traces/IntactKV.md) omits the prediction immediately following BOS. Compare identical sets of positions before interpreting a change in average loss.
+
 ## Evidence
 
 - [Accuracy Is Not All You Need, §2, Flips](https://arxiv.org/abs/2407.09141v1) — Correctness flips count both newly correct and newly wrong answers while excluding changes between two wrong answers.

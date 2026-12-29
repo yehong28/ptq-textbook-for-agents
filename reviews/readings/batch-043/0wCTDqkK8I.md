@@ -1,0 +1,39 @@
+# Quantization with Purpose: Loss-Aware Bit Allocation for Gradient Compression
+Coverage | Paper: archived extracted text pp. 1–21 of 21 including appendices. Figure images and separate revisions excluded | Reviews: 4/4 | Discussion: all archived notes including 11 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=0wCTDqkK8I) · ICLR 2026 · [Rejected](https://openreview.net/forum?id=0wCTDqkK8I&noteId=8xYm93YmBE)
+
+## Which part of allocation does the work?
+
+This is communication compression during training. [Equations 1–4](https://openreview.net/pdf?id=0wCTDqkK8I#page=3) define loss-aware distortion (LAD) by substituting a quantized gradient in one layer, taking a hypothetical step and comparing loss with an uncompressed step from the same state over sampled batches. The authors sum those differences, price each bit by a common multiplier and search by bisection. [Algorithm 1](https://openreview.net/pdf?id=0wCTDqkK8I#page=6) exposes the expensive part. Each refresh first fills a table of losses for every layer and bit option. The later linear scan for a fixed multiplier presupposes this table. A cosine threshold on the vector of layer gradient norms and an optional minimum interval gate refreshes.
+
+The revealing comparison is [Table 3](https://openreview.net/pdf?id=0wCTDqkK8I#page=16). At a two-bit average on ResNet-18, changing MSE to LAD gives 87.13 → 88.09 for greedy and 87.24 → 88.39 for Lagrangian allocation. Changing solver with LAD fixed gives only 0.30 point. At three bits that last difference is 0.16. The 11-point comparison to uniform combines several effects. [Tables 1–2](https://openreview.net/pdf?id=0wCTDqkK8I#page=7) also mix a full CIFAR run with three ViT windows, the latter two starting from FP32 checkpoints per [Section 3.1](https://openreview.net/pdf?id=0wCTDqkK8I#page=8). Three-bit PTB improves from 639.94 to 388.08 perplexity, still far from 82.32.
+
+## What each review recovered
+
+[GMhX](https://openreview.net/forum?id=0wCTDqkK8I&noteId=q9KxBlbT0G) asks whether the counterfactual starts from the already compressed trajectory, how to estimate LAD cheaply and when one-step additivity implies convergence. [The state clarification](https://openreview.net/forum?id=0wCTDqkK8I&noteId=oBRDu42FBQ) correctly conditions both alternatives on the same current model. [The authors' summary](https://openreview.net/forum?id=0wCTDqkK8I&noteId=rqx1yw9tpV) points to C.3 for this argument, but [C.3](https://openreview.net/pdf?id=0wCTDqkK8I#page=19) actually concerns a relative surrogate-error bound. [The convergence reply](https://openreview.net/forum?id=0wCTDqkK8I&noteId=DfZWVgatnd) maps to [Theorem 3](https://openreview.net/pdf?id=0wCTDqkK8I#page=18), a noisy SGD bound under unbiasedness using a worst-case variance factor. It could apply to other allocations too. It gives no comparative rate advantage or general AdamW guarantee.
+
+[The proposed cheap estimator](https://openreview.net/forum?id=0wCTDqkK8I&noteId=ROvvyKX2AC) replaces the gradient at the hypothetical updated weights with the current one. Its reported rank correlation to exact LAD reaches 0.9906 at epoch 40 and 0.8886 at epoch 100, versus MSE's 0.9433 and 0.7717. No full training result establishes the same gains using that proxy. [The interaction reply](https://openreview.net/forum?id=0wCTDqkK8I&noteId=QI4lgpE8eS) relies on small relative higher-order terms. Disjoint layer supports ensure orthogonality and simplify the elementwise moment updates in [Appendix A](https://openreview.net/pdf?id=0wCTDqkK8I#page=14). They imply neither stochastic independence nor zero cross-layer Hessian terms. [Equation 53](https://openreview.net/pdf?id=0wCTDqkK8I#page=19) even makes curvature the leading expected term for unbiased noise, where the linear contribution averages to zero.
+
+[i23A](https://openreview.net/forum?id=0wCTDqkK8I&noteId=46Ygl2myuG) asks about high-curvature regions, stability, terminal performance, presentation and whether small gains pay. [The organizational and cost response](https://openreview.net/forum?id=0wCTDqkK8I&noteId=K1xOMyJJEW) proposes averaging more batches for noisy applications without pricing them. [The theory reply](https://openreview.net/forum?id=0wCTDqkK8I&noteId=Y17Ry59O8F) concedes the terminal link is unproved. A small error norm or learning rate cannot bound the ratio to an arbitrarily small directional derivative. The cited metric ablation covers one architecture.
+
+[g5RR](https://openreview.net/forum?id=0wCTDqkK8I&noteId=VAdrcBvKJ5) favors the framework but flags threshold tuning and scale. [The answer](https://openreview.net/forum?id=0wCTDqkK8I&noteId=ovEhQuGvfm) cites robust accuracy, yet [Table 4](https://openreview.net/pdf?id=0wCTDqkK8I#page=16) shows 59 to 373 refreshes as the threshold moves from 0.92 to 0.98 at minimum interval 20. The 91-event operating point gives 88.32. The headline 88.39 belongs to 416 events.
+
+[xQTq](https://openreview.net/forum?id=0wCTDqkK8I&noteId=7E4NGBn0h8) requests larger models, real costs, observed allocations, Kimad and recovery at a usable perplexity. [The scope reply](https://openreview.net/forum?id=0wCTDqkK8I&noteId=uH56BWAPwB) narrows the task to gradients, leaving actual optimizer-state savings unmeasured. [The comparison](https://openreview.net/forum?id=0wCTDqkK8I&noteId=mqDlY2YYuz) reports reimplemented Kimad at 87.22 and no larger-model runs. [The timing and recovery reply](https://openreview.net/forum?id=0wCTDqkK8I&noteId=tkU7gibNHN) gives 1.6–1.8 ms per trigger check, about 89 perplexity at four bits and about 82 at five or more with 50 batches for LAD. [Table 5](https://openreview.net/pdf?id=0wCTDqkK8I#page=20) measures variation in the spread of bits. Two layers can swap widths repeatedly with unchanged spread. Actual reassignment counts would answer a different question.
+
+## What to keep and correct
+
+[The chair](https://openreview.net/forum?id=0wCTDqkK8I&noteId=9oIC2zrtLh) finds trigger timing insufficient without full loss-table and search costs, wall time and memory. The same objection applies to offline PTQ when comparing calibration budgets. Measure time to matched quality and separate monitoring, table construction, solving and communication.
+
+A further correction follows directly from [Equation 13](https://openreview.net/pdf?id=0wCTDqkK8I#page=5). For one unit-size layer with widths 1, 2, 3 and distortions 4, 3, 0, a budget of two makes width two optimal. To beat width one under a linear price requires λ ≤ 1, while beating three requires λ ≥ 3. Bisection can skip the optimum even with exact additive distortion. Compare against exact discrete optimization on small instances, then measure how often full joint loss reverses the surrogate's ranking. These are two independent sources of error.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [GMhX](https://openreview.net/forum?id=0wCTDqkK8I&noteId=q9KxBlbT0G) | 60 | substantive | Asks which trajectory defines the reference and demands an estimator and convergence analysis. Leaves the discrete relaxation unexamined. |
+| [i23A](https://openreview.net/forum?id=0wCTDqkK8I&noteId=46Ygl2myuG) | 50 | mixed | Questions the Hessian truncation and final-quality link. Treats perplexity changes as small accuracy differences and proposes settings far from the experiments. |
+| [g5RR](https://openreview.net/forum?id=0wCTDqkK8I&noteId=VAdrcBvKJ5) | 50 | mixed | Identifies scaling and fixed thresholds, but accepts optimality and low overhead without testing either. |
+| [xQTq](https://openreview.net/forum?id=0wCTDqkK8I&noteId=7E4NGBn0h8) | 70 | substantive | Names a closely matched allocation comparator and demands timing by stage and a bitrate at usable perplexity. Initially conflates gradient and weight compression. |
+
+<!-- checked pages=1-21 reviews=all discussion=all -->

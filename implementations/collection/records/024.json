@@ -1,0 +1,21 @@
+{
+  "row": 24,
+  "id": "GYZUysAiKG",
+  "repo": "https://github.com/MOFA-LAB/weight-averaging-for-ptq",
+  "revision": "159bcbc809b2c2566983dc1d0e15d0a2a5876923",
+  "checkout": "ptq/codebases/git-clones/MOFA-LAB/weight-averaging-for-ptq/159bcbc809b2c2566983dc1d0e15d0a2a5876923",
+  "status": "local-code",
+  "evidence": "https://github.com/MOFA-LAB/weight-averaging-for-ptq",
+  "method": "The study changes the checkpoint handed to a post-training quantizer. It models late pretraining weights as a moving mean plus fluctuations. An average of several checkpoints suppresses fluctuations, but older checkpoints also pull the result back along the training trajectory. The authors quantify this lag by the weighted mean age of the checkpoints. Under their noise model, the sum of squared averaging coefficients determines how much variance remains.\n\nLag–Noise Trade-off Weight Averaging (LNWA) minimizes this variance factor plus a coefficient λ times squared mean age. The averaging weights are nonnegative and sum to one. At λ equal to zero every saved checkpoint contributes equally. Increasing λ favors recent checkpoints, with coefficients decreasing linearly with age until they reach zero. The authors first average the full-precision weights, then quantize the resulting model. Their simplified reconstruction model predicts that reducing fluctuations becomes more valuable at low precision. [Manuscript](https://openreview.net/pdf?id=GYZUysAiKG#page=4)\n\n**Implementation.** The offline endpoint builder checks snapshot compatibility and accumulates each canonical floating-point tensor once in FP32 with its scheduled weight. Tied tensor names are skipped through an alias map. Nonfloating buffers come from the latest snapshot, so averaging a sequence of whole serialized state dictionaries would implement a different model. [Source lines](https://github.com/MOFA-LAB/weight-averaging-for-ptq/blob/159bcbc809b2c2566983dc1d0e15d0a2a5876923/tools/build_weighted_endpoints.py#L287-L317)",
+  "sources": [
+    "https://openreview.net/pdf?id=GYZUysAiKG#page=4",
+    "https://openreview.net/pdf?id=GYZUysAiKG",
+    "https://github.com/MOFA-LAB/weight-averaging-for-ptq",
+    "https://github.com/MOFA-LAB/weight-averaging-for-ptq/blob/159bcbc809b2c2566983dc1d0e15d0a2a5876923/tools/build_weighted_endpoints.py#L287-L317",
+    "https://github.com/MOFA-LAB/weight-averaging-for-ptq/blob/159bcbc809b2c2566983dc1d0e15d0a2a5876923/tools/build_weighted_endpoints.py#L185-L187",
+    "https://github.com/MOFA-LAB/weight-averaging-for-ptq/blob/159bcbc809b2c2566983dc1d0e15d0a2a5876923/tools/build_weighted_endpoints.py#L207-L247",
+    "https://github.com/MOFA-LAB/weight-averaging-for-ptq/blob/159bcbc809b2c2566983dc1d0e15d0a2a5876923/tools/build_weighted_endpoints.py#L287-L324"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/001-024.jsonl"
+}

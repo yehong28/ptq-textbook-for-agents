@@ -1,0 +1,18 @@
+{
+  "row": 119,
+  "id": "Q073",
+  "repo": "https://github.com/SqueezeAILab/SqueezeLLM",
+  "revision": "a5fd71f353bf569feb7b55737c1c1493e78e8f31",
+  "checkout": "ptq/codebases/SqueezeLLM",
+  "status": "local-code",
+  "evidence": "https://github.com/SqueezeAILab/SqueezeLLM/blob/a5fd71f353bf569feb7b55737c1c1493e78e8f31/README.md",
+  "method": "SqueezeLLM fits a nonuniform scalar codebook for each output row, weighting rounding errors by a sensitivity estimate. It separately preserves selected outliers, so deployed matrix multiplication combines a dense centroid lookup with a sparse correction. The index bit width alone omits centroid and exception storage. [Manuscript, pp. 3–6](https://raw.githubusercontent.com/mlresearch/v235/main/assets/kim24f/kim24f.pdf#page=3).\n\n`nuq.py` builds a clustering job for each row and substitutes equal sample weights when the sensitivity weights are all zero. It collects the returned centers and membership labels in row order and serializes the resulting per-layer table. Supplied importance scores affect which centroids are fitted, independently of how indices are packed for inference. [Implementation](https://github.com/SqueezeAILab/SqueezeLLM/blob/a5fd71f353bf569feb7b55737c1c1493e78e8f31/quantization/nuq.py#L159-L196).",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kim24f/kim24f.pdf#page=3",
+    "https://github.com/SqueezeAILab/SqueezeLLM/blob/a5fd71f353bf569feb7b55737c1c1493e78e8f31/quantization/nuq.py#L159-L196",
+    "https://github.com/SqueezeAILab/SqueezeLLM",
+    "data/quant_conferences/073.txt"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/097-120.jsonl"
+}

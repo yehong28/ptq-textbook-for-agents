@@ -1,0 +1,25 @@
+{
+  "row": 229,
+  "id": "ZadnlOHsHv",
+  "repo": "https://github.com/Xingrun-Xing2/SpikeLLM",
+  "revision": "2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891",
+  "checkout": "ptq/codebases/git-clones/Xingrun-Xing2/SpikeLLM/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 1: https://openreview.net/pdf?id=ZadnlOHsHv#page=1",
+  "method": "An integrate-and-fire neuron accumulates input, emits a binary spike when it reaches a threshold and subtracts that threshold from its state. SpikeLLM’s Generalized Integrate-and-Fire neuron combines the spike count from several such steps into one low-bit value. In the authors’ example, two steps with 16 levels each replace a sequence of 32 binary steps. The counts can be processed with low-bit matrix multiplication or expanded back into binary events.\n\nOptimal Brain Spiking allocates extra steps selectively. Calibration assigns each channel an average saliency score. For activations the authors multiply each input element by the corresponding element of the layer output projected back through the transposed weights. For weights they use squared weight magnitude and the diagonal of an inverse activation Hessian. The OmniQuant implementation estimates weight saliency from embedding-layer features to stabilize the inverse.\n\nThe authors store the resulting channel masks. In the weight-only variant, a selected weight channel receives several steps while its corresponding activation channel is copied across those steps. Other channels use a single step. A complementary version expands salient activation and cache channels instead. [pp. 4–7](https://openreview.net/pdf?id=ZadnlOHsHv#page=4) · [p. 16](https://openreview.net/pdf?id=ZadnlOHsHv#page=16)\n\n**Released implementation.** `QuantLlamaDecoderLayer.set_quant_state` propagates weight and activation switches independently to spiking linear and matrix-product modules. During temporary reconstruction the layer applies matching scale and shift changes at normalization/QKV, normalization/MLP and value/output boundaries. The Q/K pair has its own smoothing scale, preserving the paired attention interface before the quantized block is tested. [models/spike_llama_layer.py, lines 269–308](https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/models/spike_llama_layer.py#L269-L308)",
+  "sources": [
+    "https://openreview.net/pdf?id=ZadnlOHsHv",
+    "tmp/ptq_papers/ZadnlOHsHv.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/Xingrun-Xing2/SpikeLLM",
+    "https://openreview.net/pdf?id=ZadnlOHsHv#page=1",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/models/spike_llama_layer.py#L269-L308",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/arun.sh#L4-L17",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/spike_driven_quant/quantizer.py#L46-L60",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/spike_driven_quant/spike_linear.py#L52-L87",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/spike_driven_quant/spike_linear.py#L106-L113",
+    "https://github.com/Xingrun-Xing2/SpikeLLM/blob/2acef4e503a8fd6cfc3e0fd9dd78a2bf58bea891/spike_driven_quant/spike_linear.py#L136-L156"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

@@ -1,0 +1,21 @@
+{
+  "row": 40,
+  "id": "Q486",
+  "repo": "https://github.com/SNU-ARC/DP-LLM",
+  "revision": "ad7b8964bc69777311c69e4ed44fb1733f9d66c8",
+  "checkout": "ptq/codebases/git-clones/SNU-ARC/DP-LLM/ad7b8964bc69777311c69e4ed44fb1733f9d66c8",
+  "status": "local-code",
+  "evidence": "https://github.com/SNU-ARC/DP-LLM",
+  "method": "DP-LLM separates the maximum weight precision available in memory from the precision used for a particular token. An integer program chooses each layer’s maximum under the storage budget. Its cost estimate weights squared quantization errors by diagonal Fisher information estimated from squared calibration gradients. The authors then fit one real-valued average precision per layer while holding quantized weights fixed. During fitting, a layer targeting 3.2 bits returns 80% of its three-bit output plus 20% of its four-bit output. The loss penalizes deviations of the parameter-weighted average precision from the requested target.\n\nFor each calibration input, the authors measure the norm of the difference between the two candidate outputs. The 3.2-bit layer takes the 80th percentile of that distribution as its threshold. During decoding, inputs above the threshold receive four-bit weights, and those below receive three. Only one output is required at runtime. [Manuscript](https://proceedings.neurips.cc/paper_files/paper/2025/file/d56b84c063265da949fe0feb815dcce8-Paper-Conference.pdf#page=4)\n\n**Implementation.** `DPLLM_Linear.forward` estimates error from either an affine function of the input norm or the norm after a projection and compares it with `est_T`. Single-token decode selects one kernel and precision. The perplexity prefill path computes both candidate products and picks outputs by token, while the downstream-task prefill path always uses `maxmem`. These paths have different computational costs. [Source lines](https://github.com/SNU-ARC/DP-LLM/blob/ad7b8964bc69777311c69e4ed44fb1733f9d66c8/any_precision/modules/DPLLM_Linear.py#L76-L123)",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/d56b84c063265da949fe0feb815dcce8-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/d56b84c063265da949fe0feb815dcce8-Paper-Conference.pdf",
+    "https://github.com/SNU-ARC/DP-LLM",
+    "https://github.com/SNU-ARC/DP-LLM/blob/ad7b8964bc69777311c69e4ed44fb1733f9d66c8/any_precision/modules/DPLLM_Linear.py#L76-L123",
+    "https://github.com/SNU-ARC/DP-LLM/blob/ad7b8964bc69777311c69e4ed44fb1733f9d66c8/3_save_estimator.py#L139-L151",
+    "https://github.com/SNU-ARC/DP-LLM/blob/ad7b8964bc69777311c69e4ed44fb1733f9d66c8/4_save_th.py#L66-L89",
+    "https://github.com/SNU-ARC/DP-LLM/blob/ad7b8964bc69777311c69e4ed44fb1733f9d66c8/any_precision/modules/DPLLM_Linear.py#L76-L121"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/025-042.jsonl"
+}

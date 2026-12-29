@@ -1,0 +1,25 @@
+{
+  "row": 235,
+  "id": "Q156",
+  "repo": "https://github.com/KingdalfGoodman/BPDQ",
+  "revision": "0e1c940ad9cbcfebd70b331cd84745faba522184",
+  "checkout": "ptq/codebases/git-clones/KingdalfGoodman/BPDQ/0e1c940ad9cbcfebd70b331cd84745faba522184",
+  "status": "local-code",
+  "evidence": "Repository attribution: https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/README.md",
+  "method": "In ordinary two-bit encoding, the two binary digits contribute in a fixed ratio of two to one. This constrains the four levels to equal spacing. BPDQ stores a separate coefficient for each bit position in a group. It can then adjust the spacing between levels by changing the coefficients as well as choosing a code for each weight.\n\nWhen a group is complete, the algorithm solves for its coefficients separately in each output row. The weights represented by the new coefficients can differ from those used while selecting the bits. The authors take the difference between the two reconstructions and propagate that additional change so that subsequent groups receive the error relative to the final grid. [Manuscript, pp. 1, 5–6](https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26bt/chen26bt.pdf#page=1)\n\n**Released implementation.** `run_one_quant` passes a `QuantizeConfig` to a patched `GPTQModel`, calibrates it at batch size one, records elapsed time and allocator peaks, then saves the model. It labels the run as BPDQ only when both the method enum and the BPDQ subconfiguration are set. The wrapper delegates bit-plane fitting to the patched backend, so this trace establishes how the experiment selects and exports the method. [bpdq_work_flow_git.py, lines 174–227](https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq_work_flow_git.py#L174-L227)",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/chen26bt/chen26bt.pdf",
+    "data/quant_conferences/156.txt",
+    "data/quant_conferences/analysis.jsonl",
+    "https://github.com/KingdalfGoodman/BPDQ",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/README.md",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq_work_flow_git.py#L174-L227",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq.patch#L2936-L2957",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq.patch#L2965-L2982",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq.patch#L2987-L3011",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq.patch#L3013-L3025",
+    "https://github.com/KingdalfGoodman/BPDQ/blob/0e1c940ad9cbcfebd70b331cd84745faba522184/bpdq.patch#L3165-L3185"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/217-235.jsonl"
+}

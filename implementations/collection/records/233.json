@@ -1,0 +1,15 @@
+{
+  "row": 233,
+  "id": "Q211",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "A token-dependent router assigns a probability to running each transformer layer. D-LLM and QTALE can skip layers when the probability falls below a threshold. QTALE adds an entropy term during training to encourage the router to explore different execution paths. Changing the threshold after training adjusts the fraction of layers that run. The authors use AWQ with groups of 128 for the three-bit and four-bit weight comparisons.\n\nEach routing decision has two logits, one for bypass and one for execution. Training computes the entropy of their soft probabilities and averages it over layers. The paper tracks how often added Gumbel noise reverses the decision. For inference it searches thresholds above zero and up to 0.5 on calibration data, first over a coarse grid and then around the best candidate. [Manuscript, pp. 1, 4–7, 13](https://raw.githubusercontent.com/mlresearch/v306/main/assets/noh26a/noh26a.pdf#page=1)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/noh26a/noh26a.pdf",
+    "data/quant_conferences/211.txt",
+    "data/quant_conferences/analysis.jsonl"
+  ]
+}

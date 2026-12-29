@@ -1,0 +1,15 @@
+{
+  "row": 269,
+  "id": "MjSR1GFfKw",
+  "repo": "",
+  "revision": "",
+  "checkout": "",
+  "status": "no-repo-verified",
+  "evidence": "Manuscript and editorial reading linked above. No author GitHub repository verified from the inspected manuscript and repository searches.",
+  "method": "In retrieval-augmented generation, many requests can refer to the same chunks in different orders. OneBaseKV processes each chunk once and stores an immutable four-bit cache. Affine quantization groups keys along the sequence and values across head coordinates. At placement time, the system adjusts a key’s rotary position by the difference between its local and requested positions. Requests can then reference the same stored chunk.\n\nThe question following the documents supplies probe tokens. At selected relative layer depths, OneBaseKV averages their attention to each document position over the query heads sharing each cache head, then over cache heads, layers and probe tokens. It recomputes the highest-scoring positions in causal order, layer by layer. The request owns a four-bit replacement for each selected position and a bitmap that hides the corresponding shared entry.\n\nDuring decoding the untouched base positions, private replacements and BF16 stream of other prompt tokens and generated history each contribute a local maximum logit, exponential sum and weighted value sum. Rescaling all sums to the largest maximum gives a single softmax across the disjoint positions. Only the BF16 stream grows during generation. [pp. 3–5](https://openreview.net/pdf?id=MjSR1GFfKw#page=3)\n\nThe implementation evidence for this entry comes from the manuscript. An author-released GitHub implementation could not be verified.",
+  "sources": [
+    "https://openreview.net/pdf?id=MjSR1GFfKw",
+    "tmp/ptq_papers/MjSR1GFfKw.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl"
+  ]
+}

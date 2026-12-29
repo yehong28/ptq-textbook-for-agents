@@ -1,0 +1,34 @@
+# EVERY BYTE MUST RANK — A RETRIEVAL-AWARE CODEC FOR FROZEN MULTIMODAL EMBEDDINGS
+
+Coverage | Paper: pp. 1–12, all extracted text including references. The separate submitted supplement discussed on pp. 4 and 8–9 is absent from this extract. Revision appendices cited in replies are also unavailable | Reviews: 4/4 | Discussion: 17/17 archived responses and comments, chair report and decision
+
+[ICLR 2027 manuscript · eScfcPjl2U](https://openreview.net/pdf?id=eScfcPjl2U) · [Reject](https://openreview.net/forum?id=eScfcPjl2U&noteId=oaOdNkk3j1)
+
+## What bought the last byte?
+
+[Equations 2–5](https://openreview.net/pdf?id=eScfcPjl2U#page=5) train a residual adapter shared across query and candidate vectors. Only candidates undergo fixed optimized product quantization (OPQ). Queries score reconstructed candidates by negative squared distance, retaining the reconstructed norm. [Equations 6–9](https://openreview.net/pdf?id=eScfcPjl2U#page=6) use hard assignments with soft derivatives and task-conditioned Gaussian mixtures on centroid coordinates to penalize index cost. [Equations 10–14](https://openreview.net/pdf?id=eScfcPjl2U#page=7) train with normalized cosine prefixes and store blocks of 256 tuples using rANS or raw fallback. All [30 streams](https://openreview.net/pdf?id=eScfcPjl2U#page=9) round-trip the indices exactly. Loss enters before entropy coding.
+
+[Figures 3–4](https://openreview.net/pdf?id=eScfcPjl2U#page=8) report about 125 bytes versus 8,192 bytes for frozen FP32 at near-equal mean NDCG@10. This combines a large known effect, a modest retrieval increment and a small rate improvement. Each requires its own counterfactual.
+
+## Four different audits
+
+* [hb6t](https://openreview.net/forum?id=eScfcPjl2U&noteId=tMoYJF5THZ) did the arithmetic. [Fixed-width OPQ](https://openreview.net/forum?id=eScfcPjl2U&noteId=A2DTEODksB) already gives 64× at 128 one-byte indices. [Keeping the learned adapter on both sides](https://openreview.net/forum?id=eScfcPjl2U&noteId=Hd6CXGNQIy) changes Qwen’s apparent retention from 99.6% of frozen FP32 to 97.9% of adapted FP32, with material losses on VDR-en and WebQA. [Physical FP16 or BF16](https://openreview.net/forum?id=eScfcPjl2U&noteId=d47pKA9QEO) approximately halves the nominal ratio. [A zero-rate-weight comparison](https://openreview.net/forum?id=eScfcPjl2U&noteId=Y9KRkqBuHQ) refits a separate identical coder type on both sources. Removing rate training increases serialized length by just 0.106–0.226% on the six means. Marginal index entropy also rises in 8,224 of 8,960 task–subspace comparisons.
+* That reviewer’s [accounting question](https://openreview.net/forum?id=eScfcPjl2U&noteId=64cs0khcT6) also reveals the main hyperstream is empty. The 16-bit cumulative probabilities occupy int32 arrays of 132,096 bytes per task. Against raw indices, the projected break-even size ranges from about 28,900 to 81,900 vectors on the two reported collections. [Serving WebQA](https://openreview.net/forum?id=eScfcPjl2U&noteId=Fs5Qf7h7Rs) on H20 takes about 6.8 seconds to prepare, versus 0.3 seconds with raw indices. Roughly 10 ms search from precomputed queries uses a 3.092 GB reconstructed **FP32** matrix.
+* [gk5A](https://openreview.net/forum?id=eScfcPjl2U&noteId=JqE6JnuvPD) asked what JPQ meant, what data were available and why a geometric coder was needed. [The adaptation](https://openreview.net/forum?id=eScfcPjl2U&noteId=UFteYQcLny) trains query MLP and centroids with assignments fixed, matching batches and 6,808 updates while foregoing native hard-negative mining. [Splits and uncertainty](https://openreview.net/forum?id=eScfcPjl2U&noteId=cEIejwp4f7) describe training-only fitting and positive paired query intervals in all six settings. These do not cover retraining variance. [Empirical tables](https://openreview.net/forum?id=eScfcPjl2U&noteId=zpbv4dCjGu) save a further 0.117–0.407% on fixed indices. [The supervised control](https://openreview.net/forum?id=eScfcPjl2U&noteId=4WU9KHTHxo) shows a more interesting contribution on Seed VDR-en. Both start near 0.8263 after adaptation, yet ordinary training loses 0.0156 through OPQ and codec training only 0.0027. Seed FIQA shows a much smaller difference after OPQ.
+* [oeQ1](https://openreview.net/forum?id=eScfcPjl2U&noteId=fOcsdCsbt2) requested matched scoring and costs before [assigning gains to the adapter](https://openreview.net/forum?id=eScfcPjl2U&noteId=661n7QzHgW). [Matched M128](https://openreview.net/forum?id=eScfcPjl2U&noteId=53sPlL8Utg) favors EmbedCodec on quality while complete Qwen storage **increases** from 119.7 to 156.2 MB against JPQ-style. The apparent halving uses a different width and training budget.
+* [DnTF](https://openreview.net/forum?id=eScfcPjl2U&noteId=k2OhQBkOlb) separated [rate and adaptation](https://openreview.net/forum?id=eScfcPjl2U&noteId=2AlNEtxeEo) and suggested training with deployment scoring. [The crossed test](https://openreview.net/forum?id=eScfcPjl2U&noteId=HlDIrgNMfp) finds that matching the loss barely changes Qwen and lowers Seed mean by 0.0076. A discrepancy between surrogate and metric can be useful.
+
+## Verdict and transfer
+
+After [two](https://openreview.net/forum?id=eScfcPjl2U&noteId=QuCZIXoazO) [reminders](https://openreview.net/forum?id=eScfcPjl2U&noteId=LP3VV3LRie) and [extensive replies](https://openreview.net/forum?id=eScfcPjl2U&noteId=ZV0zO6Dwl1), the [chair](https://openreview.net/forum?id=eScfcPjl2U&noteId=pKBiWz1UjU) cites readability alone. No reviewer follow-up is archived. The rejection cannot establish that the new controls failed. For PTQ, report the cost curve against the strongest *same-width* baseline, the effect on the same adapted model, and the marginal bytes saved by each additional technique. Keep package size, startup cost and peak working memory separate.
+
+## Reviewer evidence
+
+| Reviewer | Human-led estimate (%) | Value | Evidence and limits |
+|---|---:|---|---|
+| [Reviewer DnTF](https://openreview.net/forum?id=eScfcPjl2U&noteId=k2OhQBkOlb) | 60 | substantive | Identifies the cosine versus distance mismatch and proposes changing training itself. No reassessment of the resulting crossed test. |
+| [Reviewer oeQ1](https://openreview.net/forum?id=eScfcPjl2U&noteId=fOcsdCsbt2) | 50 | mixed | Correctly distinguishes incremental savings from total compression. Leaves several matching choices to the authors. |
+| [Reviewer hb6t](https://openreview.net/forum?id=eScfcPjl2U&noteId=tMoYJF5THZ) | 70 | substantive | Recomputes the 64× ratio, estimates table break-even and requests a no-rate retrain. Estimates table bytes from precision alone, missing actual array storage. |
+| [Reviewer gk5A](https://openreview.net/forum?id=eScfcPjl2U&noteId=JqE6JnuvPD) | 70 | substantive | Notices JPQ naming differences across figures and traces assignment, negative sampling and supervision. Cannot establish results for the original JPQ design. |
+
+<!-- checked pages=1-12 reviews=all discussion=all -->

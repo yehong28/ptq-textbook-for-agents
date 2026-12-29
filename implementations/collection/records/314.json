@@ -1,0 +1,20 @@
+{
+  "row": 314,
+  "id": "Sswng2ToR4",
+  "repo": "https://github.com/OPTML-Group/Unlearn_Optimizer",
+  "evidence": "https://openreview.net/pdf?id=Sswng2ToR4",
+  "method": "Lang and colleagues vary how an optimizer computes the unlearning update while keeping the loss family fixed. Gradient Difference combines ascent on forgotten examples with descent on retained examples. Negative Preference Optimization (NPO) instead treats the forget examples as negative responses. In either case, signAdam reduces the Adam update direction to the sign of each coordinate. This compression happens during optimization, before the separate step that quantizes the finished model’s weights.\n\nThe authors also estimate a descent direction from loss evaluations. They sample unit vectors and evaluate the objective at equal distances on either side of the current parameters along each vector. Averaging these finite differences weighted by direction estimates the gradient of a randomly smoothed objective. They use AdaZO to control the variance of these zeroth-order estimates. Their hybrid optimizer starts with a block of ordinary Adam updates, hands the resulting parameters to AdaZO for an equally long block, and repeats, ending with AdaZO. [pp. 4–8](https://openreview.net/pdf?id=Sswng2ToR4#page=4)\n\n**Released implementation.** The [optimizer selector](https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/baselines/baselines/iterative.py#L66-L94) chooses SignAdam through the loss name. Its [update](https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/baselines/baselines/custom_optim.py#L57-L74) takes the sign after dividing the first moment by a positive denominator, then applies the first-moment bias correction outside the sign. For finite inputs this preserves the direction of the first moment while the scalar step length still varies with the iteration. The [evaluation code](https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/eval.py#L72-L115) reports separate knowledge scores for retained and forgotten data and expresses privacy leakage as a percentage deviation from the retraining baseline. These scores measure different outcomes and cannot be compared as raw percentages of retained knowledge.",
+  "sources": [
+    "https://openreview.net/pdf?id=Sswng2ToR4",
+    "https://github.com/OPTML-Group/Unlearn_Optimizer",
+    "https://openreview.net/pdf?id=Sswng2ToR4#page=4",
+    "https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/baselines/baselines/iterative.py#L66-L94",
+    "https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/baselines/baselines/custom_optim.py#L57-L74",
+    "https://github.com/OPTML-Group/Unlearn_Optimizer/blob/933dda79b758104db22e5db8270ffd81b6dd316c/code/eval.py#L72-L115"
+  ],
+  "revision": "933dda79b758104db22e5db8270ffd81b6dd316c",
+  "checkout": "ptq/codebases/git-clones/OPTML-Group/Unlearn_Optimizer/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/297-350.jsonl"
+}

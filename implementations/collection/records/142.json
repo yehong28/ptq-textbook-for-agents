@@ -1,0 +1,27 @@
+{
+  "row": 142,
+  "id": "Q520",
+  "repo": "https://github.com/ironartisan/DLP",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf",
+  "method": "Dynamic Layerwise Pruning (DLP) decides how much of each linear layer to remove. The algorithm starts with an activation-weighted magnitude for each connection. It multiplies the absolute weight by the Euclidean norm of the corresponding input feature across the calibration tokens. The authors take the median of these products as a measure of redundancy in that layer. A higher median leads to more pruning under their rule.\n\nThe authors divide each layer’s redundancy score by the sum across layers and subtract the resulting fraction from one to obtain relative importance. They linearly rescale importance so that the smallest value is zero and the largest is twice a chosen scale parameter. Each layer receives the target sparsity plus the mean rescaled importance minus its own rescaled importance. The offsets therefore cancel when averaged over layers. Table 19 sets the scale to 0.15 at a target sparsity of 70%.\n\nThis calculation supplies a quota. A separate pruning algorithm, SparseGPT in the quantization study, determines which connections to remove and adjusts the remaining weights. The authors then apply GPTQ to the pruned model. [pp. 4–6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=4) · [p. 16](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=16) · [p. 19](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=19)\n\n**Released implementation.** [§3.3, Eqs. (5)–(6), pp. 4–5](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=5) chooses the median of activation-weighted magnitudes to measure layer unimportance. [Algorithm 1, p. 6](https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=6) rescales relative importance to a span of twice α and recenters the pruning rates. The [Llama-2-7B script](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/scripts/llama2_7b.sh#L5-L16) requests Wanda with 70% unstructured sparsity and α = 0.15. [The driver](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/run.py#L154-L162) can [read the supplied ratios](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/ratios/Llama-2-7b-hf_sparsity_0.7_alpha_0.15.json#L1-L6) without recalculating importance. On a cache miss or forced recalculation, [the scorer](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L65-L93) concatenates each block's scores and uses `torch.mean` where the paper specifies a median. Its output is the retained fraction. [The Wanda branch](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L309-L324) subtracts it from one, then [zeros the lowest scores per output row](https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L346-L350). The first saved fraction of 0.46519 implies about 53.48% pruning before integer rounding, below the paper's nominal 55% lower bound. Centering fixes the mean and span without enforcing symmetric endpoints. The file alone cannot establish how its scores were generated.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf",
+    "https://github.com/ironartisan/DLP",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=4",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=16",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=19",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=5",
+    "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25l/chen25l.pdf#page=6",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/scripts/llama2_7b.sh#L5-L16",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/run.py#L154-L162",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/ratios/Llama-2-7b-hf_sparsity_0.7_alpha_0.15.json#L1-L6",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L65-L93",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L309-L324",
+    "https://github.com/ironartisan/DLP/blob/31d480fd38fc64ce4a91a23412f115c9bd14d5c7/lib/prune.py#L346-L350"
+  ],
+  "revision": "31d480fd38fc64ce4a91a23412f115c9bd14d5c7",
+  "checkout": "ptq/codebases/collection/ironartisan/DLP/31d480fd38fc64ce4a91a23412f115c9bd14d5c7",
+  "status": "local-code",
+  "coverage": "partial",
+  "repository_reading": "code-readings/137-152.jsonl"
+}

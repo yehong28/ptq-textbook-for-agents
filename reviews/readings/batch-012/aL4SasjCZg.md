@@ -1,0 +1,35 @@
+# PaceVLA: Adaptive Temporal Action Quantization in Vision-Language-Action Models
+Coverage | Paper: archived extracted text pp. 1–26 of 26 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 6 author responses, 2 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=aL4SasjCZg) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=aL4SasjCZg&noteId=rFP8ngAhp8)
+
+## Two different decisions about time
+
+This neighboring case compresses a demonstration along the time axis. Its useful comparison for PTQ is between the error used to allocate resolution and the cost actually paid by the system. [§3 and Appendix A](https://openreview.net/pdf?id=aL4SasjCZg#page=4) divide H demonstrated actions into T blocks. Absolute targets retain the final command, while delta targets sum fixed-frame translations, compose rotations in order and retain the last gripper value. A shared flow-matching network trains four decoders combining fine or coarse temporal steps with short or long horizons. An auxiliary judge first decides if coarsening is appropriate. [Appendix C.5](https://openreview.net/pdf?id=aL4SasjCZg#page=16) and the [six sets of annotation instructions](https://openreview.net/pdf?id=aL4SasjCZg#page=21) show how much task knowledge enters the offline supervision through visual checks informed by fixed-quantization outcomes. A separate router chooses the horizon within the allowed group.
+
+[Equation 2](https://openreview.net/pdf?id=aL4SasjCZg#page=5) supervises the router with a softmax of negative flow-matching errors over **all** modes. Errors are averaged over valid elements with independent noise and flow times. The judge's regression uses a stopped context gradient. [Table 10](https://openreview.net/pdf?id=aL4SasjCZg#page=18) shows a genuine benefit of dedicated coarse decoders against aggregating fine predictions, average action MSE 0.0218 versus 0.0294. That comparison holds the target fixed. Choosing between different prediction targets raises a harder question.
+
+[Tables 2–6](https://openreview.net/pdf?id=aL4SasjCZg#page=8) distinguish robot time from inference. Air Fryer takes 14.6 versus 24.6 seconds at the same reported 81.3% success over 32 trials. Times cover fully successful trials only. The conveyor rises from 3.6 to 6.3 successful packages per minute over five ten-package runs. Per-step inference grows from 40.07 to 42.15 ms. Simulation [equation 8](https://openreview.net/pdf?id=aL4SasjCZg#page=13) charges a full episode budget per failure when measuring steps per success.
+
+## What the reviews actually cover
+
+**Three official notes, two applicable reviews.** [tYfJ](https://openreview.net/forum?id=aL4SasjCZg&noteId=aWuO1DzyAD) describes activation patching, layer selection, sparse conditioning and MolmoBot, asking for matched pruning baselines, manipulation-stage transfer, architecture-specific FLOPs and adaptation cost. The [chair](https://openreview.net/forum?id=aL4SasjCZg&noteId=gh4nyYUv1R) confirms a wrong-paper review left uncorrected after two requests. Exclude its score and claims from evidence about PaceVLA.
+
+* [puyn](https://openreview.net/forum?id=aL4SasjCZg&noteId=98vtxAUa9X) asks for phase-level validation, sensitivity to the mode set and judge threshold, separate granularity and horizon effects, justification of the loss proxy, novelty and LIBERO-Plus. [Authors](https://openreview.net/forum?id=aL4SasjCZg&noteId=Aa3kpuHQqm) report effective speedup falling from 1.14 to 0.83 as the coarse ratio rises from 2 to 4 on RoboCasa. A shared threshold-selection rule still requires measuring success against the base. Their [second reply](https://openreview.net/forum?id=aL4SasjCZg&noteId=e1TpNXOaj3) reports 66.9% success versus 62.1% if the same 58% selection probability is used at random, and 61.9% if the judge is reversed. Removing coarsening gives 0.99 effective speedup. LIBERO-Plus gives 1.13 overall with 74.5% versus 74.9% success, dropping to 0.96 speedup for changed robot initialization. [puyn retained 2](https://openreview.net/forum?id=aL4SasjCZg&noteId=gXe69ndYvK) on novelty and the routing rationale. [Authors pointed to the later clarification](https://openreview.net/forum?id=aL4SasjCZg&noteId=sMUjM9f3f7).
+* [z39S](https://openreview.net/forum?id=aL4SasjCZg&noteId=SBTKVLEExX) questions cross-horizon loss comparability, confounded controller gains and disabled SAIL scheduling. The [first reply](https://openreview.net/forum?id=aL4SasjCZg&noteId=HK7uMpdYEV) finds shorter targets have lower loss on 53% of fine and 55% of coarse chunks. The [controller comparison](https://openreview.net/forum?id=aL4SasjCZg&noteId=9jk1DzQ2XN) finds the base at PaceVLA gains falls to 0.96 effective speedup. Scheduling was standardized, including real-time chunking for the asynchronous conveyor. The [reviewer follow-up](https://openreview.net/forum?id=aL4SasjCZg&noteId=wuZIlrlWMs) distinguishes bounds under one imitation objective from ranking the realized rewards of different horizons. It also catches the discrepancy between all-mode KL training and within-group inference. [Authors concede the citation gap](https://openreview.net/forum?id=aL4SasjCZg&noteId=oe3QACrzgQ) and show that reversing the router on the same checkpoint yields 63.8% success and 1.02 speedup. Random, always-short and always-long routing also trail the learned choice.
+
+## Textbook consequence
+
+The chair sees useful empirical support and insufficient justification of the central proxy. Within-group target odds cancel the common softmax denominator, as the authors say. That does not make the training gradients identical. Group mass changes how much shared parameters learn from each example. Test a separately normalized two-way loss against the four-way objective. Branch simulated rollouts from saved states with common disturbances, estimate the difference in failure-adjusted time between horizons and check whether the predicted preference tracks that difference. A balanced win count alone cannot identify the value of choosing correctly on costly states.
+
+## Reviewer evidence
+
+[How to read the estimates](../../reviewer-evidence.md) · A 50% estimate means the origin of the reasoning is unclear.
+
+| Reviewer | Human-led (%) | Value | Evidence and limitation |
+|---|---:|---|---|
+| [z39S](https://openreview.net/forum?id=aL4SasjCZg&noteId=SBTKVLEExX) | 70 | substantive | Connects unequal horizon losses to what the controller learns. Explains why the authors' new comparison leaves the core question open. |
+| [puyn](https://openreview.net/forum?id=aL4SasjCZg&noteId=98vtxAUa9X) | 60 | mixed | Separates granularity from horizon and asks for harder evaluation. The final general objection explains less than the initial questions. |
+| [tYfJ](https://openreview.net/forum?id=aL4SasjCZg&noteId=aWuO1DzyAD) | 50 | misplaced | Discusses activation patching and a different system. The chair confirms misplacement. A filing error says little about human authorship. |
+
+<!-- checked pages=1-26 reviews=all discussion=all -->

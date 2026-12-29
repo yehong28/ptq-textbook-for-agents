@@ -1,0 +1,24 @@
+{
+  "row": 239,
+  "id": "EIZQHoELa4",
+  "repo": "https://github.com/ADEforDelta/ADE",
+  "revision": "c2566fc109d2879da289c04ac65764f4b4c8e988",
+  "checkout": "ptq/codebases/git-clones/ADEforDelta/ADE/c2566fc109d2879da289c04ac65764f4b4c8e988",
+  "status": "local-code",
+  "evidence": "Authors’ repository link in the manuscript, physical page 2: https://openreview.net/pdf?id=EIZQHoELa4#page=2",
+  "method": "Accurate Delta compression with Efficient inference (ADE) stores the change from a shared backbone to each fine-tuned model. For each linear module the authors subtract the backbone weights and first try a truncated singular value decomposition at a uniform rank. On calibration inputs they measure the squared error of the resulting output relative to the energy of the original fine-tuned output. Two equally large errors can therefore warrant different ranks if one occurs in a module with a much smaller output. Every module gets a minimum rank, then receives additional capacity in proportion to its sensitivity.\n\nThe authors split each singular value evenly between the two factors by multiplying each side by its square root. Opposing orthogonal rotations mix the rank components and cancel in the product before quantization. Rows of the left factor and columns of the right share matching group boundaries along the rank axis. This lets the implementation accumulate integer products before rescaling once per group when reconstructing the delta for long inputs. For short inputs it applies the two factors successively.\n\nOptional adaptation freezes both factors and trains an input and an output scaling vector using language modeling, module reconstruction and logit distillation losses. The learned multipliers fold into existing scales without changing the integer codes. [pp. 3–6](https://openreview.net/pdf?id=EIZQHoELa4#page=3)\n\n**Released implementation.** `sensitivity` evaluates the discarded delta directions at a probe rank against the covariance of the module’s calibration inputs. `_diag_v_cov_v` computes the directional variances without forming the entire rotated covariance matrix. Consequently two deltas with identical singular values may receive different rank priorities if their right singular vectors align with different input directions. [src/allocation.py, lines 216–266](https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/allocation.py#L216-L266)",
+  "sources": [
+    "https://openreview.net/pdf?id=EIZQHoELa4",
+    "tmp/ptq_papers/EIZQHoELa4.txt",
+    "ptq-textbook-for-agents/conference-readings/iclr-remaining.jsonl",
+    "https://github.com/ADEforDelta/ADE",
+    "https://openreview.net/pdf?id=EIZQHoELa4#page=2",
+    "https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/allocation.py#L216-L266",
+    "https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/allocation.py#L255-L272",
+    "https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/allocation.py#L322-L361",
+    "https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/serving.py#L43-L50",
+    "https://github.com/ADEforDelta/ADE/blob/c2566fc109d2879da289c04ac65764f4b4c8e988/src/serving.py#L94-L112"
+  ],
+  "coverage": "code",
+  "repository_reading": "code-readings/236-254.jsonl"
+}

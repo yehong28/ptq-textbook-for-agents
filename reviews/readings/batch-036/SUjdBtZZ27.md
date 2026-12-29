@@ -1,0 +1,32 @@
+# Instance-Customized LoRA Generation via Discrete Priors for Efficient LLM Adaptation
+Coverage | Paper: archived extracted text pp. 1–28 of 28 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 0 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=SUjdBtZZ27) · ICLR 2027 · [Rejected](https://openreview.net/forum?id=SUjdBtZZ27&noteId=Y4VXimpcOc)
+
+## What gets quantized
+
+The intended bottleneck is variation within a task. Spend some low-rank capacity once on the task and condition the remaining factors on the current example. [Equations 1–4](https://openreview.net/pdf?id=SUjdBtZZ27#page=4) and [Algorithm 1](https://openreview.net/pdf?id=SUjdBtZZ27#page=16) describe a shared update B₀A₀ plus BₓAₓ. K-means initializes prototypes from frozen representations. Each token selects its two nearest prototypes, mixes them by a softmax over inverse distance, and contributes to a reconstruction loss. Two learned projections produce Aₓ and then Bₓ. This discretizes support for a continuously weighted representation. The backbone weights are frozen and adapted, so the claim concerns fine-tuning, with no low-bit deployment result.
+
+[Theorem 3.1](https://openreview.net/pdf?id=SUjdBtZZ27#page=6) and [Appendix D](https://openreview.net/pdf?id=SUjdBtZZ27#page=22) consider Frobenius approximation of hypothetical ideal updates. An unrestricted per-instance low-rank oracle bounds error from below. One feasible construction fixes an optimal smaller shared update and fits its residual with the generator. The generator can always output zero. To guarantee an advantage over spending the full rank on a single static adapter, it must recover more than the static accuracy lost by surrendering rank. Neither term in this condition is measured. It would hold for any generator meeting that inequality and leaves the codebook's contribution open.
+
+## How the reports narrow the claim
+
+- [cNtt](https://openreview.net/forum?id=SUjdBtZZ27&noteId=VbX18U6RmT) credits both the [Mistral results](https://openreview.net/pdf?id=SUjdBtZZ27#page=7) and the unusually useful [ARC-c ablation](https://openreview.net/pdf?id=SUjdBtZZ27#page=27). GSM8K goes from 62.09 to 63.68 and MATH from 19.14 to 21.38 at 14.91M versus 20.97M trainable parameters. ARC-c scores 71.59 versus 65.19 with random initialization and 65.70 with fixed codes. These are evidence for the initialization and learning combination in this implementation. The reviewer pairs a far smaller benefit on MT-Bench, 4.91 to 4.99 on Llama-2, with [Table 10](https://openreview.net/pdf?id=SUjdBtZZ27#page=21), where training takes roughly 8.4 versus 2 hours and peaks at 35,065 versus 8,467 MiB. Inference yields 3.79 versus 17.08 tokens per second. The request for a compute-matched baseline and a demanding modern generation task remains pertinent even though the appendix includes Llama-3.1.
+- [4LKC](https://openreview.net/forum?id=SUjdBtZZ27&noteId=ZhFCp2E7h1) recognizes the shared and specific branches as addressing a real allocation problem. Prior conditional mixture and instance composition methods already vary updates by example. Matching those under inference and trainable budgets would test the narrower claim about prototypes. The reviewer also identifies the untested theorem premise and a reproducibility issue. A learned rₓ by T projection mixes token positions, so which T is trained, and which positions are masked? I would add a causality check. Under teacher forcing, hold a prefix fixed and alter the future answer. Earlier adapter-conditioned logits must remain invariant. The formula alone does not show leakage.
+- [wrUK](https://openreview.net/forum?id=SUjdBtZZ27&noteId=bHPLHPYdZX) credits [Table 4](https://openreview.net/pdf?id=SUjdBtZZ27#page=8), 83.03 versus 81.30 on eight commonsense tasks, and separates efficiency from attribution. [Table 9](https://openreview.net/pdf?id=SUjdBtZZ27#page=20) uses different gradient accumulation, 4 versus 64, in math training. Removing the shared branch in Table 16 changes the trainable fraction from 0.63% to 0.04%. Compare equal-update, equal-capacity static twin branches and continuous features through the same nonlinear projector. The existing no-codebook result, 66.38 on ARC-c, is useful but leaves this matching question.
+
+The [chair](https://openreview.net/forum?id=SUjdBtZZ27&noteId=wulOVGVRgo) records a substantial rebuttal including static twin branches and Qwen3-8B. No response text survives in this archive. Treat those as reported attempts, with effect sizes unknown. The chair still found the comparison with conditional alternatives and operating cost unresolved. The [author disclosure](https://openreview.net/pdf?id=SUjdBtZZ27#page=10) covers language, translation, formatting and proof checks with human verification. It gives no evidence about reviewer authorship.
+
+## A stronger test of conditioning
+
+[Figure 3 and Appendix B](https://openreview.net/pdf?id=SUjdBtZZ27#page=16) relate input and adapter similarity and measure nearly orthogonal branches. Low overlap can also arise from unrelated low-dimensional subspaces. Pair each example once with its own generated factors and once with another example's factors matched on length, task and label frequency. Keep the same generation cost, then measure paired loss by example difficulty. If correct pairing only helps rare inputs, gate generation and measure the resulting deployment curve. Report fixed-length warm prefill and decode separately, since Table 10 includes startup and loading. This would connect conditional value to the cost of producing it.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [cNtt](https://openreview.net/forum?id=SUjdBtZZ27&noteId=VbX18U6RmT) | 70 | substantive | Cross-checks accuracy and resource tables against the same backbone and isolates an equal-count initialization contrast. No equal-compute run. |
+| [4LKC](https://openreview.net/forum?id=SUjdBtZZ27&noteId=ZhFCp2E7h1) | 70 | substantive | Connects the theorem's unmeasured condition to a distinct shape issue in the projector. Padding is a question, not a demonstrated failure. |
+| [wrUK](https://openreview.net/forum?id=SUjdBtZZ27&noteId=bHPLHPYdZX) | 70 | substantive | Identifies the accumulation confound and specifies a static twin-branch control. The size of the confound remains unknown. |
+
+<!-- checked pages=1-28 reviews=all discussion=all -->

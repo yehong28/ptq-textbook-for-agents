@@ -1,0 +1,18 @@
+{
+  "row": 77,
+  "id": "Q244",
+  "repo": "https://github.com/YZW-explorer/Proteus",
+  "revision": "fdf1845d2c1b7407aac0aed327be2edc4e7053c1",
+  "checkout": "ptq/codebases/collection/YZW-explorer/Proteus/fdf1845d2c1b7407aac0aed327be2edc4e7053c1",
+  "status": "repo-only",
+  "evidence": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26ah/yang26ah.pdf",
+  "method": "In trellis coding, consecutive decoded weights depend on overlapping windows of a shared bit stream. A decoder can use each window as an index into a table of numerical values. Proteus replaces that lookup with integer mixing and a layer-specific affine transformation. The authors select a generator from a pool of candidates for each layer.\n\nFor each candidate generator the encoder searches for a sequence of compatible windows. It uses a Viterbi search over the trellis together with blockwise rounding and compensation. The layer score measures reconstruction error weighted by a curvature matrix and normalized by the corresponding magnitude of the original layer. This search fixes the integer mixing parameters and packed weight stream used at inference. [Manuscript](https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26ah/yang26ah.pdf#page=1)\n\n**Repository coverage.** The [release notice](https://github.com/YZW-explorer/Proteus/blob/fdf1845d2c1b7407aac0aed327be2edc4e7053c1/README.md#L14-L19) says the code is still being prepared. The pinned tree cannot establish how the generator handles integer overflow, how paths are selected or how the decoder fuses arithmetic into the product.",
+  "sources": [
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26ah/yang26ah.pdf#page=1",
+    "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26ah/yang26ah.pdf",
+    "https://github.com/YZW-explorer/Proteus",
+    "https://github.com/YZW-explorer/Proteus/blob/fdf1845d2c1b7407aac0aed327be2edc4e7053c1/README.md#L14-L19"
+  ],
+  "coverage": "no-implementation",
+  "repository_reading": "code-readings/071-081.jsonl"
+}

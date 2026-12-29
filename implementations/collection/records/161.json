@@ -1,0 +1,24 @@
+{
+  "row": 161,
+  "id": "Q433",
+  "repo": "https://github.com/facebookresearch/ParetoQ",
+  "evidence": "https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf",
+  "method": "ParetoQ trains language models with rounded weights at precisions ranging from binary to four bits. The authors vary both the training schedule and the function that maps a weight onto the available levels. In the ternary representation each weight takes one of three values. The paper expresses that as about 1.58 bits, the base-two logarithm of three.\n\nThe authors separate initialization from learning the quantizer. They compare starting from pretrained weights with learning under the low-bit constraint from the beginning. For the rounding rule they test ranges derived from observed weight statistics and ranges adjusted by training. They evaluate the position of the discrete levels as well as the scale. The reported choice of quantization function varies with the number of available values. [p. 1](https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=1) · [pp. 4–6](https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=4) · [pp. 8–9](https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=8)\n\n**Released implementation.** ParetoQ [allocates one clipping parameter per output row](https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L245-L285). The [stretched quantizer](https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L132-L161) maps the ternary setting `0` to zero and ±2/3 of the scale, while two bits give ±1/4 and ±3/4. The [other branch](https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L28-L53) takes signs for binary weights and rounds to bounded integers for three or four bits. Although the [README suggests passing the width as a shell argument](https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/README.md#L44-L49), the [training launcher](https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/1_run_train.sh#L6-L35) hardcodes `--w_bits 4`, so supplying `2` as a positional argument alone still requests four bits. The README also identifies the public Hugging Face code as a reproduction of experiments run on Meta’s internal codebase.",
+  "sources": [
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf",
+    "https://github.com/facebookresearch/ParetoQ",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=1",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=4",
+    "https://proceedings.neurips.cc/paper_files/paper/2025/file/83b17fb3369b1effa97ca5409526b02e-Paper-Conference.pdf#page=8",
+    "https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L245-L285",
+    "https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L132-L161",
+    "https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/models/utils_quant.py#L28-L53",
+    "https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/README.md#L44-L49",
+    "https://github.com/facebookresearch/ParetoQ/blob/7b36b8de958aada6508e620c8dc544e6ed6c39b4/1_run_train.sh#L6-L35"
+  ],
+  "revision": "7b36b8de958aada6508e620c8dc544e6ed6c39b4",
+  "checkout": "ptq/codebases/git-clones/facebookresearch/ParetoQ/HEAD",
+  "status": "local-code",
+  "coverage": "code",
+  "repository_reading": "code-readings/153-171.jsonl"
+}

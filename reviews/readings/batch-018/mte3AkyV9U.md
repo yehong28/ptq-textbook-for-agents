@@ -1,0 +1,32 @@
+# ApexQuant: Data-Free Elastic Quantization by Residual Re-Isotropization
+Coverage | Paper: archived extracted text pp. 1–25 of 25 including appendices. Figure images and separate revisions excluded | Reviews: 3/3 | Discussion: all archived notes including 5 author responses, 0 other comments, 1 chair report and 1 decision
+
+[Manuscript](https://openreview.net/pdf?id=mte3AkyV9U) · ICLR 2027 · [Accepted](https://openreview.net/forum?id=mte3AkyV9U&noteId=54tMIdkO3p)
+
+## What a prefix guarantees
+
+The project asks whether one precision can be upgraded by appending residual codes to the exact bytes already shipped, with no access to calibration data. A fresh orthogonal transform at each step puts any nonzero residual of a given length onto the same sphere in distribution. Under independent Haar rotations the expected squared error multiplies by the same factor at every step. [Propositions 1–2](https://openreview.net/pdf?id=mte3AkyV9U#page=4) and [Appendix A](https://openreview.net/pdf?id=mte3AkyV9U#page=13) concern weights. Reuse of an optimal codebook is conditional on its optimality. The authors report Lean formalization, and disclose AI assistance with code, proofs and writing on [pp. 9–10](https://openreview.net/pdf?id=mte3AkyV9U#page=9).
+
+The [rotation ablation](https://openreview.net/pdf?id=mte3AkyV9U#page=8) gives the useful intervention. With fresh rotations scalar residual norm ratios stay near 0.342 while reuse degrades to 0.418, 0.597 and 0.734. [Table 6](https://openreview.net/pdf?id=mte3AkyV9U#page=17) also reports TinyLlama KL 0.074 for a single four-bit scalar pass versus 0.120 for two two-bit passes. A paid quality cost buys flexibility. [Appendix H](https://openreview.net/pdf?id=mte3AkyV9U#page=22) reports exact prefix agreement on the inspected shards. The serving tiers index requests in a batch. [Table 11](https://openreview.net/pdf?id=mte3AkyV9U#page=22) measures random linear shapes extrapolated to 32 blocks, graph captured, with no cache, attention or prefill. The 1.56× ratio divides two separately stored artifacts' 21.76 ms by a nested mixed batch's 13.95 ms. Serving all four at maximum precision takes 14.02 ms.
+
+## How three objections changed the claim
+
+- [1zXo](https://openreview.net/forum?id=mte3AkyV9U&noteId=fneYknnQXd) asked for usable two-bit tasks, a theory bridge for the implemented Hadamard transforms, production timing and controlled elastic comparisons. [The first response](https://openreview.net/forum?id=mte3AkyV9U&noteId=hqlKB2qAl8) recommends four bits or higher for standalone use, gives one encouraging two-bit MoE MMLU result of 0.718 and acknowledges sharp losses elsewhere. Its spectral penalty explanation remains a hypothesis. Scalar and lattice bounds invoked for particular input or transform conditions leave trellis performance empirical. [Appendix B](https://openreview.net/pdf?id=mte3AkyV9U#page=14) checks aggregate rotation substitution on Clay and Phi. [The serving reply](https://openreview.net/forum?id=mte3AkyV9U&noteId=D246TEcacW) reports the unfused vLLM plugin slower than BF16, yet 38.0 versus 131.4 GiB for 70B weights at four bits with the first layer kept dense to prevent collapse. Any-Precision LLM was reproduced and wins at two bits. Other elastic comparisons remain partly literature numbers.
+- [s1bY](https://openreview.net/forum?id=mte3AkyV9U&noteId=jKmcCyqX34) linked direction-dependent sensitivity to pass allocation, the [Table 10](https://openreview.net/pdf?id=mte3AkyV9U#page=20) perplexity gulf of 71.80 versus calibrated QTIP's 5.86 and the incomplete timing. [The response](https://openreview.net/forum?id=mte3AkyV9U&noteId=QWKOBbyHV0) invokes a local curvature approximation and the same deployment caveat. [Appendix I](https://openreview.net/pdf?id=mte3AkyV9U#page=24) is more decisive. The calibrated allocator beats three uniform passes in Clay embedding error with fewer bits, brings no detectable EuroSAT benefit over two uniform passes and improves TinyLlama KL while worsening Phi. A single validation gate even admits the weaker six-bit Phi allocation.
+- [PAgs](https://openreview.net/forum?id=mte3AkyV9U&noteId=ZFQepg5DVW) challenged demand for the conjunction of elasticity and zero calibration, raised related work and spotted the premium comparison despite reversing the C/D labels. [The domain experiment](https://openreview.net/forum?id=mte3AkyV9U&noteId=6IFUhcfgBn) reports GPTQ calibration changing from C4 to medical text improves PubMed KL from 0.046 to 0.029 but worsens WikiText and Danish. [The second answer](https://openreview.net/forum?id=mte3AkyV9U&noteId=f8dQzLyCAD) concedes serving premium when it fits and costs the same. Device heterogeneity and progressive download remain plausible uses. Demonstrating MoE quality alone leaves the value of dynamically varying expert precision open.
+
+The [chair](https://openreview.net/forum?id=mte3AkyV9U&noteId=qnUvINhVrx) valued the unusual question and evaluation despite reservations over model vintage. The original scale limitation on [p. 9](https://openreview.net/pdf?id=mte3AkyV9U#page=9) already needs qualification given the Gemma-3-12B check in [Table 9](https://openreview.net/pdf?id=mte3AkyV9U#page=20). Later 70B numbers belong to discussion.
+
+## Textbook consequence
+
+Separate the buyer's decision from the codec's guarantee. Measure a real fleet's fraction of upgrades that reuse bytes, the quality lost at each actually used tier, and the best single-tier service that fits each device. Compare against serving premium everywhere it fits. Credit the nested representation for bytes saved even if no request finishes sooner.
+
+## Reviewer evidence
+
+| Reviewer | Human-led (%) | Value | Basis and limits |
+| --- | --- | --- | --- |
+| [1zXo](https://openreview.net/forum?id=mte3AkyV9U&noteId=fneYknnQXd) | 60 | substantive | Distinguishes Haar substitution, uncontrolled baselines and incomplete timing. No independent rerun. |
+| [s1bY](https://openreview.net/forum?id=mte3AkyV9U&noteId=jKmcCyqX34) | 60 | substantive | Ties two exact perplexities to the failure of weight error as an allocation criterion. Leaves downstream controls implicit. |
+| [PAgs](https://openreview.net/forum?id=mte3AkyV9U&noteId=ZFQepg5DVW) | 70 | substantive | Finds the premium-only alternative and asks who needs both constraints, with independent related work. Reverses the two row labels. |
+
+<!-- checked pages=1-25 reviews=all discussion=all -->
