@@ -1,0 +1,45 @@
+# ICLR | m6tf9gModK
+
+table(
+    7, "Table 2",
+    [
+        {"benchmark": "WikiText-2","metric": "Perplexity","direction": "lower"},
+        {"benchmark": "MATH","metric": "KL","direction": "lower","protocol": "64 BF16-trajectory prompts per task"},
+        {"benchmark": "MATH","metric": "Accuracy","direction": "higher","protocol": "Complete benchmark","unit": "%"},
+        {"benchmark": "MMLU","metric": "KL","direction": "lower","protocol": "64 BF16-trajectory prompts per task"},
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","protocol": "Complete benchmark","unit": "%"},
+        {"benchmark": "IFEval","metric": "KL","direction": "lower","protocol": "64 BF16-trajectory prompts per task"},
+        {"benchmark": "IFEval","metric": "Accuracy","direction": "higher","protocol": "Complete benchmark","unit": "%"},
+        {"benchmark": "HumanEval","metric": "KL","direction": "lower","protocol": "64 BF16-trajectory prompts per task"},
+        {"benchmark": "HumanEval","metric": "Accuracy","direction": "higher","protocol": "Complete benchmark","unit": "%"},
+        {"benchmark": "HellaSwag","metric": "KL","direction": "lower","protocol": "64 BF16-trajectory prompts per task"},
+        {"benchmark": "HellaSwag","metric": "Accuracy","direction": "higher","protocol": "Complete benchmark","unit": "%"},
+    ],
+    [
+        ({"model": "Ministral-3-8B-Instruct","method": "WUSH","format": "INT4","effective_bits": "4.110"}, "14.352 .1975 38.74 .4792 51.42 1.0404 32.53 .2118 42.68 .1708 63.11"),
+        ({"model": "Ministral-3-8B-Instruct","method": "TReQ","format": "INT4","effective_bits": "4.356"}, "11.003 .1772 45.36 .3534 61.79 .7135 45.84 .1085 56.10 .1216 69.02"),
+        ({"model": "Ministral-3-8B-Instruct","method": "WUSH","format": "MXFP4","effective_bits": "4.341"}, "7.592 .03333 66.06 .09507 73.10 .1664 57.30 .02410 77.44 .02201 78.00"),
+        ({"model": "Ministral-3-8B-Instruct","method": "TReQ","format": "MXFP4","effective_bits": "4.507"}, "7.506 .03281 68.82 .07464 73.68 .1546 58.96 .02031 77.44 .02199 78.11"),
+        ({"model": "Ministral-3-8B-Instruct","method": "WUSH","format": "NVFP4","effective_bits": "4.591"}, "7.310 .02088 66.14 .06088 74.20 .11417 56.38 .01666 80.49 .01363 78.91"),
+        ({"model": "Ministral-3-8B-Instruct","method": "TReQ","format": "NVFP4","effective_bits": "4.757"}, "7.268 .01794 68.44 .02967 74.62 .09872 56.56 .01297 75.00 .01231 78.98"),
+        ({"model": "Ministral-3-8B-Instruct","method": "BF16"}, "6.913 - 66.18 - 76.46 - 57.86 - 76.83 - 80.58"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "WUSH","format": "INT4","effective_bits": "4.110"}, "25.756 .3738 4.96 .7685 32.68 .9595 29.21 .2713 6.71 .5664 38.06"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "TReQ","format": "INT4","effective_bits": "4.356"}, "12.710 .1583 19.12 .4465 50.35 .4266 57.49 .08496 37.80 .2678 66.35"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "WUSH","format": "MXFP4","effective_bits": "4.341"}, "8.116 .03534 42.30 .06653 65.45 .08640 71.35 .02035 60.98 .04182 77.95"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "TReQ","format": "MXFP4","effective_bits": "4.507"}, "8.162 .03611 41.80 .07061 65.25 .08867 73.38 .02425 57.93 .04654 77.60"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "WUSH","format": "NVFP4","effective_bits": "4.591"}, "7.760 .02558 43.18 .03207 66.01 .05441 72.09 .01332 65.24 .02862 78.96"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "TReQ","format": "NVFP4","effective_bits": "4.757"}, "7.804 .02484 45.02 .05497 66.02 .05982 72.64 .01251 64.02 .03995 78.46"),
+        ({"model": "Llama-3.1-8B-Instruct","method": "BF16"}, "7.217 - 49.44 - 68.43 - 73.20 - 71.95 - 80.41"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "WUSH","format": "INT4","effective_bits": "4.117"}, "19.403 .1289 51.94 3.6732 36.59 .8549 55.45 .2813 29.88 .2665 58.48"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "TReQ","format": "INT4","effective_bits": "4.369"}, "14.358 .08945 57.08 1.8721 58.70 .5685 69.13 .1382 65.85 .1692 64.41"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "WUSH","format": "MXFP4","effective_bits": "4.348"}, "10.576 .01633 72.54 .3314 69.82 .1220 83.18 .03486 81.10 .03903 73.99"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "TReQ","format": "MXFP4","effective_bits": "4.522"}, "10.487 .01768 72.04 .5198 70.72 .1371 80.04 .03446 79.88 .03777 73.23"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "WUSH","format": "NVFP4","effective_bits": "4.598"}, "10.284 .01112 73.74 .21863 71.48 .08881 79.48 .03102 82.32 .02886 75.26"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "TReQ","format": "NVFP4","effective_bits": "4.772"}, "10.259 .01190 73.94 .28277 71.79 .08826 80.04 .02294 79.88 .02636 74.59"),
+        ({"model": "Qwen3-8B (thinking disabled)","method": "BF16"}, "9.726 - 75.40 - 73.45 - 80.59 - 84.76 - 76.67"),
+    ],
+    calibration="Matched Tülu",
+    notes="Bits per weight entry include scales and transformations.",
+)
+
+coverage("Extracted Table 2 (p. 7). All three models and all codecs in the headline comparison. Block MSE changes are omitted. Other tables, figures and appendix results remain outside this extraction.")

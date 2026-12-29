@@ -1,0 +1,41 @@
+# DtdxkedRiX  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 2", [
+    {"benchmark":"GSM8K","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MATH-500","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"AMC23","metric":"avg@16","unit":"%","direction":"higher"},
+    {"benchmark":"MBPP","metric":"Pass@1","unit":"%","direction":"higher"},
+    {"benchmark":"HumanEval","metric":"Pass@1","unit":"%","direction":"higher"},
+    {"benchmark":"QA9","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"Qwen3-0.6B","method":"BF16"}, "41.62 27.20 7.81 40.0 36.6 46.08"),
+    ({"method":"RTN","model":"Qwen3-0.6B","effective_bits":"2.79"}, "0.00 0.00 0.00 0.0 0.0 34.87"),
+    ({"method":"QAD","model":"Qwen3-0.6B","effective_bits":"2.79"}, "32.75 10.40 1.25 33.7 29.9 43.43"),
+    ({"method":"QAD + OPD","model":"Qwen3-0.6B","effective_bits":"2.79"}, "43.14 24.20 4.69 37.7 35.4 43.64"),
+    ({"method":"RTN","model":"Qwen3-0.6B","effective_bits":"1.88"}, "0.00 0.00 0.00 0.0 0.0 34.74"),
+    ({"method":"QAD","model":"Qwen3-0.6B","effective_bits":"1.88"}, "23.05 2.40 3.12 24.1 22.0 40.62"),
+    ({"method":"QAD + OPD","model":"Qwen3-0.6B","effective_bits":"1.88"}, "37.65 15.00 3.12 35.7 35.4 41.83"),
+    ({"model":"Qwen3-1.7B","method":"BF16"}, "68.76 54.40 31.72 54.0 67.1 54.54"),
+    ({"method":"RTN","model":"Qwen3-1.7B","effective_bits":"2.79"}, "0.00 0.00 0.00 0.0 0.0 35.49"),
+    ({"method":"QAD","model":"Qwen3-1.7B","effective_bits":"2.79"}, "44.50 19.60 0.62 35.3 41.5 49.28"),
+    ({"method":"QAD + OPD","model":"Qwen3-1.7B","effective_bits":"2.79"}, "54.28 45.60 19.38 52.0 59.1 51.81"),
+    ({"method":"RTN","model":"Qwen3-1.7B","effective_bits":"1.88"}, "0.00 0.00 0.00 0.0 0.0 35.22"),
+    ({"method":"QAD","model":"Qwen3-1.7B","effective_bits":"1.88"}, "26.46 8.20 0.00 26.1 24.4 45.85"),
+    ({"method":"QAD + OPD","model":"Qwen3-1.7B","effective_bits":"1.88"}, "44.05 24.20 3.12 41.3 45.1 47.90"),
+    ({"model":"Qwen3-4B","method":"BF16"}, "86.35 68.80 55.00 67.6 82.3 61.63"),
+    ({"method":"RTN","model":"Qwen3-4B","effective_bits":"2.79"}, "0.00 0.00 0.00 0.0 0.0 34.80"),
+    ({"method":"QAD","model":"Qwen3-4B","effective_bits":"2.79"}, "69.45 39.80 20.00 52.2 62.2 55.38"),
+    ({"method":"QAD + OPD","model":"Qwen3-4B","effective_bits":"2.79"}, "77.86 54.40 39.38 57.8 64.0 57.37"),
+    ({"method":"RTN","model":"Qwen3-4B","effective_bits":"1.88"}, "0.00 0.00 0.00 0.0 0.0 34.78"),
+    ({"method":"QAD","model":"Qwen3-4B","effective_bits":"1.88"}, "17.36 2.20 0.00 11.6 11.0 42.56"),
+    ({"method":"QAD + OPD","model":"Qwen3-4B","effective_bits":"1.88"}, "64.59 36.00 16.25 48.7 60.4 52.83"),
+    ({"model":"Falcon3-1B-Instruct","method":"BF16"}, "41.55 23.00 6.25 26.8 17.7 54.17"),
+    ({"method":"RTN","model":"Falcon3-1B-Instruct","effective_bits":"2.79"}, "0.00 0.40 0.00 0.0 0.0 37.74"),
+    ({"method":"QAD","model":"Falcon3-1B-Instruct","effective_bits":"2.79"}, "36.32 16.00 5.00 24.6 20.7 52.89"),
+    ({"method":"QAD + OPD","model":"Falcon3-1B-Instruct","effective_bits":"2.79"}, "38.89 19.20 2.50 24.1 20.7 53.03"),
+    ({"method":"RTN","model":"Falcon3-1B-Instruct","effective_bits":"1.88"}, "0.00 0.60 0.00 0.0 0.0 35.36"),
+    ({"method":"QAD","model":"Falcon3-1B-Instruct","effective_bits":"1.88"}, "31.61 12.40 2.50 21.0 14.6 49.53"),
+    ({"method":"QAD + OPD","model":"Falcon3-1B-Instruct","effective_bits":"1.88"}, "35.03 16.20 6.25 24.3 20.1 49.58"),
+])
+
+coverage("Table 2 captures all four models, both effective bit widths and BF16 references. QA9 is the reported nine-task average. Training settings and appendix task scores are excluded.")

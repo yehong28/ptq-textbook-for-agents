@@ -1,0 +1,61 @@
+# I9sF2v1sOi  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 1", [
+    {"benchmark":"KV cache","metric":"Compression ratio","direction":"higher","unit":"×"},
+    {"benchmark":"Reconstruction","metric":"PSNR","direction":"higher"},
+    {"benchmark":"Reconstruction","metric":"SSIM","direction":"higher"},
+    {"benchmark":"Reconstruction","metric":"LPIPS","direction":"lower"},
+    {"benchmark":"VBench","metric":"Subj.","direction":"higher"},
+    {"benchmark":"VBench","metric":"Bkg.","direction":"higher"},
+    {"benchmark":"VBench","metric":"Img.","direction":"higher"},
+    {"benchmark":"VBench","metric":"Aes.","direction":"higher"},
+    {"benchmark":"Temporal","metric":"TWE","direction":"lower"},
+    {"benchmark":"Temporal","metric":"TWE change from BF16","direction":"lower","unit":"%"},
+], [
+    ({"model":"Wan2.2-5B","method":"BF16","format":"BF16"}, "1.00 – – – .866 .897 .757 .562 0.0173 0.0"),
+    ({"model":"Wan2.2-5B","method":"QuantVideo","format":"INT4"}, "2.99 19.59 .684 .263 .867 .897 .758 .562 0.0171 −1.4"),
+    ({"model":"Wan2.2-5B","method":"KIVI","format":"INT4"}, "3.20 19.73 .689 .261 .867 .897 .757 .562 0.0172 −0.7"),
+    ({"model":"Wan2.2-5B","method":"TurboQuant","format":"K4/V4"}, "3.82 15.92 .538 .369 .868 .898 .756 .565 0.0182 +4.9"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 4"}, "3.48 27.60 .851 .152 .866 .897 .757 .562 0.0171 −1.2"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 2"}, "6.14 24.09 .793 .191 .866 .897 .757 .562 0.0175 +0.6"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 1"}, "9.98 20.82 .703 .253 .865 .896 .756 .562 0.0180 +3.5"),
+    ({"model":"Wan2.2-5B","method":"QuantVideo","format":"INT2"}, "4.77 13.94 .435 .473 .853 .888 .738 .562 0.0230 +32.4"),
+    ({"model":"Wan2.2-5B","method":"KIVI","format":"INT2"}, "5.33 15.24 .517 .388 .867 .897 .752 .560 0.0193 +11.3"),
+    ({"model":"Wan2.2-5B","method":"TurboQuant","format":"K2/V2"}, "7.31 12.88 .354 .589 .798 .863 .642 .494 0.0264 +52.0"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 0.5"}, "14.98 20.19 .673 .276 .864 .895 .754 .563 0.0190 +9.5"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 0.2"}, "21.42 18.32 .610 .327 .859 .892 .752 .563 0.0194 +12.1"),
+    ({"model":"Wan2.2-5B","method":"SuBitKV","format":"Q = 0"}, "30.09 16.30 .513 .416 .841 .883 .754 .556 0.0244 +40.7"),
+    ({"model":"HY-WorldPlay 8B","method":"BF16","format":"BF16"}, "1.00 – – – .852 .918 .594 .526 0.00798 0.0"),
+    ({"model":"HY-WorldPlay 8B","method":"QuantVideo","format":"INT4"}, "3.30 26.53 .823 .201 .852 .918 .592 .524 0.00813 +1.9"),
+    ({"model":"HY-WorldPlay 8B","method":"KIVI","format":"INT4"}, "3.19 26.58 .824 .201 .852 .919 .594 .525 0.00893 +12.0"),
+    ({"model":"HY-WorldPlay 8B","method":"TurboQuant","format":"K4/V4"}, "3.82 22.49 .724 .269 .852 .918 .594 .524 0.00947 +18.7"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 4"}, "3.41 40.16 .907 .132 .852 .918 .594 .525 0.00789 −1.1"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 2"}, "5.94 31.07 .876 .161 .852 .918 .593 .525 0.00799 +0.2"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 1"}, "9.45 26.31 .799 .220 .847 .916 .587 .522 0.00879 +10.1"),
+    ({"model":"HY-WorldPlay 8B","method":"QuantVideo","format":"INT2"}, "5.61 18.87 .574 .408 .822 .901 .567 .493 0.0194 +143.7"),
+    ({"model":"HY-WorldPlay 8B","method":"KIVI","format":"INT2"}, "5.32 20.13 .650 .341 .849 .915 .576 .509 0.00989 +24.0"),
+    ({"model":"HY-WorldPlay 8B","method":"TurboQuant","format":"K2/V2"}, "7.31 16.45 .485 .498 .788 .888 .498 .440 0.0256 +221.2"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 0.5"}, "13.33 25.11 .759 .252 .841 .913 .585 .519 0.0106 +32.5"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 0.2"}, "18.20 22.93 .698 .305 .832 .908 .582 .516 0.0125 +56.8"),
+    ({"model":"HY-WorldPlay 8B","method":"SuBitKV","format":"Q = 0"}, "24.02 21.43 .655 .341 .827 .906 .580 .520 0.0202 +153.3"),
+],
+    notes="973 quality samples, 10 videos for TWE. Q is the residual budget parameter.")
+
+table(9, "Table 3", [
+    {"metric":"End-to-end time","direction":"lower","unit":"s"},
+    {"metric":"Overhead","direction":"lower","unit":"%"},
+    {"metric":"Encoding time","direction":"lower","unit":"s"},
+    {"metric":"Decoding time","direction":"lower","unit":"s"},
+], [
+    ({"method":"BF16","format":"BF16"}, "255.85 — — —"),
+    ({"method":"SuBitKV","format":"Q =0"}, "258.20 +0.92 1.26 2.00"),
+    ({"method":"SuBitKV","format":"Q = 0.2"}, "261.03 +2.02 1.50 2.56"),
+    ({"method":"SuBitKV","format":"Q = 0.5"}, "263.76 +3.09 1.48 3.38"),
+    ({"method":"SuBitKV","format":"Q =1"}, "257.71 +0.73 1.44 4.01"),
+    ({"method":"SuBitKV","format":"Q =2"}, "256.99 +0.44 1.51 4.32"),
+    ({"method":"SuBitKV","format":"Q =4"}, "264.49 +3.37 1.59 5.13"),
+],
+    model="Wan2.2-5B",
+    benchmark="Video generation")
+
+coverage("Tables 1 and 3 include all configurations and reported Wan2.2 runtime. The Hadamard mixing ablation and plotted comparisons are excluded.")

@@ -1,0 +1,46 @@
+# No outlier channels but with outlier blocks
+models = ["Llama3-8B", "Qwen3-8B", "Gemma2-9B", "Qwen3-14B", "Gemma2-27B", "Llama3-70B"]
+fp = dict(method="FP16", weight_bits="16")
+table(7, "Table 1", [dict(model=m, benchmark=b) for m in models for b in ("WikiText2","PTB")], [
+    (fp, "5.57 8.92 8.58 13.71 10.69 37.03 7.58 12.09 5.39 17.49 2.53 7.06"),
+    (dict(method="AQLM", weight_bits="4"), "6.04 9.50 8.91 14.59 10.91 39.41 8.06 13.68 6.02 19.63 2.85 7.68"),
+    (dict(method="VPTQ", weight_bits="4"), "6.10 9.60 22.67 35.11 66.02 274.77 16.20 27.99 54.73 133.90 3.12 7.85"),
+    (dict(method="GPTVQ", weight_bits="4"), "5.81 9.18 8.86 14.21 10.70 37.35 8.01 14.48 5.91 18.28 2.63 7.61"),
+    (dict(method="NuBitQ", weight_bits="4"), "5.79 9.14 8.81 14.17 10.68 37.39 7.86 12.90 5.69 18.06 2.59 7.54"),
+    (dict(method="AQLM", weight_bits="3"), "7.05 11.11 9.49 16.63 11.43 42.14 8.91 14.14 6.73 21.40 3.45 8.11"),
+    (dict(method="AQLM+OCP", weight_bits="3"), "6.93 10.99 9.33 16.33 11.32 42.07 8.79 14.02 6.68 21.37 3.42 8.09"),
+    (dict(method="VPTQ", weight_bits="3"), "7.01 10.46 30.43 49.92 185.33 939.84 23.55 37.10 113.40 441.72 3.62 9.28"),
+    (dict(method="VPTQ+OCP", weight_bits="3"), "6.86 10.23 12.34 25.23 14.44 53.06 19.49 19.32 8.91 46.98 3.59 9.27"),
+    (dict(method="GPTVQ", weight_bits="3"), "6.03 9.98 9.42 15.14 11.13 39.66 8.99 14.46 6.65 22.17 3.07 7.87"),
+    (dict(method="GPTVQ+OCP", weight_bits="3"), "6.12 9.73 9.33 14.99 11.04 38.73 8.85 14.35 6.58 21.88 3.05 7.83"),
+    (dict(method="NuBitQ+OCP", weight_bits="3"), "5.66 8.98 8.87 13.79 10.80 38.09 8.63 13.27 6.22 20.54 2.98 7.60"),
+    (dict(method="AQLM", weight_bits="2"), "7.28 11.61 10.15 17.54 12.27 49.43 9.75 15.59 7.97 27.95 5.52 8.59"),
+    (dict(method="AQLM+OCP", weight_bits="2"), "7.07 11.40 9.85 17.03 12.04 49.28 9.52 15.44 7.85 26.76 5.44 8.51"),
+    (dict(method="VPTQ", weight_bits="2"), "9.19 12.77 1.65e6 8.08e6 3.27e6 4.93e6 1.08e6 2.22e6 1.28e6 3.79e6 6.19 10.75"),
+    (dict(method="VPTQ+OCP", weight_bits="2"), "8.92 12.02 5.34e4 3.64e4 1.06e5 8.83e5 8.98e5 9.55e5 7.65e5 6.93e5 6.13 10.67"),
+    (dict(method="GPTVQ", weight_bits="2"), "10.34 21.89 13.19 28.07 13.83 56.30 9.83 22.52 7.47 27.24 5.43 8.48"),
+    (dict(method="GPTVQ+OCP", weight_bits="2"), "9.14 20.69 12.91 27.69 13.41 54.85 9.61 22.29 7.13 27.02 5.32 8.39"),
+    (dict(method="NuBitQ+OCP", weight_bits="2"), "6.42 9.74 9.35 15.32 11.45 47.98 9.33 14.99 6.94 26.74 4.99 8.03"),
+], metric="perplexity", direction="lower", evaluator="LLMCBench")
+table(8, "Table 2", [dict(benchmark="MMLU", split=x) for x in ("Hums.", "STEM", "Social", "Other", "Avg.")] + [dict(benchmark=b) for b in ("QNLI", "MNLI", "advglu", "TruthfulQA mc1", "TruthfulQA mc2")], [
+    (fp, "55.05 53.38 73.90 69.59 62.18 50.90 40.95 44.17 28.52 46.75"),
+    (dict(method="AQLM", weight_bits="4"), "49.34 51.90 67.60 65.05 57.83 49.81 36.68 42.95 25.46 44.37"),
+    (dict(method="VPTQ", weight_bits="4"), "52.77 50.83 70.69 66.04 59.34 50.84 36.18 43.50 27.30 45.87"),
+    (dict(method="GPTVQ", weight_bits="4"), "51.80 48.87 69.39 65.55 58.20 51.05 39.09 44.58 25.46 42.93"),
+    (dict(method="NuBitQ", weight_bits="4"), "53.43 52.82 71.99 68.66 60.88 50.73 42.05 44.04 25.95 44.83"),
+    (dict(method="AQLM", weight_bits="3"), "29.59 29.82 35.53 31.83 31.41 49.32 34.56 43.36 25.21 43.29"),
+    (dict(method="AQLM+OCP", weight_bits="3"), "29.54 30.15 35.72 31.92 31.58 49.27 34.67 43.22 25.34 43.32"),
+    (dict(method="VPTQ", weight_bits="3"), "50.75 47.78 67.01 63.82 56.69 50.58 38.45 43.26 25.83 43.15"),
+    (dict(method="VPTQ+OCP", weight_bits="3"), "50.83 49.11 66.92 63.93 57.70 50.12 38.97 43.76 26.33 44.18"),
+    (dict(method="GPTVQ", weight_bits="3"), "43.68 42.35 58.01 55.06 50.71 50.71 35.06 44.58 28.03 44.96"),
+    (dict(method="GPTVQ+OCP", weight_bits="3"), "43.49 41.68 57.59 54.84 48.81 50.57 33.74 43.50 27.78 44.97"),
+    (dict(method="NuBitQ+OCP", weight_bits="3"), "54.75 53.02 74.16 69.65 62.07 50.71 40.79 44.72 27.17 46.15"),
+    (dict(method="AQLM", weight_bits="2"), "42.23 39.63 50.02 47.84 44.67 49.75 36.41 43.36 25.58 42.40"),
+    (dict(method="AQLM+OCP", weight_bits="2"), "40.09 41.83 51.51 50.74 45.63 49.62 38.90 43.36 25.34 42.85"),
+    (dict(method="VPTQ", weight_bits="2"), "42.12 38.84 50.99 42.92 43.69 49.21 34.54 43.22 25.21 46.35"),
+    (dict(method="VPTQ+OCP", weight_bits="2"), "43.18 40.92 52.17 45.86 45.53 49.62 36.78 42.94 26.89 46.90"),
+    (dict(method="GPTVQ", weight_bits="2"), "28.86 24.12 30.94 24.89 26.81 48.49 33.67 43.36 26.56 47.79"),
+    (dict(method="GPTVQ+OCP", weight_bits="2"), "24.10 28.96 30.78 24.86 26.78 48.12 33.46 43.36 26.19 47.80"),
+    (dict(method="NuBitQ+OCP", weight_bits="2"), "49.48 48.61 67.47 64.81 56.77 49.66 49.60 43.77 29.63 47.58"),
+], metric="accuracy", direction="higher", unit="%", model=models[0], evaluator="LLMCBench")
+coverage("Main Tables 1–2, including OCP variants. VPTQ runs on Qwen3 and Gemma2 lack Hessian tuning according to §4.2. Table 3 resource ablation and appendix excluded.")

@@ -1,0 +1,70 @@
+# ICLR | lNkc5LGSt4
+
+table(
+    7, "Table 1",
+    [
+        {"benchmark": "LongBench"},
+    ],
+    [
+        ({"method": "16-bit reference","model": "SDAR-8B","effective_bits": "16.00"}, "47.2"),
+        ({"method": "FP8 (E4M3)","model": "SDAR-8B","effective_bits": "8.15"}, "47.1"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "8.15","protocol": "Matched to FP8 (E4M3)"}, "47.1"),
+        ({"method": "MixKVQ","model": "SDAR-8B","effective_bits": "3.28"}, "47.1"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "3.28","protocol": "Matched to MixKVQ"}, "46.8"),
+        ({"method": "KIVI 2-bit","model": "SDAR-8B","effective_bits": "2.94"}, "46.7"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "2.94","protocol": "Matched to KIVI 2-bit"}, "46.6"),
+        ({"method": "SVDq-1.5 + 2-bit V","model": "SDAR-8B","effective_bits": "2.38"}, "41.2"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "2.38","protocol": "Matched to SVDq-1.5 + 2-bit V"}, "46.4"),
+        ({"method": "INT2 per-token","model": "SDAR-8B","effective_bits": "2.30"}, "3.7"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "2.30","protocol": "Matched to INT2 per-token"}, "46.3"),
+        ({"method": "KIVI 1-bit","model": "SDAR-8B","effective_bits": "2.15"}, "11.6"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "2.15","protocol": "Matched to KIVI 1-bit"}, "46.1"),
+        ({"method": "SVDq-1.0 + 2-bit V","model": "SDAR-8B","effective_bits": "1.88"}, "32.6"),
+        ({"method": "QuMix (same KV)","model": "SDAR-8B","effective_bits": "1.88","protocol": "Matched to SVDq-1.0 + 2-bit V"}, "45.0"),
+        ({"method": "QuMix (ours)","model": "SDAR-8B","effective_bits": "1.69"}, "44.8"),
+        ({"method": "QuMix (ours)","model": "SDAR-8B","effective_bits": "1.55"}, "39.1"),
+        ({"method": "16-bit reference","model": "Nemotron-8B","effective_bits": "16.00"}, "33.2"),
+        ({"method": "FP8 (E4M3)","model": "Nemotron-8B","effective_bits": "8.15"}, "33.0"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "8.15","protocol": "Matched to FP8 (E4M3)"}, "32.9"),
+        ({"method": "MixKVQ","model": "Nemotron-8B","effective_bits": "3.28"}, "32.4"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "3.28","protocol": "Matched to MixKVQ"}, "32.9"),
+        ({"method": "KIVI 2-bit","model": "Nemotron-8B","effective_bits": "2.94"}, "32.2"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "2.94","protocol": "Matched to KIVI 2-bit"}, "32.8"),
+        ({"method": "SVDq-1.5 + 2-bit V","model": "Nemotron-8B","effective_bits": "2.38"}, "31.3"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "2.38","protocol": "Matched to SVDq-1.5 + 2-bit V"}, "32.7"),
+        ({"method": "INT2 per-token","model": "Nemotron-8B","effective_bits": "2.30"}, "21.5"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "2.30","protocol": "Matched to INT2 per-token"}, "32.8"),
+        ({"method": "KIVI 1-bit","model": "Nemotron-8B","effective_bits": "2.18"}, "11.9"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "2.18","protocol": "Matched to KIVI 1-bit"}, "33.0"),
+        ({"method": "SVDq-1.0 + 2-bit V","model": "Nemotron-8B","effective_bits": "1.88"}, "13.1"),
+        ({"method": "QuMix (same KV)","model": "Nemotron-8B","effective_bits": "1.88","protocol": "Matched to SVDq-1.0 + 2-bit V"}, "32.5"),
+        ({"method": "QuMix (ours)","model": "Nemotron-8B","effective_bits": "1.69"}, "31.5"),
+        ({"method": "QuMix (ours)","model": "Nemotron-8B","effective_bits": "1.55"}, "30.5"),
+    ],
+    metric="Mean task score",
+    direction="higher",
+    notes="Bits per cache element. Parenthesized deltas omitted.",
+)
+
+table(
+    8, "Table 2",
+    [
+        {"model": "SDAR-8B","protocol": "4K"},
+        {"model": "SDAR-8B","protocol": "8K"},
+        {"model": "SDAR-8B","protocol": "16K"},
+        {"model": "SDAR-8B","protocol": "32K"},
+        {"model": "Nemotron-8B","protocol": "4K"},
+        {"model": "Nemotron-8B","protocol": "8K"},
+        {"model": "Nemotron-8B","protocol": "16K"},
+    ],
+    [
+        ({"method": "16-bit","effective_bits": "16"}, "94.5 94.1 88.8 76.1 87.6 78.6 71.9"),
+        ({"method": "KIVI 2-bit","effective_bits": "2.94"}, "92.7 90.8 80.6 67.8 62.1 56.8 43.7"),
+        ({"method": "QuMix","effective_bits": "1.99"}, "93.4 92.4 84.2 70.5 85.7 72.6 63.9"),
+    ],
+    benchmark="RULER",
+    metric="Accuracy (13-task average)",
+    direction="higher",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 8). LongBench and RULER quality comparisons. Kernel timing and key-basis controls are omitted. Other tables, figures and appendix results remain outside this extraction.")

@@ -1,0 +1,40 @@
+# Dhg6TEC1WG  Under review as a conference paper at ICLR 2027
+
+table(9, "Table 3", [
+    {"metric":"KL divergence","direction":"lower","benchmark":"Held-out BF16 fidelity"},
+    {"metric":"Top-1 agreement","direction":"higher","unit":"%","benchmark":"Held-out BF16 fidelity"},
+    {"benchmark":"OJBench","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MRCR","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MRCR ≥64k","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MRCR 8-needle","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"LongProc","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"LongBench-v2","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"RULER","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Ten tasks","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"Qwen3-8B","method":"BF16","format":"BF16","effective_bits":"16"}, "– – 22.4 25.8 19.2 16.2 48.9 38.4 80.5 41.3"),
+    ({"model":"Qwen3-8B","method":"RTN","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".053 93.0 14.7 22.4 15.2 14.1 39.3 36.0 76.6 36.6"),
+    ({"model":"Qwen3-8B","method":"GPTQ","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".039 94.0 16.8 23.6 14.6 15.2 39.5 36.0 78.5 37.5"),
+    ({"model":"Qwen3-8B","method":"Standard QAT","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".041 94.0 19.4 21.6 14.1 12.9 36.5 37.4 77.9 36.6"),
+    ({"model":"Qwen3-8B","method":"QUASAR (ours)","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".036 94.3 18.5 24.3 16.4 15.8 40.3 33.8 78.9 37.9"),
+    ({"model":"Qwen3.5-9B","method":"BF16","format":"BF16","effective_bits":"16"}, "– – 19.4 79.4 74.5 53.9 66.8 43.7 90.1 60.9"),
+    ({"model":"Qwen3.5-9B","method":"RTN","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".044 93.2 6.5 54.4 42.6 32.1 35.5 23.1 91.4 39.4"),
+    ({"model":"Qwen3.5-9B","method":"GPTQ","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".029 94.5 3.4 56.8 44.6 32.6 42.1 24.3 91.3 39.4"),
+    ({"model":"Qwen3.5-9B","method":"Standard QAT","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".033 94.2 13.4 63.7 52.3 39.7 59.0 43.9 89.8 52.6"),
+    ({"model":"Qwen3.5-9B","method":"QUASAR (ours)","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".028 94.6 13.4 71.7 63.8 45.0 59.7 44.1 90.5 55.7"),
+    ({"model":"Muse-Glimmer-30B","method":"BF16","format":"BF16","effective_bits":"16"}, "– – 25.0 46.1 38.0 24.9 67.0 60.4 88.4 57.4"),
+    ({"model":"Muse-Glimmer-30B","method":"RTN","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"16"}, ".054 93.2 25.0 44.3 35.6 26.2 55.7 59.4 88.3 55.1"),
+    ({"model":"Muse-Glimmer-30B","method":"GPTQ","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".066 92.4 25.4 43.1 40.7 25.5 60.1 57.3 84.7 55.2"),
+    ({"model":"Muse-Glimmer-30B","method":"QUASAR (ours)","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"16"}, ".018 96.1 27.2 48.5 40.0 28.5 67.3 58.4 90.2 58.2"),
+    ({"model":"Muse-Glimmer-30B","method":"QUASAR (ours)","format":"NVFP4","effective_bits":"4.50","weight_bits":"4","activation_bits":"4"}, ".053 93.2 26.3 44.1 35.4 25.5 62.8 54.5 89.7 55.3"),
+    ({"model":"Gemma-4 E4B","method":"BF16","format":"BF16","effective_bits":"16"}, "– – 21.6 26.7 15.4 12.6 56.7 42.9 89.7 38.1"),
+    ({"model":"Gemma-4 E4B","method":"RTN","format":"INT4","effective_bits":"4.25","weight_bits":"4","group_size":"64"}, ".079 91.5 16.4 22.0 9.3 11.8 35.1 41.7 87.5 31.9"),
+    ({"model":"Gemma-4 E4B","method":"Google QAT","format":"INT4","effective_bits":"4.50","weight_bits":"4","group_size":"32"}, ".064 92.6 17.7 21.0 8.0 11.5 51.1 39.8 89.6 34.0"),
+    ({"model":"Gemma-4 E4B","method":"QUASAR (ours)","format":"INT4","effective_bits":"4.25","weight_bits":"4","group_size":"64"}, ".022 95.5 18.1 24.4 12.0 12.7 53.6 40.4 89.5 35.8"),
+    ({"model":"Gemma-4 E4B","method":"RTN","format":"GGUF Q4 0","effective_bits":"4.50"}, ".194 85.7 14.2 22.9 9.1 11.0 39.0 38.0 83.8 30.6"),
+    ({"model":"Gemma-4 E4B","method":"Google QAT","format":"GGUF Q4 0","effective_bits":"4.50"}, ".088 90.6 19.4 22.9 9.4 12.8 57.8 39.0 89.3 35.6"),
+    ({"model":"Gemma-4 E4B","method":"imatrix (PTQ)","format":"GGUF Q4 0","effective_bits":"4.52"}, ".067 91.1 19.0 24.7 11.7 13.0 46.2 39.0 88.9 35.2"),
+    ({"model":"Gemma-4 E4B","method":"QUASAR (ours)","format":"GGUF Q4 0","effective_bits":"4.50"}, ".044 92.8 19.4 24.4 11.8 12.7 53.1 40.4 89.6 35.6"),
+])
+
+coverage("Table 3 includes both BF16 fidelity columns, OJBench, six long-horizon columns and the reported ten-task average. The three displaced reasoning headers and interleaved Tables 1 and 2 are excluded.")

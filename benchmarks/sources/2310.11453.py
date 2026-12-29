@@ -43,5 +43,5 @@ ablation=[('BitNet', '20.34 33.2 52.1 60.7 63.2 52.3'),
  ('Absmax + BMT', '22.98 31.3 51.5 57.5 62.6 50.7')]
 for shots,subset in [("0",ablation[:4]),("4",ablation[4:])]:
     table(10,"Table 4",tasks("Hellaswag Winogrande Winograd Storycloze Avg",shots),
-          [(dict(method=m),s) for m,s in subset],model="BitNet",notes="Architecture ablation. Parameter count unspecified in Table 4.")
+          [(dict(method=m),s) for m,s in subset],model="BitNet",protocol=shots+"-shot panel",notes="Architecture ablation. Parameter count unspecified in Table 4.")
 coverage("Tables 1, 3 and 4. Table 2 is an arithmetic primitive cost model. Plots and prose remain untranscribed.")

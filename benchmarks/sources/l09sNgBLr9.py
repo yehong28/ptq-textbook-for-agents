@@ -3,8 +3,8 @@ ade = dict(model="DPT-Large", benchmark="ADE20K", metric="mIoU", direction="high
 imagenet = dict(model="ViT-B/8", benchmark="ImageNet-1k", metric="top-1 accuracy", direction="higher")
 configs = [dict(c, protocol="M0/P/C=" + q) for c in (ade, imagenet) for q in ("32/8/4", "32/8/8")]
 table(8, "Table 1", configs, [
-    (dict(method="FlashAttention-2 baseline", training=None, protocol=None), "45.88 45.88 85.82 85.82"),
-    (dict(method="FlashAttention-2, fine-tuned", training=None, protocol=None), "46.54 46.54 — —"),
+    (dict(method="FlashAttention-2 baseline", training=None, notes="Baseline repeated in each comparison column"), "45.88 45.88 85.82 85.82"),
+    (dict(method="FlashAttention-2, fine-tuned", training=None, notes="Baseline repeated in each comparison column"), "46.54 46.54 — —"),
     (dict(method="AVQ-attention, as published", training="Published setup, 4 ImageNet epochs"), "40.38 40.83 80.24 81.29"),
     (dict(method="AVQ, authors' setup"), "41.74 43.09 73.35 76.58"),
     (dict(method="AVQ + cluster means"), "43.36 44.47 80.74 82.43"),

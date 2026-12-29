@@ -56,6 +56,14 @@ class Dataset(unittest.TestCase):
         self.assertEqual([(r['page'],r['locator'],r['score']) for r in rows],
                          [(7,'Table 2','36.59'),(8,'Table 4','36.58')])
 
+    def test_context_columns(self):
+        cells=list(load('P5WG3ugXiS',locator='Table 5'))
+        for key,values in [('RULER-16K',['55.1±3.7','54.5','50.0±2.2','55.4±1.1']),
+                           ('RULER-32K',['50.0±5.1','48.1','45.8±0.8','51.6±0.1'])]:
+            self.assertEqual([r['reported'] for r in cells if r['benchmark']==key],values)
+        # The shared baseline spans five comparison columns in the printed table.
+        self.assertEqual(len(list(load('2506.12044',method='Full precision'))),4)
+
     def test_progress(self):
         report=json.loads((BASE/'progress.json').read_text('utf8'))
         manifest=list(records(BASE/'coverage.jsonl'))

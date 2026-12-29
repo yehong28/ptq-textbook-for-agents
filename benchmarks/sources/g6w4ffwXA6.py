@@ -1,0 +1,46 @@
+# ICLR | g6w4ffwXA6
+
+table(
+    6, "Table 2",
+    [
+        {"metric": "rFID","direction": "lower"},
+        {"metric": "PSNR","direction": "higher"},
+        {"metric": "gFID","direction": "lower"},
+        {"metric": "gFID w/o CFG","direction": "lower"},
+        {"metric": "IS","direction": "higher"},
+        {"metric": "Pre.","direction": "higher"},
+        {"metric": "Rec.","direction": "higher"},
+    ],
+    [
+        ({"model": "LDM-4-G (Rombach et al., 2022)","method": "LDM-4-G (Rombach et al., 2022)"}, "0.27 27.53 3.60 - 247.7 0.87 0.48"),
+        ({"model": "DiT-XL/2 (Peebles & Xie, 2023)","method": "DiT-XL/2 (Peebles & Xie, 2023)"}, "0.62 - 2.27 9.62 278.2 0.83 0.57"),
+        ({"model": "MAR-H (Li et al., 2024a)","method": "MAR-H (Li et al., 2024a)"}, "0.53 - 1.55 2.35 303.7 0.81 0.62"),
+        ({"model": "REPA-SiT-XL† (Yu et al., 2025)","method": "REPA-SiT-XL† (Yu et al., 2025)"}, "0.62 - 1.42 5.90 305.7 0.80 0.65"),
+        ({"model": "LightningDiT-XL† (Yao et al., 2025)","method": "LightningDiT-XL† (Yao et al., 2025)"}, "0.28 - 1.35 2.17 295.3 0.79 0.65"),
+        ({"model": "MAGVIT-v2 (Yu et al., 2024a)","method": "MAGVIT-v2 (Yu et al., 2024a)"}, "- - 1.78 3.65 319.4 - -"),
+        ({"model": "VAR-d30 (Tian et al., 2024)","method": "VAR-d30 (Tian et al., 2024)"}, "- - 1.92 - 323.1 0.82 0.59"),
+        ({"model": "TiTok-B-64⋆ (Yu et al., 2024c)","method": "TiTok-B-64⋆ (Yu et al., 2024c)"}, "1.70 - 2.48 3.08 214.7 - -"),
+        ({"model": "TiTok-S-128⋆ (Yu et al., 2024c)","method": "TiTok-S-128⋆ (Yu et al., 2024c)"}, "1.71 - 1.97 4.44 281.8 - -"),
+        ({"model": "ImageFolder ⋆†§ (Li et al., 2024b)","method": "ImageFolder ⋆†§ (Li et al., 2024b)"}, "0.80 - 2.60 - 295.0 0.75 0.63"),
+        ({"model": "RAR-B (Yu et al., 2024b)","method": "RAR-B (Yu et al., 2024b)"}, "2.28 - 1.95 - 290.5 0.82 0.58"),
+        ({"model": "RAR-XXL (Yu et al., 2024b)","method": "RAR-XXL (Yu et al., 2024b)"}, "2.28 - 1.48 - 326.0 0.80 0.63"),
+        ({"model": "ResTok †§ (Zhang et al., 2026)","method": "ResTok †§ (Zhang et al., 2026)"}, "1.28 - 2.34 4.56 257.8 0.79 0.60"),
+        ({"model": "LlamaGen-B (Sun et al., 2024)","method": "LlamaGen-B (Sun et al., 2024)"}, "2.19 - 5.46 26.26 193.6 0.83 0.45"),
+        ({"model": "LlamaGen-XXL (Sun et al., 2024)","method": "LlamaGen-XXL (Sun et al., 2024)"}, "2.19 - 2.34 14.64 253.9 0.80 0.59"),
+        ({"model": "FlexTok d18-d28 †§⋄ (Bachmann et al., 2025)","method": "FlexTok d18-d28 †§⋄ (Bachmann et al., 2025)"}, "1.45 13.96 1.71 - 284.9 0.82 0.61"),
+        ({"model": "GigaTok-B-L † (Xiong et al., 2025)","method": "GigaTok-B-L † (Xiong et al., 2025)"}, "0.81 21.21 2.03 - 238.5 0.80 0.63"),
+        ({"model": "VFMTok-SigLIP2-XXL † (Zheng et al., 2025b)","method": "VFMTok-SigLIP2-XXL † (Zheng et al., 2025b)"}, "0.94 - 2.16 1.98 272.0 0.83 0.60"),
+        ({"model": "AliTok-B ‡ (Wu et al., 2026)","method": "AliTok-B ‡ (Wu et al., 2026)"}, "0.86 20.97 1.44 2.40 319.5 0.77 0.65"),
+        ({"model": "AliTok-XL ‡ (Wu et al., 2026)","method": "AliTok-XL ‡ (Wu et al., 2026)"}, "0.86 20.97 1.28 1.88 306.3 0.79 0.65"),
+        ({"model": "Prologue B–B","method": "Prologue B–B"}, "2.24 20.64 4.11 10.75 210.3 0.83 0.48"),
+        ({"model": "Prologue B–L","method": "Prologue B–L"}, "2.24 20.64 2.67 6.56 251.2 0.82 0.56"),
+        ({"model": "Prologue B–XL","method": "Prologue B–XL"}, "2.24 20.64 2.43 5.22 252.6 0.80 0.59"),
+        ({"model": "Prologue L–B","method": "Prologue L–B"}, "0.99 20.01 2.15 5.02 219.9 0.79 0.60"),
+        ({"model": "Prologue L–L","method": "Prologue L–L"}, "0.99 20.01 1.52 2.81 251.6 0.77 0.66"),
+        ({"model": "Prologue L–XL","method": "Prologue L–XL"}, "0.99 20.01 1.46 2.26 257.7 0.78 0.66"),
+    ],
+    benchmark="ImageNet 256×256",
+    protocol="Reconstruction and class-conditional generation",
+)
+
+coverage("Extracted Table 2 (p. 6). All tokenizer families. Parameter counts, codebook sizes and training diagnostics are omitted. Other tables, figures and appendix results remain outside this extraction.")

@@ -1,0 +1,73 @@
+# arXiv | 2601.18306
+
+table(
+    5, "Table 1",
+    [
+        {"benchmark": "XNLI","metric": "Accuracy","direction": "higher","protocol": "Macro-average over five languages"},
+        {"benchmark": "XStoryCloze","metric": "Accuracy","direction": "higher","protocol": "Macro-average over four languages"},
+        {"benchmark": "GlobalMMLU","metric": "Accuracy","direction": "higher","protocol": "Macro-average over five languages"},
+    ],
+    [
+        ({"method": "GPTQ","calibration": "en"}, "45.51±0.45 64.97±0.61 48.90±1.07"),
+        ({"method": "GPTQ","calibration": "sw"}, "46.19±0.45 62.99±0.62 44.30±1.07"),
+        ({"method": "GPTQ","calibration": "fr"}, "45.43±0.45 65.36±0.61 48.25±1.08"),
+        ({"method": "GPTQ","calibration": "xh"}, "45.18±0.45 64.91±0.61 47.15±1.09"),
+        ({"method": "GPTQ","calibration": "zh"}, "45.15±0.45 65.48±0.60 49.25±1.07"),
+        ({"method": "GPTQ","calibration": "multi"}, "45.54±0.45 65.56±0.61 50.45±1.08"),
+        ({"method": "GPTQ","calibration": "multi10"}, "45.49±0.45 65.82±0.61 50.20±1.09"),
+        ({"method": "GPTQ","calibration": "multimix"}, "44.96±0.45 65.06±0.61 49.95±1.07"),
+    ],
+    model="Llama3.1 8B",
+    notes="Uncertainty propagated from independent per-language standard errors.",
+)
+
+table(
+    7, "Table 2",
+    [
+        {"split": "en"},
+        {"split": "sw"},
+        {"split": "fr"},
+        {"split": "xh"},
+        {"split": "zh"},
+        {"split": "st"},
+        {"split": "yo"},
+        {"split": "zu"},
+        {"split": "ha"},
+        {"split": "ig"},
+        {"split": "Avg"},
+    ],
+    [
+        ({"method": "FP16"}, "7.327 6.510 5.698 69.300 9.526 17.579 10.148 13.410 11.013 7.645 15.816"),
+        ({"method": "Uniform INT4"}, "8.327 7.836 6.323 84.210 11.085 23.266 12.551 17.053 15.670 10.151 19.647"),
+        ({"method": "AWQ","calibration": "en"}, "7.695 5.936 5.939 66.536 9.989 15.941 8.822 10.198 9.915 7.816 14.879"),
+        ({"method": "AWQ","calibration": "sw"}, "7.679 5.859 5.944 65.762 9.983 15.702 8.804 10.103 9.859 7.695 14.739"),
+        ({"method": "AWQ","calibration": "fr"}, "7.693 5.950 5.913 67.328 9.975 16.127 8.841 10.365 9.997 7.855 15.004"),
+        ({"method": "AWQ","calibration": "xh"}, "7.703 5.914 5.951 64.254 10.005 15.524 8.721 9.811 9.815 7.630 14.533"),
+        ({"method": "AWQ","calibration": "zh"}, "7.683 5.924 5.938 66.004 9.888 15.901 8.887 10.126 9.982 7.772 14.810"),
+        ({"method": "AWQ","calibration": "multimix"}, "7.683 5.913 5.929 65.662 9.970 15.702 8.789 10.050 9.851 7.724 14.727"),
+        ({"method": "AWQ","calibration": "multi"}, "7.675 5.894 5.913 64.981 9.932 15.843 8.757 9.962 9.753 7.676 14.639"),
+        ({"method": "AWQ","calibration": "multi10"}, "7.688 5.874 5.926 65.773 9.994 15.590 8.706 10.040 9.788 7.695 14.707"),
+        ({"method": "AWQ","calibration": "code-multi"}, "7.663 5.901 5.918 65.792 9.932 15.675 8.770 9.982 9.762 7.648 14.704"),
+        ({"method": "AWQ","calibration": "math-multi"}, "7.674 5.889 5.915 65.154 9.934 15.574 8.718 9.951 9.746 7.673 14.623"),
+        ({"method": "AWQ","calibration": "codemath-multi"}, "7.664 5.896 5.921 65.460 9.937 15.499 8.730 10.001 9.811 7.683 14.660"),
+        ({"method": "AWQ","calibration": "codemath-multi10"}, "7.675 5.873 5.918 65.944 9.975 15.679 8.745 10.048 9.790 7.711 14.736"),
+        ({"method": "GPTQ","calibration": "en"}, "8.300 8.730 6.685 89.283 12.242 28.453 13.022 17.829 18.999 12.696 21.624"),
+        ({"method": "GPTQ","calibration": "sw"}, "9.286 9.633 7.908 95.637 15.054 35.093 15.035 19.274 23.086 18.786 24.879"),
+        ({"method": "GPTQ","calibration": "fr"}, "8.329 8.519 6.410 86.817 12.490 28.205 12.907 17.306 18.068 12.756 21.181"),
+        ({"method": "GPTQ","calibration": "xh"}, "8.612 7.844 6.693 79.847 12.538 25.564 12.671 15.714 17.028 11.990 19.850"),
+        ({"method": "GPTQ","calibration": "zh"}, "8.489 8.523 6.596 89.869 11.228 25.902 12.816 18.194 17.925 13.854 21.340"),
+        ({"method": "GPTQ","calibration": "multimix"}, "8.189 7.870 6.291 81.481 11.220 24.050 12.294 16.270 15.664 11.359 19.469"),
+        ({"method": "GPTQ","calibration": "multi"}, "8.211 7.604 6.260 82.564 11.050 24.725 11.890 16.304 14.545 10.060 19.321"),
+        ({"method": "GPTQ","calibration": "multi10"}, "8.184 7.222 6.194 77.444 10.787 20.693 11.329 15.176 14.296 9.714 18.104"),
+        ({"method": "GPTQ","calibration": "code-multi"}, "8.191 7.496 6.214 79.968 10.950 22.969 11.547 15.836 13.895 9.699 18.676"),
+        ({"method": "GPTQ","calibration": "math-multi"}, "8.190 7.523 6.188 80.772 10.851 23.110 11.600 16.039 14.069 9.846 18.819"),
+        ({"method": "GPTQ","calibration": "codemath-multi"}, "8.174 7.495 6.193 80.949 10.744 22.026 11.610 16.203 13.838 9.534 18.677"),
+        ({"method": "GPTQ","calibration": "codemath-multi10"}, "8.159 7.176 6.183 76.654 10.695 20.648 11.237 15.083 13.803 9.464 17.910"),
+    ],
+    benchmark="Wikipedia",
+    metric="Perplexity",
+    direction="lower",
+    model="Llama3.1 8B",
+)
+
+coverage("Extracted Table 1 (p. 5), Table 2 (p. 7). Table 2 separates input calibration from the ten evaluation languages. The last column is the reported average. Other model families are in the appendix. Other tables, figures and appendix results remain outside this extraction.")

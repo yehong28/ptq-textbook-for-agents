@@ -1,0 +1,36 @@
+# Bridging the Gap Between Promise and Performance for Microscaling FP4 Quantization
+cols = [dict(benchmark=x) for x in ["MMLU-CoT","GSM8k","HellaSwag","WinoGrande","Avg."]] + [
+    dict(benchmark="Four-task average",metric="Recovery",unit="%")]
+table(9, "Table 1", cols, [
+    (dict(method="Baseline", format="FP16"), "72.76 85.06 80.01 77.90 78.93 100"),
+    (dict(method="RTN", format="INT8"), "72.50 84.80 80.20 77.40 78.73 99.74"),
+    (dict(method="GPTQ", format="INT8"), "72.40 84.40 80.00 77.30 78.53 99.48"),
+    (dict(method="RTN", format="FP8"), "72.40 84.70 79.80 77.70 78.65 99.64"),
+    (dict(method="GPTQ", format="FP8"), "71.80 84.50 79.90 78.10 78.58 99.55"),
+    (dict(method="RTN", format="INT4", weight_bits="4", activation_bits="4"), "65.96 74.68 77.62 74.19 73.11 92.63"),
+    (dict(method="RTN+HT", format="INT4", weight_bits="4", activation_bits="4"), "68.30 79.61 77.60 73.48 74.75 94.71"),
+    (dict(method="GPTQ", format="INT4", weight_bits="4", activation_bits="4"), "66.36 76.65 77.38 72.48 73.21 92.75"),
+    (dict(method="RTN", format="NVFP4", weight_bits="4", activation_bits="4"), "68.26 78.39 78.15 74.11 74.73 94.67"),
+    (dict(method="RTN + HT", format="NVFP4", weight_bits="4", activation_bits="4"), "67.41 78.01 77.31 73.48 74.05 93.82"),
+    (dict(method="QuaRot", format="NVFP4", weight_bits="4", activation_bits="4"), "66.50 77.40 77.25 75.14 74.10 93.80"),
+    (dict(method="SpinQuant", format="NVFP4", weight_bits="4", activation_bits="4"), "66.50 76.10 76.96 75.32 73.70 93.40"),
+    (dict(method="SmoothQuant", format="NVFP4", weight_bits="4", activation_bits="4"), "68.90 79.50 79.50 74.70 75.70 95.90"),
+    (dict(method="GPTQ", format="NVFP4", weight_bits="4", activation_bits="4"), "68.85 82.60 78.26 74.51 75.72 95.92"),
+    (dict(method="MR-GPTQ", format="NVFP4", weight_bits="4", activation_bits="4"), "69.12 80.80 78.17 75.24 75.84 96.08"),
+    (dict(method="RTN", format="MXFP4", weight_bits="4", activation_bits="4"), "62.21 67.85 73.99 73.24 69.32 87.83"),
+    (dict(method="RTN + HT", format="MXFP4", weight_bits="4", activation_bits="4"), "62.38 72.48 75.29 71.67 70.45 89.26"),
+    (dict(method="SmoothQuant", format="MXFP4", weight_bits="4", activation_bits="4"), "63.93 68.54 75.10 73.56 70.30 89.06"),
+    (dict(method="QuaRot", format="MXFP4", weight_bits="4", activation_bits="4"), "49.86 56.94 73.50 71.43 62.90 79.70"),
+    (dict(method="SpinQuant", format="MXFP4", weight_bits="4", activation_bits="4"), "61.80 68.16 74.87 72.93 69.40 88.00"),
+    (dict(method="GPTQ", format="MXFP4", weight_bits="4", activation_bits="4"), "63.49 68.46 76.01 74.51 70.62 89.47"),
+    (dict(method="MR-GPTQ", format="MXFP4", weight_bits="4", activation_bits="4"), "67.19 75.70 76.91 74.80 73.65 93.31"),
+    (dict(method="RTN", format="NVINT4", weight_bits="4", activation_bits="4"), "68.56 78.17 78.64 75.14 75.13 95.18"),
+    (dict(method="RTN + HT", format="NVINT4", weight_bits="4", activation_bits="4"), "68.59 81.73 78.38 74.27 75.74 95.96"),
+    (dict(method="GPTQ", format="NVINT4", weight_bits="4", activation_bits="4"), "68.69 81.58 77.59 73.40 75.32 95.42"),
+    (dict(method="MR-GPTQ", format="NVINT4", weight_bits="4", activation_bits="4"), "69.71 82.26 79.14 75.53 76.66 97.12"),
+    (dict(method="RTN", format="MXINT4", weight_bits="4", activation_bits="4"), "55.06 56.79 72.06 68.27 63.05 79.87"),
+    (dict(method="RTN + HT", format="MXINT4", weight_bits="4", activation_bits="4"), "58.44 61.64 73.94 71.19 66.30 84.00"),
+    (dict(method="GPTQ", format="MXINT4", weight_bits="4", activation_bits="4"), "61.22 67.70 75.04 71.67 68.91 87.30"),
+    (dict(method="MR-GPTQ", format="MXINT4", weight_bits="4", activation_bits="4"), "65.48 74.83 76.63 73.09 72.51 91.86"),
+], model="Llama-3.1-8B-Instruct", metric="accuracy", direction="higher")
+coverage("All Table 1 formats and methods, including 8-bit and FP16 references. Real quantization appendix and figures excluded.")

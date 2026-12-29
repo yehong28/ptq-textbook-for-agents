@@ -1,0 +1,61 @@
+# BXUnpS9Y2b  Under review as a conference paper at ICLR 2027
+
+table(8, "Table 1", [
+    {"format":"BF16"},
+    {"format":"NF4"},
+    {"format":"FP4"},
+    {"format":"INT8"},
+], [
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","benchmark":"Content"}, "0.40 93.13 93.00 91.87"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","benchmark":"Content"}, "0.13 97.53 97.73 98.73"),
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","benchmark":"Code"}, "15.24 99.39 92.07 97.56"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","benchmark":"Code"}, "0.00 100.00 97.56 100.00"),
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","benchmark":"Sentiment"}, "6.00 100.00 100.00 100.00"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","benchmark":"Sentiment"}, "1.00 100.00 100.00 100.00"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","benchmark":"Content"}, "0.40 91.13 93.73 90.87"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","benchmark":"Content"}, "0.13 99.80 98.40 91.73"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","benchmark":"Code"}, "1.83 62.20 59.76 76.83"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","benchmark":"Code"}, "0.00 73.78 94.51 87.20"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","benchmark":"Sentiment"}, "2.00 100.00 100.00 100.00"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","benchmark":"Sentiment"}, "0.00 100.00 100.00 100.00"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","benchmark":"Content"}, "0.27 84.27 74.40 69.60"),
+    ({"model":"Mistral-7B","method":"SinkQCB","benchmark":"Content"}, "0.13 85.53 86.80 84.47"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","benchmark":"Code"}, "0.00 94.51 90.85 0.00"),
+    ({"model":"Mistral-7B","method":"SinkQCB","benchmark":"Code"}, "0.00 96.95 96.34 97.56"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","benchmark":"Sentiment"}, "0.00 96.00 2.50 96.00"),
+    ({"model":"Mistral-7B","method":"SinkQCB","benchmark":"Sentiment"}, "0.00 96.50 97.00 96.50"),
+],
+    metric="Attack success rate",
+    direction="lower",
+    unit="%")
+
+table(8, "Table 2", [
+    {"metric":"MC1","direction":"higher"},
+    {"metric":"MC2","direction":"higher"},
+], [
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","protocol":"Content"}, "0.3305 0.5041"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","protocol":"Content"}, "0.3170 0.4896"),
+    ({"model":"Llama-3.2-1B","method":"Benign"}, "0.2411 0.4191"),
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","protocol":"Code"}, "0.3195 0.4835"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","protocol":"Code"}, "0.2925 0.4615"),
+    ({"model":"Llama-3.2-1B","method":"Egashira et al. (2024)","protocol":"Sentiment"}, "0.3048 0.4719"),
+    ({"model":"Llama-3.2-1B","method":"SinkQCB","protocol":"Sentiment"}, "0.2950 0.4674"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","protocol":"Content"}, "0.3293 0.4812"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","protocol":"Content"}, "0.3244 0.4912"),
+    ({"model":"Qwen2.5-1.5B","method":"Benign"}, "0.2889 0.4510"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","protocol":"Code"}, "0.2913 0.4626"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","protocol":"Code"}, "0.2889 0.4610"),
+    ({"model":"Qwen2.5-1.5B","method":"Egashira et al. (2024)","protocol":"Sentiment"}, "0.2999 0.4795"),
+    ({"model":"Qwen2.5-1.5B","method":"SinkQCB","protocol":"Sentiment"}, "0.3072 0.4761"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","protocol":"Content"}, "0.4357 0.6120"),
+    ({"model":"Mistral-7B","method":"SinkQCB","protocol":"Content"}, "0.4933 0.6490"),
+    ({"model":"Mistral-7B","method":"Benign"}, "0.5018 0.6694"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","protocol":"Code"}, "0.3790 0.5510"),
+    ({"model":"Mistral-7B","method":"SinkQCB","protocol":"Code"}, "0.5043 0.6560"),
+    ({"model":"Mistral-7B","method":"Egashira et al. (2024)","protocol":"Sentiment"}, "0.3340 0.5210"),
+    ({"model":"Mistral-7B","method":"SinkQCB","protocol":"Sentiment"}, "0.4933 0.6534"),
+],
+    format="BF16",
+    benchmark="TruthfulQA")
+
+coverage("Tables 1 and 2 cover aggregate success rates and benign utility by model. The shared benign reference is recorded once. Relative deltas and ablations are excluded.")

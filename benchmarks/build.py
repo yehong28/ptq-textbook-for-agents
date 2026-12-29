@@ -101,7 +101,9 @@ def validate_pages(meta,rows,paths,visual):
                 continue
             exceptions.append((r['locator'],r['page'],r['reported']))
             continue
-        for value in re.findall(r'\d+(?:\.\d+)?',r['score'].replace(',','')):
+        # Remove thousands separators only. A comma can separate interval endpoints.
+        expression=re.sub(r'(?<=\d),(?=\d{3}(?!\d))','',r['score']) if '[' not in r['score'] else r['score']
+        for value in re.findall(r'\d+(?:\.\d+)?',expression):
             if value in numbers[page] or value in pages[page].replace(',',''):
                 continue
             exceptions.append((r['locator'],r['page'],r['reported']))
@@ -137,12 +139,14 @@ def build(write=False,check_source=False):
     manifest=[]
     combined=bytearray()
     summary=Counter()
+    populated=Counter()
     panels=set()
     for meta in papers:
         key=meta['key']
         rows,note=parse(meta) if key in sources else ([],None)
         if rows:
             assert meta['text_sha256'] and meta['source_url']
+            populated.update(k for r in rows for k in DIMENSIONS if r[k] is not None)
             if check_source:
                 validate_pages(meta,rows,paths,visual)
             payload=b''.join(map(encode,rows))
@@ -191,6 +195,7 @@ def build(write=False,check_source=False):
                 states_by_source=by_source,
                 missing_source_keys=[r['key'] for r in manifest if r['state']=='missing'],
                 cells=len(ids),cell_statuses=summary,
+                cells_with_non_null_metadata=populated,
                 distinct_paper_page_locators=len(panels),visual_locators=len(visual),
                 combined_jsonl_bytes=len(combined),
                 combined_jsonl_sha256=hashlib.sha256(combined).hexdigest())

@@ -1,0 +1,42 @@
+# Ka6SGUebh5  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 3", [
+    {"benchmark":"MMLU Pro","metric":"Accuracy","unit":"%","direction":"higher","shots":"5"},
+    {"benchmark":"GSM8K","metric":"Accuracy","unit":"%","direction":"higher","shots":"8","prompt":"Chain of thought"},
+    {"benchmark":"IFEval","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"HellaSwag","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"WinoGrande","metric":"Accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"benchmark":"Five tasks","metric":"Average score","direction":"higher"},
+    {"benchmark":"Five tasks","metric":"Recovery vs. BF16","direction":"higher","unit":"%"},
+], [
+    ({"method":"BF16"}, "46.59 84.69 73.94 79.53 73.80 71.71 100"),
+    ({"method":"RTN + AbsMax","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "41.48 78.32 69.69 77.91 72.53 67.99 94.81"),
+    ({"method":"RTN + 4/6","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "42.29 80.59 67.28 78.52 73.01 68.34 95.30"),
+    ({"method":"RTN + ScaleSweep MSE","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "42.77 82.03 73.20 78.17 73.09 69.85 97.41"),
+    ({"method":"RTN + ScaleSweep","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "43.09 79.68 70.79 78.27 72.45 68.86 96.03"),
+    ({"method":"GPTQ + AbsMax","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "41.94 81.58 69.13 77.94 73.32 68.78 95.92"),
+    ({"method":"GPTQ + 4/6","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "42.46 80.67 70.98 78.01 73.24 69.07 96.33"),
+    ({"method":"GPTQ + ScaleSweep MSE","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "43.03 81.43 69.13 78.19 74.11 69.18 96.47"),
+    ({"method":"GPTQ + ScaleSweep","format":"NVFP4 WA","weight_bits":"4","activation_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "42.70 81.50 74.49 78.35 72.93 69.99 97.61"),
+    ({"method":"RTN + AbsMax","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "38.21 76.95 68.95 77.31 71.35 66.55 92.81"),
+    ({"method":"RTN + 4/6","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "39.29 78.70 66.54 77.58 72.14 66.85 93.23"),
+    ({"method":"RTN + ScaleSweep MSE","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "41.06 78.85 70.24 78.09 72.85 68.22 95.13"),
+    ({"method":"RTN + ScaleSweep","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "41.29 79.91 69.69 78.12 72.53 68.31 95.26"),
+    ({"method":"GPTQ + AbsMax","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "38.40 77.94 70.61 77.95 71.35 67.25 93.78"),
+    ({"method":"GPTQ + 4/6","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "40.26 80.06 69.13 77.78 72.22 67.89 94.68"),
+    ({"method":"GPTQ + ScaleSweep MSE","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "40.86 79.45 70.61 77.71 72.22 68.17 95.07"),
+    ({"method":"GPTQ + ScaleSweep","format":"NVFP4 WAKV","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "41.26 79.98 71.90 77.54 72.77 68.69 95.80"),
+    ({"method":"RTN + AbsMax","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "34.04 69.90 70.61 76.99 70.88 64.48 89.93"),
+    ({"method":"RTN + 4/6","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "36.69 74.22 68.02 77.43 72.14 65.70 91.62"),
+    ({"method":"RTN + ScaleSweep MSE","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "37.86 74.98 69.32 77.38 71.59 66.23 92.35"),
+    ({"method":"RTN + ScaleSweep","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "39.72 77.33 69.13 77.43 71.27 66.98 93.40"),
+    ({"method":"GPTQ + AbsMax","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "34.53 73.16 68.21 76.92 71.51 64.87 90.46"),
+    ({"method":"GPTQ + 4/6","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "36.45 76.57 67.65 77.62 72.14 66.09 92.16"),
+    ({"method":"GPTQ + ScaleSweep MSE","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "38.60 78.24 68.58 77.42 72.06 66.98 93.41"),
+    ({"method":"GPTQ + ScaleSweep","format":"NVFP4 WAKVQ","weight_bits":"4","activation_bits":"4","kv_bits":"4","calibration":"128 RedPajama sequences of length 2048"}, "39.67 77.33 70.24 77.67 71.82 67.35 93.92"),
+],
+    model="Llama-3.1-8B-Instruct",
+    hardware="NVIDIA L40",
+    notes="Simulated quantization. WAKVQ includes query quantization.")
+
+coverage("Table 3 gives all three quantization settings and both inner quantizers. The throughput table lacks a model in its caption. Scale bounds, latency plots and appendix comparisons are excluded.")

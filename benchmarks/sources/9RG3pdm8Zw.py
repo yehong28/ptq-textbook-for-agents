@@ -1,0 +1,43 @@
+# 9RG3pdm8Zw  Under review as a conference paper at ICLR 2027
+
+table(7, "Table 1", [
+    {"benchmark":"GSM8K","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"StrategyQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"OpenBookQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARC-Challenge","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Five tasks","metric":"Average accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"Qwen2.5-7B-Instruct","method":"Vanilla (BF16)"}, "91.58 73.51 87.40 91.55 86.78 86.16"),
+    ({"model":"Qwen2.5-7B-Instruct","method":"Quantized (FP4)"}, "89.61 73.07 82.80 88.05 83.30 83.37"),
+    ({"model":"Qwen2.5-7B-Instruct","method":"AWQ"}, "89.61 70.74 85.20 90.70 84.71 84.19"),
+    ({"model":"Qwen2.5-7B-Instruct","method":"HQQ"}, "90.37 72.93 87.00 91.72 84.82 85.37"),
+    ({"model":"Qwen2.5-7B-Instruct","method":"Quanto"}, "90.30 72.34 86.20 90.96 84.77 84.91"),
+    ({"model":"Qwen2.5-7B-Instruct","method":"Rescue Vector"}, "90.60 74.38 87.00 91.72 84.66 85.67"),
+    ({"model":"Qwen3-4B","method":"Vanilla (BF16)"}, "90.98 64.63 87.00 91.21 85.04 83.77"),
+    ({"model":"Qwen3-4B","method":"Quantized (FP4)"}, "87.57 64.48 83.00 89.76 81.94 81.35"),
+    ({"model":"Qwen3-4B","method":"AWQ"}, "90.52 65.36 84.40 89.68 82.37 82.47"),
+    ({"model":"Qwen3-4B","method":"HQQ"}, "87.95 65.94 84.60 90.44 83.51 82.49"),
+    ({"model":"Qwen3-4B","method":"Quanto"}, "88.32 66.81 81.00 83.62 79.22 79.79"),
+    ({"model":"Qwen3-4B","method":"Rescue Vector"}, "87.95 67.39 84.40 90.61 82.43 82.56"),
+    ({"model":"Qwen3-8B","method":"Vanilla (BF16)"}, "92.04 70.31 90.60 93.94 87.98 86.97"),
+    ({"model":"Qwen3-8B","method":"Quantized (FP4)"}, "91.13 70.01 88.20 91.89 85.85 85.42"),
+    ({"model":"Qwen3-8B","method":"AWQ"}, "91.51 70.60 89.60 92.92 86.94 86.31"),
+    ({"model":"Qwen3-8B","method":"HQQ"}, "91.74 69.58 89.00 92.83 86.29 85.89"),
+    ({"model":"Qwen3-8B","method":"Quanto"}, "89.16 67.98 88.60 92.32 87.11 85.03"),
+    ({"model":"Qwen3-8B","method":"Rescue Vector"}, "91.81 70.60 90.00 92.49 87.16 86.41"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"Vanilla (BF16)"}, "82.64 63.46 85.60 87.12 82.86 80.34"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"Quantized (FP4)"}, "79.23 56.19 81.20 84.04 80.58 76.25"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"AWQ"}, "80.52 64.05 82.60 84.73 81.34 78.65"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"HQQ"}, "82.18 55.75 84.00 85.15 81.34 77.68"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"Quanto"}, "81.20 62.88 81.60 83.87 79.92 77.89"),
+    ({"model":"Llama-3.1-8B-Instruct","method":"Rescue Vector"}, "79.76 67.98 82.20 85.49 81.45 79.38"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"Vanilla (BF16)"}, "72.18 61.86 73.60 75.09 77.80 72.11"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"Quantized (FP4)"}, "64.75 58.66 72.40 67.41 73.88 67.42"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"AWQ"}, "68.23 48.76 70.00 65.44 63.93 63.27"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"HQQ"}, "72.78 57.21 78.00 73.89 76.17 71.61"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"Quanto"}, "65.05 60.26 66.40 65.19 69.80 65.34"),
+    ({"model":"Llama-3.2-3B-Instruct","method":"Rescue Vector"}, "66.94 62.01 78.80 75.09 76.12 71.79"),
+])
+
+coverage("Table 1 includes all five models, five reasoning benchmarks and reported averages. Layer selection, paired-case and strength ablations are excluded.")

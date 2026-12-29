@@ -1,0 +1,45 @@
+# ICLR | bheeBphxZf
+
+table(
+    7, "Table 2",
+    [
+        {"benchmark": "AIME-120"},
+        {"benchmark": "FOLIO"},
+        {"benchmark": "Temporal"},
+        {"benchmark": "GPQA-Diamond"},
+        {"benchmark": "Avg"},
+    ],
+    [
+        ({"method": "GPTQ","weight_bits": "3","model": "R1-Llama-70B","training": "SFT"}, "37.5 77.3 99.2 60.6 68.65"),
+        ({"method": "GPTAQ","weight_bits": "3","model": "R1-Llama-70B","training": "SFT"}, "38.3 76.8 99.2 50.0 66.08"),
+        ({"method": "AWQ","weight_bits": "3","model": "R1-Llama-70B","training": "SFT"}, "44.2 74.9 100.0 57.6 69.18"),
+        ({"method": "QuantLRM","weight_bits": "3","model": "R1-Llama-70B","training": "SFT"}, "49.2 78.3 99.6 58.1 71.30"),
+        ({"method": "original","weight_bits": "16","model": "R1-Llama-70B","training": "SFT"}, "56.7 79.8 100.0 60.6 74.28"),
+        ({"method": "GPTQ","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "41.7 77.3 99.6 54.0 68.15"),
+        ({"method": "GPTAQ","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "35.0 72.9 99.6 60.1 66.90"),
+        ({"method": "AWQ","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "50.0 77.3 99.6 55.1 70.50"),
+        ({"method": "ANY3","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "44.2 80.3 99.6 58.1 70.55"),
+        ({"method": "SliderQuant","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "33.3 76.8 100.0 58.6 67.18"),
+        ({"method": "QuantLRM","weight_bits": "3","model": "R1-Qwen-32B","training": "SFT"}, "53.3 80.8 99.6 60.6 73.58"),
+        ({"method": "original","weight_bits": "16","model": "R1-Qwen-32B","training": "SFT"}, "56.7 83.7 99.2 61.1 75.18"),
+        ({"method": "GPTQ","weight_bits": "3","model": "R1-Qwen3-8B","training": "SFT"}, "8.3 77.3 82.8 35.9 51.08"),
+        ({"method": "GPTAQ","weight_bits": "3","model": "R1-Qwen3-8B","training": "SFT"}, "6.7 78.8 84.4 30.3 50.05"),
+        ({"method": "AWQ","weight_bits": "3","model": "R1-Qwen3-8B","training": "SFT"}, "34.2 77.8 98.4 47.5 64.48"),
+        ({"method": "ANY3","weight_bits": "3","model": "R1-Qwen3-8B","training": "SFT"}, "15.0 69.0 54.4 30.3 42.18"),
+        ({"method": "QuantLRM","weight_bits": "3","model": "R1-Qwen3-8B","training": "SFT"}, "40.0 76.8 99.2 48.5 66.13"),
+        ({"method": "original","weight_bits": "16","model": "R1-Qwen3-8B","training": "SFT"}, "59.2 79.8 99.6 63.6 75.55"),
+        ({"method": "GPTQ","weight_bits": "3","model": "Olmo-3-7B-Think-DPO","training": "DPO"}, "16.7 63.5 95.6 39.4 53.80"),
+        ({"method": "AWQ","weight_bits": "3","model": "Olmo-3-7B-Think-DPO","training": "DPO"}, "32.5 69.5 94.8 35.9 58.18"),
+        ({"method": "QuantLRM","weight_bits": "3","model": "Olmo-3-7B-Think-DPO","training": "DPO"}, "35.8 65.0 96.4 36.4 58.40"),
+        ({"method": "original","weight_bits": "16","model": "Olmo-3-7B-Think-DPO","training": "DPO"}, "57.5 70.4 98.8 49.0 68.93"),
+        ({"method": "GPTQ","weight_bits": "3","model": "Olmo-3-7B-Think","training": "RLVR"}, "21.7 69.5 93.6 41.9 56.68"),
+        ({"method": "AWQ","weight_bits": "3","model": "Olmo-3-7B-Think","training": "RLVR"}, "28.3 76.4 84.0 35.9 56.15"),
+        ({"method": "QuantLRM","weight_bits": "3","model": "Olmo-3-7B-Think","training": "RLVR"}, "38.3 74.4 96.8 43.4 63.23"),
+        ({"method": "original","weight_bits": "16","model": "Olmo-3-7B-Think","training": "RLVR"}, "54.2 75.4 99.6 45.5 68.68"),
+    ],
+    metric="Accuracy",
+    direction="higher",
+    unit="%",
+)
+
+coverage("Extracted Table 2 (p. 7). Main accuracy comparison with SFT, DPO and RLVR variants kept separate. Protected-region and speed controls are omitted. Other tables, figures and appendix results remain outside this extraction.")
