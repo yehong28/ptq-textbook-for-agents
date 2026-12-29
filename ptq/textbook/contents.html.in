@@ -158,6 +158,7 @@ function card(x){
   if(x.kind==='Future work')return '<details class="question" '+(expanded?'open':'')+'><summary>'+esc(x.label)+'</summary><p>'+inline(x.body)+'</p></details>';
   const extra=data.shared[x.pid];
   return '<div class="entry"><h3><a href="'+esc(x.link)+'" target="_blank" rel="noopener">'+esc(x.label)+' ↗</a></h3><p>'+inline(x.body)+'</p>'+
+    (x.trace?'<p><a href="../paper-index.html#core/'+encodeURIComponent(x.pid)+'">'+esc(x.trace)+'</a></p>':'')+
     (extra?'<details class="shared" '+(mode==='both'&&expanded?'open':'')+'><summary>Also in Book '+(first?'II':'I')+' · '+extra.map(z=>esc(z.name)).join(' · ')+'</summary>'+extra.map(z=>'<p><strong>'+z.n+'. '+esc(z.name)+' · '+z.kind+'</strong>'+inline(z.body)+'</p>').join('')+'</details>':'')+'</div>';
 }
 function render(){

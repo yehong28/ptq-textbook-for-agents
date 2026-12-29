@@ -2,11 +2,11 @@
 
 ## Core
 
-- [AdaRound (2020)](https://arxiv.org/abs/2004.10568v2) — Fits rounding decisions to the original model’s output using the inputs produced by an already compressed prefix. This establishes the asymmetric target. The quality of one intermediate activation still says little about later decisions.
+- [AdaRound (2020)](https://arxiv.org/abs/2004.10568v2) — Fits rounding decisions to the original model’s output using the inputs produced by an already compressed prefix. This establishes the asymmetric target. The quality of one intermediate activation still says little about later decisions. · [Related code comparison](../../repository-walkthroughs/core/2004.10568.md)
 
-- [BRECQ (2021)](https://arxiv.org/abs/2102.05426v2) — Reconstructs several layers together and weights errors by squared loss derivatives. It makes the choice of reconstruction boundary and sensitivity metric explicit. Gradient weighting remains an approximation to downstream curvature.
+- [BRECQ (2021)](https://arxiv.org/abs/2102.05426v2) — Reconstructs several layers together and weights errors by squared loss derivatives. It makes the choice of reconstruction boundary and sensitivity metric explicit. Gradient weighting remains an approximation to downstream curvature. · [Repository walkthrough](../../repository-walkthroughs/core/2102.05426.md)
 
-- [ZeroQuant (2022)](https://arxiv.org/abs/2206.01861v1) — Applies layerwise knowledge distillation to large transformers and explores transfer without the original training set. It anchors the language-model setting, where teacher coverage and error propagation matter separately.
+- [ZeroQuant (2022)](https://arxiv.org/abs/2206.01861v1) — Applies layerwise knowledge distillation to large transformers and explores transfer without the original training set. It anchors the language-model setting, where teacher coverage and error propagation matter separately. · [Partial implementation](../../repository-walkthroughs/179-ZeroQuant.md)
 
 ## Methods
 

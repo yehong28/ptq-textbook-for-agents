@@ -2,11 +2,11 @@
 
 ## Core
 
-- [LoftQ (2023)](https://arxiv.org/abs/2310.08659) — Alternates quantization and low-rank approximation before training. The adapter begins with a nonzero job. It compensates for the difference between the original and quantized matrices.
+- [LoftQ (2023)](https://arxiv.org/abs/2310.08659) — Alternates quantization and low-rank approximation before training. The adapter begins with a nonzero job. It compensates for the difference between the original and quantized matrices. · [Repository walkthrough](../../repository-walkthroughs/196-LoftQ.md)
 
-- [LQ-LoRA (2023)](https://arxiv.org/abs/2311.12023) — Decomposes each matrix into a frozen quantized part and a trainable low-rank part. A data-aware version uses Fisher information. Its precision allocation raises the question of where the combined representation should spend its capacity.
+- [LQ-LoRA (2023)](https://arxiv.org/abs/2311.12023) — Decomposes each matrix into a frozen quantized part and a trainable low-rank part. A data-aware version uses Fisher information. Its precision allocation raises the question of where the combined representation should spend its capacity. · [Repository walkthrough](../../repository-walkthroughs/079-LQ-LoRA.md)
 
-- [QERA (2024)](https://arxiv.org/abs/2410.06040) — Derives the optimal rank-constrained correction under an expected layer-output objective. The result gives a reference point for asking why a good initial correction might help or hinder subsequent adaptation.
+- [QERA (2024)](https://arxiv.org/abs/2410.06040) — Derives the optimal rank-constrained correction under an expected layer-output objective. The result gives a reference point for asking why a good initial correction might help or hinder subsequent adaptation. · [Repository walkthrough](../../preview-eight-new-prompt/QERA.md)
 
 ## Methods
 

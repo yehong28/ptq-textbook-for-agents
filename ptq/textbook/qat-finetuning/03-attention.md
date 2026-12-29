@@ -2,11 +2,11 @@
 
 ## Core
 
-- [Q8BERT (2019)](https://arxiv.org/abs/1910.06188) — Quantization-aware fine-tuning simulates eight-bit weights and activations, estimates activation ranges from training statistics and propagates surrogate gradients. The activation range becomes part of the learned computation, with uncertain behavior on inputs unlike the training batches.
+- [Q8BERT (2019)](https://arxiv.org/abs/1910.06188) — Quantization-aware fine-tuning simulates eight-bit weights and activations, estimates activation ranges from training statistics and propagates surrogate gradients. The activation range becomes part of the learned computation, with uncertain behavior on inputs unlike the training batches. · [Partial implementation](../../repository-walkthroughs/core/1910.06188.md)
 
-- [TernaryBERT (2020)](https://arxiv.org/abs/2009.12812) — The student combines ternary weights with eight-bit activations and learns from hidden representations, attention scores and predictions. This establishes several places to supervise recovery. Matching every internal coordinate may constrain solutions unnecessarily.
+- [TernaryBERT (2020)](https://arxiv.org/abs/2009.12812) — The student combines ternary weights with eight-bit activations and learns from hidden representations, attention scores and predictions. This establishes several places to supervise recovery. Matching every internal coordinate may constrain solutions unnecessarily. · [Repository walkthrough](../../repository-walkthroughs/core/2009.12812.md)
 
-- [LLM-QAT (2023)](https://arxiv.org/abs/2305.17888) — Teacher-generated sequences and soft targets support decoder recovery with quantized weights, activations and per-token keys and values. This separates training with rounded states from rounding a learned checkpoint once. Simulating all positions in parallel leaves history-dependent cache rules unresolved.
+- [LLM-QAT (2023)](https://arxiv.org/abs/2305.17888) — Teacher-generated sequences and soft targets support decoder recovery with quantized weights, activations and per-token keys and values. This separates training with rounded states from rounding a learned checkpoint once. Simulating all positions in parallel leaves history-dependent cache rules unresolved. · [Repository walkthrough](../../repository-walkthroughs/core/2305.17888.md)
 
 ## Methods
 

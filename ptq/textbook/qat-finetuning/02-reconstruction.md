@@ -2,11 +2,11 @@
 
 ## Core
 
-- [BRECQ (2021)](https://arxiv.org/abs/2102.05426) — Optimizing a whole block allows layers to compensate for each other while retaining a local target. Its original experiments are in vision. The transferable idea is the boundary of the optimization problem.
+- [BRECQ (2021)](https://arxiv.org/abs/2102.05426) — Optimizing a whole block allows layers to compensate for each other while retaining a local target. Its original experiments are in vision. The transferable idea is the boundary of the optimization problem. · [Repository walkthrough](../../repository-walkthroughs/core/2102.05426.md)
 
-- [OmniQuant (2023)](https://arxiv.org/abs/2308.13137) — Shows what can be learned from a small reconstruction set with the pretrained weights held fixed. Optimizing clipping and equivalent transformations through simulated quantization gives a concrete reference for deciding when full weight updates are necessary.
+- [OmniQuant (2023)](https://arxiv.org/abs/2308.13137) — Shows what can be learned from a small reconstruction set with the pretrained weights held fixed. Optimizing clipping and equivalent transformations through simulated quantization gives a concrete reference for deciding when full weight updates are necessary. · [Repository walkthrough](../../repository-walkthroughs/026-OmniQuant.md)
 
-- [EfficientQAT (2024)](https://arxiv.org/abs/2407.11062) — Trains all parameters within blocks, then only step sizes end to end. A change of objective and a change of trainable variables can now be studied separately.
+- [EfficientQAT (2024)](https://arxiv.org/abs/2407.11062) — Trains all parameters within blocks, then only step sizes end to end. A change of objective and a change of trainable variables can now be studied separately. · [Repository walkthrough](../../repository-walkthroughs/core/2407.11062.md)
 
 ## Methods
 

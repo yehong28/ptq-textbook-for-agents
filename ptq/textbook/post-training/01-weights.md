@@ -2,13 +2,13 @@
 
 ## Core
 
-- [AdaRound (2020)](https://arxiv.org/abs/2004.10568v2) — Makes the rounding decision itself a variable fitted on calibration activations. It explains why independent nearest weights can damage a layer even on a fixed grid. Its relaxed decisions need optimization and hardening.
+- [AdaRound (2020)](https://arxiv.org/abs/2004.10568v2) — Makes the rounding decision itself a variable fitted on calibration activations. It explains why independent nearest weights can damage a layer even on a fixed grid. Its relaxed decisions need optimization and hardening. · [Related code comparison](../../repository-walkthroughs/core/2004.10568.md)
 
-- [Optimal Brain Compression (2022)](https://arxiv.org/abs/2208.11580v2) — Derives the Optimal Brain Quantizer update for committing one weight and optimally moving the remaining continuous weights. This gives compensation a precise objective. Row-specific greedy orders make the solve expensive.
+- [Optimal Brain Compression (2022)](https://arxiv.org/abs/2208.11580v2) — Derives the Optimal Brain Quantizer update for committing one weight and optimally moving the remaining continuous weights. This gives compensation a precise objective. Row-specific greedy orders make the solve expensive. · [Repository walkthrough](../../repository-walkthroughs/224-Optimal-Brain-Compression.md)
 
-- [GPTQ (2022)](https://arxiv.org/abs/2210.17323v2) — Shares an elimination order across output rows, factors the inverse curvature once and delays trailing updates. It makes second-order weight fitting practical at language-model scale, while early discrete choices remain binding.
+- [GPTQ (2022)](https://arxiv.org/abs/2210.17323v2) — Shares an elimination order across output rows, factors the inverse curvature once and delays trailing updates. It makes second-order weight fitting practical at language-model scale, while early discrete choices remain binding. · [Repository walkthrough](../../repository-walkthroughs/core/2210.17323.md)
 
-- [AWQ (2023)](https://arxiv.org/abs/2306.00978v6) — Rescales channels using activation statistics and searches clipping bounds. Protecting salient columns by changing their units alters the grids shared with their neighbors.
+- [AWQ (2023)](https://arxiv.org/abs/2306.00978v6) — Rescales channels using activation statistics and searches clipping bounds. Protecting salient columns by changing their units alters the grids shared with their neighbors. · [Repository walkthrough](../../repository-walkthroughs/core/2306.00978.md)
 
 ## Methods
 

@@ -44,6 +44,7 @@ math{font-family:math,"Cambria Math",serif}
 </style></head><body><main><h1>Quantization paper write-ups</h1>
 <div class="reader"><form id="filters" aria-label="Filter papers">
 <label>Chapter<select id="chapter"><option value="">All chapters</option></select></label>
+<label>Walkthroughs<select id="methods"><option value="">All write-ups</option><option value="core">Core methods</option><option value="classified">Core papers tagged Method</option><option value="traces">Implementation traces</option></select></label>
 <label>Paper type<select id="type"><option value="">All paper types</option></select></label>
 <label>Venue<select id="venue"><option value="">All venues</option></select></label>
 <label>Year<select id="year"><option value="">All years</option></select></label>
@@ -90,8 +91,10 @@ function paperMatches(p,q) {
 }
 function selectedNotes(p) {
   const chapter=byId("chapter").value, kind=byId("kind").value;
+  const methods=byId("methods").value;
   const q=byId("query").value.trim().toLowerCase(), named=paperMatches(p,q);
   return p.writeups.filter(n=>(!chapter || n.chapters.includes(chapter)) &&
+    (!methods || (methods==="core" ? n.coreKey : methods==="classified" ? n.classifiedCore : n.kind==="Method walkthrough")) &&
     (!kind || n.kind===kind) && (named || n.body.toLowerCase().includes(q)));
 }
 function addCondition(initialField) {
@@ -152,7 +155,7 @@ function filter() {
   const query = byId("query").value.trim().toLowerCase();
   found = index.papers.filter(p=>{
     if (!scopeMatches(p)) return false;
-    if ((byId("chapter").value || byId("kind").value || !paperMatches(p,query)) && !selectedNotes(p).length) return false;
+    if ((byId("methods").value || byId("chapter").value || byId("kind").value || !paperMatches(p,query)) && !selectedNotes(p).length) return false;
     for (const [sheet,tests] of groups) {
       const rows = p.tables[sheet] || [{}];
       if (!rows.some(r=>tests.every(([col,op,v])=>test(r[col] || "",op,v)))) return false;
@@ -221,7 +224,7 @@ function inline(parent, text, source, math) {
 }
 function writeupBody(note) {
   const body=element("div"); body.className="written";
-  if(note.kind==="Method walkthrough") body.classList.add("walkthrough");
+  if(note.kind==="Method walkthrough" || note.coreKey) body.classList.add("walkthrough");
   const source=note.bodySource || note.source;
   const math=protectMath(note.body), lines=math.text.split(/\r?\n/);
   for(let i=0;i<lines.length;) {
@@ -260,7 +263,7 @@ function writeupBody(note) {
 function showNotes(parent,p) {
   selectedNotes(p).forEach((note,i)=>{
     const block=element("details"); const name=note.chapters.map(c=>index.chapters[c][1]).join(" · ");
-    block.append(element("summary",[note.kind, note.evidenceStatus, name].filter(Boolean).join(" · ")));
+    block.append(element("summary",[note.kind, note.coreEvidence, note.evidenceStatus, name].filter(Boolean).join(" · ")));
     const sourceLabel=note.kind==="Repository reading" ? "Repository at this revision" :
       note.evidenceStatus || note.kind==="Chapter entry" ? "Paper source" : "Open original write-up";
     const populate=()=>{if(block.open && block.children.length===1)block.append(writeupBody(note),link(sourceLabel,note.source));};
@@ -301,7 +304,7 @@ function render() {
   byId("results").replaceChildren(...found.slice(start,start+size).map(p=>{
     const d=element("details"); d.className="paper";
     const note=selectedNotes(p)[0];
-    const summary=element("summary"), meta=element("span",[p.venue,p.year,p.tables["Paper metadata"][0].Type,note?.kind,note?.evidenceStatus==="Source-backed reading"?"":note?.evidenceStatus].filter(Boolean).join(" · "));
+    const summary=element("summary"), meta=element("span",[p.venue,p.year,p.tables["Paper metadata"][0].Type,note?.kind,note?.coreEvidence,note?.evidenceStatus==="Source-backed reading"?"":note?.evidenceStatus].filter(Boolean).join(" · "));
     meta.className="meta"; summary.append(mathElement("strong",p.label),meta);
     if(note){const excerpt=element("span"),math=protectMath(note.preview || note.body);inline(excerpt,math.text,note.source,math);excerpt.className="excerpt";summary.append(excerpt);}
     d.append(summary);
@@ -334,5 +337,21 @@ for(const [id,col] of Object.entries(commonFields)){
 const kinds=new Set(index.papers.flatMap(p=>p.writeups.map(n=>n.kind)));
 for(const kind of [...kinds].sort()) byId("kind").add(new Option(kind,kind));
 byId("kind").onchange=filter;
-filter();
+byId("methods").onchange=filter;
+function openWalkthroughs() {
+  const route=/^#(core|traces|classified)(?:\/([\w.-]+))?$/.exec(location.hash);
+  if(!route){filter();return;}
+  byId("clear").click();
+  byId("methods").value=route[1];
+  const target=route[2] && index.papers.find(p=>p.writeups.some(n=>n.coreKey===route[2]));
+  if(target) byId("query").value=target.label;
+  filter();
+  if(target){
+    found=[target]; page=0; render();
+    const result=byId("results").firstElementChild;
+    result.open=true;
+  }
+}
+window.addEventListener("hashchange",openWalkthroughs);
+openWalkthroughs();
 </script></body></html>

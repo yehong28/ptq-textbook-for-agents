@@ -2,11 +2,11 @@
 
 ## Core
 
-- [ZeroQuant-V2 (2023)](https://arxiv.org/abs/2303.08302) — Low-rank compensation keeps a compressed matrix and restores part of what its quantizer lost. The singular spectrum of the residual gives an explicit answer to how much squared weight error an additional rank can remove.
+- [ZeroQuant-V2 (2023)](https://arxiv.org/abs/2303.08302) — Low-rank compensation keeps a compressed matrix and restores part of what its quantizer lost. The singular spectrum of the residual gives an explicit answer to how much squared weight error an additional rank can remove. · [Related code comparison](../../repository-walkthroughs/core/2303.08302.md)
 
-- [LoftQ (2023)](https://arxiv.org/abs/2310.08659) — The quantized matrix can change in response to its correction. Alternate the low-bit approximation and the low-rank approximation. The decomposition before task training is a PTQ algorithm in its own right.
+- [LoftQ (2023)](https://arxiv.org/abs/2310.08659) — The quantized matrix can change in response to its correction. Alternate the low-bit approximation and the low-rank approximation. The decomposition before task training is a PTQ algorithm in its own right. · [Repository walkthrough](../../repository-walkthroughs/196-LoftQ.md)
 
-- [QERA (2024)](https://arxiv.org/abs/2410.06040) — Formulates correction in terms of expected layer-output error. This gives a closed-form reference for comparing practical approximations that ignore input correlations or use cheaper scaling statistics.
+- [QERA (2024)](https://arxiv.org/abs/2410.06040) — Formulates correction in terms of expected layer-output error. This gives a closed-form reference for comparing practical approximations that ignore input correlations or use cheaper scaling statistics. · [Repository walkthrough](../../preview-eight-new-prompt/QERA.md)
 
 ## Methods
 

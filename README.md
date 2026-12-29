@@ -2,13 +2,16 @@
 
 **[Open the reader](index.html)** · [Illustrated chapters (PDF)](output/pdf/ptq-chapters.pdf) · [Workbook (EPUB)](output/epub/quantization-workbook.epub) · [Workbook (PDF)](output/pdf/quantization-workbook.pdf)
 
-To use the website, download the reader ZIP from [Releases][releases], extract it and open `index.html` in a browser. GitHub's file viewer shows the HTML source. Keep the extracted folders together. The paper index includes the full search data and opens separately from the chapters.
+**[Core method walkthroughs](ptq/repository-walkthroughs/core/README.md)** · [Conference walkthroughs](ptq/repository-walkthroughs/README.md) · [Download the current reader][current]
+
+On GitHub, follow the links beside each paper in the **Core** section of a chapter. For offline search, extract the current reader archive, open `index.html` in a browser and choose **Core method walkthroughs**. Keep the extracted folders together. The [dated releases][releases] preserve earlier editions.
 
 Read the [two book outlines and manuscripts](ptq/textbook/README.md), try the [workbook labs](ptq/textbook/edition/README.md), or explore [469 conference papers](output/pdf/main-conference.pdf), [negative results](output/pdf/negative-results.pdf) and [208 implementation walkthroughs](ptq/repository-walkthroughs/README.md). The illustrated reader covers PTQ chapters 1, 4, 8 and 12. The other outline entries describe planned coverage and selected papers.
 
 This snapshot includes the reading notes and published outputs. Original paper downloads, third-party checkouts, raw review exports and temporary experiment files stay in the research workspace. Some source references and rebuild scripts require those inputs.
 
 [releases]: https://github.com/yehong28/ptq-textbook-for-agents/releases/latest
+[current]: https://github.com/yehong28/ptq-textbook-for-agents/archive/refs/heads/main.zip
 
 ## PTQ textbook for agents
 

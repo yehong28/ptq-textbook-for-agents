@@ -2,13 +2,13 @@
 
 ## Core
 
-- [Bengio, Léonard and Courville, Estimating or Propagating Gradients Through Stochastic Neurons (2013)](https://arxiv.org/abs/1308.3432) — Distinguishes estimators for stochastic decisions from the heuristic of copying an incoming gradient through a hard operation. This is the starting point for asking which objective a straight-through estimator actually follows.
+- [Bengio, Léonard and Courville, Estimating or Propagating Gradients Through Stochastic Neurons (2013)](https://arxiv.org/abs/1308.3432) — Distinguishes estimators for stochastic decisions from the heuristic of copying an incoming gradient through a hard operation. This is the starting point for asking which objective a straight-through estimator actually follows. · [Paper only](../../repository-walkthroughs/core/1308.3432.md)
 
-- [PACT (2018)](https://arxiv.org/abs/1805.06085) — Learns an activation clipping ceiling during training. A single parameter exposes the tension between retaining large values and resolving common ones. The rule chiefly addresses one-sided activations.
+- [PACT (2018)](https://arxiv.org/abs/1805.06085) — Learns an activation clipping ceiling during training. A single parameter exposes the tension between retaining large values and resolving common ones. The rule chiefly addresses one-sided activations. · [Independent implementation](../../repository-walkthroughs/core/1805.06085.md)
 
-- [Learned Step Size Quantization (2019)](https://arxiv.org/abs/1902.08153) — Learns the step through a surrogate derivative and rescales its update relative to the many values sharing it. It gives the practical baseline for joint grid and weight training. The update still depends on the surrogate.
+- [Learned Step Size Quantization (2019)](https://arxiv.org/abs/1902.08153) — Learns the step through a surrogate derivative and rescales its update relative to the many values sharing it. It gives the practical baseline for joint grid and weight training. The update still depends on the surrogate. · [Independent implementation](../../repository-walkthroughs/core/1902.08153.md)
 
-- [QuEST (2025)](https://arxiv.org/abs/2502.05003) — Pairs transformed distribution fitting with a trust mask on gradients in low-bit language models. This extends the question from learning a scalar step to deciding which backward signals a model should use.
+- [QuEST (2025)](https://arxiv.org/abs/2502.05003) — Pairs transformed distribution fitting with a trust mask on gradients in low-bit language models. This extends the question from learning a scalar step to deciding which backward signals a model should use. · [Repository walkthrough](../../repository-walkthroughs/core/2502.05003.md)
 
 ## Methods
 

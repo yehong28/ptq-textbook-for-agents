@@ -1,5 +1,7 @@
 # Reading a quantization implementation
 
+[Core papers and algorithms](../ptq/repository-walkthroughs/core/README.md) · [Conference walkthroughs](../ptq/repository-walkthroughs/README.md)
+
 Start with the first quantity that disagrees. Pick the corresponding chapter, then open the method's source trace. Each trace follows a specific revision through the functions that control the result. A link to a source line opens that exact commit.
 
 | Observation | First comparison | Worked example |

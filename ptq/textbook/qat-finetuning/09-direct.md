@@ -2,11 +2,11 @@
 
 ## Core
 
-- [BinaryConnect (2015)](https://arxiv.org/abs/1511.00363) — The original continuous parameter accumulates updates while a discrete copy participates in propagation. This establishes exactly what must be replaced if the continuous copy is removed.
+- [BinaryConnect (2015)](https://arxiv.org/abs/1511.00363) — The original continuous parameter accumulates updates while a discrete copy participates in propagation. This establishes exactly what must be replaced if the continuous copy is removed. · [Repository walkthrough](../../repository-walkthroughs/core/1511.00363.md)
 
-- [QFT (2023)](https://arxiv.org/abs/2310.07147) — Targets full-parameter fine-tuning with low-precision weights, gradients and optimizer states. The question changes from which parameters to freeze to which information about their updates must survive rounding.
+- [QFT (2023)](https://arxiv.org/abs/2310.07147) — Targets full-parameter fine-tuning with low-precision weights, gradients and optimizer states. The question changes from which parameters to freeze to which information about their updates must survive rounding. · [Related code comparison](../../repository-walkthroughs/core/2310.07147.md)
 
-- [Direct Quantized Training with Stochastic Rounding (2024)](https://arxiv.org/abs/2412.04787) — Makes a direct update to stored low-precision weights possible even when most steps are smaller than the local spacing. Rounding noise and the expected movement of the code become separate design choices.
+- [Direct Quantized Training with Stochastic Rounding (2024)](https://arxiv.org/abs/2412.04787) — Makes a direct update to stored low-precision weights possible even when most steps are smaller than the local spacing. Rounding noise and the expected movement of the code become separate design choices. · [Repository walkthrough](../../repository-walkthroughs/core/2412.04787.md)
 
 ## Methods
 

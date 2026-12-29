@@ -2,11 +2,11 @@
 
 ## Core
 
-- [PB-LLM (2023)](https://arxiv.org/abs/2310.00034v2) — Asks how much of a pretrained matrix can be binarized if a salient subset remains precise. Its compensated PTQ and retrained alternatives establish separate baselines. The retained fraction and its mask determine how close the representation comes to one bit.
+- [PB-LLM (2023)](https://arxiv.org/abs/2310.00034v2) — Asks how much of a pretrained matrix can be binarized if a salient subset remains precise. Its compensated PTQ and retrained alternatives establish separate baselines. The retained fraction and its mask determine how close the representation comes to one bit. · [Repository walkthrough](../../repository-walkthroughs/099-PB-LLM.md)
 
-- [BiLLM (2024)](https://arxiv.org/abs/2402.04291v2) — Uses a binary residual approximation for selected important weights and searches a split for ordinary weights. It establishes that different regions of one pretrained matrix may need different binary approximations. The partition and extra contributions must accompany the signs.
+- [BiLLM (2024)](https://arxiv.org/abs/2402.04291v2) — Uses a binary residual approximation for selected important weights and searches a split for ordinary weights. It establishes that different regions of one pretrained matrix may need different binary approximations. The partition and extra contributions must accompany the signs. · [Repository walkthrough](../../repository-walkthroughs/111-BiLLM.md)
 
-- [PT²-LLM (2025)](https://arxiv.org/abs/2510.03267) — Develops a post-training ternary baseline with asymmetric grid fitting, flexible rounding and activation-aware alignment. It shows how a third value changes the fitting problem. The benefit of grid flexibility must be separated from column reordering.
+- [PT²-LLM (2025)](https://arxiv.org/abs/2510.03267) — Develops a post-training ternary baseline with asymmetric grid fitting, flexible rounding and activation-aware alignment. It shows how a third value changes the fitting problem. The benefit of grid flexibility must be separated from column reordering. · [Repository walkthrough](../../repository-walkthroughs/135-PT2-LLM.md)
 
 ## Methods
 

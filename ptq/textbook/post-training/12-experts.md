@@ -2,13 +2,13 @@
 
 ## Core
 
-- [QMoE (2023)](https://arxiv.org/abs/2310.16795) — The Switch Transformer study demonstrates aggressive, sub-bit average compression of an enormous expert bank. It establishes how far expert representation can depart from uniform dense quantization, leaving transfer to models with multiple simultaneous experts open.
+- [QMoE (2023)](https://arxiv.org/abs/2310.16795) — The Switch Transformer study demonstrates aggressive, sub-bit average compression of an enormous expert bank. It establishes how far expert representation can depart from uniform dense quantization, leaving transfer to models with multiple simultaneous experts open. · [Repository walkthrough](../../repository-walkthroughs/core/2310.16795.md)
 
-- [QuantMoE-Bench (2024)](https://arxiv.org/abs/2406.08155) — Fine-grained comparisons across model components distinguish shared experts from selectively routed experts. This provides a baseline for asking which tensors deserve more precision before designing an importance score.
+- [QuantMoE-Bench (2024)](https://arxiv.org/abs/2406.08155) — Fine-grained comparisons across model components distinguish shared experts from selectively routed experts. This provides a baseline for asking which tensors deserve more precision before designing an importance score. · [Partial implementation](../../repository-walkthroughs/core/2406.08155.md)
 
-- [MC-MoE (2024)](https://arxiv.org/abs/2410.06270) — Expert importance enters a constrained mixed-precision allocation, alongside a separate intervention on token-dependent expert use. It makes the bit budget explicit. The value of one upgrade can still depend on the precision of its neighbors.
+- [MC-MoE (2024)](https://arxiv.org/abs/2410.06270) — Expert importance enters a constrained mixed-precision allocation, alongside a separate intervention on token-dependent expert use. It makes the bit budget explicit. The value of one upgrade can still depend on the precision of its neighbors. · [Repository walkthrough](../../repository-walkthroughs/201-MC-MoE.md)
 
-- [MoEQuant (2025)](https://arxiv.org/abs/2505.03804) — Expert-balanced self-sampling addresses unequal coverage, while affinity-guided quantization distinguishes differently weighted examples within an expert. This separates obtaining relevant observations from deciding how strongly each observation should influence a fit.
+- [MoEQuant (2025)](https://arxiv.org/abs/2505.03804) — Expert-balanced self-sampling addresses unequal coverage, while affinity-guided quantization distinguishes differently weighted examples within an expert. This separates obtaining relevant observations from deciding how strongly each observation should influence a fit. · [Repository walkthrough](../../repository-walkthroughs/175-MoEQuant.md)
 
 ## Methods
 

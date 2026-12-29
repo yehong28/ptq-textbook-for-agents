@@ -2,11 +2,11 @@
 
 ## Core
 
-- [Distilling the Knowledge in a Neural Network (2015)](https://arxiv.org/abs/1503.02531) — A teacher distribution supplies information about alternatives that a single target label discards. Temperature controls how much of the loss comes from distinctions among lower-probability outputs.
+- [Distilling the Knowledge in a Neural Network (2015)](https://arxiv.org/abs/1503.02531) — A teacher distribution supplies information about alternatives that a single target label discards. Temperature controls how much of the loss comes from distinctions among lower-probability outputs. · [Related code comparison](../../repository-walkthroughs/core/1503.02531.md)
 
-- [LLM-QAT (2023)](https://arxiv.org/abs/2305.17888) — Uses a pretrained language model to produce sequences and supervise a quantized student. The generator of the prefix and the source of its next-token target are two separate experimental choices.
+- [LLM-QAT (2023)](https://arxiv.org/abs/2305.17888) — Uses a pretrained language model to produce sequences and supervise a quantized student. The generator of the prefix and the source of its next-token target are two separate experimental choices. · [Repository walkthrough](../../repository-walkthroughs/core/2305.17888.md)
 
-- [BitDistiller (2024)](https://arxiv.org/abs/2402.10631) — Couples asymmetric quantization and clipping to a confidence-aware distillation loss at very low precision. It motivates a direct comparison between improving the grid and changing the information transferred by the teacher.
+- [BitDistiller (2024)](https://arxiv.org/abs/2402.10631) — Couples asymmetric quantization and clipping to a confidence-aware distillation loss at very low precision. It motivates a direct comparison between improving the grid and changing the information transferred by the teacher. · [Repository walkthrough](../../repository-walkthroughs/core/2402.10631.md)
 
 ## Methods
 

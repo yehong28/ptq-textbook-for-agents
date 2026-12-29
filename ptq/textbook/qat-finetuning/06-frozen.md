@@ -2,11 +2,11 @@
 
 ## Core
 
-- [LoRA (2021)](https://arxiv.org/abs/2106.09685) — A frozen pretrained matrix and a trainable low-rank update can represent task adaptation together. The unquantized experiment supplies the reference needed to separate loss from freezing weights and loss from quantizing them.
+- [LoRA (2021)](https://arxiv.org/abs/2106.09685) — A frozen pretrained matrix and a trainable low-rank update can represent task adaptation together. The unquantized experiment supplies the reference needed to separate loss from freezing weights and loss from quantizing them. · [Repository walkthrough](../../repository-walkthroughs/core/2106.09685.md)
 
-- [AlphaTuning (2022)](https://arxiv.org/abs/2210.03858) — A binary decomposition gives another way to freeze most of a compressed model. Change the coefficients of fixed sign matrices to learn a downstream task. The representation itself determines which updates are possible.
+- [AlphaTuning (2022)](https://arxiv.org/abs/2210.03858) — A binary decomposition gives another way to freeze most of a compressed model. Change the coefficients of fixed sign matrices to learn a downstream task. The representation itself determines which updates are possible. · [Related code comparison](../../repository-walkthroughs/core/2210.03858.md)
 
-- [QLoRA (2023)](https://arxiv.org/abs/2305.14314) — Backpropagates through a frozen four-bit model to train adapters. NF4, quantized scale metadata and the placement of adapters enter the comparison with ordinary low-rank fine-tuning.
+- [QLoRA (2023)](https://arxiv.org/abs/2305.14314) — Backpropagates through a frozen four-bit model to train adapters. NF4, quantized scale metadata and the placement of adapters enter the comparison with ordinary low-rank fine-tuning. · [Repository walkthrough](../../repository-walkthroughs/211-QLoRA.md)
 
 ## Methods
 

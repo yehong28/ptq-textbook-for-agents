@@ -2,13 +2,13 @@
 
 ## Core
 
-- [KVQuant (2024)](https://arxiv.org/abs/2401.18079) — Per-channel keys before rotary embedding, offline calibration, nonuniform levels and separate outliers address persistent channel structure. The method establishes why the coordinate system at write time matters. A new prompt can move beyond the fitted distribution.
+- [KVQuant (2024)](https://arxiv.org/abs/2401.18079) — Per-channel keys before rotary embedding, offline calibration, nonuniform levels and separate outliers address persistent channel structure. The method establishes why the coordinate system at write time matters. A new prompt can move beyond the fitted distribution. · [Repository walkthrough](../../repository-walkthroughs/091-KVQuant.md)
 
-- [KIVI (2024)](https://arxiv.org/abs/2402.02750) — The calibration-free alternative groups keys across positions and values across channels, retaining a recent high-precision residual. It makes the asymmetry of the two tensors concrete. A token's precision can now change while the sequence grows.
+- [KIVI (2024)](https://arxiv.org/abs/2402.02750) — The calibration-free alternative groups keys across positions and values across channels, retaining a recent high-precision residual. It makes the asymmetry of the two tensors concrete. A token's precision can now change while the sequence grows. · [Repository walkthrough](../../repository-walkthroughs/258-KIVI.md)
 
-- [GEAR (2024)](https://arxiv.org/abs/2403.05527) — A low-bit approximation is supplemented by a low-rank error term and sparse exceptions. This introduces structured residual correction as an alternative to uniformly increasing the bit width. Matrix error and future attention error may favor different corrections.
+- [GEAR (2024)](https://arxiv.org/abs/2403.05527) — A low-bit approximation is supplemented by a low-rank error term and sparse exceptions. This introduces structured residual correction as an alternative to uniformly increasing the bit width. Matrix error and future attention error may favor different corrections. · [Repository walkthrough](../../repository-walkthroughs/core/2403.05527.md)
 
-- [QJL (2024)](https://arxiv.org/abs/2406.03482) — A sign sketch of a random projection pairs with an asymmetric inner-product estimator. This makes preserving query-key products a separate objective from reconstructing individual coordinates. Taking softmax still changes the statistical problem.
+- [QJL (2024)](https://arxiv.org/abs/2406.03482) — A sign sketch of a random projection pairs with an asymmetric inner-product estimator. This makes preserving query-key products a separate objective from reconstructing individual coordinates. Taking softmax still changes the statistical problem. · [Repository walkthrough](../../repository-walkthroughs/core/2406.03482.md)
 
 ## Methods
 

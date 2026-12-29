@@ -4,9 +4,9 @@
 
 - [Quantization Hurts Reasoning? (2025)](https://arxiv.org/abs/2504.04823) — A cross-family study separates weight, activation and KV-cache precision across mathematics, science and programming. It establishes the importance of model origin and task difficulty, with aggregate accuracy leaving the failure mechanism unresolved.
 
-- [Quantization Meets Reasoning (2025)](https://arxiv.org/abs/2505.11574) — Step-aligned diagnosis distinguishes conceptual, procedural and execution failures and targets early errors with curated recovery examples. A first visible mistake can still be downstream of an earlier internal perturbation.
+- [Quantization Meets Reasoning (2025)](https://arxiv.org/abs/2505.11574) — Step-aligned diagnosis distinguishes conceptual, procedural and execution failures and targets early errors with curated recovery examples. A first visible mistake can still be downstream of an earlier internal perturbation. · [Paper only](../../repository-walkthroughs/core/2505.11574.md)
 
-- [Quantized Reasoning Models Think They Need to Think Longer, but They Do Not (2026)](https://arxiv.org/abs/2606.00206) — The study identifies traces that contain a correct answer before the model changes course and tests penalties on reconsideration markers. This separates finding a solution from committing to it.
+- [Quantized Reasoning Models Think They Need to Think Longer, but They Do Not (2026)](https://arxiv.org/abs/2606.00206) — The study identifies traces that contain a correct answer before the model changes course and tests penalties on reconsideration markers. This separates finding a solution from committing to it. · [Related code comparison](../../repository-walkthroughs/core/2606.00206.md)
 
 ## Methods
 

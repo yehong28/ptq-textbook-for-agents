@@ -2,11 +2,11 @@
 
 ## Core
 
-- [ZeroQuant (2022)](https://arxiv.org/abs/2206.01861v1) — Combines token-wise activation quantization with grouped weight quantization and optional layerwise distillation. This establishes a comparison that adapts to changing token ranges. A single unusual channel can still set an entire token’s scale.
+- [ZeroQuant (2022)](https://arxiv.org/abs/2206.01861v1) — Combines token-wise activation quantization with grouped weight quantization and optional layerwise distillation. This establishes a comparison that adapts to changing token ranges. A single unusual channel can still set an entire token’s scale. · [Partial implementation](../../repository-walkthroughs/179-ZeroQuant.md)
 
-- [LLM.int8() (2022)](https://arxiv.org/abs/2208.07339v2) — Identifies concentrated outlier features and separates their products into a higher-precision path. It establishes why a small set of channels can dominate the error. The correction depends on which features are protected.
+- [LLM.int8() (2022)](https://arxiv.org/abs/2208.07339v2) — Identifies concentrated outlier features and separates their products into a higher-precision path. It establishes why a small set of channels can dominate the error. The correction depends on which features are protected. · [Repository walkthrough](../../repository-walkthroughs/085-LLM-int8.md)
 
-- [SmoothQuant (2022)](https://arxiv.org/abs/2211.10438v7) — Moves part of the activation range into the matching weight columns through a function-preserving diagonal change of units. This makes explicit the trade between weight and activation error when both operands are compressed.
+- [SmoothQuant (2022)](https://arxiv.org/abs/2211.10438v7) — Moves part of the activation range into the matching weight columns through a function-preserving diagonal change of units. This makes explicit the trade between weight and activation error when both operands are compressed. · [Partial implementation](../../repository-walkthroughs/155-SmoothQuant.md)
 
 ## Methods
 

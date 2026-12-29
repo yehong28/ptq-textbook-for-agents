@@ -2,11 +2,11 @@
 
 ## Core
 
-- [QA-LoRA (2023)](https://arxiv.org/abs/2309.14717) — Changes the degrees of freedom of the adapter and group quantizer together so the trained correction can be incorporated into the quantized representation. A conventional unconstrained low-rank update need not admit such a merge.
+- [QA-LoRA (2023)](https://arxiv.org/abs/2309.14717) — Changes the degrees of freedom of the adapter and group quantizer together so the trained correction can be incorporated into the quantized representation. A conventional unconstrained low-rank update need not admit such a merge. · [Repository walkthrough](../../repository-walkthroughs/core/2309.14717.md)
 
-- [L4Q (2024)](https://arxiv.org/abs/2402.04902) — Combines LoRA and quantization-aware fine-tuning within the same training objective. The optimizer can respond to the error that applying the quantizer to the updated weights creates.
+- [L4Q (2024)](https://arxiv.org/abs/2402.04902) — Combines LoRA and quantization-aware fine-tuning within the same training objective. The optimizer can respond to the error that applying the quantizer to the updated weights creates. · [Independent implementation](../../repository-walkthroughs/core/2402.04902.md)
 
-- [LR-QAT (2024)](https://arxiv.org/abs/2406.06385) — Places a low-rank auxiliary update relative to the quantization grid. This turns the rank of a continuous update into a constraint on the discrete matrix that training can produce.
+- [LR-QAT (2024)](https://arxiv.org/abs/2406.06385) — Places a low-rank auxiliary update relative to the quantization grid. This turns the rank of a continuous update into a constraint on the discrete matrix that training can produce. · [Repository walkthrough](../../repository-walkthroughs/core/2406.06385.md)
 
 ## Methods
 

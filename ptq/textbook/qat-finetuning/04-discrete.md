@@ -2,13 +2,13 @@
 
 ## Core
 
-- [BinaryConnect (2015)](https://arxiv.org/abs/1511.00363) — Separates binary weights used in propagation from the real parameters accumulating updates. This makes optimization possible before a sign flips and identifies a hidden state that a purely discrete learner would have to replace.
+- [BinaryConnect (2015)](https://arxiv.org/abs/1511.00363) — Separates binary weights used in propagation from the real parameters accumulating updates. This makes optimization possible before a sign flips and identifies a hidden state that a purely discrete learner would have to replace. · [Repository walkthrough](../../repository-walkthroughs/core/1511.00363.md)
 
-- [BitNet (2023)](https://arxiv.org/abs/2310.11453) — Introduces BitLinear for training transformer language models with centered binary weights from initialization. Its normalization and activation choices are part of the learning recipe, complicating comparisons with rounding a pretrained network.
+- [BitNet (2023)](https://arxiv.org/abs/2310.11453) — Introduces BitLinear for training transformer language models with centered binary weights from initialization. Its normalization and activation choices are part of the learning recipe, complicating comparisons with rounding a pretrained network. · [Related code comparison](../../repository-walkthroughs/core/2310.11453.md)
 
-- [BitNet b1.58 (2024)](https://arxiv.org/abs/2402.17764) — Adds zero to the weight alphabet through an absolute-mean scaling rule. This gives a native ternary training baseline. It leaves open how much comes from learning connectivity versus merely gaining a third level.
+- [BitNet b1.58 (2024)](https://arxiv.org/abs/2402.17764) — Adds zero to the weight alphabet through an absolute-mean scaling rule. This gives a native ternary training baseline. It leaves open how much comes from learning connectivity versus merely gaining a third level. · [Partial implementation](../../repository-walkthroughs/core/2402.17764.md)
 
-- [PV-Tuning (2024)](https://arxiv.org/abs/2405.14852v2) — Alternates continuous parameter updates with discrete assignment updates in compressed models, including vector-quantized LMs. It establishes a distinct alternative to surrogate gradients through every code. Its convergence results cover restricted cases.
+- [PV-Tuning (2024)](https://arxiv.org/abs/2405.14852v2) — Alternates continuous parameter updates with discrete assignment updates in compressed models, including vector-quantized LMs. It establishes a distinct alternative to surrogate gradients through every code. Its convergence results cover restricted cases. · [Repository walkthrough](../../repository-walkthroughs/065-PV-Tuning.md)
 
 ## Methods
 

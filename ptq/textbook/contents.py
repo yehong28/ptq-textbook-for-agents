@@ -99,7 +99,15 @@ def read_book(desc):
                 byid.add(pid)
                 short=re.sub(r' \(\d{4}\)$','',name)
                 assert "(20" in name and len(body)>60,name
-                texts.append(dict(label=name,link=url,pid=pid,short=SHORT.get(short,short),topic=topic,body=body,kind=kind))
+                # GitHub points to Markdown. The downloaded reader opens the same
+                # record by its paper identifier in the searchable offline index.
+                trace=re.search(r' · \[([^\]]+)\]\(\.\./\.\./(?:repository-walkthroughs|preview-eight-new-prompt)/[^)]+\.md\)$',body)
+                if trace:
+                    body=body[:trace.start()]
+                item=dict(label=name,link=url,pid=pid,short=SHORT.get(short,short),topic=topic,body=body,kind=kind)
+                if trace:
+                    item['trace']=trace[1]
+                texts.append(item)
         questions=[]
         for q in re.split("^### ",fw,flags=re.M)[1:]:
             line,body=q.strip().split("\n",1)
@@ -228,6 +236,13 @@ def build():
         page=template.replace("@TITLE@",escape(b["title"])).replace("@BOOK@",json.dumps(data,ensure_ascii=False).replace("</","<\\/"))
         (OUT/(b["folder"]+".html")).write_text(page,'utf8')
     with ZipFile(OUT/'quantization-contents.zip','w',ZIP_DEFLATED,compresslevel=9) as z:
+        index=OUT.parent/'paper-index.html'
+        if index.exists():
+            z.write(index,'paper-index.html')
+            for folder in ('repository-walkthroughs','preview-eight-new-prompt'):
+                for source in sorted((HERE.parent/folder).rglob('*')):
+                    if source.is_file() and source.suffix in ('.md','.py','.tsv'):
+                        z.write(source,source.relative_to(OUT.parent))
         for b in books:
             path=OUT/(b["folder"]+".html")
             z.write(path,path.relative_to(HERE.parents[1]))

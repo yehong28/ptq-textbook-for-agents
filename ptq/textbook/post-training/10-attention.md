@@ -2,13 +2,13 @@
 
 ## Core
 
-- [PTQ4ViT (2021)](https://arxiv.org/abs/2111.12293) — Twin uniform quantization treats post-softmax activations as a distribution needing its own grid. A Hessian-guided selection criterion links rounding choices to the task. These experiments concern vision transformers, leaving long causal text as a transfer question.
+- [PTQ4ViT (2021)](https://arxiv.org/abs/2111.12293) — Twin uniform quantization treats post-softmax activations as a distribution needing its own grid. A Hessian-guided selection criterion links rounding choices to the task. These experiments concern vision transformers, leaving long causal text as a transfer question. · [Repository walkthrough](../../repository-walkthroughs/core/2111.12293.md)
 
-- [FQ-ViT (2021)](https://arxiv.org/abs/2111.13824) — Log-Int-Softmax uses logarithmic spacing to retain the long tail of attention weights at four bits. It establishes an alternative to uniform probability rounding. A fixed logarithm base can fit different heads unevenly.
+- [FQ-ViT (2021)](https://arxiv.org/abs/2111.13824) — Log-Int-Softmax uses logarithmic spacing to retain the long tail of attention weights at four bits. It establishes an alternative to uniform probability rounding. A fixed logarithm base can fit different heads unevenly. · [Repository walkthrough](../../repository-walkthroughs/core/2111.13824.md)
 
-- [Softmax Bias Correction for Quantized Generative Models (2023)](https://arxiv.org/abs/2309.01729) — The authors isolate systematic bias introduced by rounding softmax outputs and fold a correction into quantization parameters. This connects probability error to generation quality, with evidence on diffusion and a small OPT model.
+- [Softmax Bias Correction for Quantized Generative Models (2023)](https://arxiv.org/abs/2309.01729) — The authors isolate systematic bias introduced by rounding softmax outputs and fold a correction into quantization parameters. This connects probability error to generation quality, with evidence on diffusion and a small OPT model. · [Paper only](../../repository-walkthroughs/core/2309.01729.md)
 
-- [SageAttention (2024)](https://arxiv.org/abs/2410.02367) — Subtracting a shared key mean uses softmax shift invariance to improve INT8 query-key products. Separate choices for the value product expose a central asymmetry. Accurate scores can still give a poor answer if the weighted sum loses mass.
+- [SageAttention (2024)](https://arxiv.org/abs/2410.02367) — Subtracting a shared key mean uses softmax shift invariance to improve INT8 query-key products. Separate choices for the value product expose a central asymmetry. Accurate scores can still give a poor answer if the weighted sum loses mass. · [Repository walkthrough](../../repository-walkthroughs/319-SageAttention.md)
 
 ## Methods
 

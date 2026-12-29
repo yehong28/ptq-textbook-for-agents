@@ -2,13 +2,13 @@
 
 ## Core
 
-- [HAWQ-V2 (2019)](https://arxiv.org/abs/1911.03852) — Replaced a largest-eigenvalue view of layer sensitivity with an average-curvature criterion and a Pareto search over precision assignments. This is the methodological precursor to Hessian-based allocation. A trace cannot encode the direction of a particular rounding error.
+- [HAWQ-V2 (2019)](https://arxiv.org/abs/1911.03852) — Replaced a largest-eigenvalue view of layer sensitivity with an average-curvature criterion and a Pareto search over precision assignments. This is the methodological precursor to Hessian-based allocation. A trace cannot encode the direction of a particular rounding error. · [Related code comparison](../../repository-walkthroughs/core/1911.03852.md)
 
-- [OWQ (2023)](https://arxiv.org/abs/2306.02272v4) — Combines activation curvature with trial rounding error to select weight columns for high precision and leaves them available for compensation. It establishes a structured exception baseline. A difficult column can contain only a few genuinely costly entries.
+- [OWQ (2023)](https://arxiv.org/abs/2306.02272v4) — Combines activation curvature with trial rounding error to select weight columns for high precision and leaves them available for compensation. It establishes a structured exception baseline. A difficult column can contain only a few genuinely costly entries. · [Repository walkthrough](../../repository-walkthroughs/core/2306.02272.md)
 
-- [SpQR (2023)](https://arxiv.org/abs/2306.03078v1) — Retains expensive individual decisions while quantizing the dense remainder and compressing group statistics. It establishes the sparse alternative to whole-column protection. The grid-fitting exclusions and final exception set can differ, and both values and indices consume space.
+- [SpQR (2023)](https://arxiv.org/abs/2306.03078v1) — Retains expensive individual decisions while quantizing the dense remainder and compressing group statistics. It establishes the sparse alternative to whole-column protection. The grid-fitting exclusions and final exception set can differ, and both values and indices consume space. · [Repository walkthrough](../../repository-walkthroughs/128-SpQR.md)
 
-- [SqueezeLLM (2023)](https://arxiv.org/abs/2306.07629v4) — Combines sensitivity-weighted nonuniform clustering with a sparse component for exceptional weights. It separates the flexibility of a learned dense representation from the value of explicit exceptions. Comparing the combined method alone cannot identify which purchase mattered.
+- [SqueezeLLM (2023)](https://arxiv.org/abs/2306.07629v4) — Combines sensitivity-weighted nonuniform clustering with a sparse component for exceptional weights. It separates the flexibility of a learned dense representation from the value of explicit exceptions. Comparing the combined method alone cannot identify which purchase mattered. · [Repository walkthrough](../../repository-walkthroughs/119-SqueezeLLM.md)
 
 ## Methods
 

@@ -2,11 +2,11 @@
 
 ## Core
 
-- [AQLM (2024)](https://arxiv.org/abs/2401.06118v4) — Reconstructs each group by summing entries from several learned tables. Residual initialization, discrete beam search and continuous updates address the cost of fitting a huge joint dictionary. Its further block tuning makes the distinction between initial encoding and recovery essential.
+- [AQLM (2024)](https://arxiv.org/abs/2401.06118v4) — Reconstructs each group by summing entries from several learned tables. Residual initialization, discrete beam search and continuous updates address the cost of fitting a huge joint dictionary. Its further block tuning makes the distinction between initial encoding and recovery essential. · [Repository walkthrough](../../repository-walkthroughs/006-AQLM.md)
 
-- [QuIP# (2024)](https://arxiv.org/abs/2402.04396v2) — Combines randomized Hadamard preprocessing with a structured eight-dimensional lattice code and block error feedback. This provides a fixed-codebook alternative to fitting layer-specific vectors. The reported pipeline also tunes remaining parameters after compression, which can materially change the result.
+- [QuIP# (2024)](https://arxiv.org/abs/2402.04396v2) — Combines randomized Hadamard preprocessing with a structured eight-dimensional lattice code and block error feedback. This provides a fixed-codebook alternative to fitting layer-specific vectors. The reported pipeline also tunes remaining parameters after compression, which can materially change the result. · [Repository walkthrough](../../repository-walkthroughs/057-QuIP-sharp.md)
 
-- [GPTVQ (2024)](https://arxiv.org/abs/2402.15319v2) — Extends sequential error compensation to groups represented by vector centroids. It connects scalar GPTQ to a joint reconstruction decision, allowing a controlled study of vector dimension. Larger groups make assignment and table estimation more difficult.
+- [GPTVQ (2024)](https://arxiv.org/abs/2402.15319v2) — Extends sequential error compensation to groups represented by vector centroids. It connects scalar GPTQ to a joint reconstruction decision, allowing a controlled study of vector dimension. Larger groups make assignment and table estimation more difficult. · [Repository walkthrough](../../repository-walkthroughs/core/2402.15319.md)
 
 ## Methods
 

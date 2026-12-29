@@ -1,5 +1,7 @@
 # Quantization methods in released code
 
+The [core method directory](core/README.md) covers both books and the topic guides. It links back to the entries below when a paper belongs to both collections. The inventory and counts on this page refer to the conference collection.
+
 [Open the searchable paper index](../../paper-index.html) · [All 350 papers](inventory.tsv) · [Coverage and gaps](#how-much-has-been-checked) · [Independent checks](#independent-numerical-checks)
 
 In the paper index, select **More filters → Write-up kind → Method walkthrough** to read the complete comparisons, including formulas and verbatim source lines. Select **Repository reading** for the shorter notes. A search such as `code_selection_temperature` finds the launcher and optimizer in the same entry. The Markdown files below also open independently.

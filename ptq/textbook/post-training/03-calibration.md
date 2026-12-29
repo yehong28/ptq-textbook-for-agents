@@ -2,11 +2,11 @@
 
 ## Core
 
-- [GPTQ (2022)](https://arxiv.org/abs/2210.17323v2) — Connected autoregressive model compression to a concrete sample statistic. The input Gram matrix determines the error metric and which weights can compensate for one another. Random text windows make that estimate tractable but leave its transfer to deployment unresolved.
+- [GPTQ (2022)](https://arxiv.org/abs/2210.17323v2) — Connected autoregressive model compression to a concrete sample statistic. The input Gram matrix determines the error metric and which weights can compensate for one another. Random text windows make that estimate tractable but leave its transfer to deployment unresolved. · [Repository walkthrough](../../repository-walkthroughs/core/2210.17323.md)
 
 - [On the Impact of Calibration Data in Post-training Quantization and Pruning (2023)](https://arxiv.org/abs/2311.09755v2) — Established a controlled way to study corpus choice across models and repeated draws. Comparing disjoint samples separates corpus effects from sampling variability. A corpus label still bundles domain, tokenization and sequence composition.
 
-- [Self-calibration for Language Model Quantization and Pruning (2024)](https://arxiv.org/abs/2410.17170v2) — Replaces inaccessible pretraining data with samples from the model being compressed. It establishes an external-data-free baseline for modern language models. The generation policy still decides which states enter the quantizer.
+- [Self-calibration for Language Model Quantization and Pruning (2024)](https://arxiv.org/abs/2410.17170v2) — Replaces inaccessible pretraining data with samples from the model being compressed. It establishes an external-data-free baseline for modern language models. The generation policy still decides which states enter the quantizer. · [Paper only](../../repository-walkthroughs/core/2410.17170.md)
 
 ## Methods
 

@@ -2,13 +2,13 @@
 
 ## Core
 
-- [QuIP (2023)](https://arxiv.org/abs/2307.13304) — Connected randomized incoherence processing of weights and input curvature to error guarantees for adaptive rounding. It establishes why changing axes before encoding can matter. A two-sided matrix transformation still needs a way to coexist with the surrounding model.
+- [QuIP (2023)](https://arxiv.org/abs/2307.13304) — Connected randomized incoherence processing of weights and input curvature to error guarantees for adaptive rounding. It establishes why changing axes before encoding can matter. A two-sided matrix transformation still needs a way to coexist with the surrounding model. · [Repository walkthrough](../../repository-walkthroughs/059-QuIP.md)
 
-- [SliceGPT (2024)](https://arxiv.org/abs/2401.15024) — Exposed computational invariance in transformers and used it to remove dimensions. The invariant rewrite is foundational for quantization because it identifies where bases can change without altering dense computation. Removing dimensions is a separate approximation.
+- [SliceGPT (2024)](https://arxiv.org/abs/2401.15024) — Exposed computational invariance in transformers and used it to remove dimensions. The invariant rewrite is foundational for quantization because it identifies where bases can change without altering dense computation. Removing dimensions is a separate approximation. · [Repository walkthrough](../../repository-walkthroughs/core/2401.15024.md)
 
-- [QuaRot (2024)](https://arxiv.org/abs/2404.00456v2) — Translated rotation invariance into a transformer graph with folded residual and value transforms plus online mixing at boundaries such as rotary attention and the gated MLP. Its placement rules give a deployment baseline. Some transforms still run on every token.
+- [QuaRot (2024)](https://arxiv.org/abs/2404.00456v2) — Translated rotation invariance into a transformer graph with folded residual and value transforms plus online mixing at boundaries such as rotary attention and the gated MLP. Its placement rules give a deployment baseline. Some transforms still run on every token. · [Repository walkthrough](../../repository-walkthroughs/058-QuaRot.md)
 
-- [SpinQuant (2024)](https://arxiv.org/abs/2405.16406v4) — Showed why a random rotation can be an unstable choice and optimized orthogonal matrices for the quantized network. This establishes a learned reference with a real calibration, memory and optimization cost.
+- [SpinQuant (2024)](https://arxiv.org/abs/2405.16406v4) — Showed why a random rotation can be an unstable choice and optimized orthogonal matrices for the quantized network. This establishes a learned reference with a real calibration, memory and optimization cost. · [Partial implementation](../../repository-walkthroughs/192-SpinQuant.md)
 
 ## Methods
 

@@ -1,5 +1,9 @@
 # Quantization of language models
 
+## Core methods
+
+Read the [walkthroughs by paper](../repository-walkthroughs/core/README.md) or follow the link beside a method in a chapter’s **Core** list. The labels distinguish available implementations, individual components, independent work, comparisons and paper-only explanations. In the downloaded reader, [filter the index to core methods](../../paper-index.html#core).
+
 ## Conference papers
 
 [Read all 469 published studies by chapter](../../output/main-conference.html) · [Print edition](../../output/pdf/main-conference.pdf) · [Page references](main-conference/coverage.csv) · [Chapter files](main-conference/README.md)

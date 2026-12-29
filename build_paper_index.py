@@ -246,6 +246,14 @@ def main():
     coverage = add_conference_readings(index)
     print(f"{add_repository_readings(index)} repository readings")
     print(f"{add_walkthroughs(index)} source walkthroughs")
+    from core_methods import attach
+    attach(index)
+    write_index(index)
+    print(f"{len(index['papers'])} records in paper-index.html")
+    print(dict(coverage))
+
+
+def write_index(index):
     payload = json.dumps(index, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     template = (ROOT / "paper-index.html.in").read_text(encoding="utf-8")
     vendor = ROOT / "vendor/katex-0.16.25"
@@ -253,8 +261,6 @@ def main():
     renderer += (vendor / "katex.min.js").read_text("utf8")
     output = ROOT / "paper-index.html"
     output.write_text(template.replace("{{KATEX}}", renderer).replace("{{PAPER_DATA}}", payload), encoding="utf-8")
-    print(f"{len(index['papers'])} records in {output.name}")
-    print(dict(coverage))
 
 
 if __name__ == "__main__":
