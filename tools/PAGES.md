@@ -1,6 +1,6 @@
 # Research database Pages deployment
 
-This Pages build hosts the catalog and searchable implementation walkthroughs, plus the human-readable benchmark explorer when present. It deliberately excludes textbook chapters, agent book files, PDF/EPUB editions, labs, raw research inputs, and unrelated repository files. Private Library and local file inventory metadata are removed from the hosted catalog. Only method walkthrough and repository-reading records are embedded; verbatim fenced code and quoted passages are replaced with source-citation notices, with original files unchanged.
+This Pages build hosts the catalog and searchable implementation walkthroughs, plus the human-readable benchmark explorer. It deliberately excludes textbook chapters, agent book files, PDF/EPUB editions, labs, raw research inputs, and unrelated repository files. Private Library and local file inventory metadata are removed from the hosted catalog. Method walkthrough, repository-reading, labeled core method analysis, and short contribution synopsis records are embedded; verbatim fenced code and quoted passages are replaced with source-citation notices, with original files unchanged.
 
 Build locally into a new empty directory:
 
@@ -16,3 +16,5 @@ To withdraw the site, disable Pages in Settings > Pages (or `gh api --method DEL
 ## Current deploy-from-branch mode
 
 GitHub's OAuth token refused to push a workflow file because it lacks workflow scope. The hosted site uses the dedicated gh-pages branch instead. Build the approved artifact with the command above, commit the generated files to gh-pages and push that branch without force. Main stays the source of truth. Automatic Actions-based main updates require the user to authorize workflow-write access separately. To stop the current site, disable Pages under Settings > Pages; no scheduled deletion is configured.
+
+The benchmark explorer packs every reported cell into per-model compressed blocks, loading only the selected exact model label. It retains reported values, availability status, source page/table/revision and recorded protocol metadata, does not compute unverified baseline deltas, and prevents global score ranking across incompatible or missing protocols. An exact one-paper/one-panel cohort can be ordered by reported score, labeled non-validated when important metadata is missing.

@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parent.parent
 HIDDEN_FIELDS={'library_id','pdf_file','notes_file','code_walkthrough','Index passage'}
 PRIVATE_TEXT=re.compile(r'C:\\Users\\|/home/yehong(?:/|\b)|daos_mount|borealis-uan|gitlab\.intel\.com|intel\.sharepoint\.com|gh[pousr]_[A-Za-z0-9]{30,}|sk-(?:proj-)?[A-Za-z0-9_-]{24,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY-----',re.I)
 DATA=re.compile(r'(<script id="paper-data" type="application/json">)(.*?)(</script>)',re.S)
-KINDS={'Method walkthrough','Repository reading'}
+KINDS={'Method walkthrough','Repository reading','Method analysis'}
 BOOK_PATH=re.compile(r'(?:^|[./])(?:ptq/textbook|output|reviews/readings|core|details)/',re.I)
 FENCE=re.compile(r'(?ms)^\s*```[^\n]*\n.*?^\s*```[^\n]*$')
 QUOTE=re.compile(r'(?m)^(?:\s*>[^\n]*\n?)+')
@@ -22,7 +22,7 @@ def main():
     if out==ROOT or out in ROOT.parents or (out.exists() and any(out.iterdir())):raise SystemExit('Choose a new empty output directory')
     out.mkdir(parents=True,exist_ok=True)
     revision=subprocess.check_output(['git','-C',str(ROOT),'rev-parse','HEAD'],text=True).strip()
-    src=(ROOT/'paper-index.html').read_text('utf8');m=DATA.search(src);d=json.loads(m[2]);removed=0;kept=0
+    src=(ROOT/'paper-index.html').read_text('utf8');m=DATA.search(src);d=json.loads(m[2]);removed=0;kept=0;contributions=0
     d['fields'].pop('Chapter',None);d['chapters']={}
     for cols in d['fields'].values():cols[:]=[c for c in cols if c not in HIDDEN_FIELDS]
     for paper in d['papers']:
@@ -32,7 +32,19 @@ def main():
                 for k in HIDDEN_FIELDS:removed+=bool(row.pop(k,None))
                 for k,v in list(row.items()):
                     if isinstance(v,str) and BOOK_PATH.search(v):row[k]=''
-        notes=[]
+        notes=[]; contribution=None
+        for source_note in paper['writeups']:
+            if source_note['kind']!='Conference paper reading':continue
+            section=re.search(r'(?ims)^#{4,6}\s+What the paper does[^\n]*\n+(.*?)(?=^#{4,6}\s|\Z)',source_note['body'])
+            if section:
+                paras=[x.strip() for x in section[1].split('\n\n') if x.strip()]
+                contribution=clean_body('\n\n'.join(paras[:2]))
+                break
+        if not contribution:
+            contribution=next((r.get('contribution') for r in paper['tables'].get('ICLR metadata',[]) if r.get('contribution')),None)
+        if contribution:
+            notes.append({'kind':'Contribution synopsis','body':contribution+'\n\nPaper contribution restated in catalog notes, not the original abstract. See the linked primary source.','preview':contribution[:360],'chapters':[],'source':paper['url']})
+            contributions+=1
         for n in paper['writeups']:
             if n['kind'] not in KINDS:continue
             n['chapters']=[];n['body']=clean_body(n['body']);n['preview']=clean_body(n.get('preview',''))
@@ -45,7 +57,7 @@ def main():
     payload=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c');src=src[:m.start(2)]+payload+src[m.end(2):]
     src=src.replace('Quantization paper write-ups','Quantization research database')
     src=src.replace('<label>Chapter<select id="chapter"><option value="">All chapters</option></select></label>','<label hidden>Topic<select id="chapter"><option value="">All topics</option></select></label>')
-    src=re.sub(r'<label>Collection<select id="scope">.*?</select></label>','<label>Collection<select id="scope"><option value="all">All catalog records</option><option value="writeups">Papers with walkthroughs</option></select></label>',src,flags=re.S)
+    src=re.sub(r'<label>Collection<select id="scope">.*?</select></label>','<label>Collection<select id="scope"><option value="all">All catalog records</option><option value="writeups">Papers with contribution notes or walkthroughs</option></select></label>',src,flags=re.S)
     src=src.replace('<main><h1>','<main><p><a href="index.html">Research database home</a></p><h1>',1)
     src=src.replace('Core papers tagged Method','Core papers tagged Method').replace('All write-ups','All walkthroughs')
     if PRIVATE_TEXT.search(src):raise SystemExit('Private path, host or credential pattern in staged catalog')
@@ -53,8 +65,8 @@ def main():
     benchmark=ROOT/'tools/build-benchmark-explorer.py'
     if benchmark.exists():subprocess.run(['python',str(benchmark),'--out',str(out/'benchmarks.html')],check=True)
     bl='<article><h2><a href="benchmarks.html">Benchmark explorer</a></h2><p>Browse reported scores by exact model, benchmark, precision and paper.</p></article>' if (out/'benchmarks.html').exists() else '<article><h2>Benchmark explorer</h2><p>Human-facing result browser is coming soon. The current <a href="https://github.com/yehong28/ptq-textbook-for-agents/tree/main/benchmarks">partial benchmark dataset</a> is available as machine-readable metadata.</p></article>'
-    landing='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantization research database</title><style>body{font:17px/1.6 system-ui;background:#f8faf9;color:#213a35;margin:auto;max-width:780px;padding:36px 20px}h1{font:600 clamp(2rem,6vw,3.5rem)/1.1 Georgia,serif}a{color:#006452}article{padding:24px 0;border-top:1px solid #c7d2ce}h2{margin:0}p{margin:.7em 0}</style></head><body><h1>Quantization research database</h1><p>Paper-level metadata, implementation walkthroughs and reported experimental results.</p><article><h2><a href="paper-index.html">Paper catalog &amp; implementation walkthroughs</a></h2><p>2,849 catalog records; filter model, method, precision, venue, year and evidence. Search original method descriptions and follow pinned source links.</p></article>'''+bl+'''<p>Research index only; textbook editions, labs and raw research files are not hosted here.</p></body></html>'''
+    landing='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantization research database</title><style>body{font:17px/1.6 system-ui;background:#f8faf9;color:#213a35;margin:auto;max-width:780px;padding:36px 20px}h1{font:600 clamp(2rem,6vw,3.5rem)/1.1 Georgia,serif}a{color:#006452}article{padding:24px 0;border-top:1px solid #c7d2ce}h2{margin:0}p{margin:.7em 0}</style></head><body><h1>Quantization research database</h1><p>Paper-level metadata, implementation walkthroughs and reported experimental results.</p><article><h2><a href="paper-index.html">Paper catalog &amp; implementation walkthroughs</a></h2><p>2,849 catalog records; filter model, method, precision, venue, year and evidence. Browse contribution synopses restated from source-backed notes, searchable walkthroughs and pinned primary-source links. Original abstracts and figures are linked, not copied.</p></article>'''+bl+'''<p>Research index only; textbook editions, labs and raw research files are not hosted here.</p></body></html>'''
     (out/'index.html').write_text(landing,encoding='utf8');(out/'.nojekyll').write_text('',encoding='utf8')
     (out/'LICENSE-katex').write_text((ROOT/'vendor/katex-0.16.25/LICENSE').read_text('utf8'),encoding='utf8')
-    print(json.dumps({'revision':revision,'papers':len(d['papers']),'walkthrough_records':kept,'private_metadata_removed':removed,'files':sorted(f.name for f in out.iterdir())},indent=2))
+    print(json.dumps({'revision':revision,'papers':len(d['papers']),'walkthrough_and_synopsis_records':kept,'contribution_synopses':contributions,'private_metadata_removed':removed,'files':sorted(f.name for f in out.iterdir())},indent=2))
 if __name__=='__main__':main()
