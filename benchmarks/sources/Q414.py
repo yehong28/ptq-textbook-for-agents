@@ -1,0 +1,107 @@
+# Q414 | NSNQuant: A Double Normalization Approach for Calibration-Free Low-Bit Vector Quantization of KV Cache
+
+table(
+    7, "Table 2",
+    [
+        {"model": "LLaMA2-7B"},
+        {"model": "LLaMA2-13B"},
+        {"model": "LLaMA3-8B"},
+        {"model": "LLaMA3.1-8B"},
+        {"model": "Mistral-7B-v0.3"},
+    ],
+    [
+        ({"method": "FP16","effective_bits": "16","benchmark": "C4"}, "6.63 6.04 8.32 8.43 7.48"),
+        ({"method": "FP16","effective_bits": "16","benchmark": "WikiText-2"}, "5.12 4.57 5.75 5.84 4.95"),
+        ({"method": "KIVI-2","effective_bits": "2.38","benchmark": "C4"}, "8.00 7.03 16.43 15.80 8.83"),
+        ({"method": "KIVI-2","effective_bits": "2.38","benchmark": "WikiText-2"}, "6.14 5.30 10.93 10.55 6.03"),
+        ({"method": "KIVI-2 + Had","effective_bits": "2.38","benchmark": "C4"}, "7.57 6.68 12.67 12.54 8.43"),
+        ({"method": "KIVI-2 + Had","effective_bits": "2.38","benchmark": "WikiText-2"}, "5.79 5.05 8.69 8.86 5.65"),
+        ({"method": "KVQuant-2b + 1%","effective_bits": "2.32","benchmark": "C4"}, "7.09 6.37 9.75 9.60 7.93"),
+        ({"method": "KVQuant-2b + 1%","effective_bits": "2.32","benchmark": "WikiText-2"}, "5.52 4.88 6.74 6.71 5.32"),
+        ({"method": "CQ-4c9b","effective_bits": "2.26","benchmark": "C4"}, "7.12 6.45 13.97 12.24 7.86"),
+        ({"method": "CQ-4c9b","effective_bits": "2.26","benchmark": "WikiText-2"}, "5.36 4.76 6.16 6.28 5.16"),
+        ({"method": "NSNQuant-2b","effective_bits": "2.23","benchmark": "C4"}, "6.86 6.21 9.08 9.15 7.69"),
+        ({"method": "NSNQuant-2b","effective_bits": "2.23","benchmark": "WikiText-2"}, "5.29 4.71 6.23 6.34 5.12"),
+        ({"method": "KVQuant-1b + 1%","effective_bits": "1.32","benchmark": "C4"}, "30.79 14.27 33.17 37.37 12.45"),
+        ({"method": "KVQuant-1b + 1%","effective_bits": "1.32","benchmark": "WikiText-2"}, "13.5 9.91 27.57 33.96 9.06"),
+        ({"method": "CQ-8c10b","effective_bits": "1.27","benchmark": "C4"}, "9.25 8.17 43.78 49.60 9.60"),
+        ({"method": "CQ-8c10b","effective_bits": "1.27","benchmark": "WikiText-2"}, "6.33 5.53 7.69 7.87 6.01"),
+        ({"method": "NSNQuant-1b","effective_bits": "1.23","benchmark": "C4"}, "8.70 7.55 16.69 17.20 9.67"),
+        ({"method": "NSNQuant-1b","effective_bits": "1.23","benchmark": "WikiText-2"}, "6.69 5.70 11.70 12.58 6.66"),
+    ],
+    metric="Perplexity",
+    direction="lower",
+    protocol="Context 4096",
+)
+
+table(
+    7, "Table 3",
+    [
+        {"split": "Qasper","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "QMSum","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "MultiNews","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "TREC","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "TriviaQA","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "SAMSum","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "LCC","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "RepoBench-P","benchmark": "LongBench","metric": "Score","direction": "higher"},
+        {"split": "Avg.","benchmark": "LongBench","metric": "Score","direction": "higher"},
+    ],
+    [
+        ({"method": "FP16","model": "LLaMA3.1-8B-Instruct","effective_bits": "16"}, "13.11 23.53 26.74 72.50 91.65 43.78 63.04 56.17 48.82"),
+        ({"method": "KIVI-2","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.38"}, "12.04 24.96 26.70 72.00 91.97 43.43 60.85 53.39 48.17"),
+        ({"method": "KIVI-2 + Had","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.38"}, "11.57 24.28 26.51 72.50 92.09 43.21 62.90 55.20 48.53"),
+        ({"method": "KVQuant-2b + 1%","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.32"}, "13.15 23.45 26.24 72.00 91.63 41.39 60.80 54.41 47.88"),
+        ({"method": "CQ-4c9b","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.26"}, "12.25 23.80 25.74 71.50 91.53 41.96 61.18 54.46 47.80"),
+        ({"method": "NSNQuant-2b","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.23"}, "12.44 23.74 26.95 72.50 91.73 44.01 62.05 55.09 48.56"),
+        ({"method": "KVQuant-1b + 1%","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.32"}, "9.91 22.19 22.27 47.50 88.92 35.76 50.27 43.79 40.08"),
+        ({"method": "CQ-8c10b","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.27"}, "8.84 21.18 22.40 47.50 87.94 38.86 53.81 45.73 40.78"),
+        ({"method": "NSNQuant-1b","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.23"}, "11.54 24.69 27.16 71.50 92.04 42.36 60.08 49.70 47.38"),
+        ({"method": "FP16","model": "Mistral-7B-Instruct-v0.3","effective_bits": "16"}, "41.13 25.75 27.78 76.00 88.59 47.47 59.52 60.64 53.36"),
+        ({"method": "KIVI-2","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.38"}, "37.86 24.62 26.85 76.00 88.51 45.93 58.72 57.87 52.05"),
+        ({"method": "KIVI-2 + Had","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.38"}, "39.99 25.42 27.50 76.00 88.42 46.52 59.54 60.13 52.94"),
+        ({"method": "KVQuant-2b + 1%","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.32"}, "38.98 25.10 27.22 76.00 89.02 45.27 58.57 61.59 52.72"),
+        ({"method": "CQ-4c9b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.26"}, "39.85 24.50 27.19 76.00 88.86 45.56 58.36 60.26 52.57"),
+        ({"method": "NSNQuant-2b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.23"}, "39.96 24.91 27.54 76.00 88.96 46.47 58.70 59.45 52.75"),
+        ({"method": "KVQuant-1b + 1%","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.32"}, "28.58 21.89 22.76 50.50 87.75 39.62 54.73 54.46 45.04"),
+        ({"method": "CQ-8c10b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.27"}, "31.21 22.56 23.12 64.50 88.09 41.71 53.82 52.31 47.16"),
+        ({"method": "NSNQuant-1b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.23"}, "37.94 25.03 26.81 76.00 89.39 46.37 56.75 55.57 51.73"),
+    ],
+
+)
+
+table(
+    8, "Table 4",
+    [
+        {"benchmark": "GSM8K","metric": "Accuracy","direction": "higher","prompt": "CoT","shots": "8"},
+        {"benchmark": "HumanEval","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "CoQA","metric": "Accuracy","direction": "higher"},
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","prompt": "CoT","shots": "4","split": "Humanities"},
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","prompt": "CoT","shots": "4","split": "STEM"},
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","prompt": "CoT","shots": "4","split": "Social"},
+        {"benchmark": "MMLU","metric": "Accuracy","direction": "higher","prompt": "CoT","shots": "4","split": "Other"},
+    ],
+    [
+        ({"method": "FP16","model": "LLaMA3.1-8B-Instruct","effective_bits": "16"}, "76.65 57.93 63.78 71.47 57.96 74.16 72.52"),
+        ({"method": "KIVI-2","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.38"}, "64.59 48.17 63.60 64.44 50.09 66.84 66.13"),
+        ({"method": "KIVI-2 + Had","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.38"}, "65.73 50.61 63.88 67.73 53.03 68.50 68.14"),
+        ({"method": "KVQuant-2b + 1%","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.32"}, "70.05 53.05 62.37 68.18 54.78 71.31 69.61"),
+        ({"method": "CQ-4c9b","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.26"}, "72.93 48.78 62.93 67.07 52.66 70.22 69.33"),
+        ({"method": "NSNQuant-2b","model": "LLaMA3.1-8B-Instruct","effective_bits": "2.23"}, "75.89 56.10 63.83 71.04 55.64 73.42 70.74"),
+        ({"method": "KVQuant-1b + 1%","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.32"}, "21.53 23.17 53.55 23.04 11.23 37.59 33.02"),
+        ({"method": "CQ-8c10b","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.27"}, "44.88 25.61 56.58 28.21 21.34 31.97 41.10"),
+        ({"method": "NSNQuant-1b","model": "LLaMA3.1-8B-Instruct","effective_bits": "1.23"}, "53.45 44.51 62.70 59.82 45.83 65.34 63.77"),
+        ({"method": "FP16","model": "Mistral-7B-Instruct-v0.3","effective_bits": "16"}, "53.15 31.10 65.58 65.98 50.46 71.06 68.26"),
+        ({"method": "KIVI-2","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.38"}, "43.75 28.66 64.45 60.96 39.93 63.52 59.05"),
+        ({"method": "KIVI-2 + Had","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.38"}, "46.10 28.05 65.48 63.28 45.11 66.99 63.07"),
+        ({"method": "KVQuant-2b + 1%","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.32"}, "46.63 27.44 64.28 63.00 45.47 67.39 66.27"),
+        ({"method": "CQ-4c9b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.26"}, "47.84 31.10 64.80 62.48 42.48 68.73 63.98"),
+        ({"method": "NSNQuant-2b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "2.23"}, "51.02 31.10 65.62 64.92 47.65 69.11 67.56"),
+        ({"method": "KVQuant-1b + 1%","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.32"}, "16.30 19.51 55.95 16.48 9.88 17.18 14.21"),
+        ({"method": "CQ-8c10b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.27"}, "25.93 21.95 59.07 23.77 17.62 27.09 19.78"),
+        ({"method": "NSNQuant-1b","model": "Mistral-7B-Instruct-v0.3","effective_bits": "1.23"}, "38.89 27.44 63.60 58.52 40.34 62.34 58.43"),
+    ],
+
+)
+
+coverage("Extracted Table 2 (p. 7), Table 3 (p. 7), Table 4 (p. 8). Table 2 uses measured CQ values and omits the parenthesized dagger-marked prior reports. Latency and component studies remain untranscribed. Other tables, figures and appendix results remain outside this extraction.")

@@ -1,0 +1,296 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:ptq:observation:1",
+  "type": "object",
+  "title": "PTQ paper-reported benchmark cell",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "paper_id",
+    "version",
+    "source_url",
+    "pdf_sha256",
+    "text_sha256",
+    "page",
+    "locator",
+    "panel",
+    "row",
+    "column",
+    "reported",
+    "score",
+    "status",
+    "method",
+    "model",
+    "checkpoint",
+    "benchmark",
+    "benchmark_version",
+    "split",
+    "shots",
+    "prompt",
+    "evaluator",
+    "protocol",
+    "metric",
+    "direction",
+    "unit",
+    "weight_bits",
+    "activation_bits",
+    "kv_bits",
+    "format",
+    "group_size",
+    "calibration",
+    "training",
+    "mixed_precision",
+    "effective_bits",
+    "hardware",
+    "notes"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "paper_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": "string",
+      "minLength": 1
+    },
+    "pdf_sha256": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "text_sha256": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "page": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "locator": {
+      "type": "string",
+      "minLength": 1
+    },
+    "panel": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "row": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "column": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "reported": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "score": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "numeric",
+        "expression",
+        "missing",
+        "oom",
+        "nonfinite_or_failed"
+      ]
+    },
+    "method": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checkpoint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "benchmark": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "benchmark_version": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "shots": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "prompt": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evaluator": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "protocol": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "metric": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "higher",
+        "lower",
+        null
+      ]
+    },
+    "unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "weight_bits": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "activation_bits": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "kv_bits": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "format": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "group_size": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "calibration": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "training": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "mixed_precision": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "effective_bits": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "hardware": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "numeric",
+              "expression"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "score": {
+            "type": "string"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "score": {
+            "type": "null"
+          }
+        }
+      }
+    }
+  ]
+}

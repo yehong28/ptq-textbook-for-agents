@@ -1,0 +1,61 @@
+# Q177  TileQ: Efficient Low-Rank Quantization of Mixture-of-Experts with 2D Tiling
+
+table(7, "Table 1", [
+    {"benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"benchmark":"ARC-Challenge","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARC-Easy","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"WinoGrande","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"HellaSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"DeepSeek-MoE-16B","method":"FP16"}, "6.11 45.1 75.9 78.6 70.5 45.1 59.7"),
+    ({"model":"Mixtral-8x7B","method":"FP16"}, "3.87 61.9 87.3 83.7 77.1 71.2 67.3"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"FP16"}, "6.79 41.6 72.9 79.6 69.1 61.2 59.3"),
+    ({"model":"Qwen3-30B-A3B","method":"FP16"}, "8.07 52.6 79.2 79.7 70.3 79.6 58.8"),
+],
+    notes="Same baseline repeated across both precision panels.")
+
+table(7, "Table 1", [
+    {"weight_bits":"2","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"weight_bits":"2","benchmark":"ARC-Challenge","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"2","benchmark":"ARC-Easy","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"2","benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"2","benchmark":"WinoGrande","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"2","benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"2","benchmark":"HellaSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"weight_bits":"3","benchmark":"ARC-Challenge","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"ARC-Easy","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"WinoGrande","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"weight_bits":"3","benchmark":"HellaSwag","metric":"Accuracy","unit":"%","direction":"higher"},
+], [
+    ({"model":"DeepSeek-MoE-16B","method":"GPTQ"}, "24.1 24.4 50.2 66.5 53.3 25.3 45.3 7.17 32.3 66.7 76.1 67.9 37.3 53.7"),
+    ({"model":"DeepSeek-MoE-16B","method":"GPTVQ"}, "7.32 35.5 70.1 75.2 66.6 35.3 51.1 6.53 37.2 70.2 77.1 68.6 42.5 56.9"),
+    ({"model":"DeepSeek-MoE-16B","method":"MoEQ"}, "1e3 24.9 30.2 35.3 32.1 26.2 28.2 7.78 37.6 69.2 74.3 62.1 41.2 45.8"),
+    ({"model":"DeepSeek-MoE-16B","method":"LoPro"}, "7.03 38.3 72.5 75.8 68.4 38.2 52.5 6.19 42.6 74.8 78.7 69.8 45.1 58.8"),
+    ({"model":"DeepSeek-MoE-16B","method":"TileQs"}, "7.06 38.1 72.7 76.1 68.5 37.9 52.2 6.24 43.2 75.0 78.6 69.9 44.3 58.3"),
+    ({"model":"DeepSeek-MoE-16B","method":"TileQv"}, "6.71 40.2 73.3 76.2 68.8 39.1 53.0 6.23 43.2 74.9 78.8 70.3 44.4 58.6"),
+    ({"model":"Mixtral-8x7B","method":"GPTQ"}, "15.3 26.5 35.6 53.0 49.3 24.3 28.2 4.72 52.4 69.3 79.1 74.4 58.4 44.8"),
+    ({"model":"Mixtral-8x7B","method":"GPTVQ"}, "5.28 42.0 71.6 75.9 66.5 58.9 55.4 4.27 54.9 72.9 82.6 74.8 65.9 63.1"),
+    ({"model":"Mixtral-8x7B","method":"MoEQ"}, "13.4 38.9 49.8 60.3 49.9 44.2 40.5 5.45 57.4 80.2 78.9 71.9 63.4 60.1"),
+    ({"model":"Mixtral-8x7B","method":"LoPro"}, "5.01 55.3 82.5 80.6 74.9 63.7 60.2 4.13 60.3 85.9 82.7 76.2 69.2 66.2"),
+    ({"model":"Mixtral-8x7B","method":"TileQs"}, "4.98 55.5 82.8 80.9 75.1 63.8 60.3 4.10 60.4 86.1 82.9 76.4 69.4 66.4"),
+    ({"model":"Mixtral-8x7B","method":"TileQv"}, "4.78 56.3 83.8 80.5 74.8 64.4 61.4 4.13 61.4 86.1 82.8 77.2 69.2 66.6"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"GPTQ"}, "12.5 29.4 42.7 50.2 53.2 25.2 30.1 7.98 33.4 64.3 77.1 64.5 51.5 52.2"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"GPTVQ"}, "8.12 34.1 68.4 71.4 62.5 53.9 49.8 7.1 38.8 71.2 78.4 68.3 59.6 57.7"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"MoEQ"}, "5e5 34.9 34.8 59.0 58.2 48.4 38.5 8.21 32.6 63.6 76.2 63.8 50.1 50.4"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"LoPro"}, "7.52 39.9 72.7 77.6 68.2 56.8 53.4 6.94 40.1 72.9 78.8 69.4 60.8 57.6"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"TileQs"}, "7.56 39.6 72.5 77.8 68.9 57.5 54.1 6.94 40.3 72.9 79.1 69.4 61.0 58.0"),
+    ({"model":"Qwen1.5-MoE-A2.7B","method":"TileQv"}, "7.35 40.2 73.4 78.5 68.6 58.8 55.5 6.93 40.1 74.1 80.0 68.6 60.3 58.3"),
+    ({"model":"Qwen3-30B-A3B","method":"GPTQ"}, "14.6 31.1 54.4 68.9 57.2 53.1 43.2 9.42 44.0 70.3 75.1 63.4 72.2 50.1"),
+    ({"model":"Qwen3-30B-A3B","method":"GPTVQ"}, "11.8 34.1 58.5 70.7 61.2 61.5 47.9 8.7 47.9 73.1 76.5 66.2 76.1 54.1"),
+    ({"model":"Qwen3-30B-A3B","method":"MoEQ"}, "3e4 26.6 29.8 50.5 49.8 41.4 28.5 28.1 37.8 30.6 59.4 55.3 60.1 43.2"),
+    ({"model":"Qwen3-30B-A3B","method":"LoPro"}, "11.1 34.4 58.3 71.5 62.9 62.9 48.0 8.57 50.2 75.4 77.4 68.7 77.7 56.1"),
+    ({"model":"Qwen3-30B-A3B","method":"TileQs"}, "11.3 34.6 58.4 71.8 63.1 62.9 48.3 8.58 50.3 76.3 77.3 68.9 77.9 56.9"),
+    ({"model":"Qwen3-30B-A3B","method":"TileQv"}, "10.1 42.2 70.4 74.1 65.7 71.3 50.8 8.64 50.8 76.6 77.0 68.2 77.3 56.8"),
+])
+
+coverage("Table 1 includes perplexity and all task columns in both precision panels, with the shared FP16 baseline once. Extra Bits metadata, time, ablation and appendix tables are omitted.")

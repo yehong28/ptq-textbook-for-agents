@@ -1,0 +1,73 @@
+# Q443 | LittleBit: Ultra Low-Bit Quantization via Latent Factorization
+
+table(
+    7, "Table 1",
+    [
+        {"model": "OPT 1.3B"},
+        {"model": "Llama 7B"},
+        {"model": "Llama 13B"},
+        {"model": "Llama2 7B"},
+        {"model": "Llama2 13B"},
+        {"model": "Llama3 8B"},
+        {"model": "Phi-4 14.7B"},
+        {"model": "QwQ 32B"},
+    ],
+    [
+        ({"method": "FullPrecision","effective_bits": "16","protocol": "Block size -"}, "14.62 5.67 5.09 5.47 4.88 6.10 6.67 6.34"),
+        ({"method": "OmniQuant","effective_bits": "2","protocol": "Block size -"}, "28.82 9.75 7.83 11.20 8.25 349.27 12.09 10.19"),
+        ({"method": "GPTQ","effective_bits": "2","protocol": "Block size 128"}, "119.98 39.96 15.08 52.22 23.63 1.5e3 24.96 67.16"),
+        ({"method": "BiLLM","effective_bits": "1.1","protocol": "Block size 128"}, "74.07 41.95 13.95 29.00 23.71 54.29 16.95 15.4"),
+        ({"method": "OneBit†","effective_bits": "1","protocol": "Block size -","training": "QAT"}, "20.27 8.21 7.37 8.36 7.41 13.09 9.92 9.86"),
+        ({"method": "BinaryMoS†","effective_bits": "1","protocol": "Block size -","training": "QAT"}, "18.09 7.84 7.05 7.74 6.95 10.83 9.51 8.99"),
+        ({"method": "LITTLEBIT †","effective_bits": "1","protocol": "Block size -","training": "QAT"}, "20.33 9.03 8.17 9.08 8.18 16.30 11.28 12.08"),
+        ({"method": "STBLLM","effective_bits": "0.80","protocol": "Block size 128, (6:8)"}, "52.13 15.19 9.43 13.81 11.90 30.90 12.12 12.19"),
+        ({"method": "STBLLM","effective_bits": "0.70","protocol": "Block size 128, (5:8)"}, "73.42 19.52 11.47 19.17 14.00 59.83 14.57 13.78"),
+        ({"method": "STBLLM","effective_bits": "0.55","protocol": "Block size 128, (4:8)"}, "123.03 38.73 16.88 30.67 27.05 241.95 21.99 18.32"),
+        ({"method": "STBLLM","effective_bits": "0.30","protocol": "Block size 128, (2:8)"}, "2.3e3 1.6e3 592.06 1.8e3 893.82 1.7e5 761.05 512.01"),
+        ({"method": "LITTLEBIT †","effective_bits": "0.80","protocol": "Block size -","training": "QAT"}, "21.32 9.44 8.50 9.53 8.52 17.28 11.70 12.46"),
+        ({"method": "LITTLEBIT †","effective_bits": "0.70","protocol": "Block size -","training": "QAT"}, "21.99 9.66 8.71 9.85 8.76 18.01 12.05 13.22"),
+        ({"method": "LITTLEBIT †","effective_bits": "0.55","protocol": "Block size -","training": "QAT"}, "23.35 10.09 9.16 10.47 9.24 18.47 12.80 13.57"),
+        ({"method": "LITTLEBIT †","effective_bits": "0.30","protocol": "Block size -","training": "QAT"}, "28.30 11.50 10.33 12.00 10.48 20.34 14.71 16.48"),
+        ({"method": "LITTLEBIT †","effective_bits": "0.10","protocol": "Block size -","training": "QAT"}, "53.76 15.58 13.71 15.92 15.09 26.11 19.73 35.26"),
+    ],
+    metric="Perplexity",
+    direction="lower",
+    benchmark="WikiText-2",
+)
+
+table(
+    8, "Table 2",
+    [
+        {"benchmark": "WinoGrande"},
+        {"benchmark": "OBQA"},
+        {"benchmark": "HellaSwag"},
+        {"benchmark": "BoolQ"},
+        {"benchmark": "ARC-e"},
+        {"benchmark": "ARC-c"},
+        {"benchmark": "PIQA"},
+        {"benchmark": "Average"},
+    ],
+    [
+        ({"method": "FullPrecision","model": "Llama2-7B"}, "67.16 40.80 72.95 71.37 69.44 40.95 78.12 62.97"),
+        ({"method": "STBLLM (0.55)","model": "Llama2-7B","effective_bits": "0.55"}, "52.80 33.00 36.94 62.17 37.33 25.34 62.46 44.29"),
+        ({"method": "STBLLM (0.3)","model": "Llama2-7B","effective_bits": "0.3"}, "50.43 31.80 26.20 37.83 25.88 25.09 53.26 35.78"),
+        ({"method": "LITTLEBIT (0.55)","model": "Llama2-7B","effective_bits": "0.55"}, "51.62 34.00 44.57 61.38 44.15 26.96 68.12 47.26"),
+        ({"method": "LITTLEBIT (0.3)","model": "Llama2-7B","effective_bits": "0.3"}, "51.30 34.80 37.61 61.80 39.98 25.09 65.83 45.20"),
+        ({"method": "FullPrecision","model": "Llama2-13B"}, "69.45 41.80 76.58 69.29 73.19 44.53 78.61 64.78"),
+        ({"method": "STBLLM (0.55)","model": "Llama2-13B","effective_bits": "0.55"}, "55.25 31.20 35.10 62.23 42.51 27.22 61.75 45.04"),
+        ({"method": "STBLLM (0.3)","model": "Llama2-13B","effective_bits": "0.3"}, "51.54 28.80 26.01 55.63 27.53 24.74 53.32 38.22"),
+        ({"method": "LITTLEBIT (0.55)","model": "Llama2-13B","effective_bits": "0.55"}, "53.04 35.60 51.06 50.58 46.09 29.10 70.78 48.03"),
+        ({"method": "LITTLEBIT (0.3)","model": "Llama2-13B","effective_bits": "0.3"}, "51.30 34.00 43.81 55.96 42.59 25.17 68.77 45.94"),
+        ({"method": "FullPrecision","model": "Llama3-8B"}, "72.92 45.00 79.18 81.25 80.21 52.98 79.54 70.15"),
+        ({"method": "STBLLM (0.55)","model": "Llama3-8B","effective_bits": "0.55"}, "52.17 25.80 30.61 57.16 30.35 23.72 57.56 39.62"),
+        ({"method": "STBLLM (0.3)","model": "Llama3-8B","effective_bits": "0.3"}, "49.57 26.60 26.36 51.62 26.05 24.40 51.74 36.62"),
+        ({"method": "LITTLEBIT (0.55)","model": "Llama3-8B","effective_bits": "0.55"}, "50.12 30.20 36.78 57.55 46.80 22.95 66.27 44.38"),
+        ({"method": "LITTLEBIT (0.3)","model": "Llama3-8B","effective_bits": "0.3"}, "51.93 28.20 33.91 57.98 43.48 24.32 64.64 43.49"),
+    ],
+    metric="Accuracy",
+    direction="higher",
+    shots="0",
+    unit="%",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 8). The comparisons preserve table BPW and sparsity settings. The plotted models below Table 2 and memory panels are omitted. Other tables, figures and appendix results remain outside this extraction.")

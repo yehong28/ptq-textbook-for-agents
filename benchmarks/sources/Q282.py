@@ -1,0 +1,43 @@
+# Q282  Normalization Helps Training of Quantized LSTM
+
+table(8, "Table 3", [
+    {"model":"LSTM d=300","metric":"Perplexity","direction":"lower"},
+    {"model":"LSTM d=300","metric":"Size","unit":"KB","direction":"lower"},
+    {"model":"LSTM d=650","metric":"Perplexity","direction":"lower"},
+    {"model":"LSTM d=650","metric":"Size","unit":"KB","direction":"lower"},
+], [
+    ({"method":"Full","protocol":"No normalization"}, "91.5 2817 87.6 13213"),
+    ({"method":"Full","protocol":"Weight normalization"}, "86.1 2827 86.2 13234"),
+    ({"method":"Full","protocol":"Layer normalization"}, "87.4 2836 84.5 13254"),
+    ({"method":"Full","protocol":"Batch (shared)"}, "90.2 2855 86.3 13295"),
+    ({"method":"Full","protocol":"Batch (separate)"}, "90.5 3492 87.9 14676"),
+    ({"method":"SBN","protocol":"Batch (separate)"}, "92.2 852 87.2 2068"),
+    ({"method":"BinaryConnect","protocol":"No normalization"}, "8247.4 93 1244.2 423"),
+    ({"method":"BinaryConnect","protocol":"Weight normalization"}, "87.6 102 84.8 443"),
+    ({"method":"BinaryConnect","protocol":"Layer normalization"}, "89.4 111 82.3 463"),
+    ({"method":"BinaryConnect","protocol":"Batch (shared)"}, "92.4 130 84.8 504"),
+    ({"method":"BinaryConnect","protocol":"Batch (separate)"}, "91.9 767 85.6 1885"),
+    ({"method":"BWN","protocol":"No normalization"}, "94.7 93 83.5 423"),
+    ({"method":"BWN","protocol":"Weight normalization"}, "89.4 102 85.9 443"),
+    ({"method":"BWN","protocol":"Layer normalization"}, "91.4 111 84.2 463"),
+    ({"method":"BWN","protocol":"Batch (shared)"}, "91.5 130 86.6 504"),
+    ({"method":"BWN","protocol":"Batch (separate)"}, "93.0 767 87.3 1885"),
+    ({"method":"alternating LSTM","protocol":"2-bit"}, "103.1 180 - -"),
+    ({"method":"STN","protocol":"Batch (separate)"}, "90.7 940 86.1 2481"),
+    ({"method":"TerConnect","protocol":"No normalization"}, "113.8 180 113.8 835"),
+    ({"method":"TerConnect","protocol":"Weight normalization"}, "86.5 190 84.9 856"),
+    ({"method":"TerConnect","protocol":"Layer normalization"}, "88.2 199 82.5 876"),
+    ({"method":"TerConnect","protocol":"Batch (shared)"}, "90.6 218 85.8 917"),
+    ({"method":"TerConnect","protocol":"Batch (separate)"}, "91.6 855 86.5 2298"),
+    ({"method":"TWN","protocol":"No normalization"}, "89.8 180 84.2 835"),
+    ({"method":"TWN","protocol":"Weight normalization"}, "87.1 190 85.6 856"),
+    ({"method":"TWN","protocol":"Layer normalization"}, "90.5 199 84.1 876"),
+    ({"method":"TWN","protocol":"Batch (shared)"}, "92.1 218 85.5 917"),
+    ({"method":"TWN","protocol":"Batch (separate)"}, "91.2 855 87.5 2298"),
+    ({"method":"alternating LSTM","protocol":"3-bit"}, "93.8 268 - -"),
+    ({"method":"alternating LSTM","protocol":"4-bit"}, "91.4 356 - -"),
+],
+    benchmark="Penn Treebank",
+    split="test")
+
+coverage("Table 3 covers word-level test perplexity and size for both LSTM widths. Character modeling, sequential MNIST and initialization experiments are excluded.")

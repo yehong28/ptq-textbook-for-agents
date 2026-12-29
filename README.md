@@ -15,6 +15,10 @@ This snapshot includes the reading notes and published outputs. Original paper d
 
 ## PTQ textbook for agents
 
+[Paper-reported quantization results](benchmarks/README.md) · [Combined data](benchmarks/combined.jsonl.gz) · [Coverage by paper](benchmarks/coverage.jsonl)
+
+This partial dataset keeps scores, baseline rows, settings and source locations together. Check the coverage entry before treating a missing row as evidence about a paper.
+
 [Browse the written paper summaries](paper-index.html). Choose a chapter, then narrow its write-ups by any paper-level spreadsheet field. For comparisons with source, open **More filters** and choose **Method walkthrough** or **Repository reading** under **Write-up kind**. Each result previews the existing prose. Open it to read the full notes and follow their evidence links. Search covers the selected chapter’s text, including its paper entries, conference readings and paper-and-review notes. Papers without an editorial chapter assignment appear under **No assigned chapter**. **All records** also includes catalog entries without a write-up.
 
 The [walkthroughs](ptq/repository-walkthroughs/README.md) cover 204 distinct repositories. All 188 papers with implementation code and 20 with partial code have walkthroughs. The adjacent `inventory.tsv` tracks all 350 papers, including eight with documentation alone, six named sources without a local copy and 128 papers without a confirmed repository. The source queue in `next-source.tsv` is empty.

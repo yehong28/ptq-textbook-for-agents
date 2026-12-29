@@ -1,0 +1,61 @@
+# Q211  QTALE: Quantization-Robust Token-Adaptive Layer Execution for LLMs
+
+table(6, "Table 1", [
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"SIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARCe","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARCc","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Winogr.","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"OBQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"CSQA","metric":"Average accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Alpaca","metric":"Perplexity","direction":"lower"},
+], [
+    ({"model":"LLaMA2-7B","effective_bits":"16","method":"Full"}, "83.73 87.98 79.58 82.53 65.27 81.61 83.00 80.53 54.26 3.23"),
+    ({"model":"LLaMA2-7B","effective_bits":"16","method":"D-LLM"}, "83.51 88.17 79.02 81.06 66.04 81.22 81.40 80.06 52.83 4.33"),
+    ({"model":"LLaMA2-7B","effective_bits":"16","method":"QTALE"}, "84.06 88.22 78.97 81.65 65.70 81.45 82.40 80.35 53.00 4.09"),
+    ({"model":"LLaMA2-7B","effective_bits":"4","method":"Full"}, "81.34 87.67 79.53 79.97 62.37 81.14 79.40 78.77 51.74 3.22"),
+    ({"model":"LLaMA2-7B","effective_bits":"4","method":"D-LLM"}, "81.23 86.20 77.18 79.08 62.03 78.14 77.40 77.32 50.47 4.43"),
+    ({"model":"LLaMA2-7B","effective_bits":"4","method":"QTALE"}, "83.30 87.67 78.56 79.59 66.21 79.95 80.20 79.18 51.24 3.74"),
+    ({"model":"LLaMA2-7B","effective_bits":"3","method":"Full"}, "78.02 83.76 74.36 71.38 55.29 74.51 68.20 72.22 46.12 3.30"),
+    ({"model":"LLaMA2-7B","effective_bits":"3","method":"D-LLM"}, "74.65 80.02 73.34 71.55 55.03 74.43 65.00 70.57 42.84 5.35"),
+    ({"model":"LLaMA2-7B","effective_bits":"3","method":"QTALE"}, "77.58 83.82 73.34 73.44 57.17 74.98 69.20 72.79 44.78 4.38"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"16","method":"Full"}, "80.04 88.19 88.90 87.58 77.03 84.21 85.20 81.28 59.12 3.57"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"16","method":"D-LLM"}, "79.84 86.02 89.35 86.24 75.68 83.43 84.20 80.45 58.85 5.06"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"16","method":"QTALE"}, "78.81 86.18 87.37 87.16 78.16 83.43 84.80 80.54 58.40 4.90"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"4","method":"Full"}, "79.53 86.29 87.52 86.07 75.17 83.58 83.00 79.67 56.16 3.65"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"4","method":"D-LLM"}, "79.27 83.57 86.88 84.93 69.88 80.51 81.00 77.68 55.36 5.47"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"4","method":"QTALE"}, "79.27 85.26 88.13 85.56 74.83 82.08 82.40 79.17 55.86 4.11"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"3","method":"Full"}, "72.11 79.65 81.58 77.61 59.90 71.27 69.60 69.54 44.56 4.83"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"3","method":"D-LLM"}, "68.99 76.88 77.33 76.09 55.29 71.19 65.20 66.81 43.49 7.24"),
+    ({"model":"LLaMA3.1-8B","effective_bits":"3","method":"QTALE"}, "69.96 77.20 78.98 77.57 61.52 75.06 71.80 69.65 45.11 5.29"),
+],
+    notes="Full refers to layer execution. Bits is reported separately.")
+
+table(7, "Table 2", [
+    {"benchmark":"PIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"BoolQ","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"SIQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARCe","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"ARCc","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Winogr.","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"OBQA","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"CSQA","metric":"Average accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"Alpaca","metric":"Perplexity","direction":"lower"},
+    {"benchmark":"Samsum","metric":"Perplexity","direction":"lower"},
+], [
+    ({"model":"LLaMA3.2-3B","effective_bits":"16","method":"Full"}, "84.98 87.58 77.94 82.41 69.54 81.69 79.40 80.51 53.91 3.62 4.02"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"16","method":"D-LLM"}, "83.90 62.92 78.30 82.28 69.03 78.93 78.00 76.19 54.02 4.95 4.96"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"16","method":"QTALE"}, "84.66 84.09 77.38 83.25 69.62 79.79 79.00 79.68 54.64 4.91 4.79"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"4","method":"Full"}, "81.12 86.36 75.59 80.09 65.27 76.80 77.60 77.55 47.95 3.71 4.15"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"4","method":"D-LLM"}, "82.37 62.37 76.56 80.35 66.21 75.06 74.80 73.96 51.62 5.22 5.20"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"4","method":"QTALE"}, "82.97 85.90 76.36 81.31 67.49 77.66 77.20 78.41 52.12 4.26 4.89"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"3","method":"Full"}, "64.64 79.44 66.38 67.55 51.96 65.90 66.00 65.98 36.79 5.20 5.31"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"3","method":"D-LLM"}, "64.36 62.56 57.32 68.43 47.70 65.90 51.60 59.70 40.57 7.33 6.07"),
+    ({"model":"LLaMA3.2-3B","effective_bits":"3","method":"QTALE"}, "71.06 62.74 61.72 69.23 48.81 66.46 59.60 62.82 42.09 5.54 5.64"),
+],
+    notes="Full refers to layer execution. Bits is reported separately.")
+
+coverage("Tables 1–2 include all layer-execution and bit settings. Timing and sensitivity tables remain outside the extraction.")

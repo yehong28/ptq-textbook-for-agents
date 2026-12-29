@@ -1,0 +1,69 @@
+"""Regression checks through the public streaming interfaces."""
+from collections import Counter
+from decimal import Decimal
+import json
+import sys
+import unittest
+
+from load import BASE, FIELDS, records, load, decimal_score
+
+
+class Dataset(unittest.TestCase):
+    def test_index(self):
+        sys.path.insert(0,str(BASE.parent))
+        from paper_filters import read_index
+        catalog={r["id"] for r in read_index()["papers"]}
+        papers={r["paper_id"]:r for r in records(BASE/"papers.jsonl")}
+        coverage={r["paper_id"]:r for r in records(BASE/"coverage.jsonl")}
+        self.assertEqual(set(papers),catalog)
+        self.assertEqual(set(coverage),catalog)
+        self.assertEqual({x['key'] for x in records(BASE/'screening.jsonl')},
+                         {p['key'] for p in papers.values() if p['text_sha256']})
+        for i,c in coverage.items():
+            self.assertEqual(c['key'],papers[i]['key'])
+            self.assertEqual(bool(c['cells']),c['state']=='partial')
+            self.assertEqual(c['cells'],sum(c[k] for k in ('numeric','expression','missing','oom','nonfinite_or_failed')))
+            self.assertEqual(bool(c['shard']),bool(c['cells']))
+
+    def test_schema_and_totals(self):
+        schema=json.loads((BASE/'schema.json').read_text('utf8'))
+        self.assertEqual(schema['required'],FIELDS)
+        counts=Counter()
+        for r in load():
+            self.assertEqual(list(r),FIELDS)
+            self.assertIn(r['status'],schema['properties']['status']['enum'])
+            self.assertIn(r['direction'],schema['properties']['direction']['enum'])
+            self.assertEqual(r['score'] is not None,r['status'] in {'numeric','expression'})
+            self.assertEqual(decimal_score(r) is not None,r['status']=='numeric')
+            self.assertRegex(r['source_url'],r'^https?://')
+            self.assertRegex(r['text_sha256'],'^[0-9a-f]{64}$')
+            if r['pdf_sha256']:
+                self.assertRegex(r['pdf_sha256'],'^[0-9a-f]{64}$')
+            counts[r['paper_id']]+=1
+        self.assertEqual(counts,Counter({r['paper_id']:r['cells'] for r in records(BASE/'coverage.jsonl') if r['cells']}))
+
+    def test_repeated_value(self):
+        cells=list(load('2210.17323',model='OPT-175B',method='GPTQ',weight_bits='4',benchmark='WikiText2'))
+        self.assertEqual({x['locator'] for x in cells},{'Table 3','Table 5'})
+        self.assertEqual([decimal_score(r) for r in cells],[Decimal('8.37')]*2)
+        self.assertEqual(len({r['id'] for r in cells}),2)
+        self.assertEqual(next(load('2210.17323',locator='Table 3',model='OPT-350M',method='full'))['score'],'22.00')
+
+    def test_figure_and_hardware(self):
+        vicuna=list(load('2306.00978',locator='Figure 5',method='AWQ',model='Vicuna-7B'))
+        self.assertEqual([(r['metric'],r['score']) for r in vicuna],[('wins','23'),('ties','5'),('losses','52')])
+        latency=list(load('2210.17323',locator='Table 6',metric='average latency per token',method='GPTQ'))
+        self.assertEqual({r['hardware']:r['score'] for r in latency},{'2 × A6000 48GB':'130','1 × A100 80GB':'71'})
+
+    def test_unavailable_and_unknown(self):
+        self.assertEqual(next(load('HQQ',status='oom'))['score'],None)
+        self.assertEqual(next(load('HQQ'))['page'],None)
+        self.assertEqual(next(load('5n4xeaG7bM',reported='×'))['status'],'nonfinite_or_failed')
+        with self.assertRaises(ValueError):
+            list(load('../other'))
+        with self.assertRaises(ValueError):
+            list(load(typo='foo'))
+
+
+if __name__=='__main__':
+    unittest.main()

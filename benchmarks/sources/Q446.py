@@ -1,0 +1,72 @@
+# Q446 | PAROAttention: Pattern-Aware ReOrdering for Efficient Sparse and Quantized Attention in Visual Generation Models
+
+table(
+    7, "Table 1",
+    [
+        {"metric": "CLIPSIM","direction": "higher"},
+        {"metric": "VQA","direction": "higher"},
+        {"metric": "∆FScore","direction": "lower"},
+        {"metric": "FVD-FP16","direction": "lower"},
+        {"metric": "PSNR","direction": "higher"},
+        {"metric": "SSIM","direction": "higher"},
+        {"metric": "CosSim","direction": "higher"},
+    ],
+    [
+        ({"method": "FP16 Full Attn.","format": "100.0%"}, "0.203 92.53 0.000 0.000 ∞ 1.000 1.000"),
+        ({"method": "DiTFastAttn (0.5)","format": "50.0%"}, "0.197 90.43 0.740 0.904 15.40 0.603 0.920"),
+        ({"method": "MInference (0.5)","format": "50.0%"}, "0.197 86.02 2.250 0.368 16.54 0.696 0.945"),
+        ({"method": "SpargeAttn (0.5)","format": "50.0%"}, "0.198 87.72 1.154 0.347 16.80 0.683 0.938"),
+        ({"method": "SpargeAttn (0.5 + PARO)","format": "50.0%"}, "0.198 89.26 0.671 0.259 17.32 0.693 0.948"),
+        ({"method": "SparseVideoGen (0.5)","format": "50.0%"}, "0.198 90.14 0.568 0.186 18.50 0.755 0.960"),
+        ({"method": "PAROAttn (0.5)","format": "50.0%"}, "0.203 92.56 0.103 0.068 29.14 0.936 0.997"),
+        ({"method": "SpargeAttn (0.3)","format": "30.0%"}, "0.197 86.74 1.231 0.375 15.22 0.642 0.912"),
+        ({"method": "SpargeAttn (0.3 + PARO)","format": "30.0%"}, "0.197 89.96 1.142 0.339 16.89 0.683 0.946"),
+        ({"method": "SparseVideoGen (0.3)","format": "30.0%"}, "0.197 89.54 0.589 0.241 17.73 0.725 0.954"),
+        ({"method": "PAROAttn (0.3)","format": "30.0%"}, "0.204 92.66 0.101 0.153 22.89 0.829 0.984"),
+        ({"method": "PAROAttn (0.2)","format": "20.0%"}, "0.203 92.42 0.151 0.151 19.39 0.744 0.962"),
+        ({"method": "PAROAttn (0.125)","format": "12.5%"}, "0.201 90.21 0.203 0.218 15.93 0.690 0.937"),
+        ({"method": "RTN (INT8)","format": "QK (INT8), PV (INT8)"}, "0.190 92.09 0.571 0.480 18.88 0.750 0.956"),
+        ({"method": "RTN (INT4)","format": "QK (INT4), PV (INT4)"}, "0.184 69.25 3.360 1.446 11.99 0.500 0.905"),
+        ({"method": "SageAttn","format": "QK (INT8), PV (FP16)"}, "0.203 92.24 0.131 0.047 29.58 0.927 0.997"),
+        ({"method": "SageAttnV2","format": "QK (INT4), PV (FP8)"}, "0.200 88.79 2.460 1.750 24.46 0.824 0.979"),
+        ({"method": "PAROAttn (INT8)","format": "QK (INT8), PV (INT8)"}, "0.203 92.57 0.096 0.026 29.01 0.935 0.996"),
+        ({"method": "PAROAttn (INT4)","format": "QK (INT4), PV (INT4)"}, "0.200 89.24 0.876 1.382 24.16 0.822 0.985"),
+        ({"method": "PAROAttn (0.3+INT8)","format": "30% + QK, PV (INT8)"}, "0.201 91.68 0.884 0.533 21.49 0.779 0.976"),
+        ({"method": "PAROAttn (0.5+INT4)","format": "50% + QK, PV (INT4)"}, "0.200 90.42 0.967 1.431 24.34 0.827 0.986"),
+    ],
+    model="CogVideoX",
+    benchmark="VBench prompts",
+)
+
+table(
+    8, "Table 2",
+    [
+        {"metric": "CLIPScore","direction": "higher"},
+        {"metric": "ImageReward","direction": "higher"},
+        {"metric": "FID-FP16","direction": "lower"},
+        {"metric": "PSNR","direction": "higher"},
+        {"metric": "SSIM","direction": "higher"},
+        {"metric": "CosSim","direction": "higher"},
+    ],
+    [
+        ({"method": "FP16 Full Attn.","format": "100.0%"}, "0.258 1.02 0.00 ∞ 1.000 1.000"),
+        ({"method": "DiTFastAttn (0.75)","format": "75.0%"}, "0.258 0.96 28.31 16.73 0.687 0.956"),
+        ({"method": "MInference (0.75)","format": "75.0%"}, "0.260 0.97 34.88 14.68 0.602 0.933"),
+        ({"method": "SpargeAttn (0.75)","format": "75.0%"}, "0.260 0.97 29.04 16.76 0.680 0.951"),
+        ({"method": "PAROAttn (0.75)","format": "75.0%"}, "0.259 1.01 19.47 20.95 0.812 0.947"),
+        ({"method": "DiTFastAttn (0.5)","format": "50.0%"}, "0.255 0.81 53.95 12.49 0.537 0.890"),
+        ({"method": "MInference (0.5)","format": "50.0%"}, "0.255 0.89 42.58 13.42 0.583 0.908"),
+        ({"method": "SpargeAttn (0.5)","format": "50.0%"}, "0.255 0.91 55.47 14.62 0.602 0.924"),
+        ({"method": "PAROAttn (0.5)","format": "50.0%"}, "0.259 1.04 30.39 16.20 0.683 0.944"),
+        ({"method": "SageAttn","format": "QK (INT8), PV (FP16)"}, "0.258 1.00 14.77 23.47 0.863 0.986"),
+        ({"method": "SageAttnV2","format": "QK (INT4), PV (FP8)"}, "0.257 1.00 20.11 20.95 0.814 0.979"),
+        ({"method": "PAROAttn (INT8)","format": "QK (INT8), PV (INT8)"}, "0.258 1.00 15.34 23.04 0.856 0.986"),
+        ({"method": "PAROAttn (INT4)","format": "QK (INT4), PV (INT4)"}, "0.258 1.00 19.65 20.16 0.793 0.975"),
+        ({"method": "PAROAttn (0.5+INT8)","format": "50% + QK, PV (INT8)"}, "0.259 1.04 29.56 16.28 0.680 0.947"),
+        ({"method": "PAROAttn (0.75+INT4)","format": "75% + QK, PV (INT4)"}, "0.259 1.01 22.45 19.26 0.770 0.971"),
+    ],
+    model="Flux",
+    benchmark="COCO prompt set",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 8). The format field retains the dense rate or bit-width expression. Both quality and differences to FP16 are included. Other tables, figures and appendix results remain outside this extraction.")

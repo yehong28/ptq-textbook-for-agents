@@ -1,0 +1,95 @@
+# Q429 | Homogeneous Keys, Heterogeneous Values: Exploiting Local KV Cache Asymmetry for Long-Context LLMs
+
+table(
+    7, "Table 1",
+    [
+        {"split": "Single-Doc"},
+        {"split": "Multi-Doc"},
+        {"split": "Sum"},
+        {"split": "Few-shot"},
+        {"split": "Synthetic"},
+        {"split": "Code"},
+        {"split": "Avg."},
+    ],
+    [
+        ({"model": "Llama2-7B-chat","method": "Full Context"}, "25.80 21.47 24.62 62.86 4.96 48.90 32.00"),
+        ({"model": "Llama2-7B-chat","method": "StreamingLLM"}, "19.29 21.05 23.15 60.85 1.81 48.58 29.61"),
+        ({"model": "Llama2-7B-chat","method": "LongCache"}, "19.73 20.06 23.19 61.26 2.24 49.05 29.71"),
+        ({"model": "Llama2-7B-chat","method": "H2O"}, "19.92 25.64 23.85 61.37 4.27 50.28 31.34"),
+        ({"model": "Llama2-7B-chat","method": "LLMLingua-2"}, "21.47 23.29 23.53 33.23 6.17 35.12 24.20"),
+        ({"model": "Llama2-7B-chat","method": "CaM"}, "19.53 20.64 22.67 61.81 4.18 48.53 30.15"),
+        ({"model": "Llama2-7B-chat","method": "AsymKV"}, "24.63 24.15 24.22 62.11 10.18 52.16 33.12"),
+        ({"model": "Llama3.1-8B-Instruct","method": "Full Context"}, "43.73 44.49 29.12 69.36 53.56 52.94 60.21"),
+        ({"model": "Llama3.1-8B-Instruct","method": "StreamingLLM"}, "28.15 27.19 25.15 63.17 16.33 54.02 35.73"),
+        ({"model": "Llama3.1-8B-Instruct","method": "LongCache"}, "28.98 27.84 25.35 64.73 19.68 53.60 36.70"),
+        ({"model": "Llama3.1-8B-Instruct","method": "H2O"}, "33.30 34.43 26.60 66.23 14.75 55.56 38.89"),
+        ({"model": "Llama3.1-8B-Instruct","method": "LLMLingua-2"}, "32.02 32.24 24.99 27.87 17.67 52.63 30.75"),
+        ({"model": "Llama3.1-8B-Instruct","method": "CaM"}, "32.14 32.63 24.91 63.09 16.77 54.03 37.49"),
+        ({"model": "Llama3.1-8B-Instruct","method": "AsymKV"}, "39.42 38.93 27.30 65.66 39.39 55.24 43.95"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "Full Context"}, "38.74 38.29 29.04 70.70 51.00 55.06 46.40"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "StreamingLLM"}, "24.80 22.14 25.18 66.49 15.14 53.51 34.57"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "LongCache"}, "26.05 22.31 25.44 66.21 14.93 53.43 34.80"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "H2O"}, "29.66 28.22 26.32 67.78 14.83 53.95 37.09"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "LLMLingua-2"}, "28.12 28.62 25.75 45.85 16.00 48.81 32.17"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "CaM"}, "26.15 29.06 26.81 66.16 20.96 53.76 37.12"),
+        ({"model": "Mistral-7B-Instruct-v0.3","method": "AsymKV"}, "33.71 32.81 27.04 67.21 34.56 54.93 41.33"),
+        ({"model": "Qwen2-7B-Instruct","method": "Full Context"}, "37.07 41.77 28.27 68.61 36.25 50.67 43.81"),
+        ({"model": "Qwen2-7B-Instruct","method": "StreamingLLM"}, "27.73 28.14 24.32 66.85 7.50 49.55 34.70"),
+        ({"model": "Qwen2-7B-Instruct","method": "LongCache"}, "27.98 28.98 24.80 66.38 9.00 48.34 34.94"),
+        ({"model": "Qwen2-7B-Instruct","method": "H2O"}, "29.91 28.49 25.21 68.08 12.25 53.63 36.68"),
+        ({"model": "Qwen2-7B-Instruct","method": "LLMLingua-2"}, "30.04 31.71 24.63 46.32 6.50 50.09 31.96"),
+        ({"model": "Qwen2-7B-Instruct","method": "CaM"}, "29.14 28.59 25.87 66.33 9.25 48.88 35.38"),
+        ({"model": "Qwen2-7B-Instruct","method": "AsymKV"}, "33.72 34.46 26.24 69.88 14.25 49.33 38.76"),
+    ],
+    benchmark="LongBench",
+    metric="Score",
+    direction="higher",
+)
+
+table(
+    8, "Table 2",
+    [
+        {"split": "Overall"},
+        {"split": "Easy"},
+        {"split": "Hard"},
+        {"split": "Short"},
+        {"split": "Medium"},
+        {"split": "Long"},
+    ],
+    [
+        ({"method": "Full Context"}, "30.02 30.73 29.58 35.00 27.91 25.93"),
+        ({"method": "StreamingLLM"}, "27.04 27.60 26.69 32.78 23.26 25.00"),
+        ({"method": "LongCache"}, "28.43 28.13 28.62 32.78 25.58 26.85"),
+        ({"method": "H2O"}, "28.23 28.12 28.29 31.67 26.98 25.00"),
+        ({"method": "CaM"}, "28.23 28.64 27.97 31.67 26.98 25.00"),
+        ({"method": "AsymKV"}, "30.02 30.23 29.90 32.78 27.44 28.85"),
+    ],
+    model="Llama3.1-8B-Instruct",
+    benchmark="LongBenchV2",
+    protocol="cache_size=8192 comparison",
+    metric="Score",
+    direction="higher",
+)
+
+table(
+    8, "Table 3",
+    [
+        {"model": "Qwen2-7B"},
+        {"model": "Llama3.1-8B"},
+        {"model": "Mistral-7B"},
+    ],
+    [
+        ({"method": "Full Context"}, "47.33 80.00 42.67"),
+        ({"method": "StreamingLLM"}, "0.00 0.00 0.00"),
+        ({"method": "LongCache"}, "0.00 0.00 8.67"),
+        ({"method": "CaM"}, "12.67 24.67 15.33"),
+        ({"method": "H2O"}, "21.33 63.33 38.67"),
+        ({"method": "LLMLingua2"}, "0.00 0.00 0.00"),
+        ({"method": "AsymKV"}, "36.00 75.33 40.67"),
+    ],
+    benchmark="TopicRet, L-Eval",
+    metric="Early topic retrieval score",
+    direction="higher",
+)
+
+coverage("Extracted Table 1 (p. 7), Table 2 (p. 8), Table 3 (p. 8). Only benchmark tables. Peak memory and timing are separate. Other tables, figures and appendix results remain outside this extraction.")

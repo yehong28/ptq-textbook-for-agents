@@ -1,0 +1,61 @@
+# Q258  TWLA: Achieving Ternary Weights and Low-Bit Activations for LLMs via Post-Training Quantization
+
+table(6, "Table 1", [
+    {"model":"LLaMA2-7B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"LLaMA2-7B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA2-13B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"LLaMA2-13B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA2-70B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"LLaMA2-70B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"LLaMA3-8B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"LLaMA3-8B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"Qwen3-8B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"Qwen3-8B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"Qwen3-14B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"Qwen3-14B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+    {"model":"Qwen3-32B","benchmark":"Seven zero-shot tasks","metric":"Average accuracy","unit":"%","direction":"higher","shots":"0"},
+    {"model":"Qwen3-32B","benchmark":"WikiText-2","metric":"Perplexity","direction":"lower"},
+], [
+    ({"method":"FP16","weight_bits":"16","activation_bits":"16"}, "69.49 5.47 72.19 4.88 76.71 3.32 72.51 6.14 69.09 9.00 72.47 8.64 72.42 7.61"),
+    ({"method":"GPTQ","weight_bits":"2","activation_bits":"16"}, "29.09 47.13 27.21 182.11 45.59 24.53 26.38 154.38 29.25 61.74 28.61 84.25 38.18 32.95"),
+    ({"method":"QuaRot","weight_bits":"2","activation_bits":"16"}, "36.30 19.97 49.30 10.36 68.79 5.56 35.66 23.05 – – – – – –"),
+    ({"method":"SliM-LLM","weight_bits":"2MP","activation_bits":"16","mixed_precision":"MP as marked"}, "48.96 16.03 52.00 9.06 – – 27.49 38.09 39.13 27.10 48.10 15.19 64.79 12.12"),
+    ({"method":"PB-LLM","weight_bits":"1.7","activation_bits":"16"}, "29.01 41.04 26.29 335.22 50.88 12.02 29.32 42.59 38.43 26.20 44.80 22.90 63.92 13.17"),
+    ({"method":"PT2-LLM","weight_bits":"1.58","activation_bits":"16"}, "42.82 11.56 56.54 9.19 62.47 6.27 39.04 32.19 – – 46.35 16.48 – –"),
+    ({"method":"TWLA","weight_bits":"1.58","activation_bits":"16"}, "62.91 6.97 67.70 5.79 73.60 4.13 62.98 9.39 62.05 12.52 68.48 10.42 69.54 8.94"),
+    ({"method":"GPTQ","weight_bits":"2","activation_bits":"6"}, "27.94 120.21 25.90 2e3 35.89 287.83 25.69 386.19 26.65 125.31 26.76 200.91 31.15 125.47"),
+    ({"method":"QuaRot","weight_bits":"2","activation_bits":"6"}, "35.22 21.25 47.95 10.62 67.97 5.63 35.51 24.37 – – – – – –"),
+    ({"method":"ResQ","weight_bits":"2.3MP","activation_bits":"6.1MP","mixed_precision":"MP as marked"}, "51.18 9.93 56.49 8.62 57.81 5.38 47.57 16.93 – – – – – –"),
+    ({"method":"SliM-LLM","weight_bits":"2MP","activation_bits":"6","mixed_precision":"MP as marked"}, "37.06 565.93 43.32 11.32 – – 27.15 233.82 31.41 67.61 37.46 28.91 52.43 20.88"),
+    ({"method":"PB-LLM","weight_bits":"1.7","activation_bits":"6"}, "30.60 44.36 26.61 767.99 40.89 23.66 30.28 55.75 31.67 66.83 37.28 33.15 51.45 21.05"),
+    ({"method":"PT2-LLM","weight_bits":"1.58","activation_bits":"6"}, "38.61 22.12 50.82 16.33 48.96 13.78 30.81 69.83 – – 36.00 30.90 – –"),
+    ({"method":"TWLA","weight_bits":"1.58","activation_bits":"6MP","mixed_precision":"MP as marked"}, "61.98 7.14 66.88 5.90 73.45 4.21 61.44 9.76 59.03 12.83 67.29 10.69 68.13 9.00"),
+    ({"method":"GPTQ","weight_bits":"2","activation_bits":"4"}, "25.80 2e4 25.35 7e3 25.92 2e4 25.64 2e4 25.29 1e4 25.79 3e4 24.85 2e7"),
+    ({"method":"QuaRot","weight_bits":"2","activation_bits":"4"}, "30.83 37.79 39.42 14.49 53.64 6.77 27.69 119.90 – – – – – –"),
+    ({"method":"ResQ","weight_bits":"2.3MP","activation_bits":"4.2MP","mixed_precision":"MP as marked"}, "45.23 11.97 51.84 9.29 56.43 7.92 39.12 21.95 – – – – – –"),
+    ({"method":"SliM-LLM","weight_bits":"2MP","activation_bits":"4","mixed_precision":"MP as marked"}, "25.67 4e3 26.44 1e3 – – 25.60 1e4 19.18 2e4 25.62 1e4 26.31 6e3"),
+    ({"method":"PB-LLM","weight_bits":"1.7","activation_bits":"4"}, "26.46 458.08 25.54 3e3 26.18 2e3 26.29 684.28 26.26 5e3 29.23 914.41 26.36 1e4"),
+    ({"method":"PT2-LLM","weight_bits":"1.58","activation_bits":"4"}, "27.31 341.08 29.07 2e3 26.19 1e3 25.81 720.21 – – 25.53 5e3 – –"),
+    ({"method":"TWLA","weight_bits":"1.58","activation_bits":"4MP","mixed_precision":"MP as marked"}, "58.00 8.31 64.30 6.68 71.10 4.77 55.23 12.83 50.42 16.15 62.00 12.84 65.25 9.71"),
+])
+
+table(7, "Table 2", [
+    {"benchmark":"MMLU","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"HumanEval","metric":"Accuracy","unit":"%","direction":"higher"},
+    {"benchmark":"GSM8K","metric":"Accuracy","unit":"%","direction":"higher"},
+], [
+    ({"method":"FP16","weight_bits":"16","activation_bits":"16"}, "80.75 50.41 66.55"),
+    ({"method":"GPTQ","weight_bits":"3","activation_bits":"16"}, "73.97 41.00 53.33"),
+    ({"method":"GPTQ","weight_bits":"2","activation_bits":"16"}, "27.10 0 1.23"),
+    ({"method":"SliM-LLM","weight_bits":"2MP","activation_bits":"16"}, "55.38 23.74 35.21"),
+    ({"method":"PB-LLM","weight_bits":"1.7","activation_bits":"16"}, "48.21 12.20 24.33"),
+    ({"method":"TWLA","weight_bits":"1.58","activation_bits":"16"}, "75.59 42.99 55.72"),
+    ({"method":"GPTQ","weight_bits":"3","activation_bits":"4"}, "23.28 0 1.02"),
+    ({"method":"GPTQ","weight_bits":"2","activation_bits":"4"}, "23.20 0 0.13"),
+    ({"method":"SliM-LLM","weight_bits":"2MP","activation_bits":"4"}, "23.71 0 0.97"),
+    ({"method":"PB-LLM","weight_bits":"1.7","activation_bits":"4"}, "23.12 0 1.33"),
+    ({"method":"TWLA","weight_bits":"1.58","activation_bits":"4MP"}, "70.21 37.58 48.67"),
+],
+    model="Qwen3-32B-Instruct")
+
+coverage("Tables 1–2 include mixed-precision labels as printed, shared 16-bit activation cells and all task columns. Ablations and appendix scores are omitted.")

@@ -1,0 +1,41 @@
+# Q308  Leveraging Inter-Layer Dependency for Post -Training Quantization
+
+table(7, "Table 1", [
+    {"model":"Res18"},
+    {"model":"MobileNetV2"},
+    {"model":"Reg600MF"},
+    {"model":"Reg3.2GF"},
+    {"model":"MnasNet2.0"},
+], [
+    ({"method":"Full Prec","weight_bits":"32","activation_bits":"32"}, "71.06 72.49 73.71 78.36 76.68"),
+    ({"method":"ACIQ-Mix∗[35]","weight_bits":"4","activation_bits":"4"}, "67.00 - - - -"),
+    ({"method":"ZeroQ∗[5]","weight_bits":"4","activation_bits":"4"}, "21.71 26.24 28.54 12.24 3.89"),
+    ({"method":"LAPQ∗[34]","weight_bits":"4","activation_bits":"4"}, "60.30 49.70 57.71 55.89 65.32"),
+    ({"method":"AdaQuant∗[23]","weight_bits":"4","activation_bits":"4"}, "69.60 47.16 - - -"),
+    ({"method":"Bit-Split∗[39]","weight_bits":"4","activation_bits":"4"}, "67.56 - - - -"),
+    ({"method":"AdaRound∗[32]","weight_bits":"4","activation_bits":"4"}, "67.96 61.52 68.20 73.85 68.86"),
+    ({"method":"BRECQ∗[27]","weight_bits":"4","activation_bits":"4"}, "69.60 66.57 68.33 74.21 73.56"),
+    ({"method":"QDROP∗[40]","weight_bits":"4","activation_bits":"4"}, "69.62 68.84 71.18 76.66 73.71"),
+    ({"method":"QDROP† [40]","weight_bits":"4","activation_bits":"4"}, "69.88 69.15 71.45 77.02 74.09"),
+    ({"method":"NWQ(Ours)","weight_bits":"4","activation_bits":"4"}, "69.85±0.04 69.14±0.12 71.92±0.07 77.40±0.04 74.60±0.09"),
+    ({"method":"NWQ†(Ours)","weight_bits":"4","activation_bits":"4"}, "69.95±0.07 69.60±0.03 72.03±0.09 77.42±0.03 74.86±0.03"),
+    ({"method":"AdaQuant∗[23]","weight_bits":"3","activation_bits":"3"}, "60.09 2.23 - - -"),
+    ({"method":"AdaRound∗[32]","weight_bits":"3","activation_bits":"3"}, "64.66 15.20 51.01 56.79 47.89"),
+    ({"method":"BRECQ∗[27]","weight_bits":"3","activation_bits":"3"}, "65.87 23.41 55.16 57.12 49.78"),
+    ({"method":"QDROP∗[40]","weight_bits":"3","activation_bits":"3"}, "66.75 57.98 65.54 72.51 66.81"),
+    ({"method":"QDROP† [40]","weight_bits":"3","activation_bits":"3"}, "67.51 58.54 66.75 73.48 68.28"),
+    ({"method":"NWQ(Ours)","weight_bits":"3","activation_bits":"3"}, "67.58±0.14 61.24±0.21 67.38±0.13 74.79±0.09 68.85±0.18"),
+    ({"method":"NWQ†(Ours)","weight_bits":"3","activation_bits":"3"}, "68.15±0.10 62.53±0.05 68.31±0.09 75.44±0.08 70.77±0.10"),
+    ({"method":"BRECQ∗[27]","weight_bits":"2","activation_bits":"2"}, "42.54 0.24 3.58 3.62 0.61"),
+    ({"method":"QDROP∗[40]","weight_bits":"2","activation_bits":"2"}, "54.72 13.05 41.47 55.11 28.77"),
+    ({"method":"QDROP† [40]","weight_bits":"2","activation_bits":"2"}, "57.84 14.89 45.93 57.98 34.19"),
+    ({"method":"NWQ(Ours)","weight_bits":"2","activation_bits":"2"}, "59.14±0.05 26.42±1.03 48.49±0.03 62.85±0.13 41.17±0.35"),
+    ({"method":"NWQ†(Ours)","weight_bits":"2","activation_bits":"2"}, "61.65±0.12 35.13±2.16 56.36±0.01 67.02±0.01 53.55±0.20"),
+],
+    benchmark="ImageNet",
+    metric="Top-1 accuracy",
+    unit="%",
+    direction="higher",
+    split="validation")
+
+coverage("Table 1 includes every baseline and precision across five CNNs. Augmentation, initialization and other ablations remain outside this extraction.")
