@@ -1,0 +1,357 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2208.07339,v2,Table 1,6,fairseq 125M,32-bit Float,32,32,,,A40,language modeling,C4 validation,perplexity,false,25.65,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,32-bit Float,32,32,,,A40,language modeling,C4 validation,perplexity,false,15.91,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,32-bit Float,32,32,,,A40,language modeling,C4 validation,perplexity,false,14.43,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,32-bit Float,32,32,,,A40,language modeling,C4 validation,perplexity,false,13.30,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,32-bit Float,32,32,,,A40,language modeling,C4 validation,perplexity,false,12.45,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 absmax,8,8,,,A40,language modeling,C4 validation,perplexity,false,87.76,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 absmax,8,8,,,A40,language modeling,C4 validation,perplexity,false,16.55,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 absmax,8,8,,,A40,language modeling,C4 validation,perplexity,false,15.11,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 absmax,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.59,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 absmax,8,8,,,A40,language modeling,C4 validation,perplexity,false,19.08,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 zeropoint,8,8,,,A40,language modeling,C4 validation,perplexity,false,56.66,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 zeropoint,8,8,,,A40,language modeling,C4 validation,perplexity,false,16.24,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 zeropoint,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.76,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 zeropoint,8,8,,,A40,language modeling,C4 validation,perplexity,false,13.49,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 zeropoint,8,8,,,A40,language modeling,C4 validation,perplexity,false,13.94,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 absmax row-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,30.93,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 absmax row-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,17.08,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 absmax row-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,15.24,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 absmax row-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.13,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 absmax row-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,16.49,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 absmax vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,35.84,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 absmax vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,16.82,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 absmax vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.98,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 absmax vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.13,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 absmax vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,16.48,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 zeropoint vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,25.72,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 zeropoint vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,15.94,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 zeropoint vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,14.36,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 zeropoint vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,13.38,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 zeropoint vector-wise,8,8,,,A40,language modeling,C4 validation,perplexity,false,13.47,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Int8 absmax row-wise + decomposition,8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,30.76,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Int8 absmax row-wise + decomposition,8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,16.19,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Int8 absmax row-wise + decomposition,8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,14.65,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Int8 absmax row-wise + decomposition,8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,13.25,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Int8 absmax row-wise + decomposition,8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,12.46,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Absmax LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,25.83,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Absmax LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,15.93,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Absmax LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,14.44,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Absmax LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,13.24,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Absmax LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,12.45,PPL,,
+2208.07339,v2,Table 1,6,fairseq 125M,Zeropoint LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,25.69,PPL,,
+2208.07339,v2,Table 1,6,fairseq 1.3B,Zeropoint LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,15.92,PPL,,
+2208.07339,v2,Table 1,6,fairseq 2.7B,Zeropoint LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,14.43,PPL,,
+2208.07339,v2,Table 1,6,fairseq 6.7B,Zeropoint LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,13.24,PPL,,
+2208.07339,v2,Table 1,6,fairseq 13B,Zeropoint LLM.int8() (vector-wise + decomp),8,8,,,A40 / FP16 outlier path (§3.2),language modeling,C4 validation,perplexity,false,12.45,PPL,,
+2208.07339,v2,Table 2,10,OPT-175B / BLOOM,LLM.int8(),8,8,,,Enterprise / 8x A100 / 80 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-175B / BLOOM,16-bit,16,16,,,Enterprise / 8x A100 / 80 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-175B / BLOOM,LLM.int8(),8,8,,,Enterprise / 8x A100 / 40 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-66B,16-bit,16,16,,,Enterprise / 8x A100 / 40 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-175B / BLOOM,LLM.int8(),8,8,,,Academic server / 8x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-66B,16-bit,16,16,,,Academic server / 8x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-66B,LLM.int8(),8,8,,,Academic desktop / 4x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-30B,16-bit,16,16,,,Academic desktop / 4x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-30B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,OPT-13B,LLM.int8(),8,8,,,Paid Cloud / Colab Pro / 15 GB,memory capacity,inference,largest model that can be run,,OPT-13B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,GPT-J-6B,16-bit,16,16,,,Paid Cloud / Colab Pro / 15 GB,memory capacity,inference,largest model that can be run,,GPT-J-6B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,T0/T5-11B,LLM.int8(),8,8,,,Free Cloud / Colab / 12 GB,memory capacity,inference,largest model that can be run,,T0/T5-11B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 2,10,GPT-2 1.3B,16-bit,16,16,,,Free Cloud / Colab / 12 GB,memory capacity,inference,largest model that can be run,,GPT-2 1.3B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-175B / BLOOM,LLM.int8(),8,8,,,Enterprise / 8x A100 / 80 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-175B / BLOOM,16-bit,16,16,,,Enterprise / 8x A100 / 80 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-175B / BLOOM,LLM.int8(),8,8,,,Enterprise / 8x A100 / 40 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-66B,16-bit,16,16,,,Enterprise / 8x A100 / 40 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-175B / BLOOM,LLM.int8(),8,8,,,Academic server / 8x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-175B / BLOOM,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-66B,16-bit,16,16,,,Academic server / 8x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-66B,LLM.int8(),8,8,,,Academic desktop / 4x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-66B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-30B,16-bit,16,16,,,Academic desktop / 4x RTX 3090 / 24 GB,memory capacity,inference,largest model that can be run,,OPT-30B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,OPT-13B,LLM.int8(),8,8,,,Paid Cloud / Colab Pro / 15 GB,memory capacity,inference,largest model that can be run,,OPT-13B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,GPT-J-6B,16-bit,16,16,,,Paid Cloud / Colab Pro / 15 GB,memory capacity,inference,largest model that can be run,,GPT-J-6B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,T0/T5-11B,LLM.int8(),8,8,,,Free Cloud / Colab / 12 GB,memory capacity,inference,largest model that can be run,,T0/T5-11B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 3,16,GPT-2 1.3B,16-bit,16,16,,,Free Cloud / Colab / 12 GB,memory capacity,inference,largest model that can be run,,GPT-2 1.3B,,,Same comparison printed in Tables 2 and 3.
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,33.5,PPL,,
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,1,features,,
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,1,features,,
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,25%,%,,
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,6%,%,,
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-8,,,"Most common outlier (App. C). Printed tuple (-8, -7, -6)"
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-7,,,"Most common outlier (App. C). Printed tuple (-8, -7, -6)"
+2208.07339,v2,Table 4,17,GPT2 117M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-6,,,"Most common outlier (App. C). Printed tuple (-8, -7, -6)"
+2208.07339,v2,Table 4,17,GPT2 117M,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,45%,%,,
+2208.07339,v2,Table 4,17,GPT2 117M,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,19%,%,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,26.0,PPL,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,2,features,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,1,features,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,29%,%,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,18%,%,,
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,6,,,"Most common outlier (App. C). Printed tuple (6, 7, 8)"
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,7,,,"Most common outlier (App. C). Printed tuple (6, 7, 8)"
+2208.07339,v2,Table 4,17,GPT2 345M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,8,,,"Most common outlier (App. C). Printed tuple (6, 7, 8)"
+2208.07339,v2,Table 4,17,GPT2 345M,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,45%,%,,
+2208.07339,v2,Table 4,17,GPT2 345M,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,19%,%,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,25.7,PPL,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,2,features,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,2,features,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,25%,%,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,22%,%,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-40,,,"Most common outlier (App. C). Printed tuple (-40, -23, -11)"
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-23,,,"Most common outlier (App. C). Printed tuple (-40, -23, -11)"
+2208.07339,v2,Table 4,17,FSEQ 125M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-11,,,"Most common outlier (App. C). Printed tuple (-40, -23, -11)"
+2208.07339,v2,Table 4,17,FSEQ 125M,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,32%,%,,
+2208.07339,v2,Table 4,17,FSEQ 125M,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,24%,%,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,22.6,PPL,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,2,features,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,0,features,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,31%,%,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,16%,%,,
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-9,,,"Most common outlier (App. C). Printed tuple (-9, -6, 9)"
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-6,,,"Most common outlier (App. C). Printed tuple (-9, -6, 9)"
+2208.07339,v2,Table 4,17,GPT2 762M,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,9,,,"Most common outlier (App. C). Printed tuple (-9, -6, 9)"
+2208.07339,v2,Table 4,17,GPT2 762M,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,41%,%,,
+2208.07339,v2,Table 4,17,GPT2 762M,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,18%,%,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,21.0,PPL,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,2,features,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,1,features,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,41%,%,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,35%,%,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-11,,,"Most common outlier (App. C). Printed tuple (-11, -9, -7)"
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-9,,,"Most common outlier (App. C). Printed tuple (-11, -9, -7)"
+2208.07339,v2,Table 4,17,GPT2 1.5B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-7,,,"Most common outlier (App. C). Printed tuple (-11, -9, -7)"
+2208.07339,v2,Table 4,17,GPT2 1.5B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,41%,%,,
+2208.07339,v2,Table 4,17,GPT2 1.5B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,25%,%,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,15.9,PPL,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,4,features,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,3,features,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,64%,%,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,47%,%,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-33,,,"Most common outlier (App. C). Printed tuple (-33, -21, -11)"
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-21,,,"Most common outlier (App. C). Printed tuple (-33, -21, -11)"
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-11,,,"Most common outlier (App. C). Printed tuple (-33, -21, -11)"
+2208.07339,v2,Table 4,17,FSEQ 1.3B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,39%,%,,
+2208.07339,v2,Table 4,17,FSEQ 1.3B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,15%,%,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,14.4,PPL,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,5,features,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,5,features,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,52%,%,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,18%,%,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-25,,,"Most common outlier (App. C). Printed tuple (-25, -16, -9)"
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-16,,,"Most common outlier (App. C). Printed tuple (-25, -16, -9)"
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-9,,,"Most common outlier (App. C). Printed tuple (-25, -16, -9)"
+2208.07339,v2,Table 4,17,FSEQ 2.7B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,45%,%,,
+2208.07339,v2,Table 4,17,FSEQ 2.7B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,13%,%,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,13.8,PPL,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,6,features,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,6,features,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,62%,%,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,28%,%,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-21,,,"Most common outlier (App. C). Printed tuple (-21, -17, -14)"
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-17,,,"Most common outlier (App. C). Printed tuple (-21, -17, -14)"
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-14,,,"Most common outlier (App. C). Printed tuple (-21, -17, -14)"
+2208.07339,v2,Table 4,17,GPT-J 6.0B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,55%,%,,
+2208.07339,v2,Table 4,17,GPT-J 6.0B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,10%,%,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,13.3,PPL,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,6,features,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,6,features,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,100%,%,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,75%,%,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-44,,,"Most common outlier (App. C). Printed tuple (-44, -40, -35)"
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-40,,,"Most common outlier (App. C). Printed tuple (-44, -40, -35)"
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-35,,,"Most common outlier (App. C). Printed tuple (-44, -40, -35)"
+2208.07339,v2,Table 4,17,FSEQ 6.7B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,35%,%,,
+2208.07339,v2,Table 4,17,FSEQ 6.7B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,13%,%,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,C4 validation,PPL,false,12.5,PPL,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Count,,7,features,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,1-sided,,6,features,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Layers,,100%,%,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,SDims,,73%,%,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q1,,-63,,,"Most common outlier (App. C). Printed tuple (-63, -58, -45)"
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,median,,-58,,,"Most common outlier (App. C). Printed tuple (-63, -58, -45)"
+2208.07339,v2,Table 4,17,FSEQ 13B,Outlier analysis,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Q3,,-45,,,"Most common outlier (App. C). Printed tuple (-63, -58, -45)"
+2208.07339,v2,Table 4,17,FSEQ 13B,With outliers,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p w/ Outlier,,37%,%,,
+2208.07339,v2,Table 4,17,FSEQ 13B,Zero outlier dimensions,,,,,|x| >= 6 / layers >= 25% / SDims >= 6%,diagnostic,Outlier features,Top-1 softmax p No Outlier,,16%,%,,
+2208.07339,v2,Table 5,18,GPT-3 Small,FP16-bit baseline,16,16,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Medium,FP16-bit baseline,16,16,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Large,FP16-bit baseline,16,16,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 XL,FP16-bit baseline,16,16,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 2.7B,FP16-bit baseline,16,16,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 6.7B,FP16-bit baseline,16,16,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 13B,FP16-bit baseline,16,16,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 175B,FP16-bit baseline,16,16,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Small,Int8 without overhead,8,8,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.99x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 Medium,Int8 without overhead,8,8,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.08x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 Large,Int8 without overhead,8,8,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.43x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 XL,Int8 without overhead,8,8,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.61x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 2.7B,Int8 without overhead,8,8,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.63x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 6.7B,Int8 without overhead,8,8,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.67x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 13B,Int8 without overhead,8,8,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,2.13x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 175B,Int8 without overhead,8,8,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,2.29x,x,,Excludes quantization and dequantization.
+2208.07339,v2,Table 5,18,GPT-3 Small,Absmax PyTorch+NVIDIA,8,8,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.25x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Medium,Absmax PyTorch+NVIDIA,8,8,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.24x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Large,Absmax PyTorch+NVIDIA,8,8,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.36x,x,,
+2208.07339,v2,Table 5,18,GPT-3 XL,Absmax PyTorch+NVIDIA,8,8,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.45x,x,,
+2208.07339,v2,Table 5,18,GPT-3 2.7B,Absmax PyTorch+NVIDIA,8,8,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.53x,x,,
+2208.07339,v2,Table 5,18,GPT-3 6.7B,Absmax PyTorch+NVIDIA,8,8,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.70x,x,,
+2208.07339,v2,Table 5,18,GPT-3 13B,Absmax PyTorch+NVIDIA,8,8,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.96x,x,,
+2208.07339,v2,Table 5,18,GPT-3 175B,Absmax PyTorch+NVIDIA,8,8,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.50x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Small,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.21x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Medium,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.22x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Large,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.33x,x,,
+2208.07339,v2,Table 5,18,GPT-3 XL,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.41x,x,,
+2208.07339,v2,Table 5,18,GPT-3 2.7B,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.50x,x,,
+2208.07339,v2,Table 5,18,GPT-3 6.7B,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.65x,x,,
+2208.07339,v2,Table 5,18,GPT-3 13B,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.91x,x,,
+2208.07339,v2,Table 5,18,GPT-3 175B,Vector-wise PyTorch+NVIDIA,8,8,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.50x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Small,Vector-wise,8,8,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.43x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Medium,Vector-wise,8,8,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.49x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Large,Vector-wise,8,8,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.74x,x,,
+2208.07339,v2,Table 5,18,GPT-3 XL,Vector-wise,8,8,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.91x,x,,
+2208.07339,v2,Table 5,18,GPT-3 2.7B,Vector-wise,8,8,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.94x,x,,
+2208.07339,v2,Table 5,18,GPT-3 6.7B,Vector-wise,8,8,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.18x,x,,
+2208.07339,v2,Table 5,18,GPT-3 13B,Vector-wise,8,8,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.59x,x,,
+2208.07339,v2,Table 5,18,GPT-3 175B,Vector-wise,8,8,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,2.00x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Small,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 768 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.14x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Medium,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 1024 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.20x,x,,
+2208.07339,v2,Table 5,18,GPT-3 Large,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 1536 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.36x,x,,
+2208.07339,v2,Table 5,18,GPT-3 XL,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 2048 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.51x,x,,
+2208.07339,v2,Table 5,18,GPT-3 2.7B,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 2560 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.64x,x,,
+2208.07339,v2,Table 5,18,GPT-3 6.7B,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 4096 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,0.86x,x,,
+2208.07339,v2,Table 5,18,GPT-3 13B,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 5140 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.22x,x,,
+2208.07339,v2,Table 5,18,GPT-3 175B,LLM.int8() (vector-wise+decomp),8,8,,,model dimension 12288 / expansion 4x,speed,first FFN matrix multiply,speedup vs FP16,true,1.81x,x,,
+2208.07339,v2,Table 6,18,BLOOM-176B,bfloat16 baseline,16,16,,,8xA100 80GB / batch 1 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,239,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,bfloat16 baseline,16,16,,,8xA100 80GB / batch 8 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,32,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,bfloat16 baseline,16,16,,,8xA100 80GB / batch 32 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,9.94,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,8xA100 80GB / batch 1 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,253,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,8xA100 80GB / batch 8 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,34,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,8xA100 80GB / batch 32 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,10.44,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,4xA100 80GB / batch 1 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,246,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,4xA100 80GB / batch 8 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,33,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,4xA100 80GB / batch 32 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,9.40,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,3xA100 80GB / batch 1 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,247,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,3xA100 80GB / batch 8 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,33,ms/token,,
+2208.07339,v2,Table 6,18,BLOOM-176B,LLM.int8(),8,8,,,3xA100 80GB / batch 32 / cached attention / Transformers + Accelerate,speed,end-to-end generation,time per token,false,9.11,ms/token,,
+2208.07339,v2,Table 7,19,LM 209M,32-bit baseline,32,32,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,16.74,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN,8,8,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,16.77,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections,8,8,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,16.83,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections,8,8,,,Decomp 2%,training,RoBERTa corpus subset,perplexity,false,16.78,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections,8,8,,,Decomp 5%,training,RoBERTa corpus subset,perplexity,false,16.77,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections,8,8,,,Decomp 10%,training,RoBERTa corpus subset,perplexity,false,16.80,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections + attention function,8,8,,,Decomp 2%,training,RoBERTa corpus subset,perplexity,false,24.33,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections + attention function,8,8,,,Decomp 5%,training,RoBERTa corpus subset,perplexity,false,20.00,PPL,,
+2208.07339,v2,Table 7,19,LM 209M,Int8 FFN + attention projections + attention function,8,8,,,Decomp 10%,training,RoBERTa corpus subset,perplexity,false,19.00,PPL,,
+2208.07339,v2,Table 7,19,LM 1.1B,32-bit baseline,32,32,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,9.99,PPL,,
+2208.07339,v2,Table 7,19,LM 1.1B,Int8 FFN,8,8,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,9.93,PPL,,
+2208.07339,v2,Table 7,19,LM 1.1B,Int8 FFN + attention projections,8,8,,,Decomp 0%,training,RoBERTa corpus subset,perplexity,false,10.52,PPL,,
+2208.07339,v2,Table 7,19,LM 1.1B,Int8 FFN + attention projections,8,8,,,Decomp 1%,training,RoBERTa corpus subset,perplexity,false,10.41,PPL,,
+2208.07339,v2,Table 8,19,,32-bit baseline,32,32,,,Decomp 0% / median of 3 seeds,translation training,WMT14+16,BLEU,true,28.9,BLEU,,
+2208.07339,v2,Table 8,19,,Int8 FFN,8,8,,,Decomp 0% / median of 3 seeds,translation training,WMT14+16,BLEU,true,28.8,BLEU,,
+2208.07339,v2,Table 8,19,,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 3 seeds,translation training,WMT14+16,BLEU,true,unstable,,,No numeric score.
+2208.07339,v2,Table 8,19,,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 3 seeds,translation training,WMT14+16,BLEU,true,28.0,BLEU,,
+2208.07339,v2,Table 8,19,,Int8 FFN + attention projections,8,8,,,Decomp 5% / median of 3 seeds,translation training,WMT14+16,BLEU,true,27.6,BLEU,,
+2208.07339,v2,Table 8,19,,Int8 FFN + attention projections,8,8,,,Decomp 10% / median of 3 seeds,translation training,WMT14+16,BLEU,true,27.5,BLEU,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.9,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,84.5,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,90.1,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,67.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,93.0,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Baseline,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE Mean,reported mean,true,88.61,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.3,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.8,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.3,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,85.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.6,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,90.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,68.8,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,92.0,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,32-bit Replication,32,32,,,No decomposition / median of 5 seeds per App. F,fine-tuning,GLUE Mean,reported mean,true,88.83,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MNLI,reported score,true,87.8,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QNLI,reported score,true,93.0,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QQP,reported score,true,90.6,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE RTE,reported score,true,84.7,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE SST-2,reported score,true,94.8,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MRPC,reported score,true,88.2,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE CoLA,reported score,true,65.1,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE STS-B,reported score,true,91.1,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q-BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE Mean,reported mean,true,86.91,,,Method cited to Shen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MNLI,reported score,true,85.6,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QNLI,reported score,true,93.0,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QQP,reported score,true,90.1,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE RTE,reported score,true,84.8,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE SST-2,reported score,true,94.7,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MRPC,reported score,true,89.7,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE CoLA,reported score,true,65.0,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE STS-B,reported score,true,91.1,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Q8BERT,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE Mean,reported mean,true,86.75,,,Method cited to Zafrir et al. (2019). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MNLI,reported score,true,89.9,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QNLI,reported score,true,94.5,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QQP,reported score,true,92.0,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE RTE,reported score,true,86.8,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE SST-2,reported score,true,96.2,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MRPC,reported score,true,90.4,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE CoLA,reported score,true,67.5,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE STS-B,reported score,true,91.9,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,PSQ,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE Mean,reported mean,true,88.65,,,Method cited to Chen et al. (2020). Score provenance unspecified.
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MNLI,reported score,true,90.2,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QNLI,reported score,true,94.7,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE QQP,reported score,true,92.3,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE RTE,reported score,true,85.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE SST-2,reported score,true,96.4,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE MRPC,reported score,true,91.0,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE CoLA,reported score,true,68.6,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE STS-B,reported score,true,91.9,,,
+2208.07339,v2,Table 9,20,RoBERTa-large,Vector-wise,8,8,,,"No decomposition / FFN only, rest 16-bit / median of 5 seeds per App. F",fine-tuning,GLUE Mean,reported mean,true,88.81,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.9,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,84.5,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,90.1,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,67.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,93.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,32-bit baseline,32,32,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,88.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.3,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,85.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,91.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,68.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,91.9,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,88.8,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,84.1,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,89.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,63.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,91.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 0% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,87.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,83.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,89.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,65.8,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,91.8,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 1% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,87.9,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.5,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,85.9,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,90.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,68.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,91.9,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 2% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,88.7,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE MNLI,reported score,true,90.0,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE QNLI,reported score,true,94.6,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE QQP,reported score,true,92.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE RTE,reported score,true,86.3,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE SST-2,reported score,true,96.4,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE MRPC,reported score,true,90.2,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE CoLA,reported score,true,68.3,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE STS-B,reported score,true,91.8,,,
+2208.07339,v2,Table 10,20,RoBERTa-large,Int8 FFN + attention projections,8,8,,,Decomp 3% / median of 5 seeds per App. F,fine-tuning,GLUE MEAN,reported mean,true,88.7,,,

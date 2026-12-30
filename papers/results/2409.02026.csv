@@ -1,0 +1,338 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2409.02026,v2,Table 1,8,OPT-125M,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,27.65,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,22.00,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,14.63,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,12.47,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,10.86,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,10.13,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,9.56,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,9.34,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,4.88,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,FP16,16,,,,test,language modeling,WikiText2,perplexity,false,3.32,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,37.28,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,25.94,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,48.17,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,16.92,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,12.10,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,11.32,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,10.98,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,111.36,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,5.73,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,4.98,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,RTN,4,,,,test,language modeling,WikiText2,perplexity,false,3.46,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,32.05,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,23.87,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,15.47,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,12.83,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,11.14,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,10.29,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,9.57,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,9.34,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,5.69,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,4.98,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,GPTQ,4,,,,test,language modeling,WikiText2,perplexity,false,3.42,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,30.53,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,23.83,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,14.91,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,12.52,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,11.02,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,10.22,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,9.60,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,9.46,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,5.69,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,5.02,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,GPTQ,4,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,3.44,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,29.47,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,23.19,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,15.01,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,12.39,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,10.87,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,10.26,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,9.50,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,9.25,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,5.63,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,5.01,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,OWQ,4.01,,,,test,language modeling,WikiText2,perplexity,false,3.43,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,29.11,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,14.95,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,12.74,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,10.93,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,10.22,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,9.59,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,9.39,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,5.60,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,4.97,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,AWQ,4,,,128,test,language modeling,WikiText2,perplexity,false,3.41,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,CVXQ,4,,,768,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,27.90,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,22.89,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,14.20,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,12.12,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,10.52,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,10.08,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,9.45,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,CVXQ,4,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,9.21,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,CVXQ,4,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,5.57,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,CVXQ,4,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,4.97,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,CVXQ,4,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,3.40,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,1284.92,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,64.57,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,119.47,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,298.00,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,23.54,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,46.04,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,18.80,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,6122.33,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,6.66,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,5.52,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,RTN,3,,,,test,language modeling,WikiText2,perplexity,false,3.98,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,53.43,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,32.28,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,20.90,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,16.55,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,12.88,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,11.58,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,10.29,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,9.90,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,6.43,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,5.48,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,GPTQ,3,,,,test,language modeling,WikiText2,perplexity,false,3.88,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,41.22,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,29.96,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,16.98,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,13.94,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,11.39,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,10.41,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,9.81,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,11.13,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,6.75,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,5.59,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,GPTQ,3,,,256,test | GPTQ/256,language modeling,WikiText2,perplexity,false,4.00,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,35.26,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,26.59,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,16.40,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,13.21,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,11.21,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,11.48,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,9.59,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,9.28,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,6.21,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,5.36,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,OWQ,3.01,,,,test,language modeling,WikiText2,perplexity,false,3.77,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,36.77,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,16.32,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,13.54,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,11.41,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,10.67,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,9.85,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,9.63,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,6.24,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,5.32,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,AWQ,3,,,128,test,language modeling,WikiText2,perplexity,false,3.74,PPL,,
+2409.02026,v2,Table 1,8,OPT-125M,CVXQ,3,,,768,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,30.71,PPL,,
+2409.02026,v2,Table 1,8,OPT-350M,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,25.96,PPL,,
+2409.02026,v2,Table 1,8,OPT-1.3B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,14.75,PPL,,
+2409.02026,v2,Table 1,8,OPT-2.7B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,12.42,PPL,,
+2409.02026,v2,Table 1,8,OPT-6.7B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,11.07,PPL,,
+2409.02026,v2,Table 1,8,OPT-13B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,10.28,PPL,,
+2409.02026,v2,Table 1,8,OPT-30B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,9.56,PPL,,
+2409.02026,v2,Table 1,8,OPT-66B,CVXQ,3,,,512,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,9.29,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 7B,CVXQ,3,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,6.00,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 13B,CVXQ,3,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,5.26,PPL,,
+2409.02026,v2,Table 1,8,Llama 2 70B,CVXQ,3,,,256,test | C4 calibration | WikiText2 validation selection,language modeling,WikiText2,perplexity,false,3.74,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 2 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.24,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 2 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.12,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 2 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.94,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 2 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.36,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 4 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.24,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 4 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.12,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 4 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.94,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 4 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.35,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 8 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.25,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 8 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.11,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 8 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.90,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 8 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.34,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.22,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.11,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.86,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.32,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 32 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.24,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 32 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.12,PPL,,
+2409.02026,v2,Table 2a,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 32 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.88,PPL,,
+2409.02026,v2,Table 2a,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 32 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.36,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 3 of 2048,language modeling,C4,perplexity,false,16.40,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 3 of 2048,language modeling,C4,perplexity,false,12.29,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 3 of 2048,language modeling,C4,perplexity,false,17.05,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 3 of 2048,language modeling,C4,perplexity,false,12.47,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 5 of 2048,language modeling,C4,perplexity,false,16.28,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 5 of 2048,language modeling,C4,perplexity,false,12.18,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 5 of 2048,language modeling,C4,perplexity,false,16.93,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 5 of 2048,language modeling,C4,perplexity,false,12.37,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 9 of 2048,language modeling,C4,perplexity,false,16.24,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 9 of 2048,language modeling,C4,perplexity,false,12.12,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 9 of 2048,language modeling,C4,perplexity,false,16.91,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 9 of 2048,language modeling,C4,perplexity,false,12.35,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.22,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.11,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.86,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.32,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 33 of 2048,language modeling,C4,perplexity,false,16.21,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 33 of 2048,language modeling,C4,perplexity,false,12.10,PPL,,
+2409.02026,v2,Table 2b,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 33 of 2048,language modeling,C4,perplexity,false,16.87,PPL,,
+2409.02026,v2,Table 2b,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 33 of 2048,language modeling,C4,perplexity,false,12.34,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,FP16,16,,,,test | under 4-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,16.07,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,FP16,16,,,,test | under 3-bit heading,language modeling,C4,perplexity,false,12.06,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,4,,,64,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.16,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,4,,,64,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.10,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,3,,,64,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.62,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,3,,,64,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.26,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,4,,,128,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.17,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,4,,,128,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.10,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,3,,,128,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.70,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,3,,,128,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.29,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,4,,,256,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.20,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,4,,,256,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.10,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,3,,,256,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.77,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,3,,,256,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.32,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.22,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,4,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.11,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.86,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,3,,,512,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.32,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,4,,,1024,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.23,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,4,,,1024,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.11,PPL,,
+2409.02026,v2,Table 2c,8,OPT-1.3B,CVXQ,3,,,1024,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,16.99,PPL,,
+2409.02026,v2,Table 2c,8,OPT-13B,CVXQ,3,,,1024,test | accumulation batch 16 | tokens 17 of 2048,language modeling,C4,perplexity,false,12.42,PPL,,
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,4,,,64,,compression,,pruned columns,,0.57,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,4,,,64,,compression,,pruned columns,,2.13,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,4,,,64,,compression,,pruned columns,,2.18,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,3,,,64,,compression,,pruned columns,,0.64,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,3,,,64,,compression,,pruned columns,,3.70,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,3,,,64,,compression,,pruned columns,,3.12,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,4,,,128,,compression,,pruned columns,,0.61,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,4,,,128,,compression,,pruned columns,,2.19,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,4,,,128,,compression,,pruned columns,,2.31,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,3,,,128,,compression,,pruned columns,,0.68,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,3,,,128,,compression,,pruned columns,,3.81,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,3,,,128,,compression,,pruned columns,,3.04,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,4,,,256,,compression,,pruned columns,,0.67,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,4,,,256,,compression,,pruned columns,,2.10,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,4,,,256,,compression,,pruned columns,,2.16,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,3,,,256,,compression,,pruned columns,,0.69,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,3,,,256,,compression,,pruned columns,,3.06,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,3,,,256,,compression,,pruned columns,,2.69,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,4,,,512,,compression,,pruned columns,,0.68,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,4,,,512,,compression,,pruned columns,,2.07,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,4,,,512,,compression,,pruned columns,,2.00,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,3,,,512,,compression,,pruned columns,,0.70,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,3,,,512,,compression,,pruned columns,,2.85,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,3,,,512,,compression,,pruned columns,,2.57,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,4,,,1024,,compression,,pruned columns,,0.68,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,4,,,1024,,compression,,pruned columns,,2.08,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,4,,,1024,,compression,,pruned columns,,1.92,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-350M,CVXQ,3,,,1024,,compression,,pruned columns,,0.70,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-1.3B,CVXQ,3,,,1024,,compression,,pruned columns,,2.39,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3a,9,OPT-13B,CVXQ,3,,,1024,,compression,,pruned columns,,2.26,%,,"Panel says columns, text says weights"
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,4,,,64,,compression,,overhead bits,false,10.33,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,4,,,64,,compression,,overhead bits,false,10.30,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,4,,,64,,compression,,overhead bits,false,10.28,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,3,,,64,,compression,,overhead bits,false,13.77,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,3,,,64,,compression,,overhead bits,false,13.73,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,3,,,64,,compression,,overhead bits,false,13.71,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-30B,CVXQ,3,,,64,,compression,,overhead bits,false,13.70,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,4,,,128,,compression,,overhead bits,false,5.18,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,4,,,128,,compression,,overhead bits,false,5.16,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,4,,,128,,compression,,overhead bits,false,5.15,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,3,,,128,,compression,,overhead bits,false,6.91,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,3,,,128,,compression,,overhead bits,false,6.88,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,3,,,128,,compression,,overhead bits,false,6.87,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-30B,CVXQ,3,,,128,,compression,,overhead bits,false,6.86,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,4,,,256,,compression,,overhead bits,false,2.60,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,4,,,256,,compression,,overhead bits,false,2.59,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,4,,,256,,compression,,overhead bits,false,2.58,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,3,,,256,,compression,,overhead bits,false,3.47,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,3,,,256,,compression,,overhead bits,false,3.45,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,3,,,256,,compression,,overhead bits,false,3.44,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-30B,CVXQ,3,,,256,,compression,,overhead bits,false,3.44,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,4,,,512,,compression,,overhead bits,false,1.30,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,4,,,512,,compression,,overhead bits,false,1.30,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,4,,,512,,compression,,overhead bits,false,1.30,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,3,,,512,,compression,,overhead bits,false,1.73,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,3,,,512,,compression,,overhead bits,false,1.73,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,3,,,512,,compression,,overhead bits,false,1.73,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-30B,CVXQ,3,,,512,,compression,,overhead bits,false,1.72,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,4,,,1024,,compression,,overhead bits,false,0.64,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,4,,,1024,,compression,,overhead bits,false,0.65,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,4,,,1024,,compression,,overhead bits,false,0.65,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-350M,CVXQ,3,,,1024,,compression,,overhead bits,false,0.85,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-1.3B,CVXQ,3,,,1024,,compression,,overhead bits,false,0.87,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-13B,CVXQ,3,,,1024,,compression,,overhead bits,false,0.87,%,,Relative to quantized weight bits
+2409.02026,v2,Table 3b,9,OPT-30B,CVXQ,3,,,1024,,compression,,overhead bits,false,0.86,%,,Relative to quantized weight bits
+2409.02026,v2,Table 4a,9,Llama 2 7B,FP16,16,,,,test | 5-shot | flexible extract | under 4-bit heading,math reasoning,GSM8K,accuracy,true,14.10,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,FP16,16,,,,test | 5-shot | flexible extract | under 4-bit heading,math reasoning,GSM8K,accuracy,true,23.43,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,FP16,16,,,,test | 5-shot | flexible extract | under 4-bit heading,math reasoning,GSM8K,accuracy,true,53.90,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,FP16,16,,,,test | 5-shot | flexible extract | under 3-bit heading,math reasoning,GSM8K,accuracy,true,14.10,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,FP16,16,,,,test | 5-shot | flexible extract | under 3-bit heading,math reasoning,GSM8K,accuracy,true,23.43,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,FP16,16,,,,test | 5-shot | flexible extract | under 3-bit heading,math reasoning,GSM8K,accuracy,true,53.90,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,RTN,4,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,7.05,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,RTN,4,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,19.11,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,RTN,4,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,46.93,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,RTN,3,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,1.82,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,RTN,3,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,1.67,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,RTN,3,,,,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,6.14,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,GPTQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,11.60,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,GPTQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,21.46,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,GPTQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,52.01,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,GPTQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,6.60,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,GPTQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,14.48,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,GPTQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,46.47,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,AWQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,14.33,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,AWQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,23.12,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,AWQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,50.34,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,AWQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,6.97,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,AWQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,16.76,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,AWQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,48.07,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,CVXQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,12.74,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,CVXQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,23.05,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,CVXQ,4,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,53.37,%,,
+2409.02026,v2,Table 4a,9,Llama 2 7B,CVXQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,8.87,%,,
+2409.02026,v2,Table 4a,9,Llama 2 13B,CVXQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,18.04,%,,
+2409.02026,v2,Table 4a,9,Llama 2 70B,CVXQ,3,,,256,test | 5-shot | flexible extract,math reasoning,GSM8K,accuracy,true,48.60,%,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,FP16,16,,,,test | under 2.1-bit heading,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,FP16,16,,,,test | under 2.2-bit heading,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,FP16,16,,,,test | under 2.4-bit heading,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,FP16,16,,,,test | under 2.6-bit heading,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,FP16,16,,,,test | under 2.8-bit heading,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.1,,,,test | no grouping,language modeling,WikiText2,perplexity,false,39.56,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.2,,,,test | no grouping,language modeling,WikiText2,perplexity,false,11.25,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.4,,,,test | no grouping,language modeling,WikiText2,perplexity,false,10.79,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.6,,,,test | no grouping,language modeling,WikiText2,perplexity,false,10.43,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.8,,,,test | no grouping,language modeling,WikiText2,perplexity,false,10.24,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.1,,,256,test,language modeling,WikiText2,perplexity,false,10.34,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.2,,,256,test,language modeling,WikiText2,perplexity,false,10.01,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.4,,,256,test,language modeling,WikiText2,perplexity,false,9.98,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.6,,,256,test,language modeling,WikiText2,perplexity,false,9.50,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.8,,,256,test,language modeling,WikiText2,perplexity,false,9.26,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.1,,,128,test,language modeling,WikiText2,perplexity,false,10.01,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.2,,,128,test,language modeling,WikiText2,perplexity,false,9.66,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.4,,,128,test,language modeling,WikiText2,perplexity,false,9.42,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.6,,,128,test,language modeling,WikiText2,perplexity,false,9.38,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,OWQ,2.8,,,128,test,language modeling,WikiText2,perplexity,false,9.14,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,CVXQ,2.1,,,256,test,language modeling,WikiText2,perplexity,false,9.47,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,CVXQ,2.2,,,256,test,language modeling,WikiText2,perplexity,false,8.39,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,CVXQ,2.4,,,256,test,language modeling,WikiText2,perplexity,false,7.05,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,CVXQ,2.6,,,256,test,language modeling,WikiText2,perplexity,false,6.56,PPL,,
+2409.02026,v2,Table 4b,9,Llama 2 7B,CVXQ,2.8,,,256,test,language modeling,WikiText2,perplexity,false,6.21,PPL,,
+2409.02026,v2,Table 5,16,Llama 2 70B,FP16,16,,,,test | 5-shot | flexible extract | 1319 answers,math reasoning,GSM8K,accuracy,true,53.90,%,,Header score repeated from Table 4a by value. Quantized settings unlabeled here.
+2409.02026,v2,Table 5,16,Llama 2 70B,RTN,,,,,test | 5-shot | flexible extract | 1319 answers,math reasoning,GSM8K,accuracy,true,6.14,%,,Header score repeated from Table 4a by value. Quantized settings unlabeled here.
+2409.02026,v2,Table 5,16,Llama 2 70B,GPTQ,,,,,test | 5-shot | flexible extract | 1319 answers,math reasoning,GSM8K,accuracy,true,46.47,%,,Header score repeated from Table 4a by value. Quantized settings unlabeled here.
+2409.02026,v2,Table 5,16,Llama 2 70B,CVXQ,,,,,test | 5-shot | flexible extract | 1319 answers,math reasoning,GSM8K,accuracy,true,48.60,%,,Header score repeated from Table 4a by value. Quantized settings unlabeled here.

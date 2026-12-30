@@ -1,0 +1,627 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2406.00800,v2,Table 1,4,LLaMA2-7B,Original,,,,,Before quantization,perplexity,WikiText2,PPL,false,5.47,,,
+2406.00800,v2,Table 1,4,LLaMA2-7B,Original,,,,,Before quantization,perplexity,C4,PPL,false,6.97,,,
+2406.00800,v2,Table 1,4,LLaMA2-7B,MagR,,,,,Before quantization,perplexity,WikiText2,PPL,false,5.52,,,
+2406.00800,v2,Table 1,4,LLaMA2-7B,MagR,,,,,Before quantization,perplexity,C4,PPL,false,7.04,,,
+2406.00800,v2,Table 1,4,LLaMA2-13B,Original,,,,,Before quantization,perplexity,WikiText2,PPL,false,4.88,,,
+2406.00800,v2,Table 1,4,LLaMA2-13B,Original,,,,,Before quantization,perplexity,C4,PPL,false,6.46,,,
+2406.00800,v2,Table 1,4,LLaMA2-13B,MagR,,,,,Before quantization,perplexity,WikiText2,PPL,false,4.92,,,
+2406.00800,v2,Table 1,4,LLaMA2-13B,MagR,,,,,Before quantization,perplexity,C4,PPL,false,6.52,,,
+2406.00800,v2,Table 1,4,LLaMA2-70B,Original,,,,,Before quantization,perplexity,WikiText2,PPL,false,3.31,,,
+2406.00800,v2,Table 1,4,LLaMA2-70B,Original,,,,,Before quantization,perplexity,C4,PPL,false,5.52,,,
+2406.00800,v2,Table 1,4,LLaMA2-70B,MagR,,,,,Before quantization,perplexity,WikiText2,PPL,false,3.35,,,
+2406.00800,v2,Table 1,4,LLaMA2-70B,MagR,,,,,Before quantization,perplexity,C4,PPL,false,5.56,,,
+2406.00800,v2,Table 2,5,LLaMA1-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,0.2,%,,
+2406.00800,v2,Table 2,5,LLaMA1-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.07,%,,
+2406.00800,v2,Table 2,5,LLaMA1-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,70.41,%,,
+2406.00800,v2,Table 2,5,LLaMA1-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,65.09,%,,
+2406.00800,v2,Table 2,5,LLaMA1-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,81.80,%,,
+2406.00800,v2,Table 2,5,LLaMA1-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,1.42,%,,
+2406.00800,v2,Table 2,5,LLaMA1-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.90,%,,
+2406.00800,v2,Table 2,5,LLaMA1-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,83.85,%,,
+2406.00800,v2,Table 2,5,LLaMA1-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,75.07,%,,
+2406.00800,v2,Table 2,5,LLaMA1-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,96.71,%,,
+2406.00800,v2,Table 2,5,LLaMA1-30B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,0.73,%,,
+2406.00800,v2,Table 2,5,LLaMA1-30B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.85,%,,
+2406.00800,v2,Table 2,5,LLaMA1-30B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,84.40,%,,
+2406.00800,v2,Table 2,5,LLaMA1-30B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,79.76,%,,
+2406.00800,v2,Table 2,5,LLaMA1-30B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,99.46,%,,
+2406.00800,v2,Table 2,5,LLaMA1-65B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,1.17,%,,
+2406.00800,v2,Table 2,5,LLaMA1-65B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.90,%,,
+2406.00800,v2,Table 2,5,LLaMA1-65B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,83.11,%,,
+2406.00800,v2,Table 2,5,LLaMA1-65B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,82.76,%,,
+2406.00800,v2,Table 2,5,LLaMA1-65B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,98.71,%,,
+2406.00800,v2,Table 2,5,LLaMA2-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,0.1,%,,
+2406.00800,v2,Table 2,5,LLaMA2-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.95,%,,
+2406.00800,v2,Table 2,5,LLaMA2-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,76.83,%,,
+2406.00800,v2,Table 2,5,LLaMA2-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,67.71,%,,
+2406.00800,v2,Table 2,5,LLaMA2-7B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,91.02,%,,
+2406.00800,v2,Table 2,5,LLaMA2-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,0.44,%,,
+2406.00800,v2,Table 2,5,LLaMA2-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.76,%,,
+2406.00800,v2,Table 2,5,LLaMA2-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,78.30,%,,
+2406.00800,v2,Table 2,5,LLaMA2-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,66.54,%,,
+2406.00800,v2,Table 2,5,LLaMA2-13B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,98.58,%,,
+2406.00800,v2,Table 2,5,LLaMA2-70B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Min,,0.1,%,,
+2406.00800,v2,Table 2,5,LLaMA2-70B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Max,,99.71,%,,
+2406.00800,v2,Table 2,5,LLaMA2-70B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | Mean,,81.55,%,,
+2406.00800,v2,Table 2,5,LLaMA2-70B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 25% Percentile,,74.90,%,,
+2406.00800,v2,Table 2,5,LLaMA2-70B,,,,,,Across layers | singular value > 0.01 times largest,feature rank,,Approximate fraction rank of X | 75% Percentile,,99.56,%,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,FP16,16,,,,FP16 | context 2048,perplexity,WikiText2,PPL,false,5.47,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,FP16,16,,,,FP16 | context 2048,perplexity,WikiText2,PPL,false,4.88,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,FP16,16,,,,FP16 | context 2048,perplexity,WikiText2,PPL,false,3.31,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,FP16,16,,,,FP16 | context 2048,perplexity,C4,PPL,false,6.97,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,FP16,16,,,,FP16 | context 2048,perplexity,C4,PPL,false,6.46,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,FP16,16,,,,FP16 | context 2048,perplexity,C4,PPL,false,5.52,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,7.7e3,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,2.1e3,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,77.95,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,NAN,,,Printed NAN. No finite perplexity reported. Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,323.12,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,48.82,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,37.37,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,17.21,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,7.81,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,90.64,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,26.76,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,12.28,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,27.13,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,10.09,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,2,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.33,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,31.33,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,13.13,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,2,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.94,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,16.73,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,11.14,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,5.95,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,23.73,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,14.45,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ†,2,16,,,Per-channel | context 2048 | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,8.53,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,36.77,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,28.14,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,33.70,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,20.97,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,11.06,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,8.26,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.55,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,15.02,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,11.05,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,8.52,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,9.94,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,7.63,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.52,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,14.08,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,10.57,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,2,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,8.05,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,539.48,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,10.68,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,7.52,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,402.35,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,12.51,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,10.02,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,8.37,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.44,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,4.82,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,9.81,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.02,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.57,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,24.00,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,10.45,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,23.85,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,13.07,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.58,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.58,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.92,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.65,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.44,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.06,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.50,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.34,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.85,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.74,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.34,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.14,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,8.66,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.55,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,4.64,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,10.78,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.26,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.77,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.41,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.41,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.82,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.23,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.19,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,3,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.03,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.66,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.51,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,3.97,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,8.40,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.18,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,6.02,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.29,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.42,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,3.85,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.89,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.00,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,5.85,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.24,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.32,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.84,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,6.94,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.03,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.28,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,3.78,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.75,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,6.98,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,5.85,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.46,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.45,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,3.95,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,8.22,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.12,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,6.00,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,6.00,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,5.23,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,WikiText2,PPL,false,3.71,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,7.77,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,6.93,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,3,16,,128,Per-group | context 2048,perplexity,C4,PPL,false,5.84,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.11,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.20,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.67,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.71,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.83,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.79,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.83,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.13,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.58,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.37,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.70,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.67,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,6.15,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.12,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,AWQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.68,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,AWQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.74,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.74,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.02,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.47,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.35,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-13B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.65,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-70B,OmniQuant,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.65,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.94,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.01,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.53,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,QuIP,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,8.01,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,QuIP,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.88,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,QuIP,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.87,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.91,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.17,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.58,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.52,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.81,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+RTN,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.72,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,5.70,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,4.97,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,WikiText2,PPL,false,3.44,,,
+2406.00800,v2,Table 3,8,LLaMA2-7B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,7.28,,,
+2406.00800,v2,Table 3,8,LLaMA2-13B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,6.63,,,
+2406.00800,v2,Table 3,8,LLaMA2-70B,MagR+OPTQ,4,16,,,Per-channel | context 2048,perplexity,C4,PPL,false,5.63,,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,FP16,16,,,,,zero-shot,ARC-C,Accuracy,true,40.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,FP16,16,,,,,zero-shot,ARC-E,Accuracy,true,69.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,FP16,16,,,,,zero-shot,PIQA,Accuracy,true,78.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,FP16,16,,,,,zero-shot,Winogrande,Accuracy,true,67.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,FP16,16,,,,,zero-shot,Avg.,Accuracy,true,63.8,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,4,,,,,zero-shot,ARC-C,Accuracy,true,37.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,4,,,,,zero-shot,ARC-E,Accuracy,true,67.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,4,,,,,zero-shot,PIQA,Accuracy,true,77.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,4,,,,,zero-shot,Winogrande,Accuracy,true,67.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,4,,,,,zero-shot,Avg.,Accuracy,true,62.5,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,4,,,,,zero-shot,ARC-C,Accuracy,true,39.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,4,,,,,zero-shot,ARC-E,Accuracy,true,68.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,4,,,,,zero-shot,PIQA,Accuracy,true,78,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,4,,,,,zero-shot,Winogrande,Accuracy,true,66.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,4,,,,,zero-shot,Avg.,Accuracy,true,63.1,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,3,,,,,zero-shot,ARC-C,Accuracy,true,35.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,3,,,,,zero-shot,ARC-E,Accuracy,true,62.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,3,,,,,zero-shot,PIQA,Accuracy,true,73.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,3,,,,,zero-shot,Winogrande,Accuracy,true,63.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,3,,,,,zero-shot,Avg.,Accuracy,true,58.8,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,3,,,,,zero-shot,ARC-C,Accuracy,true,34.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,3,,,,,zero-shot,ARC-E,Accuracy,true,62,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,3,,,,,zero-shot,PIQA,Accuracy,true,74.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,3,,,,,zero-shot,Winogrande,Accuracy,true,63,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ,3,,,,,zero-shot,Avg.,Accuracy,true,58.6,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,2,,,,,zero-shot,ARC-C,Accuracy,true,21.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,2,,,,,zero-shot,ARC-E,Accuracy,true,35.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,2,,,,,zero-shot,PIQA,Accuracy,true,57.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,2,,,,,zero-shot,Winogrande,Accuracy,true,51.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,OmniQuant,2,,,,,zero-shot,Avg.,Accuracy,true,41.5,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-7B,QuIP,2,,,,,zero-shot,ARC-C,Accuracy,true,19.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,QuIP,2,,,,,zero-shot,ARC-E,Accuracy,true,26.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,QuIP,2,,,,,zero-shot,PIQA,Accuracy,true,54.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,QuIP,2,,,,,zero-shot,Winogrande,Accuracy,true,51.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,QuIP,2,,,,,zero-shot,Avg.,Accuracy,true,37.5,%,,Printed average. The four displayed scores average to 37.95.
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-C,Accuracy,true,22.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-E,Accuracy,true,36.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,PIQA,Accuracy,true,59.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Winogrande,Accuracy,true,51.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-7B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Avg.,Accuracy,true,42.4,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,FP16,16,,,,,zero-shot,ARC-C,Accuracy,true,45.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,FP16,16,,,,,zero-shot,ARC-E,Accuracy,true,73.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,FP16,16,,,,,zero-shot,PIQA,Accuracy,true,79.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,FP16,16,,,,,zero-shot,Winogrande,Accuracy,true,69.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,FP16,16,,,,,zero-shot,Avg.,Accuracy,true,66.9,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,4,,,,,zero-shot,ARC-C,Accuracy,true,43.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,4,,,,,zero-shot,ARC-E,Accuracy,true,70.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,4,,,,,zero-shot,PIQA,Accuracy,true,78.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,4,,,,,zero-shot,Winogrande,Accuracy,true,67.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,4,,,,,zero-shot,Avg.,Accuracy,true,64.9,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,4,,,,,zero-shot,ARC-C,Accuracy,true,44.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,4,,,,,zero-shot,ARC-E,Accuracy,true,73.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,4,,,,,zero-shot,PIQA,Accuracy,true,79,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,4,,,,,zero-shot,Winogrande,Accuracy,true,69.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,4,,,,,zero-shot,Avg.,Accuracy,true,66.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,4,,,,,zero-shot,ARC-C,Accuracy,true,44.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,4,,,,,zero-shot,ARC-E,Accuracy,true,72.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,4,,,,,zero-shot,PIQA,Accuracy,true,78.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,4,,,,,zero-shot,Winogrande,Accuracy,true,68.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,4,,,,,zero-shot,Avg.,Accuracy,true,65.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,3,,,,,zero-shot,ARC-C,Accuracy,true,42.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,3,,,,,zero-shot,ARC-E,Accuracy,true,69.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,3,,,,,zero-shot,PIQA,Accuracy,true,77.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,3,,,,,zero-shot,Winogrande,Accuracy,true,65.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,3,,,,,zero-shot,Avg.,Accuracy,true,63.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,3,,,,,zero-shot,ARC-C,Accuracy,true,41.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,3,,,,,zero-shot,ARC-E,Accuracy,true,70.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,3,,,,,zero-shot,PIQA,Accuracy,true,76.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,3,,,,,zero-shot,Winogrande,Accuracy,true,69.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,3,,,,,zero-shot,Avg.,Accuracy,true,64.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,3,,,,,zero-shot,ARC-C,Accuracy,true,42.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,3,,,,,zero-shot,ARC-E,Accuracy,true,69.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,3,,,,,zero-shot,PIQA,Accuracy,true,77.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,3,,,,,zero-shot,Winogrande,Accuracy,true,66.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ,3,,,,,zero-shot,Avg.,Accuracy,true,63.9,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,2,,,,,zero-shot,ARC-C,Accuracy,true,23.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,2,,,,,zero-shot,ARC-E,Accuracy,true,44.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,2,,,,,zero-shot,PIQA,Accuracy,true,62.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,2,,,,,zero-shot,Winogrande,Accuracy,true,52.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,OmniQuant,2,,,,,zero-shot,Avg.,Accuracy,true,45.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,2,,,,,zero-shot,ARC-C,Accuracy,true,23.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,2,,,,,zero-shot,ARC-E,Accuracy,true,45.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,2,,,,,zero-shot,PIQA,Accuracy,true,62.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,2,,,,,zero-shot,Winogrande,Accuracy,true,52.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,QuIP,2,,,,,zero-shot,Avg.,Accuracy,true,45.9,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-C,Accuracy,true,23.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-E,Accuracy,true,44.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,PIQA,Accuracy,true,62.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Winogrande,Accuracy,true,52.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-13B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Avg.,Accuracy,true,45.5,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,FP16,16,,,,,zero-shot,ARC-C,Accuracy,true,51.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,FP16,16,,,,,zero-shot,ARC-E,Accuracy,true,77.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,FP16,16,,,,,zero-shot,PIQA,Accuracy,true,81.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,FP16,16,,,,,zero-shot,Winogrande,Accuracy,true,77.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,FP16,16,,,,,zero-shot,Avg.,Accuracy,true,71.7,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,4,,,,,zero-shot,ARC-C,Accuracy,true,49.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,4,,,,,zero-shot,ARC-E,Accuracy,true,77.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,4,,,,,zero-shot,PIQA,Accuracy,true,80.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,4,,,,,zero-shot,Winogrande,Accuracy,true,75.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,4,,,,,zero-shot,Avg.,Accuracy,true,71.1,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,4,,,,,zero-shot,ARC-C,Accuracy,true,47.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,4,,,,,zero-shot,ARC-E,Accuracy,true,74.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,4,,,,,zero-shot,PIQA,Accuracy,true,80.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,4,,,,,zero-shot,Winogrande,Accuracy,true,76.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,4,,,,,zero-shot,Avg.,Accuracy,true,69.4,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,4,,,,,zero-shot,ARC-C,Accuracy,true,50.1,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,4,,,,,zero-shot,ARC-E,Accuracy,true,77.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,4,,,,,zero-shot,PIQA,Accuracy,true,80.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,4,,,,,zero-shot,Winogrande,Accuracy,true,76.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,4,,,,,zero-shot,Avg.,Accuracy,true,71.1,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,3,,,,,zero-shot,ARC-C,Accuracy,true,47.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,3,,,,,zero-shot,ARC-E,Accuracy,true,75.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,3,,,,,zero-shot,PIQA,Accuracy,true,79.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,3,,,,,zero-shot,Winogrande,Accuracy,true,73.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,3,,,,,zero-shot,Avg.,Accuracy,true,69.1,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,3,,,,,zero-shot,ARC-C,Accuracy,true,46.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,3,,,,,zero-shot,ARC-E,Accuracy,true,73.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,3,,,,,zero-shot,PIQA,Accuracy,true,80.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,3,,,,,zero-shot,Winogrande,Accuracy,true,74.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,3,,,,,zero-shot,Avg.,Accuracy,true,68.5,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,3,,,,,zero-shot,ARC-C,Accuracy,true,47.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,3,,,,,zero-shot,ARC-E,Accuracy,true,76.6,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,3,,,,,zero-shot,PIQA,Accuracy,true,79.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,3,,,,,zero-shot,Winogrande,Accuracy,true,75.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ,3,,,,,zero-shot,Avg.,Accuracy,true,69.8,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,2,,,,,zero-shot,ARC-C,Accuracy,true,28.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,2,,,,,zero-shot,ARC-E,Accuracy,true,55.4,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,2,,,,,zero-shot,PIQA,Accuracy,true,68.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,2,,,,,zero-shot,Winogrande,Accuracy,true,53.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,OmniQuant,2,,,,,zero-shot,Avg.,Accuracy,true,51.5,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,2,,,,,zero-shot,ARC-C,Accuracy,true,34.0,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,2,,,,,zero-shot,ARC-E,Accuracy,true,62.2,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,2,,,,,zero-shot,PIQA,Accuracy,true,74.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,2,,,,,zero-shot,Winogrande,Accuracy,true,67.5,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,QuIP,2,,,,,zero-shot,Avg.,Accuracy,true,59.6,%,,Printed four-task average
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-C,Accuracy,true,35.9,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,ARC-E,Accuracy,true,61.3,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,PIQA,Accuracy,true,74.7,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Winogrande,Accuracy,true,64.8,%,,
+2406.00800,v2,Table 4,9,LLaMA2-70B,MagR+OPTQ†,2,,,,30 coordinate descent iterations after OPTQ (§5),zero-shot,Avg.,Accuracy,true,59.2,%,,Printed four-task average
+2406.00800,v2,Table 5,10,LLaMA2-7B,RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,5,min,,
+2406.00800,v2,Table 5,10,LLaMA2-13B,RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,12,min,,
+2406.00800,v2,Table 5,10,LLaMA2-70B,RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,36,min,,
+2406.00800,v2,Table 5,10,LLaMA2-7B,MagR+RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,20,min,,
+2406.00800,v2,Table 5,10,LLaMA2-13B,MagR+RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,40,min,,
+2406.00800,v2,Table 5,10,LLaMA2-70B,MagR+RTN,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,4,hr,,
+2406.00800,v2,Table 5,10,LLaMA2-7B,OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,22,min,,
+2406.00800,v2,Table 5,10,LLaMA2-13B,OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,40,min,,
+2406.00800,v2,Table 5,10,LLaMA2-70B,OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,4,hr,,
+2406.00800,v2,Table 5,10,LLaMA2-7B,MagR+OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,35,min,,
+2406.00800,v2,Table 5,10,LLaMA2-13B,MagR+OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,70,min,,
+2406.00800,v2,Table 5,10,LLaMA2-70B,MagR+OPTQ,,,,,1 NVIDIA A100 80GB,preprocessing and quantization,,Runtime,false,7.5,hr,,
+2406.00800,v2,Table 5,10,LLaMA2-7B,MagR+OPTQ†,2,,,,1 NVIDIA A100 80GB | 30 coordinate descent iterations after OPTQ (§5),preprocessing and quantization,,Runtime,false,2.5,hr,,
+2406.00800,v2,Table 5,10,LLaMA2-13B,MagR+OPTQ†,2,,,,1 NVIDIA A100 80GB | 30 coordinate descent iterations after OPTQ (§5),preprocessing and quantization,,Runtime,false,5.5,hr,,
+2406.00800,v2,Table 5,10,LLaMA2-70B,MagR+OPTQ†,2,,,,1 NVIDIA A100 80GB | 30 coordinate descent iterations after OPTQ (§5),preprocessing and quantization,,Runtime,false,31,hr,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,5.68,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,5.09,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,4.10,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,3.53,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,FP16,16,,,,FP16,perplexity,C4,PPL,false,7.08,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,FP16,16,,,,FP16,perplexity,C4,PPL,false,6.61,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,FP16,16,,,,FP16,perplexity,C4,PPL,false,5.98,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,FP16,16,,,,FP16,perplexity,C4,PPL,false,5.62,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,2.1e3,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.5e3,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,499.75,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,55.91,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,2,16,,,Per-channel,perplexity,C4,PPL,false,689.13,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,2,16,,,Per-channel,perplexity,C4,PPL,false,2.5e3,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,2,16,,,Per-channel,perplexity,C4,PPL,false,169.80,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,2,16,,,Per-channel,perplexity,C4,PPL,false,40.58,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,15.47,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,13.21,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,8.71,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,7.58,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,2,16,,,Per-channel,perplexity,C4,PPL,false,24.89,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,2,16,,,Per-channel,perplexity,C4,PPL,false,18.31,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,2,16,,,Per-channel,perplexity,C4,PPL,false,13.89,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,2,16,,,Per-channel,perplexity,C4,PPL,false,10.77,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,19.98,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,9.41,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,8.47,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,WikiText2,PPL,false,6.41,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,24.69,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,16.37,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,13.09,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ†,2,16,,,Per-channel | 30 coordinate descent iterations after OPTQ (§5),perplexity,C4,PPL,false,8.82,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,44.01,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,15.60,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,10.92,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,9.51,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,27.71,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,15.29,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,11.93,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,11.99,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,9.72,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,7.93,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,7.12,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.95,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,2,16,,128,Per-group,perplexity,C4,PPL,false,12.97,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,2,16,,128,Per-group,perplexity,C4,PPL,false,10.36,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,2,16,,128,Per-group,perplexity,C4,PPL,false,9.36,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,2,16,,128,Per-group,perplexity,C4,PPL,false,8.00,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,9.89,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,9.22,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.72,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,2,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.41,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,13.14,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,10.62,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,8.05,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,2,16,,128,Per-group,perplexity,C4,PPL,false,9.14,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,25.73,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,11.39,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,14.95,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,10.68,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,28.26,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,13.22,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,28.66,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,12.79,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,8.06,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.76,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.84,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.06,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,9.49,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,8.16,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,7.29,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,6.71,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,11.88,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,7.45,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,10.07,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.21,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,3,16,,,Per-channel,perplexity,C4,PPL,false,13.26,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,3,16,,,Per-channel,perplexity,C4,PPL,false,9.13,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,3,16,,,Per-channel,perplexity,C4,PPL,false,12.67,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,3,16,,,Per-channel,perplexity,C4,PPL,false,7.11,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.49,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.68,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.74,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.04,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,3,16,,,Per-channel,perplexity,C4,PPL,false,8.19,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,3,16,,,Per-channel,perplexity,C4,PPL,false,7.32,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,3,16,,,Per-channel,perplexity,C4,PPL,false,6.57,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,3,16,,,Per-channel,perplexity,C4,PPL,false,6.07,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,7.93,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.71,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.66,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.79,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,9.77,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,8.46,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,7.38,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,3,16,,,Per-channel,perplexity,C4,PPL,false,6.87,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.86,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.43,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.73,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.2,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,8.65,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,7.21,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,6.56,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,3,16,,,Per-channel,perplexity,C4,PPL,false,6.16,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,7.01,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.88,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.87,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.24,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,8.62,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,7.49,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,6.58,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,6.10,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.55,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.62,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.80,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.17,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.85,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.10,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,6.47,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,6.00,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.46,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.51,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.63,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,3.99,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.92,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.07,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,3,16,,128,Per-group,perplexity,C4,PPL,false,6.37,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,3,16,,128,Per-group,perplexity,C4,PPL,false,5.94,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.15,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.44,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.56,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,3.94,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,3,16,,128,Per-group,perplexity,C4,PPL,false,7.75,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,3,16,,128,Per-group,perplexity,C4,PPL,false,7.05,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,3,16,,128,Per-group,perplexity,C4,PPL,false,6.37,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,3,16,,128,Per-group,perplexity,C4,PPL,false,5.93,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.90,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.50,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.82,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.17,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,8.46,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,7.19,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,6.52,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,3,16,,128,Per-group,perplexity,C4,PPL,false,6.02,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,6.29,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,5.41,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,4.52,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,3,16,,128,Per-group,perplexity,WikiText2,PPL,false,3.95,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.78,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,7.09,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,6.38,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,3,16,,128,Per-group,perplexity,C4,PPL,false,5.93,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.43,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.55,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.57,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.87,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,7.93,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,6.98,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,6.34,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,5.85,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.13,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.40,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.48,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.83,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,7.43,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.84,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.20,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,5.80,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.08,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.34,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.39,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.76,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,AWQ,4,16,,,Per-channel,perplexity,C4,PPL,false,7.52,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,AWQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.86,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,AWQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.17,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,AWQ,4,16,,,Per-channel,perplexity,C4,PPL,false,5.77,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.86,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.21,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.25,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.71,,,Matches Shao et al. arXiv:2308.13137 Table 1. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,OmniQuant,4,16,,,Per-channel,perplexity,C4,PPL,false,7.34,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-13B,OmniQuant,4,16,,,Per-channel,perplexity,C4,PPL,false,6.76,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-30B,OmniQuant,4,16,,,Per-channel,perplexity,C4,PPL,false,6.11,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-65B,OmniQuant,4,16,,,Per-channel,perplexity,C4,PPL,false,5.73,,,Matches Shao et al. arXiv:2308.13137 Table A19. Reuse not explicitly attributed in MagR.
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.16,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.42,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.36,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.80,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,7.66,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,6.87,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,6.22,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+RTN,4,16,,,Per-channel,perplexity,C4,PPL,false,5.82,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.03,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.23,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.24,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,3.72,,,
+2406.00800,v2,Table 6,15,LLaMA1-7B,MagR+OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,7.39,,,
+2406.00800,v2,Table 6,15,LLaMA1-13B,MagR+OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.77,,,
+2406.00800,v2,Table 6,15,LLaMA1-30B,MagR+OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,6.13,,,
+2406.00800,v2,Table 6,15,LLaMA1-65B,MagR+OPTQ,4,16,,,Per-channel,perplexity,C4,PPL,false,5.75,,,
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.005,perplexity,WikiText2,PPL,false,5.84,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.005,perplexity,C4,PPL,false,7.55,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.001,perplexity,WikiText2,PPL,false,5.70,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.001,perplexity,C4,PPL,false,7.28,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.0005,perplexity,WikiText2,PPL,false,5.72,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.0005,perplexity,C4,PPL,false,7.29,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.0001,perplexity,WikiText2,PPL,false,5.78,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.0001,perplexity,C4,PPL,false,7.35,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.00001,perplexity,WikiText2,PPL,false,5.81,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,4,16,,,Per-channel | alpha=0.00001,perplexity,C4,PPL,false,7.40,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.005,perplexity,WikiText2,PPL,false,6.64,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.005,perplexity,C4,PPL,false,8.74,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.001,perplexity,WikiText2,PPL,false,6.41,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.001,perplexity,C4,PPL,false,8.23,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.0005,perplexity,WikiText2,PPL,false,6.49,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.0005,perplexity,C4,PPL,false,8.38,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.0001,perplexity,WikiText2,PPL,false,6.83,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.0001,perplexity,C4,PPL,false,8.79,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.00001,perplexity,WikiText2,PPL,false,7.08,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 7,15,LLaMA2-7B,MagR,3,16,,,Per-channel | alpha=0.00001,perplexity,C4,PPL,false,9.19,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=1,perplexity,WikiText2,PPL,false,6.43,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=1,perplexity,C4,PPL,false,8.33,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.9,perplexity,WikiText2,PPL,false,6.41,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.9,perplexity,C4,PPL,false,8.23,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.85,perplexity,WikiText2,PPL,false,6.48,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.85,perplexity,C4,PPL,false,8.39,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.8,perplexity,WikiText2,PPL,false,7.08,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,3,16,,,Per-channel | beta=0.8,perplexity,C4,PPL,false,9.19,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=1,perplexity,WikiText2,PPL,false,16.99,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=1,perplexity,C4,PPL,false,24.12,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.9,perplexity,WikiText2,PPL,false,20.88,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.9,perplexity,C4,PPL,false,31.78,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.85,perplexity,WikiText2,PPL,false,16.76,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.85,perplexity,C4,PPL,false,24.45,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.8,perplexity,WikiText2,PPL,false,16.73,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 8,16,LLaMA2-7B,MagR,2,16,,,Per-channel | beta=0.8,perplexity,C4,PPL,false,23.73,,,MagR ablation (§A.3). Downstream quantizer and CD setting unspecified.
+2406.00800,v2,Table 9,16,LLaMA2-7B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,5.47,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,FP16,16,,,,FP16,perplexity,WikiText2,PPL,false,4.88,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,FP16,16,,,,FP16,perplexity,C4,PPL,false,6.97,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,FP16,16,,,,FP16,perplexity,C4,PPL,false,6.46,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,27.13,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,10.09,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,2,16,,,Per-channel,perplexity,C4,PPL,false,31.33,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,2,16,,,Per-channel,perplexity,C4,PPL,false,13.13,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,13.31,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,2,16,,,Per-channel,perplexity,WikiText2,PPL,false,9.40,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,2,16,,,Per-channel,perplexity,C4,PPL,false,14.49,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,2,16,,,Per-channel,perplexity,C4,PPL,false,11.07,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.50,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.34,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,3,16,,,Per-channel,perplexity,C4,PPL,false,8.74,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,3,16,,,Per-channel,perplexity,C4,PPL,false,7.34,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,6.25,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,3,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.29,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,3,16,,,Per-channel,perplexity,C4,PPL,false,7.88,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,3,16,,,Per-channel,perplexity,C4,PPL,false,7.02,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.94,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.01,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,QuIP,4,16,,,Per-channel,perplexity,C4,PPL,false,8.01,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,QuIP,4,16,,,Per-channel,perplexity,C4,PPL,false,6.88,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,5.74,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,4,16,,,Per-channel,perplexity,WikiText2,PPL,false,4.99,,,
+2406.00800,v2,Table 9,16,LLaMA2-7B,MagR+QuIP,4,16,,,Per-channel,perplexity,C4,PPL,false,7.25,,,
+2406.00800,v2,Table 9,16,LLaMA2-13B,MagR+QuIP,4,16,,,Per-channel,perplexity,C4,PPL,false,6.63,,,

@@ -1,0 +1,259 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2402.09398,v2,Table 1,8,Llama 2,,,,,,,setup,,maximum length,,4096,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Llama 2,,,,,,2%,setup,,cached tokens,,80,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Llama 2,,,,,,5%,setup,,cached tokens,,204,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Llama 2,,,,,,10%,setup,,cached tokens,,408,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Falcon,,,,,,,setup,,maximum length,,2048,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Falcon,,,,,,2%,setup,,cached tokens,,40,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Falcon,,,,,,5%,setup,,cached tokens,,102,tokens,,Reference counts only.
+2402.09398,v2,Table 1,8,Falcon,,,,,,10%,setup,,cached tokens,,204,tokens,,Reference counts only.
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 2%,language modeling,WikiText,word perplexity,false,8.791,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 5%,language modeling,WikiText,word perplexity,false,8.791,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 10%,language modeling,WikiText,word perplexity,false,8.791,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 2%,language modeling,WikiText,word perplexity,false,13.333,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 5%,language modeling,WikiText,word perplexity,false,9.863,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 10%,language modeling,WikiText,word perplexity,false,9.295,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 2% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,12.718,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 5% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,9.842,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 10% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,9.288,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 2%,language modeling,WikiText,word perplexity,false,13.332,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 5%,language modeling,WikiText,word perplexity,false,9.863,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 10%,language modeling,WikiText,word perplexity,false,9.296,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 2% | trained 2% | R=8,language modeling,WikiText,word perplexity,false,10.745,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 5% | trained 2% | R=8,language modeling,WikiText,word perplexity,false,9.658,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 10% | trained 2% | R=8,language modeling,WikiText,word perplexity,false,9.261,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 2% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,11.321,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 5% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,9.657,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 10% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,9.239,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 2% | trained 10% | R=8,language modeling,WikiText,word perplexity,false,14.577,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 5% | trained 10% | R=8,language modeling,WikiText,word perplexity,false,9.693,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 10% | trained 10% | R=8,language modeling,WikiText,word perplexity,false,9.230,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 2%,language modeling,PG-19,word perplexity,false,23.787,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 5%,language modeling,PG-19,word perplexity,false,23.787,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Full Cache,,,,,H2O | column 10%,language modeling,PG-19,word perplexity,false,23.787,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 2%,language modeling,PG-19,word perplexity,false,37.013,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 5%,language modeling,PG-19,word perplexity,false,27.939,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline,,,,,H2O | column 10%,language modeling,PG-19,word perplexity,false,25.451,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 2% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,35.832,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 5% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,27.829,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,Baseline+,,,,,H2O | column 10% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,25.429,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 2%,language modeling,PG-19,word perplexity,false,36.996,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 5%,language modeling,PG-19,word perplexity,false,27.938,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,H2O+Performer,,,,,H2O | column 10%,language modeling,PG-19,word perplexity,false,25.451,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 2% | trained 2% | R=8,language modeling,PG-19,word perplexity,false,32.157,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 5% | trained 2% | R=8,language modeling,PG-19,word perplexity,false,27.887,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (2%),,,,,H2O | column 10% | trained 2% | R=8,language modeling,PG-19,word perplexity,false,26.322,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 2% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,33.195,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 5% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,27.089,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (5%),,,,,H2O | column 10% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,25.979,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 2% | trained 10% | R=8,language modeling,PG-19,word perplexity,false,41.204,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 5% | trained 10% | R=8,language modeling,PG-19,word perplexity,false,27.201,,,
+2402.09398,v2,Table 2,9,Llama 2 7B,LESS (10%),,,,,H2O | column 10% | trained 10% | R=8,language modeling,PG-19,word perplexity,false,25.134,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Full Cache,,,,,Λ | 5%,language modeling,WikiText,word perplexity,false,8.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 3,9,Llama 2 7B,Full Cache,,,,,Λ | 5% | 16-shot,classification,MuTual,R@1,true,55.08,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 3,9,Llama 2 7B,Full Cache,,,,,Λ | 5% | 10-shot,classification,BoolQ,accuracy,true,80.40,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline,,,,,Λ | 5%,language modeling,WikiText,word perplexity,false,10.66,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline,,,,,Λ | 5% | 16-shot,classification,MuTual,R@1,true,53.50,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline,,,,,Λ | 5% | 10-shot,classification,BoolQ,accuracy,true,77.28,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline+,,,,,Λ | 5% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,10.64,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline+,,,,,Λ | 5% | 16-shot | 4 additional KV pairs,classification,MuTual,R@1,true,53.27,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,Baseline+,,,,,Λ | 5% | 10-shot | 4 additional KV pairs,classification,BoolQ,accuracy,true,77.46,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,LESS (5%),,,,,Λ | 5% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,10.12,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,LESS (5%),,,,,Λ | 5% | 16-shot | trained 5% | R=8,classification,MuTual,R@1,true,54.51,,,
+2402.09398,v2,Table 3,9,Llama 2 7B,LESS (5%),,,,,Λ | 5% | 10-shot | trained 5% | R=8,classification,BoolQ,accuracy,true,78.65,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,27.55,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,9.96,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,25.80,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-1,true,33.14,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-2,true,13.05,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Full Cache,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-L,true,27.33,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,23.57,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,7.35,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,22.04,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-1,true,33.09,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-2,true,13.09,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline,,,,,H2O | test 10% (408 sparse tokens) | 5-shot,summarization,XSum,ROUGE-L,true,27.44,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-1,true,23.40,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-2,true,7.31,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-L,true,21.88,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-1,true,33.09,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-2,true,13.06,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,Baseline+,,,,,H2O | test 10% (408 sparse tokens) | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-L,true,27.41,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,25.27,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,7.76,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,23.64,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-1,true,33.40,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-2,true,12.98,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (2%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-L,true,27.41,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,24.45,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,7.70,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,22.87,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-1,true,33.15,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-2,true,13.02,,,
+2402.09398,v2,Table 4,10,Llama 2 13B,LESS (5%),,,,,H2O | test 10% (408 sparse tokens) | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-L,true,27.39,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-1,true,25.92,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-2,true,8.52,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-L,true,24.15,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-1,true,27.17,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-2,true,8.83,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Full Cache,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-L,true,22.67,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-1,true,21.26,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-2,true,5.95,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,CNN/DailyMail,ROUGE-L,true,19.73,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-1,true,24.50,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-2,true,7.65,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline,,,,,H2O | test 20% (408 sparse tokens) | 3-shot,summarization,XSum,ROUGE-L,true,20.50,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-1,true,21.31,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-2,true,6.16,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-L,true,19.75,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,XSum,ROUGE-1,true,24.55,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,XSum,ROUGE-2,true,7.66,,,
+2402.09398,v2,Table 4,10,Falcon 7B,Baseline+,,,,,H2O | test 20% (408 sparse tokens) | 3-shot | 4 additional KV pairs,summarization,XSum,ROUGE-L,true,20.56,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,23.00,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,6.28,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,21.28,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,XSum,ROUGE-1,true,24.94,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,XSum,ROUGE-2,true,8.17,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (5%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 5% | R=8,summarization,XSum,ROUGE-L,true,20.94,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,23.22,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,6.37,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,21.53,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,XSum,ROUGE-1,true,25.21,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,XSum,ROUGE-2,true,8.28,,,
+2402.09398,v2,Table 4,10,Falcon 7B,LESS (10%),,,,,H2O | test 20% (408 sparse tokens) | 3-shot | trained 10% | R=8,summarization,XSum,ROUGE-L,true,21.17,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-1,true,23.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-2,true,6.87,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-L,true,21.35,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-1,true,23.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-2,true,6.87,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-L,true,21.35,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-1,true,13.38,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-2,true,3.25,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 1-shot,summarization,MultiNews,ROUGE-L,true,12.25,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-1,true,19.44,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-2,true,4.97,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 1-shot,summarization,MultiNews,ROUGE-L,true,17.73,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-1,true,13.58,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-2,true,3.32,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-L,true,12.41,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-1,true,19.44,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-2,true,4.96,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 1-shot | 4 additional KV pairs,summarization,MultiNews,ROUGE-L,true,17.72,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-1,true,15.31,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-2,true,3.73,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-L,true,14.03,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-1,true,20.32,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-2,true,5.24,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 1-shot | trained 2% | R=8,summarization,MultiNews,ROUGE-L,true,18.51,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-1,true,15.42,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-2,true,3.80,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-L,true,14.14,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-1,true,20.55,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-2,true,5.29,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 1-shot | trained 5% | R=8,summarization,MultiNews,ROUGE-L,true,18.70,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,26.25,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,9.34,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,24.40,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,26.25,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,9.34,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,24.40,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,18.18,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,4.92,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,16.89,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-1,true,20.04,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-2,true,6.09,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,CNN/DailyMail,ROUGE-L,true,18.66,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-1,true,18.24,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-2,true,4.91,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-L,true,16.85,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-1,true,20.15,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-2,true,6.21,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,CNN/DailyMail,ROUGE-L,true,18.73,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,18.71,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,5.40,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,17.34,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,20.76,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,6.40,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,19.32,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,19.21,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,5.44,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,17.80,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-1,true,22.29,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-2,true,6.85,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,CNN/DailyMail,ROUGE-L,true,20.69,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-1,true,30.65,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-2,true,11.11,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-L,true,25.40,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-1,true,30.65,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-2,true,11.11,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Full Cache,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-L,true,25.40,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-1,true,29.03,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-2,true,10.77,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 5% | 5-shot,summarization,XSum,ROUGE-L,true,24.28,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-1,true,30.68,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-2,true,11.54,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline,,,,,H2O | test 10% | 5-shot,summarization,XSum,ROUGE-L,true,25.58,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-1,true,28.94,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-2,true,10.78,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 5% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-L,true,24.15,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-1,true,30.64,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-2,true,11.49,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,Baseline+,,,,,H2O | test 10% | 5-shot | 4 additional KV pairs,summarization,XSum,ROUGE-L,true,25.59,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-1,true,30.72,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-2,true,11.53,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 5% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-L,true,25.57,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-1,true,30.34,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-2,true,10.98,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (2%),,,,,H2O | test 10% | 5-shot | trained 2% | R=8,summarization,XSum,ROUGE-L,true,25.31,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-1,true,30.03,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-2,true,11.19,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 5% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-L,true,25.03,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-1,true,30.82,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-2,true,11.17,,,
+2402.09398,v2,Table 5,11,Llama 2 7B,LESS (5%),,,,,H2O | test 10% | 5-shot | trained 5% | R=8,summarization,XSum,ROUGE-L,true,25.56,,,
+2402.09398,v2,Table 6,11,Llama 2 13B,Full Cache,,,,,A100 80G | FP16 | prompt+generation 5000+5000 | batch 4,generation efficiency,synthetic,latency,false,257.3,s,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 6,11,Llama 2 13B,Baseline+,,,,,A100 80G | FP16 | prompt+generation 5000+5000 | batch 4 | 4 additional KV pairs,generation efficiency,synthetic,latency,false,185.2,s,,
+2402.09398,v2,Table 6,11,Llama 2 13B,LESS (5%),,,,,A100 80G | FP16 | prompt+generation 5000+5000 | batch 4 | trained 5% | R=8,generation efficiency,synthetic,latency,false,204.7,s,,
+2402.09398,v2,Table 6,11,Llama 2 7B,Full Cache,,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24,generation efficiency,synthetic,latency,false,116.7,s,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 6,11,Llama 2 7B,Baseline+,,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24 | 4 additional KV pairs,generation efficiency,synthetic,latency,false,78.3,s,,
+2402.09398,v2,Table 6,11,Llama 2 7B,LESS (5%),,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24 | trained 5% | R=8,generation efficiency,synthetic,latency,false,95.1,s,,
+2402.09398,v2,Table 6,11,Llama 2 7B,Full Cache,,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24,generation efficiency,synthetic,throughput,true,421.2,tokens/s,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 6,11,Llama 2 7B,Baseline+,,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24 | 4 additional KV pairs,generation efficiency,synthetic,throughput,true,627.7,tokens/s,,
+2402.09398,v2,Table 6,11,Llama 2 7B,LESS (5%),,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 24 | trained 5% | R=8,generation efficiency,synthetic,throughput,true,516.9,tokens/s,,
+2402.09398,v2,Table 6,11,Llama 2 7B,Baseline+,,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 64 | 4 additional KV pairs,generation efficiency,synthetic,throughput,true,819.2,tokens/s,,Full Cache OOM at batch 64.
+2402.09398,v2,Table 6,11,Llama 2 7B,LESS (5%),,,,,A100 80G | FP16 | prompt+generation 2048+2048 | batch 64 | trained 5% | R=8,generation efficiency,synthetic,throughput,true,699.2,tokens/s,,Full Cache OOM at batch 64.
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,H2O | 5%,language modeling,WikiText,word perplexity,false,8.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,Λ | 5%,language modeling,WikiText,word perplexity,false,8.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,TOVA | 5%,language modeling,WikiText,word perplexity,false,8.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,H2O | 5%,language modeling,WikiText,word perplexity,false,9.86,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,Λ | 5%,language modeling,WikiText,word perplexity,false,10.66,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,TOVA | 5%,language modeling,WikiText,word perplexity,false,9.97,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,H2O | 5% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,9.84,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,Λ | 5% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,10.64,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,TOVA | 5% | 4 additional KV pairs,language modeling,WikiText,word perplexity,false,9.95,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,H2O | 5% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,9.66,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,Λ | 5% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,10.12,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,TOVA | 5% | trained 5% | R=8,language modeling,WikiText,word perplexity,false,9.72,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,H2O | 5%,language modeling,PG-19,word perplexity,false,23.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,Λ | 5%,language modeling,PG-19,word perplexity,false,23.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Full Cache,,,,,TOVA | 5%,language modeling,PG-19,word perplexity,false,23.79,,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,H2O | 5%,language modeling,PG-19,word perplexity,false,27.94,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,Λ | 5%,language modeling,PG-19,word perplexity,false,22K,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline,,,,,TOVA | 5%,language modeling,PG-19,word perplexity,false,27.88,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,H2O | 5% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,27.83,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,Λ | 5% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,22K,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,Baseline+,,,,,TOVA | 5% | 4 additional KV pairs,language modeling,PG-19,word perplexity,false,27.79,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,H2O | 5% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,27.09,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,Λ | 5% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,3.9K,,,
+2402.09398,v2,Table 7,18,Llama 2 7B,LESS (5%),,,,,TOVA | 5% | trained 5% | R=8,language modeling,PG-19,word perplexity,false,27.34,,,
+2402.09398,v2,Table 8,19,Llama 2 7B,Full Cache,,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64,generation efficiency,,latency - Decoding,false,50.71,s,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 8,19,Llama 2 7B,Full Cache,,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64,generation efficiency,,latency - Total,false,50.71,s,,Full cache is unconstrained. Policy/budget if present labels the comparison.
+2402.09398,v2,Table 8,19,Llama 2 7B,Baseline+,,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | 4 additional KV pairs,generation efficiency,,latency - Decoding,false,23.53,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,Baseline+,,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | 4 additional KV pairs,generation efficiency,,latency - Eviction,false,4.52,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,Baseline+,,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | 4 additional KV pairs,generation efficiency,,latency - Total,false,28.05,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - Decoding,false,23.61,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - Eviction,false,4.39,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - Kernels,false,0.87,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - Attention Synthesis,false,1.35,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - LR Cache Update,false,1.51,s,,
+2402.09398,v2,Table 8,19,Llama 2 7B,LESS (5%),,,,,A100 | 5% H2O | prompt 512 | generation 512 | batch 64 | trained 5% | R=8,generation efficiency,,latency - Total,false,32.96,s,,

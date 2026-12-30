@@ -1,0 +1,817 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,mean score,true,81.06,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME24,mean score,true,89.52,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,mean score,true,78.10,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.85,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,76.23,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,mean score,true,70.58,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,80.03,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,86.76,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,77.61,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.54,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.14,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,70.12,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.68,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,89.33,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.98,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.65,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,74.72,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,70.74,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,79.99,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,87.44,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,77.04,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.23,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.04,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,70.20,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.49,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,87.82,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.84,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.72,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,75.53,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,70.56,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,79.73,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,87.91,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,74.53,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.42,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.74,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,70.04,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.46,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,89.03,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.78,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.89,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,74.65,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,69.97,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,80.01,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,86.67,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,78.76,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.77,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,74.16,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,69.71,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,81.22,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,88.94,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,80.45,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.07,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,76.13,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,70.49,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,80.21,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,87.63,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,78.32,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.79,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,74.33,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,69.99,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.71,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,88.42,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,78.65,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.71,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,76.09,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,69.69,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,79.67,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,85.35,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,78.00,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.81,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.25,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,68.93,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.41,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,87.00,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.95,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.59,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,76.03,points,,
+2608.28113,v1,Table 1,6,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,70.49,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,mean score,true,65.58,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,C-Eval,mean score,true,63.43,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,69.27,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.11,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,mean score,true,59.90,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,mean score,true,48.42,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,ARC-C,mean score,true,69.05,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,BBH,mean score,true,70.50,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",science reasoning,GPQA,mean score,true,54.99,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,64.04,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.51,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.34,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.23,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,56.91,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.56,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.35,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,68.33,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,52.07,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.78,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.73,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,68.23,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,89.14,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,57.69,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.61,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.10,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.47,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,57.24,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,64.25,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.44,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.04,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,88.47,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,57.88,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.63,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,68.50,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,67.96,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,53.11,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.65,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.77,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,68.49,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,89.19,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,57.65,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,48.19,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.37,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,68.03,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,54.54,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.45,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.59,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,66.82,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.02,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,55.03,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,46.55,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,68.16,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,67.45,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,52.00,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.24,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,63.03,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,67.24,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.70,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,55.68,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.13,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,67.58,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.49,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,57.04,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.90,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,63.29,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.84,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,88.74,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,56.22,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,48.43,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.31,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,66.98,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,51.38,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.50,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.45,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,69.29,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.59,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,56.37,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.44,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.40,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,68.38,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,55.11,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,64.27,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.65,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,69.12,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.22,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,58.55,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.22,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.61,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,67.70,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,52.11,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.74,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.62,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,69.10,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.82,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,58.02,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,48.68,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.68,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.38,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,54.61,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.63,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.28,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.02,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,88.53,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,55.68,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.68,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,68.39,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,68.15,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,50.34,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.48,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.66,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,67.41,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.75,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,59.85,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.82,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.07,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.29,points,,
+2608.28113,v1,Table 2,6,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,54.00,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,mean score,true,57.76,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,C-Eval,mean score,true,55.54,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,63.16,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,mean score,true,83.98,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,mean score,true,46.16,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,mean score,true,36.63,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,ARC-C,mean score,true,60.72,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,BBH,mean score,true,73.50,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",science reasoning,GPQA,mean score,true,42.41,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,55.38,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,52.48,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,60.66,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,82.87,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,40.37,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,34.32,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,60.28,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,71.76,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,40.29,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,56.26,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,52.43,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,61.08,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,83.13,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,43.24,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,35.65,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,60.69,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,72.39,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,41.44,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,55.38,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,52.20,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,60.43,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,82.74,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,43.35,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,36.16,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,60.10,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,70.16,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,37.91,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,56.12,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,54.70,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,59.95,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,82.73,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,43.51,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,35.46,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,59.30,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,72.40,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,40.95,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,54.49,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,52.42,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,58.87,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,81.27,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,40.19,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,33.80,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,58.41,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,70.58,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,40.42,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,55.00,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,53.46,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,59.63,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,81.39,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,42.97,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,33.06,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,58.56,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,71.26,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,39.63,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,55.63,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,52.42,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,61.86,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,82.51,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,42.18,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,35.24,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,59.87,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,68.17,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,42.78,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,56.53,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,55.11,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,60.39,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,82.87,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,42.07,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,34.70,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,60.29,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,71.23,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,45.61,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,56.63,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,53.13,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,62.19,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,83.44,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,45.72,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,36.47,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,60.06,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,71.00,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,41.02,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,57.52,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,54.17,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,61.68,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,83.07,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,43.77,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,36.17,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,60.68,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,73.05,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,47.54,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,56.41,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,53.54,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,62.57,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,83.16,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,44.28,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,35.13,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,60.33,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,70.89,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,41.38,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,56.74,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,54.86,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,62.84,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,82.38,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,44.50,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,34.52,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,60.84,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,71.30,points,,
+2608.28113,v1,Table 3,7,Qwen3-4B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,42.71,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,mean score,true,53.02,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,C-Eval,mean score,true,51.05,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,19.24,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,mean score,true,66.91,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,ARC-C,mean score,true,51.83,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,GSM8K,mean score,true,76.89,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,BBH,mean score,true,68.24,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",science reasoning,GPQA,mean score,true,36.97,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,48.79,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,45.64,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,18.17,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,63.07,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,49.08,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,70.92,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,62.41,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,32.21,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,49.53,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,48.15,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,18.77,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,64.30,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,49.70,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,72.52,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,61.43,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,31.84,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,48.86,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,46.70,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,18.63,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,61.68,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,49.73,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,72.19,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,62.24,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,30.87,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,50.05,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,48.21,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,19.16,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,63.16,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,50.21,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,74.28,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,64.02,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,31.31,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,48.40,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,46.30,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,17.92,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,62.74,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,49.94,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,72.84,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,60.32,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,28.72,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,48.64,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,49.19,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,18.23,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,62.01,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,51.06,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,71.25,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,61.09,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,27.64,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,50.61,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,48.93,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,19.20,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,65.32,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,51.73,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,70.91,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,63.57,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,34.63,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,51.32,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,50.28,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,19.45,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,63.00,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,51.95,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,75.33,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,64.08,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,35.17,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,49.54,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,46.02,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,17.82,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,64.49,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,50.20,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,70.29,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,64.22,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,33.74,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,51.48,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,50.61,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,19.73,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,65.05,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,50.84,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,73.74,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,63.75,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,36.65,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,49.10,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,47.94,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,16.93,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,64.23,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,51.78,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,GSM8K,mean score,true,67.31,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,63.88,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,31.60,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,50.11,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,48.60,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,18.60,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,64.31,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,50.20,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,GSM8K,mean score,true,68.76,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,64.28,points,,
+2608.28113,v1,Table 4,7,LLaMA-3.1-8B-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,36.04,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,64.25,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.44,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.04,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,88.47,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,57.88,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.63,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,68.50,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,67.96,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,53.11,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",suite average,Avg.,mean score,true,63.55,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,C-Eval,mean score,true,64.92,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",mixed downstream,LiveBench,mean score,true,66.65,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,MMLU-R,mean score,true,87.33,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME25,mean score,true,56.58,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",coding,LCBench,mean score,true,46.72,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,ARC-C,mean score,true,67.15,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,BBH,mean score,true,66.53,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",science reasoning,GPQA,mean score,true,52.52,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.53,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.77,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,68.49,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,89.19,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,57.65,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,48.19,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.37,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,68.03,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,53.54,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.45,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.59,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,66.82,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.02,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,55.03,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,46.55,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,68.16,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,67.45,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,52.00,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",suite average,Avg.,mean score,true,63.10,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,C-Eval,mean score,true,62.98,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",mixed downstream,LiveBench,mean score,true,66.55,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,MMLU-R,mean score,true,87.54,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME25,mean score,true,54.58,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",coding,LCBench,mean score,true,47.06,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,ARC-C,mean score,true,66.81,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,BBH,mean score,true,66.80,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",science reasoning,GPQA,mean score,true,52.51,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.24,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,63.03,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,67.24,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.70,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,55.68,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.13,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,67.58,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.49,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,57.04,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.90,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,63.29,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,68.84,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,88.74,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,56.22,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,48.43,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.31,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,66.98,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,51.38,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",suite average,Avg.,mean score,true,64.39,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,C-Eval,mean score,true,62.76,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",mixed downstream,LiveBench,mean score,true,67.51,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,MMLU-R,mean score,true,89.24,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME25,mean score,true,56.67,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",coding,LCBench,mean score,true,47.92,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,ARC-C,mean score,true,68.43,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",reasoning,BBH,mean score,true,67.52,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",science reasoning,GPQA,mean score,true,55.05,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.50,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.45,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,69.29,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,88.59,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,56.37,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,47.44,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,68.40,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,68.38,points,,
+2608.28113,v1,Table 5,8,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,55.11,points,,
+2608.28113,v1,Table 6,8,,4over6,4,,,16,"Single H200, same calibration data, NVFP4 weight-only",offline PTQ,,runtime,false,0.2,h,,Model and batch size unspecified.
+2608.28113,v1,Table 6,8,,GPTQ,4,,,16,"Single H200, same calibration data, NVFP4 weight-only",offline PTQ,,runtime,false,9.6,h,,Model and batch size unspecified.
+2608.28113,v1,Table 6,8,,4over6 + H-Scale,4,,,16,"Single H200, same calibration data, NVFP4 weight-only, U=6 K=16, diagonal weighting",offline PTQ,,runtime,false,0.4,h,,Model and batch size unspecified.
+2608.28113,v1,Table 6,8,,GPTQ + H-Scale,4,,,16,"Single H200, same calibration data, NVFP4 weight-only, U=6 K=16, diagonal weighting",offline PTQ,,runtime,false,9.9,h,,Model and batch size unspecified.
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=0, K=16, shifts [-15,+0]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,64.63,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=0, K=16, shifts [-15,+0]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,57.94,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=4, K=16, shifts [-11,+4]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,90.29,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=4, K=16, shifts [-11,+4]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,87.46,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=5, K=16, shifts [-10,+5]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,98.59,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=5, K=16, shifts [-10,+5]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,97.83,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=16, shifts [-9,+6]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=16, shifts [-9,+6]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.91,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=7, K=16, shifts [-8,+7]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=7, K=16, shifts [-8,+7]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.89,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=8, K=16, shifts [-7,+8]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=8, K=16, shifts [-7,+8]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.84,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=10, K=16, shifts [-5,+10]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=10, K=16, shifts [-5,+10]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.63,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=20, shifts [-13,+6]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=20, shifts [-13,+6]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.96,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=24, shifts [-17,+6]",layer reconstruction,144 linear layers,Median of full-grid output-error gain recovered,true,100.00,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 7,9,Qwen3-4B-Instruct,H-Scale,4,,,16,"U=6, K=24, shifts [-17,+6]",layer reconstruction,144 linear layers,P10 of full-grid output-error gain recovered,true,99.96,%,,"Eq. (6) selects, full output loss evaluates. Reference is max-abs to exhaustive positive E4M3."
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,scale,,0.813,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [1],,−3.253,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [2],,−1.627,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [3],,4.880,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [4],,4.880,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared weight error,false,0.573,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Min-max,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared output error,false,3.927,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,scale,,0.801,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [1],,−3.204,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [2],,−1.602,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [3],,4.805,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [4],,4.805,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared weight error,false,0.559,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Weight-centric search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared output error,false,3.448,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,scale,,0.895,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [1],,−3.579,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [2],,−1.789,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [3],,3.579,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,reconstructed weight [4],,5.368,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared weight error,false,0.820,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 8,12,,Hessian-guided search,4,,,4,"FP4 microcase, 4D example, two calibration rows",calibration microcase,Appendix A.1,squared output error,false,0.079,,,Full output loss for Hessian-guided search. No FP8 constraint stated.
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.10,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.38,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.43,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.38,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,sample SD of score,,0.43,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.08,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.08,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.36,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.32,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.23,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.40,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.13,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.18,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.19,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.53,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.55,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.22,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.37,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.65,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.79,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.20,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.14,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.64,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.63,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.25,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.37,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.14,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.21,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.45,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.19,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.11,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.19,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.80,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.43,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.57,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.33,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.37,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.26,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.36,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.17,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.61,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.59,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.10,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.14,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.46,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.28,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.16,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.44,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.06,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.43,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.23,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.64,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.37,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.25,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.25,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.13,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.64,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.49,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.20,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,sample SD of score,,0.26,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.70,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.32,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.33,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.65,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.08,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.35,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.51,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.40,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 9,15,Qwen3-30A3-Thinking,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.71,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.10,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.10,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.37,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.63,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,sample SD of score,,0.54,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.38,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.25,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.49,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.10,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.39,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.51,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.20,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.57,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.53,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.35,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.46,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.27,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.40,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.51,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.54,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.30,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.28,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,1.00,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,RTN + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.57,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.13,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.34,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.43,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.24,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.31,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.25,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.09,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.48,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.53,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.57,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.59,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.19,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.17,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.35,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.93,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.23,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.24,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.18,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.14,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.11,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.71,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.57,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.23,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.38,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.55,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.46,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,0.39,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.13,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.17,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.24,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.40,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.48,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.33,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.07,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.67,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.30,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.14,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.78,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.28,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.51,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.62,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,0.86,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.25,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.05,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.33,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.46,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.23,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.46,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.58,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.54,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.29,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.16,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.47,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.31,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.18,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.17,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.27,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,0.34,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.42,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,sample SD of score,,0.18,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,C-Eval,sample SD of score,,0.41,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,sample SD of score,,0.78,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,sample SD of score,,0.56,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,sample SD of score,,0.36,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,sample SD of score,,0.22,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,ARC-C,sample SD of score,,0.55,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",reasoning,BBH,sample SD of score,,0.19,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",science reasoning,GPQA,sample SD of score,,0.14,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,sample SD of score,,0.12,points,,"Sample SD, ddof=1. Across per-run suite averages."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,sample SD of score,,0.01,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,sample SD of score,,0.35,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,sample SD of score,,0.63,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,sample SD of score,,0.38,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,sample SD of score,,0.20,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,sample SD of score,,0.59,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,sample SD of score,,0.54,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 10,15,Qwen3-30A3-Instruct,MR-GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,sample SD of score,,0.35,points,,"Sample SD, ddof=1."
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,80.32,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,87.82,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,77.04,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.83,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.34,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,70.56,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",suite average,Avg.,mean score,true,80.05,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME24,mean score,true,87.71,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME25,mean score,true,76.67,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,MMLU-R,mean score,true,90.39,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",mixed downstream,LiveBench,mean score,true,76.47,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",coding,LCBench,mean score,true,69.03,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.35,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,87.44,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.84,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.72,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,75.53,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,4over6 + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,70.20,points,,See discrepancies with main suite in record.
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,79.73,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME24,mean score,true,87.91,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,74.53,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,90.42,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,75.74,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,70.04,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",suite average,Avg.,mean score,true,79.68,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME24,mean score,true,87.08,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",math reasoning,AIME25,mean score,true,75.42,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",knowledge,MMLU-R,mean score,true,90.78,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",mixed downstream,LiveBench,mean score,true,75.74,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + Scale-only (w/o H),4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, identity weighting",coding,LCBench,mean score,true,69.39,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,80.46,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME24,mean score,true,89.03,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,77.78,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,90.89,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,74.65,points,,
+2608.28113,v1,Table 11,16,Qwen3-30A3-Thinking,ArcQuant + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 4096 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,69.97,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",suite average,Avg.,mean score,true,65.58,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,C-Eval,mean score,true,63.43,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,69.27,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",knowledge,MMLU-R,mean score,true,89.11,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",math reasoning,AIME25,mean score,true,59.90,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",coding,LCBench,mean score,true,48.42,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,ARC-C,mean score,true,69.05,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",reasoning,BBH,mean score,true,70.50,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,BF16 Baseline,16,,,,"BF16, App. C, 3 runs",science reasoning,GPQA,mean score,true,54.99,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,62.70,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.08,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,66.10,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,87.87,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,56.25,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,47.74,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.32,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,64.75,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,49.49,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,63.32,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,62.97,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,65.56,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,87.90,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,55.42,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,48.14,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,67.89,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,66.15,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,52.53,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",suite average,Avg.,mean score,true,63.44,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",knowledge,C-Eval,mean score,true,62.75,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",mixed downstream,LiveBench,mean score,true,66.31,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",knowledge,MMLU-R,mean score,true,87.76,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",math reasoning,AIME25,mean score,true,54.33,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",coding,LCBench,mean score,true,48.21,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",reasoning,ARC-C,mean score,true,67.41,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",reasoning,BBH,mean score,true,66.20,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs",science reasoning,GPQA,mean score,true,54.55,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",suite average,Avg.,mean score,true,64.47,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,C-Eval,mean score,true,63.84,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",mixed downstream,LiveBench,mean score,true,67.41,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",knowledge,MMLU-R,mean score,true,87.47,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",math reasoning,AIME25,mean score,true,58.17,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",coding,LCBench,mean score,true,48.21,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,ARC-C,mean score,true,67.92,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",reasoning,BBH,mean score,true,67.72,points,,
+2608.28113,v1,Table 12,16,Qwen3-30A3-Instruct,GPTAQ + H-Scale,4,,,16,"NVFP4 weight-only, FineWeb 128 x 8192, App. C, 3 runs, U=6 K=16, diagonal weighting",science reasoning,GPQA,mean score,true,55.05,points,,

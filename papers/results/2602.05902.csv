@@ -1,0 +1,654 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,6.14,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,8.93,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-channel,downstream,6 commonsense tasks (zero-shot),average accuracy,true,74.31,%,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-group,perplexity,WikiText-2,perplexity,false,6.14,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-group,perplexity,C4,perplexity,false,8.93,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,FP16,16,,,,per-group,downstream,6 commonsense tasks (zero-shot),average accuracy,true,74.31,%,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,24.80 ± 3.20,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,23.59 ± 1.77,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,51.68 ± 1.21,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,550.1,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.87 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,12.74 ± 0.40,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.82 ± 0.65,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,547.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,33.47 ± 12.40,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,22.00 ± 3.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,51.61 ± 1.80,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,701.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.07 ± 0.33,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,12.15 ± 0.13,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,65.77 ± 1.28,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,715.0,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,24.65 ± 4.79,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,23.16 ± 1.92,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,51.02 ± 1.69,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,457.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,14.99 ± 2.85,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,14.12 ± 1.47,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,65.20 ± 2.31,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,472.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,49.79 ± 10.56,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,40.03 ± 6.55,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,48.58 ± 0.96,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2110.1,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,16.48 ± 2.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,17.13 ± 0.35,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,53.99 ± 1.15,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,564.1,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.42 ± 0.16,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.79 ± 0.19,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.92 ± 0.58,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,575.2,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,14.90 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,16.98 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,55.74 ± 1.01,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,821.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.60 ± 0.51,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.57 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.11 ± 1.65,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,784.0,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.85 ± 1.29,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,16.99 ± 0.39,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,55.24 ± 2.54,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,831.6,s,,
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.47 ± 0.35,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.66 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.70 ± 1.46,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-3-8B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,855.1,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,5.47,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,6.97,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-channel,downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.47,%,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-group,perplexity,WikiText-2,perplexity,false,5.47,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-group,perplexity,C4,perplexity,false,6.97,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,FP16,16,,,,per-group,downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.47,%,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.36 ± 0.24,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.71 ± 0.09,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,59.41 ± 0.78,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,461.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.75 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.26 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.14 ± 0.34,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,467.9,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.84 ± 0.23,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.04 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.91 ± 0.52,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,578.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.57 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.04 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.34 ± 0.51,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,590.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.42 ± 0.17,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.65 ± 0.11,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.08 ± 0.54,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,401.8,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.64 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.12 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.50 ± 0.57,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,427.8,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.01 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.26 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,61.83 ± 0.48,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1883.0,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.41 ± 0.21,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.61 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,61.46 ± 0.50,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,467.8,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.39 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.86 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.16 ± 0.34,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,470.7,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.03 ± 0.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.41 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,62.64 ± 0.89,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,667.6,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.31 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.82 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.12 ± 0.24,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,701.2,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,7.97 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.37 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,62.53 ± 0.52,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,684.6,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.31 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.83 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.05 ± 0.36,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-7B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,709.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,4.88,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,6.47,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-channel,downstream,6 commonsense tasks (zero-shot),average accuracy,true,73.23,%,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-group,perplexity,WikiText-2,perplexity,false,4.88,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-group,perplexity,C4,perplexity,false,6.47,PPL,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,FP16,16,,,,per-group,downstream,6 commonsense tasks (zero-shot),average accuracy,true,73.23,%,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.90 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.36 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.26 ± 0.27,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,763.7,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.60 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.16 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.93 ± 0.65,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,820.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.70 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.20 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.83 ± 0.35,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1015.8,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.54 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.10 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,71.00 ± 0.11,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1012.0,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.87 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.32 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,66.97 ± 0.43,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,704.2,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.57 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.12 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.97 ± 0.36,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,719.2,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.94 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.37 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.18 ± 0.26,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,GuidedQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3170.4,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.78 ± 0.29,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.05 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.03 ± 0.85,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,840.1,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.53 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.06 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,71.19 ± 0.56,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,824.3,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.72 ± 0.18,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.01 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.15 ± 0.99,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1144.0,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.51 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.04 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.87 ± 0.27,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,4-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1189.5,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.53 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.98 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.86 ± 0.58,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1199.2,s,,
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.50 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.04 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,71.03 ± 0.30,%,,mean ± SD over seeds
+2602.05902,v3,Table 1,6,LLaMA-2-13B,8-CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1242.0,s,,
+2602.05902,v3,Table 2,7,Qwen3-8B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,9.73,PPL,,
+2602.05902,v3,Table 2,7,Qwen3-8B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,14.65,PPL,,
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,18.75 ± 0.45,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,19.69 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,499.2,s,,
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,17.63 ± 0.59,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,19.08 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,647.2,s,,
+2602.05902,v3,Table 2,7,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,16.18 ± 0.18,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,18.49 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,375.4,s,,
+2602.05902,v3,Table 2,7,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.44 ± 0.23,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,17.51 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,553.9,s,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,6.01,PPL,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,9.11,PPL,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.46 ± 0.50,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,15.80 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,266.5,s,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,12.99 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,14.21 ± 0.15,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,335.7,s,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.75 ± 0.74,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,16.03 ± 0.48,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,216.1,s,,
+2602.05902,v3,Table 2,7,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.86 ± 0.34,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,13.68 ± 0.32,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 2,7,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,302.1,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,3.32,PPL,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,5.52,PPL,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,181.31 ± 19.81,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,83.17 ± 5.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3301.2,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,251.82 ± 80.72,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,83.59 ± 11.38,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4663.4,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,193.51 ± 36.21,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,91.32 ± 10.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2753.5,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,94.97 ± 12.49,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,38.46 ± 2.37,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4731.9,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,91.68 ± 11.59,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,39.20 ± 4.62,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,6340.9,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,79.07 ± 14.91,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,37.07 ± 2.54,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,7973.7,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.11 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.77 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3256.0,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.09 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.73 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4727.5,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.06 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.73 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2855.0,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.83 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.52 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4785.1,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.83 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.52 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,4-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,6264.6,s,,
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.82 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.51 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 3,7,LLaMA-2-70B,8-CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,8020.5,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,OmniQuant,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,15.12 ± 0.21,PPL,,mean ± SD over seeds | L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-7B,OmniQuant,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,3848,s,,L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-13B,OmniQuant,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,11.82 ± 0.06,PPL,,mean ± SD over seeds | L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-13B,OmniQuant,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,6654,s,,L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-7B,OmniQuant,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,12.21 ± 0.09,PPL,,mean ± SD over seeds | L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-7B,OmniQuant,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,3640,s,,L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-13B,OmniQuant,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,9.95 ± 0.12,PPL,,mean ± SD over seeds | L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-2-13B,OmniQuant,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,6337,s,,L3-8B omitted (>100 PPL per caption)
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,8.83 ± 0.19,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,811,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,6.21 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1445,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.48 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,2131,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.86 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,793,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,6.08 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1317,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.35 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1977,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,8.08 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,954,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.97 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,710,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.30 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1725,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.37 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,918,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.87 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,720,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.17 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,2157,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.96 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,892,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.93 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1420,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.26 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,2050,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.20 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,885,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.82 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1366,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.14 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,QuaRot+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,2068,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.37 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,577,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.95 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,521,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.24 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,878,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.28 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,573,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.89 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,523,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.21 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,829,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.30 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,844,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.90 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,753,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.22 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTAQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1121,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.20 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,800,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.85 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,710,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.19 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+GPTAQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1123,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.26 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,683,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.88 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,574,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.21 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+CoreQ,4,4,4,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,1151,s,,
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,7.16 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-3-8B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,690,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.82 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-7B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,576,s,,
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",perplexity,WikiText-2,perplexity,false,5.15 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 4,7,LLaMA-2-13B,SpinQuant+CoreQ,4,4,16,,"per-channel, symmetric weights, 128 WikiText-2, grouped asymmetric A/KV (§4.2), 5 seeds",efficiency,,wall-clock quantization time,false,995,s,,
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.36 ± 0.24,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.09 ± 0.11,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.03 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.71 ± 0.09,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.48 ± 0.16,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.00, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.39 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.91 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.57 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.51 ± 0.18,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.05 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.93 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.25, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.85 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.94 ± 0.17,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.67 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.83 ± 0.35,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.11 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.02 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.50, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.90 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.80 ± 0.42,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.19 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.14 ± 0.27,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.51 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.25 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=0.75, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.19 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,10.40 ± 0.38,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.90 ± 0.17,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,10.37 ± 0.44,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.09 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.86 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,Fixed α,3,,,,"per-channel, GPTQ-based rounding, α=1.00, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.76 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.41 ± 0.21,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.03 ± 0.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,7.97 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=1, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.61 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=4, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.41 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 6,26,LLaMA-2-7B,CoreQ,3,,,,"per-channel, GPTQ-based rounding, α=αcorr, K=8, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.37 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Xq collection and H = XqXqᵀ,efficiency,,CUDA-event GPU time,false,193.2,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Xq collection and H = XqXqᵀ,efficiency,,share of profiled GPU time,,28.8,%,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Xf collection,efficiency,,CUDA-event GPU time,false,23.1,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Xf collection,efficiency,,share of profiled GPU time,,3.4,%,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,C = XfXqᵀ,efficiency,,CUDA-event GPU time,false,122.1,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,C = XfXqᵀ,efficiency,,share of profiled GPU time,,18.2,%,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,αcorr computation,efficiency,,CUDA-event GPU time,false,7.7,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,αcorr computation,efficiency,,share of profiled GPU time,,1.1,%,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Greedy successive rounding,efficiency,,CUDA-event GPU time,false,324.5,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Greedy successive rounding,efficiency,,share of profiled GPU time,,48.4,%,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Total profiled GPU time,efficiency,,CUDA-event GPU time,false,670.6,s,,
+2602.05902,v3,Table 7,27,LLaMA-2-13B,CoreQ,,,,,Total profiled GPU time,efficiency,,share of profiled GPU time,,100.0,%,,
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,11.09 ± 0.34,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,11.03 ± 1.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,12.13 ± 0.19,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,11.34 ± 0.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,58.17 ± 0.48,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 16 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,59.28 ± 0.61,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,10.37 ± 1.35,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,9.17 ± 0.31,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,10.80 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,10.06 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.10 ± 0.23,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 32 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.96 ± 0.70,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,9.28 ± 0.57,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,9.06 ± 0.65,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,10.26 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,9.82 ± 0.22,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.86 ± 0.64,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 64 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,61.01 ± 0.80,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,8.84 ± 0.23,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",perplexity,WikiText-2,perplexity,false,8.41 ± 0.21,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,10.04 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",perplexity,C4,perplexity,false,9.61 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,GPTAQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.91 ± 0.52,%,,mean ± SD over seeds
+2602.05902,v3,Table 8,27,LLaMA-2-7B,CoreQ,3,,,,"per-channel, 128 C4 × 2048, WOQ, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,61.46 ± 0.50,%,,mean ± SD over seeds
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,16,16,,,diagnostic,,αcorr,,0.218 ± 0.180,,,mean ± SD across 32 layers
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,16,16,,,perplexity,WikiText-2,perplexity,false,5.63,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,16,16,,,perplexity,C4,perplexity,false,7.10,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,16,,,diagnostic,,αcorr,,0.191 ± 0.151,,,mean ± SD across 32 layers
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,16,,,perplexity,WikiText-2,perplexity,false,5.82,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,16,,,perplexity,C4,perplexity,false,7.54,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,4,,,diagnostic,,αcorr,,0.185 ± 0.132,,,mean ± SD across 32 layers
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,4,,,perplexity,WikiText-2,perplexity,false,5.94,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 9,27,LLaMA-2-7B,QuaRot+CoreQ,4,4,4,,,perplexity,C4,perplexity,false,7.69,PPL,,Paired WikiText-2 / C4 cell split by benchmark
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,16.93 ± 0.33,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,18.55 ± 0.45,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,801,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.48 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.92 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1326,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,12.18 ± 0.16,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,16.48 ± 0.20,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,777,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.63 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.64 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2309,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.60 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.46 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3975,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.11 ± 0.47,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,21.10 ± 0.74,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2338,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.84 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.70 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,570,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.17 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.99 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,956,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,7.14 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.09 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,679,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.19 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.33 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,843,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.31 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.57 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1419,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.18 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.11 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,AWQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,838,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.10 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.81 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2334,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.32 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.02 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4147,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.81 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,12.50 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,OmniQuant,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2438,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.78 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,7.58 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-7B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,787,s,,
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.12 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.91 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-2-13B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,1282,s,,
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,6.99 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.74 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 10,28,LLaMA-3-8B,QuaRot+CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,903,s,,
+2602.05902,v3,Table 11,28,DeiT-S,FP16,16,,,,,vision,ImageNet,top-1 accuracy,true,79.9,%,,
+2602.05902,v3,Table 11,28,DeiT-B,FP16,16,,,,,vision,ImageNet,top-1 accuracy,true,81.8,%,,
+2602.05902,v3,Table 11,28,DeiT-S,GPTQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,71.94 ± 0.06,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,GPTQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,13.86 ± 2.09,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,GPTQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,77.60 ± 0.04,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,GPTQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,18.03 ± 0.30,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,GPTAQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,74.09 ± 0.16,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,GPTAQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,15.40 ± 0.70,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,GPTAQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,78.18 ± 0.12,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,GPTAQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,24.85 ± 0.75,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,75.41 ± 0.07,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,14.75 ± 0.06,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,78.55 ± 0.09,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,21.20 ± 0.70,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,4-CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,75.52 ± 0.08,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,4-CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,17.41 ± 0.31,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,4-CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,78.56 ± 0.12,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,4-CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,24.74 ± 1.87,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,8-CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,75.51 ± 0.07,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-S,8-CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,17.62 ± 0.41,s,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,8-CoreQ,4,4,,,"128 ImageNet, 5 seeds",vision,ImageNet,top-1 accuracy,true,78.67 ± 0.10,%,,mean ± SD over seeds
+2602.05902,v3,Table 11,28,DeiT-B,8-CoreQ,4,4,,,"128 ImageNet, 5 seeds",efficiency,,wall-clock quantization time,false,25.18 ± 0.51,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,FP16,16,,,,,perplexity,WikiText-2,perplexity,false,9.73,PPL,,
+2602.05902,v3,Table 12,28,Qwen3-8B,FP16,16,,,,,perplexity,C4,perplexity,false,14.65,PPL,,
+2602.05902,v3,Table 12,28,Qwen3-8B,FP16,16,,,,,downstream,6 commonsense tasks (zero-shot),average accuracy,true,74.15,%,,
+2602.05902,v3,Table 12,28,Phi-3-3.8B,FP16,16,,,,,perplexity,WikiText-2,perplexity,false,6.01,PPL,,
+2602.05902,v3,Table 12,28,Phi-3-3.8B,FP16,16,,,,,perplexity,C4,perplexity,false,9.11,PPL,,
+2602.05902,v3,Table 12,28,Phi-3-3.8B,FP16,16,,,,,downstream,6 commonsense tasks (zero-shot),average accuracy,true,75.41,%,,
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,18.75 ± 0.45,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,19.69 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,54.17 ± 0.51,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,499.2 ± 17.7,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.46 ± 0.50,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,15.80 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,54.48 ± 1.48,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,266.5 ± 7.6,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,17.63 ± 0.59,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,19.08 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,57.07 ± 0.90,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,647.2 ± 19.1,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,12.99 ± 0.28,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,14.21 ± 0.15,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,57.19 ± 0.85,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,335.7 ± 7.7,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,16.18 ± 0.18,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,18.49 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,56.19 ± 0.81,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,375.4 ± 13.4,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.75 ± 0.74,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,16.03 ± 0.48,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,54.49 ± 0.65,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,216.1 ± 2.8,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,15.44 ± 0.23,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,17.51 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,63.58 ± 0.93,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,553.9 ± 12.0,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.86 ± 0.34,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,13.68 ± 0.32,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,60.51 ± 1.30,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,302.1 ± 5.8,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.75 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,15.09 ± 0.11,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.49 ± 0.51,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,494.9 ± 11.0,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.84 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.31 ± 0.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.84 ± 0.48,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,262.7 ± 4.6,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.95 ± 0.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,15.13 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.94 ± 0.42,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,670.4 ± 9.7,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.45 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.97 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,68.74 ± 0.29,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,332.0 ± 4.0,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.41 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,14.65 ± 0.06,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,69.26 ± 0.78,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,419.5 ± 10.9,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,9.07 ± 0.29,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.46 ± 0.25,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.01 ± 0.92,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,231.9 ± 6.3,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,11.50 ± 0.09,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,14.76 ± 0.04,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,70.49 ± 0.93,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Qwen3-8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,566.4 ± 14.8,s,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.40 ± 0.34,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,10.90 ± 0.27,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",downstream,6 commonsense tasks (zero-shot),average accuracy,true,67.95 ± 2.15,%,,mean ± SD over seeds
+2602.05902,v3,Table 12,28,Phi-3-3.8B,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,308.8 ± 10.3,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,3.32,PPL,,
+2602.05902,v3,Table 13,29,LLaMA-2-70B,FP16,16,,,,per-channel,perplexity,C4,perplexity,false,5.52,PPL,,
+2602.05902,v3,Table 13,29,LLaMA-2-70B,FP16,16,,,,per-group,perplexity,WikiText-2,perplexity,false,3.32,PPL,,
+2602.05902,v3,Table 13,29,LLaMA-2-70B,FP16,16,,,,per-group,perplexity,C4,perplexity,false,5.52,PPL,,
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,181.31 ± 19.81,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,83.17 ± 5.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3301.2 ± 73.0,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,12.38 ± 1.42,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.08 ± 0.10,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3271.6 ± 9.5,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,251.82 ± 80.72,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,83.59 ± 11.38,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4663.4 ± 3.0,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,12.28 ± 3.07,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,11.85 ± 2.16,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4846.5 ± 43.9,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,193.51 ± 36.21,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,91.32 ± 10.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2753.5 ± 26.7,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,8.68 ± 0.29,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,9.90 ± 0.22,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2939.7 ± 76.5,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,94.97 ± 12.49,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,38.46 ± 2.37,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4731.9 ± 69.3,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,7.63 ± 0.49,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,8.95 ± 0.32,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,2,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4772.1 ± 89.6,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.11 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.77 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3256.0 ± 0.6,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.00 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,5.95 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,3323.5 ± 22.6,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.09 ± 0.05,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.73 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4727.5 ± 37.1,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.01 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,5.95 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,GPTAQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4731.5 ± 90.9,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,5.06 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.73 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2855.0 ± 137.9,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,3.97 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,5.94 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,LDLQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,2914.3 ± 0.9,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,4.83 ± 0.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,6.52 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,,"per-channel, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4785.1 ± 28.3,s,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,WikiText-2,perplexity,false,3.93 ± 0.01,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",perplexity,C4,perplexity,false,5.90 ± 0.00,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 13,29,LLaMA-2-70B,CoreQ,3,,,128,"per-group, WOQ, symmetric weights, 128 C4 × 2048, 5 seeds",efficiency,,wall-clock quantization time,false,4783.5 ± 96.8,s,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-channel,perplexity,WikiText-2,perplexity,false,6.24,PPL,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-channel,reasoning,MMLU (5-shot),accuracy,true,67.95,,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-channel,reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,75.66,,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-group,perplexity,WikiText-2,perplexity,false,6.24,PPL,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-group,reasoning,MMLU (5-shot),accuracy,true,67.95,,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,FP16,16,,,,per-group,reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,75.66,,,
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,154.03 ± 27.68,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,30.00 ± 3.07,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,0.28 ± 0.48,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,11.06 ± 0.48,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,56.33 ± 0.51,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,36.52 ± 1.38,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,33.79 ± 11.11,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,32.77 ± 2.31,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,2.86 ± 1.73,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,9.95 ± 0.22,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,56.20 ± 1.11,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,42.53 ± 3.21,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,19.89 ± 1.53,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,39.62 ± 1.40,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,4.17 ± 0.92,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,9.72 ± 0.20,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,59.53 ± 0.62,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,45.69 ± 2.25,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,18.75 ± 2.98,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,39.76 ± 2.83,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,8.62 ± 1.89,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,9.32 ± 0.14,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,59.95 ± 0.36,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,3,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,48.14 ± 1.67,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,188.91 ± 112.13,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,60.83 ± 2.28,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,38.19 ± 32.02,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,9.60 ± 1.03,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,65.67 ± 0.64,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,68.56 ± 0.88,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,13.21 ± 3.08,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,62.88 ± 0.34,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,58.98 ± 3.72,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,7.67 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,65.98 ± 0.10,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,GPTAQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,70.08 ± 0.09,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,8.58 ± 0.12,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,64.35 ± 0.33,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,60.50 ± 1.20,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,7.64 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,66.76 ± 0.19,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,LDLQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,69.87 ± 1.92,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,8.22 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,64.22 ± 0.20,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,,"per-channel, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,63.83 ± 0.92,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",perplexity,WikiText-2,perplexity,false,7.58 ± 0.02,PPL,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,MMLU (5-shot),accuracy,true,66.91 ± 0.23,,,mean ± SD over seeds
+2602.05902,v3,Table 14,29,LLaMA-3.1-8B-Instruct,CoreQ,4,,,128,"per-group, WOQ, 128 C4 × 2048, 3 seeds",reasoning,GSM8K-CoT (8-shot),exact-match accuracy,true,70.58 ± 0.80,,,mean ± SD over seeds

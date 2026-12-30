@@ -1,0 +1,785 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy,true,49.13,%,,Table 2 does not specify the scoring protocol. Printed 49.13±0.21
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.21,%,,Table 2 does not specify the scoring protocol. Printed 49.13±0.21
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy,true,7.29,%,,Table 2 does not specify the scoring protocol. Printed 7.29±0.22
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy standard deviation,,0.22,%,,Table 2 does not specify the scoring protocol. Printed 7.29±0.22
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy,true,21.20,%,,Table 2 does not specify the scoring protocol. Printed 21.20±0.30
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy standard deviation,,0.30,%,,Table 2 does not specify the scoring protocol. Printed 21.20±0.30
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score,true,35.59,,,Table 2 does not specify the scoring protocol. Printed 35.59±0.25
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score standard deviation,,0.25,,,Table 2 does not specify the scoring protocol. Printed 35.59±0.25
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score,true,4.91,,,Table 2 does not specify the scoring protocol. Printed 4.91±0.01
+2404.02948,v4,Table 2,7,LLaMA 2-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score standard deviation,,0.01,,,Table 2 does not specify the scoring protocol. Printed 4.91±0.01
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,42.85,%,,Table 2 does not specify the scoring protocol. Printed 42.85±0.12
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.12,%,,Table 2 does not specify the scoring protocol. Printed 42.85±0.12
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,5.50,%,,Table 2 does not specify the scoring protocol. Printed 5.50±0.33
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.33,%,,Table 2 does not specify the scoring protocol. Printed 5.50±0.33
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,18.35,%,,Table 2 does not specify the scoring protocol. Printed 18.35±0.31
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.31,%,,Table 2 does not specify the scoring protocol. Printed 18.35±0.31
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,35.50,,,Table 2 does not specify the scoring protocol. Printed 35.50±0.14
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.14,,,Table 2 does not specify the scoring protocol. Printed 35.50±0.14
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.59,,,Table 2 does not specify the scoring protocol. Printed 4.59±0.07
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.07,,,Table 2 does not specify the scoring protocol. Printed 4.59±0.07
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,43.23,%,,Table 2 does not specify the scoring protocol. Printed 43.23±0.64
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.64,%,,Table 2 does not specify the scoring protocol. Printed 43.23±0.64
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,5.90,%,,Table 2 does not specify the scoring protocol. Printed 5.90±0.16
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.16,%,,Table 2 does not specify the scoring protocol. Printed 5.90±0.16
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,18.21,%,,Table 2 does not specify the scoring protocol. Printed 18.21±0.45
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.45,%,,Table 2 does not specify the scoring protocol. Printed 18.21±0.45
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,35.47,,,Table 2 does not specify the scoring protocol. Printed 35.47±0.37
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.37,,,Table 2 does not specify the scoring protocol. Printed 35.47±0.37
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.56,,,Table 2 does not specify the scoring protocol. Printed 4.56±0.04
+2404.02948,v4,Table 2,7,LLaMA 2-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.04,,,Table 2 does not specify the scoring protocol. Printed 4.56±0.04
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,53.22,%,,Table 2 does not specify the scoring protocol. Printed 53.22±0.55
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.55,%,,Table 2 does not specify the scoring protocol. Printed 53.22±0.55
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,7.47,%,,Table 2 does not specify the scoring protocol. Printed 7.47±0.34
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.34,%,,Table 2 does not specify the scoring protocol. Printed 7.47±0.34
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,21.92,%,,Table 2 does not specify the scoring protocol. Printed 21.92±0.38
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.38,%,,Table 2 does not specify the scoring protocol. Printed 21.92±0.38
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,37.24,,,Table 2 does not specify the scoring protocol. Printed 37.24±0.63
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.63,,,Table 2 does not specify the scoring protocol. Printed 37.24±0.63
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.88,,,Table 2 does not specify the scoring protocol. Printed 4.88±0.03
+2404.02948,v4,Table 2,7,LLaMA 2-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.03,,,Table 2 does not specify the scoring protocol. Printed 4.88±0.03
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy,true,69.91,%,,Table 2 does not specify the scoring protocol. Printed 69.91±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.25,%,,Table 2 does not specify the scoring protocol. Printed 69.91±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy,true,18.64,%,,Table 2 does not specify the scoring protocol. Printed 18.64±0.35
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy standard deviation,,0.35,%,,Table 2 does not specify the scoring protocol. Printed 18.64±0.35
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy,true,45.31,%,,Table 2 does not specify the scoring protocol. Printed 45.31±0.14
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy standard deviation,,0.14,%,,Table 2 does not specify the scoring protocol. Printed 45.31±0.14
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score,true,51.46,,,Table 2 does not specify the scoring protocol. Printed 51.46±0.13
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score standard deviation,,0.13,,,Table 2 does not specify the scoring protocol. Printed 51.46±0.13
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score,true,4.95,,,Table 2 does not specify the scoring protocol. Printed 4.95±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score standard deviation,,0.05,,,Table 2 does not specify the scoring protocol. Printed 4.95±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,69.50,%,,Table 2 does not specify the scoring protocol. Printed 69.50±0.42
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.42,%,,Table 2 does not specify the scoring protocol. Printed 69.50±0.42
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,20.08,%,,Table 2 does not specify the scoring protocol. Printed 20.08±0.20
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.20,%,,Table 2 does not specify the scoring protocol. Printed 20.08±0.20
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,43.78,%,,Table 2 does not specify the scoring protocol. Printed 43.78±0.34
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.34,%,,Table 2 does not specify the scoring protocol. Printed 43.78±0.34
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,58.46,,,Table 2 does not specify the scoring protocol. Printed 58.46±0.37
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.37,,,Table 2 does not specify the scoring protocol. Printed 58.46±0.37
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.90,,,Table 2 does not specify the scoring protocol. Printed 4.90±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.05,,,Table 2 does not specify the scoring protocol. Printed 4.90±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,69.40,%,,Table 2 does not specify the scoring protocol. Printed 69.40±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.25,%,,Table 2 does not specify the scoring protocol. Printed 69.40±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,19.99,%,,Table 2 does not specify the scoring protocol. Printed 19.99±0.44
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.44,%,,Table 2 does not specify the scoring protocol. Printed 19.99±0.44
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,43.74,%,,Table 2 does not specify the scoring protocol. Printed 43.74±0.14
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.14,%,,Table 2 does not specify the scoring protocol. Printed 43.74±0.14
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,58.39,,,Table 2 does not specify the scoring protocol. Printed 58.39±0.02
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.02,,,Table 2 does not specify the scoring protocol. Printed 58.39±0.02
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.93,,,Table 2 does not specify the scoring protocol. Printed 4.93±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.05,,,Table 2 does not specify the scoring protocol. Printed 4.93±0.05
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,73.31,%,,Table 2 does not specify the scoring protocol. Printed 73.31±0.23
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.23,%,,Table 2 does not specify the scoring protocol. Printed 73.31±0.23
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,23.12,%,,Table 2 does not specify the scoring protocol. Printed 23.12±0.52
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.52,%,,Table 2 does not specify the scoring protocol. Printed 23.12±0.52
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,46.88,%,,Table 2 does not specify the scoring protocol. Printed 46.88±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.25,%,,Table 2 does not specify the scoring protocol. Printed 46.88±0.25
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,62.55,,,Table 2 does not specify the scoring protocol. Printed 62.55±0.58
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.58,,,Table 2 does not specify the scoring protocol. Printed 62.55±0.58
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,5.34,,,Table 2 does not specify the scoring protocol. Printed 5.34±0.04
+2404.02948,v4,Table 2,7,Mistral-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.04,,,Table 2 does not specify the scoring protocol. Printed 5.34±0.04
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy,true,72.09,%,,Table 2 does not specify the scoring protocol. Printed 72.09±0.32
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.32,%,,Table 2 does not specify the scoring protocol. Printed 72.09±0.32
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy,true,22.71,%,,Table 2 does not specify the scoring protocol. Printed 22.71±0.34
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"MetaMathQA 100K, 1 epoch, 3 runs, BF16",NLG reasoning,MATH,mean accuracy standard deviation,,0.34,%,,Table 2 does not specify the scoring protocol. Printed 22.71±0.34
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy,true,47.02,%,,Table 2 does not specify the scoring protocol. Printed 47.02±0.27
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,HumanEval,mean accuracy standard deviation,,0.27,%,,Table 2 does not specify the scoring protocol. Printed 47.02±0.27
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score,true,55.67,,,Table 2 does not specify the scoring protocol. Printed 55.67±0.50
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"CodeFeedback 100K, 1 epoch, 3 runs, BF16",NLG code,MBPP,mean score standard deviation,,0.50,,,Table 2 does not specify the scoring protocol. Printed 55.67±0.50
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score,true,5.40,,,Table 2 does not specify the scoring protocol. Printed 5.40±0.12
+2404.02948,v4,Table 2,7,Gemma-7B,Full FT,16,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, BF16",NLG conversation,MT-Bench,mean score standard deviation,,0.12,,,Table 2 does not specify the scoring protocol. Printed 5.40±0.12
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,75.11,%,,Table 2 does not specify the scoring protocol. Printed 75.11±0.64
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.64,%,,Table 2 does not specify the scoring protocol. Printed 75.11±0.64
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,30.41,%,,Table 2 does not specify the scoring protocol. Printed 30.41±0.48
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.48,%,,Table 2 does not specify the scoring protocol. Printed 30.41±0.48
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,53.70,%,,Table 2 does not specify the scoring protocol. Printed 53.70±0.23
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.23,%,,Table 2 does not specify the scoring protocol. Printed 53.70±0.23
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,65.58,,,Table 2 does not specify the scoring protocol. Printed 65.58±0.29
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.29,,,Table 2 does not specify the scoring protocol. Printed 65.58±0.29
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.98,,,Table 2 does not specify the scoring protocol. Printed 4.98±0.02
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(gaussian),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.02,,,Table 2 does not specify the scoring protocol. Printed 4.98±0.02
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,74.53,%,,Table 2 does not specify the scoring protocol. Printed 74.53±0.47
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.47,%,,Table 2 does not specify the scoring protocol. Printed 74.53±0.47
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,29.90,%,,Table 2 does not specify the scoring protocol. Printed 29.90±0.16
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.16,%,,Table 2 does not specify the scoring protocol. Printed 29.90±0.16
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,53.57,%,,Table 2 does not specify the scoring protocol. Printed 53.57±0.27
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.27,%,,Table 2 does not specify the scoring protocol. Printed 53.57±0.27
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,65.25,,,Table 2 does not specify the scoring protocol. Printed 65.25±0.29
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.29,,,Table 2 does not specify the scoring protocol. Printed 65.25±0.29
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,4.97,,,Table 2 does not specify the scoring protocol. Printed 4.97±0.09
+2404.02948,v4,Table 2,7,Gemma-7B,LoRA(kaiming),32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.09,,,Table 2 does not specify the scoring protocol. Printed 4.97±0.09
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy,true,77.78,%,,Table 2 does not specify the scoring protocol. Printed 77.78±0.32
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,GSM8K,mean accuracy standard deviation,,0.32,%,,Table 2 does not specify the scoring protocol. Printed 77.78±0.32
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy,true,31.33,%,,Table 2 does not specify the scoring protocol. Printed 31.33±0.33
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"MetaMathQA 100K, 1 epoch, 3 runs, FP32",NLG reasoning,MATH,mean accuracy standard deviation,,0.33,%,,Table 2 does not specify the scoring protocol. Printed 31.33±0.33
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy,true,54.31,%,,Table 2 does not specify the scoring protocol. Printed 54.31±0.28
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,HumanEval,mean accuracy standard deviation,,0.28,%,,Table 2 does not specify the scoring protocol. Printed 54.31±0.28
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score,true,66.17,,,Table 2 does not specify the scoring protocol. Printed 66.17±0.43
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"CodeFeedback 100K, 1 epoch, 3 runs, FP32",NLG code,MBPP,mean score standard deviation,,0.43,,,Table 2 does not specify the scoring protocol. Printed 66.17±0.43
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score,true,5.64,,,Table 2 does not specify the scoring protocol. Printed 5.64±0.10
+2404.02948,v4,Table 2,7,Gemma-7B,PiSSA,32,,,,"WizardLM-Evol-Instruct 100K, 1 epoch, 3 runs, FP32",NLG conversation,MT-Bench,mean score standard deviation,,0.10,,,Table 2 does not specify the scoring protocol. Printed 5.64±0.10
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,184,M,"AdaLoRA [59], arXiv:2303.10512",Printed 184M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,89.90,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE SST2,accuracy,true,95.63,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE MRPC,accuracy,true,89.46,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE CoLA,Matthews correlation,true,69.19,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE QNLI,accuracy,true,94.03,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE QQP,accuracy,true,92.40,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE RTE,accuracy,true,83.75,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE STSB,Pearson correlation,true,91.60,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,Full FT,,,,,"GLUE, 5 runs, 184M params",NLU,GLUE ALL,average,true,88.25,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,0.1,M,"AdaLoRA [59], arXiv:2303.10512",Printed 0.1M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,89.37,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE SST2,accuracy,true,94.84,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE MRPC,accuracy,true,87.75,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE CoLA,Matthews correlation,true,66.96,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE QNLI,accuracy,true,92.24,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE QQP,accuracy,true,88.41,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE RTE,accuracy,true,78.70,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE STSB,Pearson correlation,true,91.35,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,BitFit,,,,,"GLUE, 5 runs, 0.1M params",NLU,GLUE ALL,average,true,86.20,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,1.22,M,"AdaLoRA [59], arXiv:2303.10512",Printed 1.22M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.13,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE SST2,accuracy,true,95.53,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE MRPC,accuracy,true,89.95,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE CoLA,Matthews correlation,true,68.64,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE QNLI,accuracy,true,94.11,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE QQP,accuracy,true,91.91,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE RTE,accuracy,true,84.48,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE STSB,Pearson correlation,true,91.48,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,HAdapter,,,,,"GLUE, 5 runs, 1.22M params",NLU,GLUE ALL,average,true,88.28,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,1.18,M,"AdaLoRA [59], arXiv:2303.10512",Printed 1.18M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.33,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE SST2,accuracy,true,95.61,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE MRPC,accuracy,true,89.46,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE CoLA,Matthews correlation,true,68.77,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE QNLI,accuracy,true,94.29,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE QQP,accuracy,true,92.04,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE RTE,accuracy,true,85.20,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE STSB,Pearson correlation,true,91.54,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PAdapter,,,,,"GLUE, 5 runs, 1.18M params",NLU,GLUE ALL,average,true,88.41,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,1.33,M,"AdaLoRA [59], arXiv:2303.10512",Printed 1.33M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.65,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE SST2,accuracy,true,94.95,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE MRPC,accuracy,true,89.95,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE CoLA,Matthews correlation,true,69.82,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE QNLI,accuracy,true,93.87,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE QQP,accuracy,true,91.99,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE RTE,accuracy,true,85.20,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE STSB,Pearson correlation,true,91.60,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAG,,,,,"GLUE, 5 runs, 1.33M params",NLU,GLUE ALL,average,true,88.50,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs",efficiency,GLUE,trainable parameters,false,1.33,M,,Printed 1.33M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=10, BS=32, LR=3e-4, alpha=8",NLU,GLUE MNLI,matched and mismatched accuracy,true,89.96,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=10, BS=32, LR=1e-4, alpha=8",NLU,GLUE SST2,accuracy,true,95.64,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=10, BS=32, LR=4e-4, alpha=8",NLU,GLUE MRPC,accuracy,true,90.28,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=30, BS=32, LR=4e-4, alpha=8",NLU,GLUE CoLA,Matthews correlation,true,70.69,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=25, BS=32, LR=3e-4, alpha=8",NLU,GLUE QNLI,accuracy,true,93.84,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=10, BS=16, LR=3e-4, alpha=8",NLU,GLUE QQP,accuracy,true,92.03,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=50, BS=32, LR=4e-4, alpha=8",NLU,GLUE RTE,accuracy,true,84.84,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params, epochs=30, BS=16, LR=4e-4, alpha=8",NLU,GLUE STSB,Pearson correlation,true,91.68,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,LoRAK,,,,,"GLUE, 3 runs, 1.33M params",NLU,GLUE ALL,average,true,88.62,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs",efficiency,GLUE,trainable parameters,false,1.27,M,,Printed 1.27M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=10, BS=32, LR=2e-4, alpha=16",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.29,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=10, BS=16, LR=4e-4, alpha=16",NLU,GLUE SST2,accuracy,true,95.79,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=10, BS=32, LR=4e-4, alpha=16",NLU,GLUE MRPC,accuracy,true,90.93,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=20, BS=8, LR=1e-4, alpha=6",NLU,GLUE CoLA,Matthews correlation,true,70.85,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=10, BS=16, LR=2e-4, alpha=16",NLU,GLUE QNLI,accuracy,true,94.10,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=10, BS=16, LR=1e-4, alpha=6",NLU,GLUE QQP,accuracy,true,92.07,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=50, BS=8, LR=2e-4, alpha=6",NLU,GLUE RTE,accuracy,true,86.04,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params, epochs=20, BS=16, LR=3e-4, alpha=6",NLU,GLUE STSB,Pearson correlation,true,91.79,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,DoRA,,,,,"GLUE, 3 runs, 1.27M params",NLU,GLUE ALL,average,true,88.98,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs",efficiency,GLUE,trainable parameters,false,1.27,M,"AdaLoRA [59], arXiv:2303.10512",Printed 1.27M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.76,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE SST2,accuracy,true,96.10,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE MRPC,accuracy,true,90.69,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE CoLA,Matthews correlation,true,71.45,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE QNLI,accuracy,true,94.55,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE QQP,accuracy,true,92.23,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE RTE,accuracy,true,88.09,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE STSB,Pearson correlation,true,91.84,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,AdaLoRA,,,,,"GLUE, 5 runs, 1.27M params",NLU,GLUE ALL,average,true,89.46,,"AdaLoRA [59], arXiv:2303.10512","LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8",efficiency,GLUE,trainable parameters,false,1.33,M,,Printed 1.33M
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=5, BS=16, LR=5e-4, alpha=8",NLU,GLUE MNLI,matched and mismatched accuracy,true,90.37,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=20, BS=16, LR=3e-5, alpha=8",NLU,GLUE SST2,accuracy,true,96.22,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=20, BS=32, LR=2e-4, alpha=8",NLU,GLUE MRPC,accuracy,true,91.50,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=20, BS=16, LR=1e-4, alpha=8",NLU,GLUE CoLA,Matthews correlation,true,73.12,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=10, BS=32, LR=1e-4, alpha=16",NLU,GLUE QNLI,accuracy,true,94.43,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=10, BS=16, LR=1e-4, alpha=8",NLU,GLUE QQP,accuracy,true,92.33,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=50, BS=16, LR=1e-4, alpha=8",NLU,GLUE RTE,accuracy,true,88.69,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params, epochs=20, BS=8, LR=3e-4, alpha=8",NLU,GLUE STSB,Pearson correlation,true,92.00,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 3,7,DeBERTa-v3-base,PiSSA,,,,,"GLUE, 3 runs, rank=8, 1.33M params",NLU,GLUE ALL,average,true,89.83,,,"LoRAG = Gaussian, LoRAK = Kaiming. Table scale."
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,16.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,16.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,15.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,16.0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,12.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,12.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,12.3,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,14.6,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,27.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,27.2,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,18.6,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,15.8,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,13.6,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,13.6,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,19.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,16.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,29.8,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,28.8,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,16.1,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,11.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,11.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,11.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,18.1,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,26.3,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,41.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,32.3,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,20.1,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,14.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,12.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,12.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,22.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,6.1,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,17.8,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,17.0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,6.0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,4.3,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,4.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,4.2,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,8.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,15.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,34.2,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.9,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,7.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,6.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,5.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,4.7,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,13.4,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,23.2,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,49.0,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,30.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,12.5,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,10.1,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,8.8,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,8.2,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 4,8,LLaMA 3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,20.3,%,,PiSSA denotes QPiSSA. T per Appendix E. Repeated in Table 8.
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,Vanilla,reasoning,GSM8K,accuracy,true,71.01,%,,PiSSA + AdaLoRA omits rank masking. Printed 71.01±0.199
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,Vanilla,reasoning,GSM8K,accuracy ± term (unspecified),,0.199,%,,PiSSA + AdaLoRA omits rank masking. Printed 71.01±0.199
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,Vanilla,reasoning,GSM8K,accuracy,true,76.75,%,,PiSSA + AdaLoRA omits rank masking. Printed 76.75±0.036
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,Vanilla,reasoning,GSM8K,accuracy ± term (unspecified),,0.036,%,,PiSSA + AdaLoRA omits rank masking. Printed 76.75±0.036
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,DoRA combination,reasoning,GSM8K,accuracy,true,72.38,%,,PiSSA + AdaLoRA omits rank masking. Printed 72.38±0.189
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,DoRA combination,reasoning,GSM8K,accuracy ± term (unspecified),,0.189,%,,PiSSA + AdaLoRA omits rank masking. Printed 72.38±0.189
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,DoRA combination,reasoning,GSM8K,accuracy,true,77.51,%,,PiSSA + AdaLoRA omits rank masking. Printed 77.51±0.257
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,DoRA combination,reasoning,GSM8K,accuracy ± term (unspecified),,0.257,%,,PiSSA + AdaLoRA omits rank masking. Printed 77.51±0.257
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,AdaLoRA combination,reasoning,GSM8K,accuracy,true,72.31,%,,PiSSA + AdaLoRA omits rank masking. Printed 72.31±0.202
+2404.02948,v4,Table 5,16,LLaMA-3-8B,LoRA,32,,,,AdaLoRA combination,reasoning,GSM8K,accuracy ± term (unspecified),,0.202,%,,PiSSA + AdaLoRA omits rank masking. Printed 72.31±0.202
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,AdaLoRA combination,reasoning,GSM8K,accuracy,true,78.59,%,,PiSSA + AdaLoRA omits rank masking. Printed 78.59±0.199
+2404.02948,v4,Table 5,16,LLaMA-3-8B,PiSSA,32,,,,AdaLoRA combination,reasoning,GSM8K,accuracy ± term (unspecified),,0.199,%,,PiSSA + AdaLoRA omits rank masking. Printed 78.59±0.199
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=1",efficiency,,initialization time,false,5.05,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=1",efficiency,,initialization time,false,8.75,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=1",efficiency,,initialization time,false,5.07,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=1",efficiency,,initialization time,false,8.42,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=1",efficiency,,initialization time,false,5.55,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=1",efficiency,,initialization time,false,8.47,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=1",efficiency,,initialization time,false,6.80,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=1",efficiency,,initialization time,false,11.89,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=2",efficiency,,initialization time,false,4.38,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=2",efficiency,,initialization time,false,4.71,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=2",efficiency,,initialization time,false,4.79,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=2",efficiency,,initialization time,false,4.84,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=2",efficiency,,initialization time,false,5.06,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=2",efficiency,,initialization time,false,5.79,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=2",efficiency,,initialization time,false,7.70,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=2",efficiency,,initialization time,false,16.75,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=4",efficiency,,initialization time,false,5.16,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=4",efficiency,,initialization time,false,4.73,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=4",efficiency,,initialization time,false,5.09,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=4",efficiency,,initialization time,false,5.16,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=4",efficiency,,initialization time,false,5.60,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=4",efficiency,,initialization time,false,7.01,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=4",efficiency,,initialization time,false,7.90,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=4",efficiency,,initialization time,false,11.41,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=8",efficiency,,initialization time,false,4.72,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=8",efficiency,,initialization time,false,5.11,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=8",efficiency,,initialization time,false,5.14,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=8",efficiency,,initialization time,false,5.40,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=8",efficiency,,initialization time,false,5.94,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=8",efficiency,,initialization time,false,7.80,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=8",efficiency,,initialization time,false,10.09,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=8",efficiency,,initialization time,false,14.81,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=16",efficiency,,initialization time,false,6.24,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=16",efficiency,,initialization time,false,6.57,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=16",efficiency,,initialization time,false,6.80,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=16",efficiency,,initialization time,false,7.04,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=16",efficiency,,initialization time,false,7.66,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=16",efficiency,,initialization time,false,9.99,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=16",efficiency,,initialization time,false,14.59,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=16",efficiency,,initialization time,false,22.67,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=1, niter=∞",efficiency,,initialization time,false,434.92,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=2, niter=∞",efficiency,,initialization time,false,434.15,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=4, niter=∞",efficiency,,initialization time,false,434.30,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=8, niter=∞",efficiency,,initialization time,false,435.42,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=16, niter=∞",efficiency,,initialization time,false,435.25,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=32, niter=∞",efficiency,,initialization time,false,437.22,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=64, niter=∞",efficiency,,initialization time,false,434.48,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=128, niter=∞",efficiency,,initialization time,false,435.84,s,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=1",approximation,self-attention,initialization error,false,1.30E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=1",approximation,self-attention,initialization error,false,1.33E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=1",approximation,self-attention,initialization error,false,1.55E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=1",approximation,self-attention,initialization error,false,1.9E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=1",approximation,self-attention,initialization error,false,1.98E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=1",approximation,self-attention,initialization error,false,1.97E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=1",approximation,self-attention,initialization error,false,2.00E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=1",approximation,self-attention,initialization error,false,1.93E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=2",approximation,self-attention,initialization error,false,5.84E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=2",approximation,self-attention,initialization error,false,1.25E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=2",approximation,self-attention,initialization error,false,1.45E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=2",approximation,self-attention,initialization error,false,1.43E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=2",approximation,self-attention,initialization error,false,1.48E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=2",approximation,self-attention,initialization error,false,1.55E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=2",approximation,self-attention,initialization error,false,1.48E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=2",approximation,self-attention,initialization error,false,1.33E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=4",approximation,self-attention,initialization error,false,6.01E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=4",approximation,self-attention,initialization error,false,8.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=4",approximation,self-attention,initialization error,false,6.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=4",approximation,self-attention,initialization error,false,1.10E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=4",approximation,self-attention,initialization error,false,1.05E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=4",approximation,self-attention,initialization error,false,1.03E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=4",approximation,self-attention,initialization error,false,1.08E-3,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=4",approximation,self-attention,initialization error,false,9.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=8",approximation,self-attention,initialization error,false,1.26E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=8",approximation,self-attention,initialization error,false,2.34E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=8",approximation,self-attention,initialization error,false,5.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=8",approximation,self-attention,initialization error,false,7.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=8",approximation,self-attention,initialization error,false,5.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=8",approximation,self-attention,initialization error,false,8.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=8",approximation,self-attention,initialization error,false,8.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=8",approximation,self-attention,initialization error,false,7.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=16",approximation,self-attention,initialization error,false,7.93E-5,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=16",approximation,self-attention,initialization error,false,2.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=16",approximation,self-attention,initialization error,false,1.28E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=16",approximation,self-attention,initialization error,false,6.50E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=16",approximation,self-attention,initialization error,false,4.25E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=16",approximation,self-attention,initialization error,false,6.50E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=16",approximation,self-attention,initialization error,false,6.00E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=16",approximation,self-attention,initialization error,false,4.75E-4,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=1",training,,final training loss,false,0.3629,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=1",training,,final training loss,false,0.3420,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=1",training,,final training loss,false,0.3237,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=1",training,,final training loss,false,0.3044,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=1",training,,final training loss,false,0.2855,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=1",training,,final training loss,false,0.2657,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=1",training,,final training loss,false,0.2468,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=1",training,,final training loss,false,0.2301,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=2",training,,final training loss,false,0.3467,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=2",training,,final training loss,false,0.3337,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=2",training,,final training loss,false,0.3172,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=2",training,,final training loss,false,0.2984,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=2",training,,final training loss,false,0.2795,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=2",training,,final training loss,false,0.2610,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=2",training,,final training loss,false,0.2435,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=2",training,,final training loss,false,0.2282,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=4",training,,final training loss,false,0.3445,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=4",training,,final training loss,false,0.3294,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=4",training,,final training loss,false,0.3134,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=4",training,,final training loss,false,0.2958,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=4",training,,final training loss,false,0.2761,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=4",training,,final training loss,false,0.2581,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=4",training,,final training loss,false,0.2414,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=4",training,,final training loss,false,0.2271,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=8",training,,final training loss,false,0.3425,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=8",training,,final training loss,false,0.3279,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=8",training,,final training loss,false,0.3122,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=8",training,,final training loss,false,0.2950,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=8",training,,final training loss,false,0.2753,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=8",training,,final training loss,false,0.2571,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=8",training,,final training loss,false,0.2406,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=8",training,,final training loss,false,0.2267,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=1, niter=16",training,,final training loss,false,0.3413,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=2, niter=16",training,,final training loss,false,0.3275,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=4, niter=16",training,,final training loss,false,0.3116,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=8, niter=16",training,,final training loss,false,0.2946,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=16, niter=16",training,,final training loss,false,0.2762,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=32, niter=16",training,,final training loss,false,0.2565,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=64, niter=16",training,,final training loss,false,0.2405,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA Fast SVD,,,,,"rank=128, niter=16",training,,final training loss,false,0.2266,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=1, niter=∞",training,,final training loss,false,0.3412,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=2, niter=∞",training,,final training loss,false,0.3269,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=4, niter=∞",training,,final training loss,false,0.3116,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=8, niter=∞",training,,final training loss,false,0.2945,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=16, niter=∞",training,,final training loss,false,0.2762,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=32, niter=∞",training,,final training loss,false,0.2564,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=64, niter=∞",training,,final training loss,false,0.2403,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 6,17,,PiSSA SVD,,,,,"rank=128, niter=∞",training,,final training loss,false,0.2264,,,Appendix B does not name model or dataset.
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",training,MetaMathQA,training loss,false,0.1532,,,
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",training,MetaMathQA,training loss,false,0.1316,,,
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,GSM8K,accuracy,true,63.15,%,,
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,GSM8K,accuracy,true,68.31,%,,
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,MATH,accuracy,true,13.14,%,,
+2404.02948,v4,Table 7,18,LLaMA-2-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,MATH,accuracy,true,20.38,%,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",training,MetaMathQA,training loss,false,0.1145,,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",training,MetaMathQA,training loss,false,0.1306,,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,GSM8K,accuracy,true,73.09,%,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,GSM8K,accuracy,true,65.88,%,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,MATH,accuracy,true,26.44,%,,
+2404.02948,v4,Table 7,18,Mistral-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,MATH,accuracy,true,23.66,%,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",training,MetaMathQA,training loss,false,0.1331,,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",training,MetaMathQA,training loss,false,0.1382,,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,GSM8K,accuracy,true,75.21,%,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,GSM8K,accuracy,true,75.97,%,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,MATH,accuracy,true,29.18,%,,
+2404.02948,v4,Table 7,18,Gemma-7B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,MATH,accuracy,true,28.64,%,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",training,MetaMathQA,training loss,false,0.1271,,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",training,MetaMathQA,training loss,false,0.1317,,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,GSM8K,accuracy,true,81.96,%,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,GSM8K,accuracy,true,75.44,%,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,16,,,,"MetaMathQA-395K, 3 epochs, BF16",reasoning,MATH,accuracy,true,33.16,%,,
+2404.02948,v4,Table 7,18,LLaMA-3-8B,Full FT,32,,,,"MetaMathQA-395K, 3 epochs, FP32",reasoning,MATH,accuracy,true,28.72,%,,
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,8.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,8.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,7.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,7.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,5.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,5.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,5.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,6.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,19.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,18.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,8.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,8.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,8.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,5.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,6.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,10.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,16.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,16.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,15.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,16.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,12.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,12.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,12.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,14.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,27.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,27.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,18.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,15.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,13.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,13.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-2-7B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,19.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,4.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,11.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,9.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,3.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,2.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,2.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,2.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,5.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,11.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,16.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,8.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,6.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,4.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,2.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,3.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,7.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,10.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,18.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,9.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,7.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,7.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,7.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,11.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,17.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,27.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,19.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,12.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,8.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,7.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,7.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,14.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,8.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,20.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,7.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,5.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,4.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,4.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,10.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,17.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,26.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,10.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,10.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,7.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,5.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,5.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,11.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,16.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,29.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,28.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,16.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,11.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,11.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,11.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,loftQ,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,18.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,26.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,41.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,32.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,20.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,14.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,12.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,12.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-8B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,22.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,QLoRA,4,,,,"NF4, FP32 adapter",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,2.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,11.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,9.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,1.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,1.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,1.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,1.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,4.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,12.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,25.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,9.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,4.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,4.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,3.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,2.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,8.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,6.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,17.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,17.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,6.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,4.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,4.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,4.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,LoftQ,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,8.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,15.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,34.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,18.9,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,7.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,6.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,5.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,4.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=64, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,13.4,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,17.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,36.6,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,15.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,6.7,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,5.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,4.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,3.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=1",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,13.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Q,initial nuclear norm error reduction vs direct NF4,true,23.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,K,initial nuclear norm error reduction vs direct NF4,true,49.0,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,V,initial nuclear norm error reduction vs direct NF4,true,30.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,O,initial nuclear norm error reduction vs direct NF4,true,12.5,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Gate,initial nuclear norm error reduction vs direct NF4,true,10.1,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Up,initial nuclear norm error reduction vs direct NF4,true,8.8,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,Down,initial nuclear norm error reduction vs direct NF4,true,8.2,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 8,19,LLaMA-3-70B,PiSSA,4,,,,"NF4, FP32 adapter, rank=128, T=5",quantization error,AVG,initial nuclear norm error reduction vs direct NF4,true,20.3,%,,PiSSA denotes QPiSSA. T is alternating iterations.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,NF4,quantization error,,nuclear norm,false,324.8,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,NF4,quantization error,,nuclear norm,false,265.8,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,NF4,reasoning,GSM8K,accuracy,true,70.79,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 70.79±0.42
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,NF4,reasoning,GSM8K,accuracy ± term (unspecified),,0.42,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 70.79±0.42
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,NF4,reasoning,GSM8K,accuracy,true,73.76,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 73.76±0.20
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,NF4,reasoning,GSM8K,accuracy ± term (unspecified),,0.20,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 73.76±0.20
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,8,,,,INT8,quantization error,,nuclear norm,false,34.47,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,8,,,,INT8,quantization error,,nuclear norm,false,28.21,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,8,,,,INT8,reasoning,GSM8K,accuracy,true,71.68,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 71.68±0.14
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,8,,,,INT8,reasoning,GSM8K,accuracy ± term (unspecified),,0.14,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 71.68±0.14
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,8,,,,INT8,reasoning,GSM8K,accuracy,true,76.54,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 76.54±0.32
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,8,,,,INT8,reasoning,GSM8K,accuracy ± term (unspecified),,0.32,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 76.54±0.32
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,GPTQ on C4,perplexity,WikiText-2,perplexity,false,20.79,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,GPTQ on C4,perplexity,WikiText-2,perplexity,false,6.23,,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption.
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,GPTQ on C4,reasoning,GSM8K,accuracy,true,70.18,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 70.18±0.42
+2404.02948,v4,Table 9,22,LLaMA-3-8B,QLoRA,4,,,,GPTQ on C4,reasoning,GSM8K,accuracy ± term (unspecified),,0.42,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 70.18±0.42
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,GPTQ on C4,reasoning,GSM8K,accuracy,true,74.58,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 74.58±0.22
+2404.02948,v4,Table 9,22,LLaMA-3-8B,PiSSA,4,,,,GPTQ on C4,reasoning,GSM8K,accuracy ± term (unspecified),,0.22,%,,PiSSA denotes QPiSSA. GPTQ evaluation dataset follows caption. Printed 74.58±0.22
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MNLI,epochs,,5,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MNLI,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MNLI,learning rate,,5e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MNLI,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,learning rate,,2e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,alpha,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,learning rate,,3e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MNLI,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,SST-2,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,SST-2,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,SST-2,learning rate,,3e-5,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,SST-2,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,alpha,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,SST-2,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MRPC,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MRPC,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MRPC,learning rate,,2e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,MRPC,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,alpha,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,MRPC,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,CoLA,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,CoLA,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,CoLA,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,CoLA,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,batch size,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,alpha,,6,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,epochs,,30,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,CoLA,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QNLI,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QNLI,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QNLI,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QNLI,alpha,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,learning rate,,2e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,alpha,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,epochs,,25,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,learning rate,,3e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QNLI,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QQP,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QQP,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QQP,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,QQP,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QQP,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QQP,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QQP,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,QQP,alpha,,6,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QQP,epochs,,10,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QQP,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QQP,learning rate,,3e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,QQP,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,RTE,epochs,,50,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,RTE,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,RTE,learning rate,,1e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,RTE,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,RTE,epochs,,50,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,RTE,batch size,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,RTE,learning rate,,2e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,RTE,alpha,,6,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,RTE,epochs,,50,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,RTE,batch size,,32,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,RTE,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,RTE,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,STS-B,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,STS-B,batch size,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,STS-B,learning rate,,3e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,PiSSA,,,,,"GLUE, AdamW linear, rank=8",hyperparameter,STS-B,alpha,,8,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,epochs,,20,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,learning rate,,3e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,DoRA,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,alpha,,6,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,epochs,,30,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,batch size,,16,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,learning rate,,4e-4,,,
+2404.02948,v4,Table 10,27,DeBERTa-v3-base,LoRAK,,,,,"GLUE, AdamW linear",hyperparameter,STS-B,alpha,,8,,,
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,0,,,"Printed [0,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,1,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,1,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,1,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,1,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 1,,0,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_A coordinate 2,,1,,,"Printed [0,1]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,-0.99,,,"Printed [-0.99, 0.12]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0.12,,,"Printed [-0.99, 0.12]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,0.95,,,"Printed [0.95, 0.31]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0.31,,,"Printed [0.95, 0.31]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,0.46,,,"Printed [0.46, -0.89]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,-0.89,,,"Printed [0.46, -0.89]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,0.24,,,"Printed [0.24, 0.97]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0.97,,,"Printed [0.24, 0.97]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,0.04,,,"Printed [0.04, -0.99]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,LoRA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,-0.99,,,"Printed [0.04, -0.99]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,1,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=0, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,1,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=1, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,1,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=2, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,1,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=3, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 1,,1,,,"Printed [1,0]"
+2404.02948,v4,Table 11,28,LLaMA-3-8B,PiSSA,,,,,"seed=4, fixed batch of 128, reduced to 2D",gradient analysis,MetaMath,grad_B coordinate 2,,0,,,"Printed [1,0]"

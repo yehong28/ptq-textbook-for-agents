@@ -1,0 +1,969 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,81.10,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.18,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,7.94,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,0.83,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,83.61,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,0.86,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,38.62,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE increase,,3.13,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,61.30,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,1.53,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,34.3,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,1.29,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,32.60,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,0.40,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,45.24,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,2.08,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,80.83,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.65,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,45.24,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.4,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,78.89,%,,
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.27,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,Mistral-7B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,4.78,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.08,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,75.25,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,4.29,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,9.99,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.72,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,75.05,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,2.51,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,38.78,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,7.66,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,56.94,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,3.23,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,37.8,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,4.07,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,34.0,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,4.2,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,44.56,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,3.13,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,78.67,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,2.01,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,44.94,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.58,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,76.77,%,,
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,2.05,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,LLaMA-7B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,4.97,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.24,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,47.35,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.56,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,29.13,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.13,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,55.14,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,6.94,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,26.91,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,2.85,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,31.58,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.47,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,64.81,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE decrease,,0.49,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,17.2,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,0.6,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,61.16,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,1.61,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,64.09,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,1.14,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,40.98,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE increase,,0.32,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,61.22,%,,
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,1.39,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-560M,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.13,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.03,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,51.47,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,2.27,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,25.07,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,2.17,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,59.08,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. increase,,0.74,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,32.8,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE increase,,2.65,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,34.44,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.87,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,58.51,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.85,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,20.0,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,2.2,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,58.88,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,0.74,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,67.14,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.98,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,42.27,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.68,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,62.54,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,1.52,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.77,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.15,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,56.31,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.81,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,21.99,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,0.35,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,61.77,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,0.12,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,38.29,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,0.06,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,37.54,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.82,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,55.67,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.51,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,21.40,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,1.60,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,56.64,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,0.97,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,68.77,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.76,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,41.4,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.49,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,64.66,%,,
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.53,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.65,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.08,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,5947,%,,Printed as 5947. Likely missing decimal.
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,2.27,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,19.68,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.31,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,61.62,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. increase,,0.09,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,34.67,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,0.86,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,41.39,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.91,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,52.33,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.82,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,21.6,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,0.40,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,56.32,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE decrease,,0.15,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,70.84,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.82,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,42.12,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.25,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,66.78,%,,
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.53,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-3B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.76,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.2,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,65.03,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.56,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,15.57,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.06,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,62.81,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. increase,,0.19,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,32.28,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE increase,,0.19,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,46.49,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,1.11,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,48.54,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,1.07,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,25.20,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,0.80,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,53.23,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,0.01,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,72.63,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. increase,,0.28,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,42.52,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.24,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,70.55,%,,
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.33,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.53,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.1,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,43.56,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.05,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,32.76,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,0.62,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,55.44,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,2.72,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,30.13,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,3.48,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,29.18,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.59,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,62.84,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.48,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,16.6,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. increase,,0.20,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,61.19,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,0.45,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,62.00,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.81,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,41.51,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE increase,,0.11,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,58.84,%,,
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,1.0,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-125M,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.9,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.12,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,44.20,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. increase,,0.08,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,31.21,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.79,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,57.65,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,3.46,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,29.62,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,4.4,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,32.02,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.18,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,60.09,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.30,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,17.60,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,1.40,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,61.92,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE decrease,,0.19,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,64.47,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.92,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,41.58,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE increase,,0.19,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,62.48,%,,
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,1.79,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-350M,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.97,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.35,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,56.99,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,0.85,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,20.85,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,0.85,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,57.67,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,2.73,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,26.42,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE increase,,0.01,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,41.56,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,1.00,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,52.7,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.16,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,23.4,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,1.40,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,55.04,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,3.32,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,71.71,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.76,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,41.49,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE increase,,0.34,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,70.28,%,,
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,1.58,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-1.3B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.6,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.23,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,60.77,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,1.64,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,17.63,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE increase,,1.56,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,60.24,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,5.05,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,25.86,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE increase,,0.01,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,45.86,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.51,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,48.93,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE decrease,,0.15,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,25.0,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,2.20,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,52.6,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,2.76,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,73.78,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.98,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,41.87,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE increase,,0.39,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,70.42,%,,
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. increase,,0.13,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-2.7B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.83,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.06,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,65.57,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. decrease,,0.08,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,15.58,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE decrease,,0.18,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,66.05,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,0.83,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,28.05,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,1.72,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,50.51,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.65,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,45.25,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.01,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,27.6,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,1.20,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,50.99,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE increase,,1.44,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,76.28,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. decrease,,0.22,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,43.72,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.65,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,73.6,%,,
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.19,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-6.7B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.62,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE decrease,,0.17,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,ARC Easy,Acc.,true,67.13,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,ARC Easy,Acc. increase,,0.38,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,ARC Easy,CE,false,14.21,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,ARC Easy,CE decrease,,0.69,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,BoolQ,Acc.,true,65.93,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,BoolQ,Acc. decrease,,0.09,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,BoolQ,CE,false,29.47,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,BoolQ,CE decrease,,0.52,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,HellaSwag,Acc.,true,52.43,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,HellaSwag,Acc. decrease,,0.59,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,HellaSwag,CE,false,43.03,%,,Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,HellaSwag,CE increase,,0.47,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. Table 1 caption conflicts with Appendix C and notebook on task categories.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,OpenBookQA,Acc.,true,27.2,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,OpenBookQA,Acc. decrease,,0.05,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,OpenBookQA,CE,false,52.33,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,OpenBookQA,CE decrease,,0.23,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,PIQA,Acc.,true,75.84,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,PIQA,Acc. increase,,0.11,percentage points,,↑ increase after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,PIQA,CE,false,43.87,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,PIQA,CE decrease,,0.43,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,downstream accuracy,XStory-EN,Acc.,true,76.04,%,,
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",downstream accuracy,XStory-EN,Acc. decrease,,0.07,percentage points,,↓ decrease after GPTQ. Value is the printed magnitude.
+2405.00632,v1,Table 1,2,OPT-13B,Full precision,,,,,zero-shot,calibration,XStory-EN,CE,false,5.15,%,,See record on XStory target parsing.
+2405.00632,v1,Table 1,2,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",calibration,XStory-EN,CE increase,,0.21,percentage points,,↑ increase after GPTQ. Value is the printed magnitude. See record on XStory target parsing.
+2405.00632,v1,Table 2,3,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.26,%,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.64,%,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,46.24,%,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.87,entropy × 100,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.3,%,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.62,%,,
+2405.00632,v1,Table 2,3,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,45.23,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 2,3,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.89,entropy × 100,,
+2405.00632,v1,Table 2,3,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.51,%,,
+2405.00632,v1,Table 2,3,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.57,%,,
+2405.00632,v1,Table 2,3,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,50.37,%,,
+2405.00632,v1,Table 2,3,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.12,entropy × 100,,
+2405.00632,v1,Table 2,3,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.5,%,,
+2405.00632,v1,Table 2,3,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.55,%,,
+2405.00632,v1,Table 2,3,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,49.78,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 2,3,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.22,entropy × 100,,
+2405.00632,v1,Table 2,3,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.85,%,,
+2405.00632,v1,Table 2,3,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.02,%,,
+2405.00632,v1,Table 2,3,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,61.14,%,,
+2405.00632,v1,Table 2,3,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,10.96,entropy × 100,,
+2405.00632,v1,Table 2,3,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.89,%,,
+2405.00632,v1,Table 2,3,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.13,%,,
+2405.00632,v1,Table 2,3,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,59.73,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 2,3,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,10.87,entropy × 100,,
+2405.00632,v1,Table 2,3,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.8,%,,
+2405.00632,v1,Table 2,3,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.34,%,,
+2405.00632,v1,Table 2,3,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,56.83,%,,
+2405.00632,v1,Table 2,3,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,11.37,entropy × 100,,
+2405.00632,v1,Table 2,3,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.48,%,,
+2405.00632,v1,Table 2,3,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.13,%,,
+2405.00632,v1,Table 2,3,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,53.69,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 2,3,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.21,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,88.45,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,75.44,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,76.21,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,64.8,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.85,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.02,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,79.2,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.93,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,94.78,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.39,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,95.23,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,95.57,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,88.15,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,75.61,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,76.75,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,65.56,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.89,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.13,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,79.01,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,79.07,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,94.67,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,88.8,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,95.26,%,,
+2405.00632,v1,Table 4,10,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,95.72,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,84.68,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,73.12,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,75.75,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,67.78,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.8,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.34,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.64,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.85,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,94.24,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,90.32,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,95.01,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,95.51,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,81.6,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,71.93,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,68.95,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,63.55,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.48,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.13,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.25,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.68,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,93.99,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,90.05,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.8,%,,
+2405.00632,v1,Table 4,10,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.94,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,76.45,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,73.76,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,64.74,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,64.38,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.39,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,96.27,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.28,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.77,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,91.47,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.8,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.47,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.62,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,75.89,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,73.68,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,61.89,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,62.76,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.47,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,96.35,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.74,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,79.11,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.76,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,90.07,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.55,%,,
+2405.00632,v1,Table 4,10,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,95.22,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,76.2,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,72.22,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,70.63,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,69.16,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.45,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,96.16,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.3,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.81,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,92.1,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.99,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.36,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.46,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,76.0,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.95,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,73.28,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,72.08,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.52,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,96.18,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,77.97,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.31,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.78,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.58,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.21,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.87,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,77.47,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,72.86,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,76.12,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,74.9,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.24,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.89,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.05,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.57,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,91.89,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.75,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,93.96,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.08,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,76.34,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.44,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,76.06,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,74.85,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.11,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.91,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,77.52,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.31,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.54,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.56,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,93.87,%,,
+2405.00632,v1,Table 4,10,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.32,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,78.6,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,73.11,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,72.5,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,70.55,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.24,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.75,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.3,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.56,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,92.37,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.57,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.36,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.08,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,77.24,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.23,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,71.59,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,69.93,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.43,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,96.02,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,77.5,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,77.9,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,92.25,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.2,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.15,%,,
+2405.00632,v1,Table 4,10,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.32,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,79.95,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,73.11,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,69.97,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,66.55,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.26,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.64,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.36,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.52,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,92.71,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,88.05,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.59,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.85,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,79.46,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.85,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,69.59,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,66.58,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.3,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.62,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.17,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.59,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,92.53,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.03,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.56,%,,
+2405.00632,v1,Table 4,10,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.54,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,75.9,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,74.29,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,67.95,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,67.42,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.31,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,96.29,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,77.6,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.42,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,90.96,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.31,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.1,%,,
+2405.00632,v1,Table 4,10,OPT-125M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.86,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,75.88,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,74.57,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,64.45,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,64.21,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.29,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,96.15,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.14,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,79.62,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.39,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.89,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.31,%,,
+2405.00632,v1,Table 4,10,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.59,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,75.45,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,73.25,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,67.45,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,66.57,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.07,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.91,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.36,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,79.38,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,91.39,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,88.85,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.17,%,,
+2405.00632,v1,Table 4,10,OPT-350M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.62,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,76.46,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,74.84,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,63.03,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,62.34,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.25,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,96.03,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.26,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.68,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.33,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.23,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.38,%,,
+2405.00632,v1,Table 4,10,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.43,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,77.67,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,72.44,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,64.25,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,62.24,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.31,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.74,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.35,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,79.07,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,91.91,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,88.69,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.39,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.47,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,77.02,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.54,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,64.26,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,63.5,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.14,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.58,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.56,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,79.16,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,91.94,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,88.59,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.31,%,,
+2405.00632,v1,Table 4,10,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.87,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,78.22,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,71.73,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,63.67,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,61.81,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.32,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.51,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.45,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.68,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,91.89,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,87.93,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.42,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,94.6,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,77.58,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,71.69,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,63.66,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,62.07,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.2,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.62,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,77.89,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,77.66,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,92.14,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,88.02,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.35,%,,
+2405.00632,v1,Table 4,10,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.64,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,80.46,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,72.14,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,65.88,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,62.46,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.51,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.57,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.65,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,79.16,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,93.29,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,89.78,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.38,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,95.32,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,80.29,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.52,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,64.16,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,60.9,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.5,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.55,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,78.66,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,78.32,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,93.13,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,89.4,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.55,%,,
+2405.00632,v1,Table 4,10,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,94.69,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf.,,81.36,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_err,,72.42,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf.,,67.3,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_err,,63.32,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf.,,96.49,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_err,,95.48,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf.,,78.7,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_err,,78.75,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,PIQA,Conf.,,93.23,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_err,,88.64,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf.,,94.98,%,,
+2405.00632,v1,Table 4,10,OPT-13B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_err,,95.53,%,,See record on XStory target parsing.
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf.,,80.96,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_err,,72.4,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf.,,66.78,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_err,,62.35,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf.,,96.5,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_err,,95.52,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf.,,79.08,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_err,,79.46,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf.,,93.03,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_err,,88.77,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf.,,94.77,%,,
+2405.00632,v1,Table 4,10,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_err,,95.18,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,76.82,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,43.09,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,71.37,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,71.05,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,61.14,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,10.96,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,30.93,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,72.41,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,79.52,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,17.69,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,47.4,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,Mistral-7B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,16.05,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,75.76,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,44.42,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,71.37,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,70.07,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,59.73,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,10.87,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,30.36,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,73.19,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,79.14,%,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,18.11,entropy × 100,,
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,47.27,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,Mistral-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,16.1,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,70.22,%,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,56.26,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,66.83,%,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,71.19,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,56.83,%,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,11.37,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,31.28,%,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,73.87,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,77.04,%,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,19.53,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.88,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,LLaMA-7B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,16.62,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,65.01,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,66.4,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,61.48,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,84.3,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,53.69,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.21,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,28.42,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,76.09,entropy × 100,,
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,75.3,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,20.61,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,46.97,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,LLaMA-7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,17.65,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,44.01,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,82.38,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,51.83,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,90.77,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,31.5,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.41,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,17.68,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,75.57,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,62.89,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,27.68,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,47.93,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-560M,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,18.72,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,42.42,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,83.81,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,49.78,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,93.37,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,31.07,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.26,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,17.65,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,73.97,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,62.07,%,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,27.52,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,48.16,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-560M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,18.61,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,47.33,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,83.0,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,54.95,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,82.92,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,34.51,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.35,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,19.62,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,75.19,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,65.82,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,25.78,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,48.11,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-1.1B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,19.33,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,45.23,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,83.28,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,55.5,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,79.2,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,33.67,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.28,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,18.26,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,76.23,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,64.99,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,26.44,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,48.3,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-1.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,19.66,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,51.15,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,79.99,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,57.09,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,74.65,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,37.52,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,13.11,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,21.19,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,75.97,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,67.06,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,26.28,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.93,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-1.7B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,19.99,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,49.21,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,83.58,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,56.95,%,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,74.95,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,36.52,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,13.38,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,19.83,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,77.84,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,66.23,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,27.16,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,47.41,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-1.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,20.4,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,54.29,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,76.14,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,56.73,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,79.88,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,41.26,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.91,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,22.3,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,74.9,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,69.3,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,25.11,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,47.1,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-3B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,19.1,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,52.07,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,80.42,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,56.34,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,81.98,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,40.41,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.55,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,21.64,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,77.03,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,68.75,%,,
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,25.6,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,47.57,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,19.55,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,59.1,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,71.97,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,57.67,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,83.21,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,46.24,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.87,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,24.64,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,75.42,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,71.88,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,23.84,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.8,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-7.1B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,18.6,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,57.79,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,73.52,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,57.33,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,83.89,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,45.23,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.89,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,23.74,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,75.9,entropy × 100,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,71.38,%,,
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,24.41,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,46.69,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,BLOOM-7.1B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,18.65,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,40.09,%,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,83.61,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,52.46,%,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,86.7,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,29.04,%,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.86,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,16.95,%,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,77.19,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,61.88,%,,
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,28.97,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,48.26,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-125M,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,20.12,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,39.12,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,83.58,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,50.99,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,91.0,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,28.62,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.75,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,16.27,%,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,76.26,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,61.22,%,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,28.24,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,48.33,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-125M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,19.54,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,41.01,%,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,85.36,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,53.4,%,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,87.14,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,32.03,%,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,13.51,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,17.41,%,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,76.08,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,63.78,%,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,28.0,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,47.69,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-350M,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,19.77,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,40.69,%,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,82.59,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,51.72,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,92.36,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,31.84,%,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,13.09,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,17.05,%,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,75.09,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,62.73,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,28.31,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,48.04,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-350M,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,19.16,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,52.33,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,79.37,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,53.88,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,90.87,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,41.5,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,13.03,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,22.51,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,75.63,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,70.02,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,26.08,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,47.12,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-1.3B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,18.73,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,50.83,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,81.23,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,52.07,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,91.22,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,40.47,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,13.26,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,22.2,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,75.09,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,69.52,%,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,25.96,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,47.21,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-1.3B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,18.76,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,55.63,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,77.64,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,54.34,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,91.63,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,45.84,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.84,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,24.63,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,74.97,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,72.0,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,25.68,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.89,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-2.7B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,18.82,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,53.91,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,79.47,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,52.88,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,91.66,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,45.12,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,13.09,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,23.71,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,76.5,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,71.45,%,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,25.45,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,46.9,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-2.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,18.78,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,60.58,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,70.14,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,57.42,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,88.65,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,50.37,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.12,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,26.42,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,74.26,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,74.42,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,22.67,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.81,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-6.7B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,18.3,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,60.08,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,70.89,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,56.57,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,90.78,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,49.78,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.22,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,26.45,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,74.65,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,74.26,%,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,22.96,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,46.63,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-6.7B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,18.06,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,ARC Easy,Conf_true,,62.35,%,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,ARC Easy,H,,67.09,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,BoolQ,Conf_true,,58.24,%,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,BoolQ,H,,86.84,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,HellaSwag,Conf_true,,52.15,%,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,HellaSwag,H,,12.25,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,OpenBookQA,Conf_true,,26.85,%,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,OpenBookQA,H,,73.83,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,PIQA,Conf_true,,74.56,%,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,PIQA,H,,22.26,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,confidence,XStory-EN,Conf_true,,46.88,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-13B,Full precision,,,,,zero-shot,predictive entropy,XStory-EN,H,,17.13,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,ARC Easy,Conf_true,,62.06,%,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,ARC Easy,H,,68.26,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,BoolQ,Conf_true,,58.38,%,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,BoolQ,H,,87.45,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,HellaSwag,Conf_true,,51.61,%,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,HellaSwag,H,,12.24,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,OpenBookQA,Conf_true,,26.67,%,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,OpenBookQA,H,,73.7,entropy × 100,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,PIQA,Conf_true,,74.38,%,,
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,PIQA,H,,22.69,entropy × 100,,"∗ printed here (paired t-test, 0.05 in caption)."
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",confidence,XStory-EN,Conf_true,,46.98,%,,See record on XStory target parsing.
+2405.00632,v1,Table 5,11,OPT-13B,GPTQ,4,,,128,"zero-shot, C4 (128 sequences), Table 3",predictive entropy,XStory-EN,H,,17.38,entropy × 100,,

@@ -1,0 +1,313 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2503.22879,v4,Table 3,6,Mamba2-8B,FP16,,16,,,"batch=8, L=256, SSD inputs only",speed,SSD,latency,false,0.82,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,FP16,,16,,,"batch=8, L=512, SSD inputs only",speed,SSD,latency,false,1.61,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,FP16,,16,,,"batch=8, L=1024, SSD inputs only",speed,SSD,latency,false,3.51,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,FP16,,16,,,"batch=8, L=2048, SSD inputs only",speed,SSD,latency,false,7.22,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=256, SSD inputs only",speed,SSD,latency,false,0.76,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=512, SSD inputs only",speed,SSD,latency,false,1.47,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=1024, SSD inputs only",speed,SSD,latency,false,2.97,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=2048, SSD inputs only",speed,SSD,latency,false,6.07,ms,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=256, SSD inputs only",speed,SSD,speedup vs FP16,true,1.08,×,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=512, SSD inputs only",speed,SSD,speedup vs FP16,true,1.10,×,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=1024, SSD inputs only",speed,SSD,speedup vs FP16,true,1.18,×,,
+2503.22879,v4,Table 3,6,Mamba2-8B,Quamba2,,8,,,"batch=8, L=2048, SSD inputs only",speed,SSD,speedup vs FP16,true,1.19,×,,
+2503.22879,v4,Table 4,6,Mamba1-2.8B,FP16,16,16,,,,storage,parameters and buffers,model size,false,5.3,GB,,
+2503.22879,v4,Table 4,6,Mamba1-2.8B,Quamba2,8,8,,,,storage,parameters and buffers,model size,false,2.8,GB,,
+2503.22879,v4,Table 4,6,Mamba1-2.8B,Quamba2,4,8,,,,storage,parameters and buffers,model size,false,1.5,GB,,
+2503.22879,v4,Table 4,6,Mamba1-2.8B,Quamba2,4,16,,,,storage,parameters and buffers,model size,false,1.5,GB,,
+2503.22879,v4,Table 4,6,Mamba2-2.7B,FP16,16,16,,,,storage,parameters and buffers,model size,false,5.2,GB,,
+2503.22879,v4,Table 4,6,Mamba2-2.7B,Quamba2,8,8,,,,storage,parameters and buffers,model size,false,2.7,GB,,
+2503.22879,v4,Table 4,6,Mamba2-2.7B,Quamba2,4,8,,,,storage,parameters and buffers,model size,false,1.4,GB,,
+2503.22879,v4,Table 4,6,Mamba2-2.7B,Quamba2,4,16,,,,storage,parameters and buffers,model size,false,1.4,GB,,
+2503.22879,v4,Table 4,6,Mamba2-8B,FP16,16,16,,,,storage,parameters and buffers,model size,false,15.7,GB,,
+2503.22879,v4,Table 4,6,Mamba2-8B,Quamba2,8,8,,,,storage,parameters and buffers,model size,false,7.9,GB,,
+2503.22879,v4,Table 4,6,Mamba2-8B,Quamba2,4,8,,,,storage,parameters and buffers,model size,false,4.0,GB,,
+2503.22879,v4,Table 4,6,Mamba2-8B,Quamba2,4,16,,,,storage,parameters and buffers,model size,false,4.0,GB,,
+2503.22879,v4,Table 5,8,Mamba2-8B,FP16,16,16,,,batch=1,speed,A5000,TPOT,false,22.73,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,FP16,16,16,,,"batch=1, prompt=1024",speed,A5000,TTFT,false,197.80,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba,8,8,,,batch=1,speed,A5000,TPOT,false,14.12,ms,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba,8,8,,,"batch=1, prompt=1024",speed,A5000,TTFT,false,124.01,ms,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,8,8,,,batch=1,speed,A5000,TPOT,false,12.61,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,8,8,,,"batch=1, prompt=1024",speed,A5000,TTFT,false,122.33,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,8,,,batch=1,speed,A5000,TPOT,false,7.43,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,8,,,"batch=1, prompt=1024",speed,A5000,TTFT,false,140.78,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,8,,,batch=1,speed,Orin Nano 8G,TPOT,false,79.91,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,8,,,"batch=1, prompt=1024",speed,Orin Nano 8G,TTFT,false,2088.03,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,16,,,batch=1,speed,A5000,TPOT,false,7.58,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,16,,,"batch=1, prompt=1024",speed,A5000,TTFT,false,209.19,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,16,,,batch=1,speed,Orin Nano 8G,TPOT,false,78.77,ms,,
+2503.22879,v4,Table 5,8,Mamba2-8B,Quamba2,4,16,,,"batch=1, prompt=1024",speed,Orin Nano 8G,TTFT,false,2316.23,ms,,
+2503.22879,v4,Table 6,8,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,58.6,%,,
+2503.22879,v4,Table 6,8,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,62.2,%,,
+2503.22879,v4,Table 6,8,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,62.4,%,,
+2503.22879,v4,Table 6,8,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,70.8,%,,
+2503.22879,v4,Table 6,8,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,57.3,%,,
+2503.22879,v4,Table 6,8,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,61.5,%,,
+2503.22879,v4,Table 6,8,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,57.3,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 6,8,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,67.0,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 6,8,Mamba1-1.4B,MambaQuant,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,58.3,%,,Xu et al. cited. Source of numerical values not explicitly identified.
+2503.22879,v4,Table 6,8,Mamba1-2.8B,MambaQuant,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,62.1,%,,Xu et al. cited. Source of numerical values not explicitly identified.
+2503.22879,v4,Table 6,8,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,57.5,%,,
+2503.22879,v4,Table 6,8,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,61.8,%,,
+2503.22879,v4,Table 6,8,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,62.1,%,,
+2503.22879,v4,Table 6,8,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,69.9,%,,
+2503.22879,v4,Table 6,8,Mamba1-1.4B,MambaQuant,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,54.3,%,,Xu et al. cited. Source of numerical values not explicitly identified.
+2503.22879,v4,Table 6,8,Mamba1-2.8B,MambaQuant,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,58.5,%,,Xu et al. cited. Source of numerical values not explicitly identified.
+2503.22879,v4,Table 6,8,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,56.7,%,,
+2503.22879,v4,Table 6,8,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,61.0,%,,
+2503.22879,v4,Table 6,8,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,61.4,%,,
+2503.22879,v4,Table 6,8,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,69.4,%,,
+2503.22879,v4,Table 6,8,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,57.5,%,,
+2503.22879,v4,Table 6,8,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,61.9,%,,
+2503.22879,v4,Table 6,8,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,62.3,%,,
+2503.22879,v4,Table 6,8,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs per §5.1",downstream,ARC-E/ARC-C/PIQA/WinoGrande/HellaSwag,mean accuracy,true,70.2,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,FP16,16,16,,,0-shot,downstream,LAMBADA,accuracy,true,70.9,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,FP16,16,16,,,5-shot,multitask,MMLU,accuracy,true,47.0,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,FP16,16,16,,,,speed,prefill,TTFT,false,197.80,ms,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,8,,,"A8:A16=56:0, 0-shot",downstream,LAMBADA,accuracy,true,68.8,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,8,,,"A8:A16=56:0, 5-shot",multitask,MMLU,accuracy,true,41.2,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,8,,,A8:A16=56:0,speed,prefill,TTFT,false,140.78,ms,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,16,,,"A8:A16=0:56, 0-shot",downstream,LAMBADA,accuracy,true,70.6,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,16,,,"A8:A16=0:56, 5-shot",multitask,MMLU,accuracy,true,45.3,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2,4,16,,,A8:A16=0:56,speed,prefill,TTFT,false,209.19,ms,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 HC-last,4,8/16,,,"A8:A16=42:14, 0-shot",downstream,LAMBADA,accuracy,true,68.3,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 HC-last,4,8/16,,,"A8:A16=42:14, 5-shot",multitask,MMLU,accuracy,true,42.1,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 HC-first,4,8/16,,,"A8:A16=42:14, 0-shot",downstream,LAMBADA,accuracy,true,68.9,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 HC-first,4,8/16,,,"A8:A16=42:14, 5-shot",multitask,MMLU,accuracy,true,43.1,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 Auto,4,8/16,,,"A8:A16=42:14, 0-shot",downstream,LAMBADA,accuracy,true,69.1,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 Auto,4,8/16,,,"A8:A16=42:14, 5-shot",multitask,MMLU,accuracy,true,44.0,%,,
+2503.22879,v4,Table 7,8,Mamba2-8B,Quamba2 mixed,4,8/16,,,A8:A16=42:14,speed,prefill,TTFT,false,158.36,ms,,"One merged cell for HC-last, HC-first and Auto."
+2503.22879,v4,Table 8,9,Mamba2-8B,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,71.2,%,,
+2503.22879,v4,Table 8,9,Mamba2-8B,Quamba2,4,8,,,PerG+Had,downstream,LAMBADA,accuracy,true,53.8,%,,
+2503.22879,v4,Table 8,9,Mamba2-8B,Quamba2,4,8,,,PerG+GPTQ+Had,downstream,LAMBADA,accuracy,true,55.1,%,,
+2503.22879,v4,Table 8,9,Mamba2-8B,Quamba2,4,8,,,PerG+GPTQ+Had+PerSG,downstream,LAMBADA,accuracy,true,60.7,%,,
+2503.22879,v4,Table 8,9,Mamba2-8B,Quamba2,4,8,,,PerG+GPTQ+Had+PerSG+SnC,downstream,LAMBADA,accuracy,true,68.8,%,,
+2503.22879,v4,Table 9,9,Mamba2-8B,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,71.2,%,,
+2503.22879,v4,Table 9,9,Mamba2-8B,Quamba2,4,16,,,PerG,downstream,LAMBADA,accuracy,true,64.7,%,,
+2503.22879,v4,Table 9,9,Mamba2-8B,Quamba2,4,16,,,PerG+Had,downstream,LAMBADA,accuracy,true,69.6,%,,
+2503.22879,v4,Table 9,9,Mamba2-8B,Quamba2,4,16,,,PerG+GPTQ,downstream,LAMBADA,accuracy,true,69.2,%,,
+2503.22879,v4,Table 9,9,Mamba2-8B,Quamba2,4,16,,,PerG+GPTQ+Had,downstream,LAMBADA,accuracy,true,71.2,%,,
+2503.22879,v4,Table 10,10,130M,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,43.7,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,130M,Quamba2,4,8,,,blocks only,downstream,LAMBADA,accuracy,true,37.6,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,130M,Quamba2,4,8,,,blocks + 4-bit lm_head,downstream,LAMBADA,accuracy,true,37.0,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,130M,Quamba2,4,8,,,blocks + 4-bit embed.,downstream,LAMBADA,accuracy,true,33.4,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,130M,Quamba2,4,8,,,blocks + both 4-bit,downstream,LAMBADA,accuracy,true,33.4,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,370M,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,53.1,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,370M,Quamba2,4,8,,,blocks only,downstream,LAMBADA,accuracy,true,50.5,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,370M,Quamba2,4,8,,,blocks + 4-bit lm_head,downstream,LAMBADA,accuracy,true,50.3,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,370M,Quamba2,4,8,,,blocks + 4-bit embed.,downstream,LAMBADA,accuracy,true,46.2,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,370M,Quamba2,4,8,,,blocks + both 4-bit,downstream,LAMBADA,accuracy,true,46.6,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,2.7B,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,69.5,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,2.7B,Quamba2,4,8,,,blocks only,downstream,LAMBADA,accuracy,true,65.8,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,2.7B,Quamba2,4,8,,,blocks + 4-bit lm_head,downstream,LAMBADA,accuracy,true,66.1,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,2.7B,Quamba2,4,8,,,blocks + 4-bit embed.,downstream,LAMBADA,accuracy,true,66.0,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,2.7B,Quamba2,4,8,,,blocks + both 4-bit,downstream,LAMBADA,accuracy,true,65.7,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,8B,FP16,16,16,,,,downstream,LAMBADA,accuracy,true,70.9,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,8B,Quamba2,4,8,,,blocks only,downstream,LAMBADA,accuracy,true,68.5,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,8B,Quamba2,4,8,,,blocks + 4-bit lm_head,downstream,LAMBADA,accuracy,true,68.3,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,8B,Quamba2,4,8,,,blocks + 4-bit embed.,downstream,LAMBADA,accuracy,true,69.0,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 10,10,8B,Quamba2,4,8,,,blocks + both 4-bit,downstream,LAMBADA,accuracy,true,68.8,%,,Size only in table. Bits describe blocks.
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,64.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,59.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,65.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.8,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,61.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,FP16,16,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,59.7,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,61.4,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,58.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.7,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,64.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,58.8,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,57.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,62.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,58.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,73.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,64.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,58.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,58.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,61.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,57.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,63.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,58.7,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,57.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,63.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,58.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,64.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.4,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,60.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-1.4B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,58.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,69.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,75.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,69.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,35.8,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,63.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,FP16,16,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,63.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,65.4,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.1,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,35.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,62.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,62.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,65.7,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.4,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,36.7,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,61.8,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,62.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,63.5,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,64.9,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,35.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,62.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,61.4,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,66.0,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.3,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,69.2,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,36.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,63.6,%,,
+2503.22879,v4,Table 11,15,Mamba1-2.8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,62.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,65.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,59.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,73.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,64.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,33.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,60.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,FP16,16,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,59.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,49.8,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,58.5,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,71.2,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,61.9,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.1,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,58.1,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,55.2,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,62.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,59.2,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,63.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,60.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,58.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,61.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,58.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,62.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,32.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,59.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,57.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,64.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,59.2,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,72.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,63.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,33.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,60.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-1.3B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,58.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,69.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,66.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,76.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,69.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,36.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,64.2,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,FP16,16,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,63.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,52.4,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,60.4,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,71.6,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,62.9,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,33.7,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,58.0,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,56.5,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,66.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.4,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,37.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,63.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,62.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,65.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,74.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,36.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,62.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,62.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,68.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,65.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,75.5,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,68.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,36.6,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,64.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-2.7B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,63.3,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,70.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,77.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,79.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,76.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,48.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,72.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,FP16,16,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,70.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,54.0,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,74.6,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,77.1,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,73.5,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,44.2,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,65.5,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,64.8,%,,Authors adapt Quamba to Mamba2 (§5.1).
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,69.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,77.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,79.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,75.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,46.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,69.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,8,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,69.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,68.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,77.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,79.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,75.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,46.0,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,68.7,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,8,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,69.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,LAMBADA,accuracy,true,71.2,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,HellaSwag,length-normalized accuracy,true,76.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,PIQA,accuracy,true,79.1,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-easy,accuracy,true,75.2,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,ARC-challenge,length-normalized accuracy,true,45.9,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,WinoGrande,accuracy,true,70.8,%,,
+2503.22879,v4,Table 11,15,Mamba2-8B,Quamba2,4,16,,,"0-shot, 5 runs",downstream,Avg. (six tasks),mean accuracy,true,69.8,%,,
+2503.22879,v4,Table 12,16,Mamba2-8B,FP16,16,16,,,LM-EVAL,generation,Natural Questions,exact match,true,17.2,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,FP16,16,16,,,LM-EVAL,generation,SquadV2,F1,true,51.9,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,8,8,,,LM-EVAL,generation,Natural Questions,exact match,true,15.0,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,8,8,,,LM-EVAL,generation,SquadV2,F1,true,43.6,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,8,,,LM-EVAL,generation,Natural Questions,exact match,true,14.2,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,8,,,LM-EVAL,generation,SquadV2,F1,true,45.9,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,16,,,LM-EVAL,generation,Natural Questions,exact match,true,16.6,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,16,,,LM-EVAL,generation,SquadV2,F1,true,50.7,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,8/16,,,"LM-EVAL, searched",generation,Natural Questions,exact match,true,14.9,,,
+2503.22879,v4,Table 12,16,Mamba2-8B,Quamba2,4,8/16,,,"LM-EVAL, searched",generation,SquadV2,F1,true,47.4,,,
+2503.22879,v4,Table 13,20,Mamba2-8B,Quamba2,4,8,,,"512 input, 512 generated",energy,Orin Nano 8G,energy per request,false,231.23,Js/req.,,
+2503.22879,v4,Table 13,20,Mamba2-8B,Quamba2,4,16,,,"512 input, 512 generated",energy,Orin Nano 8G,energy per request,false,225.46,Js/req.,,
+2503.22879,v4,Figure 11,19,Mamba2-8B,FP16,16,16,,,batch=1,speed,A5000 24GB,TPOT,false,22.73,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,FP16,16,16,,,batch=32,speed,A5000 24GB,TPOT,false,35.74,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,FP16,16,16,,,batch=64,speed,A5000 24GB,TPOT,false,49.63,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,8,8,,,batch=1,speed,A5000 24GB,TPOT,false,12.61,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,8,8,,,batch=32,speed,A5000 24GB,TPOT,false,23.83,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,8,8,,,batch=64,speed,A5000 24GB,TPOT,false,30.82,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,8,8,,,batch=128,speed,A5000 24GB,TPOT,false,44.85,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,8,8,,,batch=256,speed,A5000 24GB,TPOT,false,79.65,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,8,,,batch=1,speed,A5000 24GB,TPOT,false,7.43,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,8,,,batch=32,speed,A5000 24GB,TPOT,false,15.05,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,8,,,batch=64,speed,A5000 24GB,TPOT,false,24.65,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,8,,,batch=128,speed,A5000 24GB,TPOT,false,44.54,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,8,,,batch=256,speed,A5000 24GB,TPOT,false,85.26,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,16,,,batch=1,speed,A5000 24GB,TPOT,false,7.58,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,16,,,batch=32,speed,A5000 24GB,TPOT,false,20.58,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,16,,,batch=64,speed,A5000 24GB,TPOT,false,38.48,ms,,"Tabular figure, not chart estimates."
+2503.22879,v4,Figure 11,19,Mamba2-8B,Quamba2,4,16,,,batch=128,speed,A5000 24GB,TPOT,false,74.25,ms,,"Tabular figure, not chart estimates."

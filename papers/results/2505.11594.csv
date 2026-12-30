@@ -1,0 +1,367 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2505.11594,v3,Table 1,6,CogVideoX,MXFP4,,4,4,32,(a) E8M0,attention accuracy,O,CosSim,true,98.37%,%,,
+2505.11594,v3,Table 1,6,CogVideoX,MXFP4,,4,4,32,(a) E8M0,attention accuracy,O,L1,false,0.294,,,
+2505.11594,v3,Table 1,6,CogVideoX,MXFP4,,4,4,32,(a) E8M0,attention accuracy,O,RMSE,false,0.994,,,
+2505.11594,v3,Table 1,6,CogVideoX,NVFP4,,4,4,16,(a) E4M3,attention accuracy,O,CosSim,true,99.52%,%,,
+2505.11594,v3,Table 1,6,CogVideoX,NVFP4,,4,4,16,(a) E4M3,attention accuracy,O,L1,false,0.077,,,
+2505.11594,v3,Table 1,6,CogVideoX,NVFP4,,4,4,16,(a) E4M3,attention accuracy,O,RMSE,false,0.201,,,
+2505.11594,v3,Table 1,6,CogVideoX,Direct,,4,4,16,(b) NVFP4 P,attention accuracy,O,CosSim,true,93.32%,%,,
+2505.11594,v3,Table 1,6,CogVideoX,Direct,,4,4,16,(b) NVFP4 P,attention accuracy,O,L1,false,0.193,,,
+2505.11594,v3,Table 1,6,CogVideoX,Direct,,4,4,16,(b) NVFP4 P,attention accuracy,O,RMSE,false,1.103,,,
+2505.11594,v3,Table 1,6,CogVideoX,Two-level,,4,4,16,(b) NVFP4 P,attention accuracy,O,CosSim,true,99.52%,%,,
+2505.11594,v3,Table 1,6,CogVideoX,Two-level,,4,4,16,(b) NVFP4 P,attention accuracy,O,L1,false,0.077,,,
+2505.11594,v3,Table 1,6,CogVideoX,Two-level,,4,4,16,(b) NVFP4 P,attention accuracy,O,RMSE,false,0.201,,,
+2505.11594,v3,Table 1,6,,INT8,,8,8,,(c) SageBwd dO V^T INT8,gradient accuracy,dQ,CosSim,true,97.47%,%,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 1,6,,INT8,,8,8,,(c) SageBwd dO V^T INT8,gradient accuracy,dQ,L1,false,0.171,,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 1,6,,INT8,,8,8,,(c) SageBwd dO V^T INT8,gradient accuracy,dQ,RMSE,false,2.440,,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 1,6,,FP16,,8,8,,(c) SageBwd dO V^T FP16,gradient accuracy,dQ,CosSim,true,99.77%,%,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 1,6,,FP16,,8,8,,(c) SageBwd dO V^T FP16,gradient accuracy,dQ,L1,false,0.039,,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 1,6,,FP16,,8,8,,(c) SageBwd dO V^T FP16,gradient accuracy,dQ,RMSE,false,0.692,,,Method label refers to the dP product. Bit columns describe the other SageBwd products.
+2505.11594,v3,Table 2,7,CogvideoX,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1865,,,
+2505.11594,v3,Table 2,7,CogvideoX,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9968,,,
+2505.11594,v3,Table 2,7,CogvideoX,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,70.476,,,
+2505.11594,v3,Table 2,7,CogvideoX,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,69.875,,,
+2505.11594,v3,Table 2,7,CogvideoX,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,FScore,true,4.780,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1880,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9969,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,69.414,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,70.750,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,FScore,true,4.534,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1881,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9969,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-a,true,69.860,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-t,true,70.364,,,
+2505.11594,v3,Table 2,7,CogvideoX,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,FScore,true,4.035,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1838,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9993,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,68.998,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,78.891,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,FScore,true,1.4793,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1836,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9993,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,69.497,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,77.019,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,FScore,true,1.4741,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1866,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9993,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-a,true,70.552,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-t,true,75.440,,,
+2505.11594,v3,Table 2,7,HunyuanVideo,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,FScore,true,1.232,,,
+2505.11594,v3,Table 2,7,Mochi,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1828,,,
+2505.11594,v3,Table 2,7,Mochi,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9990,,,
+2505.11594,v3,Table 2,7,Mochi,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,61.9840,,,
+2505.11594,v3,Table 2,7,Mochi,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,61.0000,,,
+2505.11594,v3,Table 2,7,Mochi,Full-Precision (16bit),,16,16,,end-to-end,text-to-video,open-sora prompts,FScore,true,1.8042,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1819,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9990,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-a,true,61.0093,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,VQA-t,true,60.3732,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention2 (8bit),,8,8,,end-to-end,text-to-video,open-sora prompts,FScore,true,1.7539,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIPSIM,true,0.1800,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,CLIP-T,true,0.9993,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-a,true,61.863,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,VQA-t,true,59.429,,,
+2505.11594,v3,Table 2,7,Mochi,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-video,open-sora prompts,FScore,true,1.649,,,
+2505.11594,v3,Table 2,7,Flux,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,FID,false,162.812,,,
+2505.11594,v3,Table 2,7,Flux,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,sFID,false,146.980,,,
+2505.11594,v3,Table 2,7,Flux,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,CLIP,true,31.409,,,
+2505.11594,v3,Table 2,7,Flux,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,IR,true,0.91,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,FID,false,163.107,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,sFID,false,146.213,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,CLIP,true,31.436,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,IR,true,0.90,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,FID,false,162.121,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,sFID,false,142.839,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,CLIP,true,31.450,,,
+2505.11594,v3,Table 2,7,Flux,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,IR,true,0.94,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,FID,false,166.421,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,sFID,false,146.379,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,CLIP,true,31.93,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,Full-Precision (16bit),,16,16,,end-to-end,text-to-image,COCO annotations,IR,true,0.93,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,FID,false,164.986,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,sFID,false,148.557,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,CLIP,true,32.01,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention2 (8bit),,8,8,,end-to-end,text-to-image,COCO annotations,IR,true,0.93,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,FID,false,166.102,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,sFID,false,145.587,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,CLIP,true,32.01,,,
+2505.11594,v3,Table 2,7,Stable-Diffusion3.5,SageAttention3 (4bit),,4,4,16,end-to-end,text-to-image,COCO annotations,IR,true,0.92,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; 700 steps,downstream,GSM8K,Acc,true,0.521,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,DROP,F1,true,0.733,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,MMLU,Acc,true,0.569,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,HellaSwag,Acc,true,0.905,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; 700 steps; dO V^T FP16,downstream,GSM8K,Acc,true,0.520,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,DROP,F1,true,0.734,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,MMLU,Acc,true,0.574,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,HellaSwag,Acc,true,0.911,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; 700 steps,downstream,GSM8K,Acc,true,0.601,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,DROP,F1,true,0.785,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,MMLU,Acc,true,0.640,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,HellaSwag,Acc,true,0.944,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; 700 steps; dO V^T FP16,downstream,GSM8K,Acc,true,0.607,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,DROP,F1,true,0.782,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,MMLU,Acc,true,0.653,,,
+2505.11594,v3,Table 3,8,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,HellaSwag,Acc,true,0.943,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; 700 steps,downstream,GSM8K,Acc,true,0.259,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,DROP,F1,true,0.641,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,MMLU,Acc,true,0.464,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; 700 steps,downstream,HellaSwag,Acc,true,0.828,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; 700 steps; dO V^T FP16,downstream,GSM8K,Acc,true,0.268,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,DROP,F1,true,0.637,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,MMLU,Acc,true,0.458,,,
+2505.11594,v3,Table 3,8,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; 700 steps; dO V^T FP16,downstream,HellaSwag,Acc,true,0.823,,,
+2505.11594,v3,Table 4,9,CogvideoX (2B),Original,,,,,(a) RTX5090,inference speed,video generation,latency,false,64,s,,
+2505.11594,v3,Table 4,9,CogvideoX (2B),Sage1,,,,,(a) RTX5090,inference speed,video generation,latency,false,55,s,,
+2505.11594,v3,Table 4,9,CogvideoX (2B),Sage2,,,,,(a) RTX5090,inference speed,video generation,latency,false,46,s,,
+2505.11594,v3,Table 4,9,CogvideoX (2B),Sage3,,4,4,16,(a) RTX5090,inference speed,video generation,latency,false,27,s,,
+2505.11594,v3,Table 4,9,HunyuanVideo,Original,,,,,(a) RTX5090,inference speed,video generation,latency,false,489,s,,
+2505.11594,v3,Table 4,9,HunyuanVideo,Sage1,,,,,(a) RTX5090,inference speed,video generation,latency,false,257,s,,
+2505.11594,v3,Table 4,9,HunyuanVideo,Sage2,,,,,(a) RTX5090,inference speed,video generation,latency,false,240,s,,
+2505.11594,v3,Table 4,9,HunyuanVideo,Sage3,,4,4,16,(a) RTX5090,inference speed,video generation,latency,false,164,s,,
+2505.11594,v3,Table 4,9,Llama (1B),Original,,,,,(b) RTX4090; 8K token micro-batch,training speed,one iteration,latency,false,2.1,s,,
+2505.11594,v3,Table 4,9,Llama (1B),SageBwd,,8,8,,(b) RTX4090; 8K token micro-batch; dO V^T FP16,training speed,one iteration,latency,false,1.9,s,,
+2505.11594,v3,Table 4,9,Llama (1B),Original,,,,,(b) RTX4090; 16K token micro-batch,training speed,one iteration,latency,false,6.0,s,,
+2505.11594,v3,Table 4,9,Llama (1B),SageBwd,,8,8,,(b) RTX4090; 16K token micro-batch; dO V^T FP16,training speed,one iteration,latency,false,5.2,s,,
+2505.11594,v3,Table 5,9,Qwen2.5 (1.5B),BF16 Fine-tuning,,16→4,16→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference,downstream,GSM8K,Acc,true,0.4912,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (1.5B),BF16 Fine-tuning,,16→4,16→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference,downstream,MMLU,Acc,true,0.4688,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (1.5B),SageBwd Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5232,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (1.5B),SageBwd Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.4934,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (3B),BF16 Fine-tuning,,16→4,16→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference,downstream,GSM8K,Acc,true,0.5860,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (3B),BF16 Fine-tuning,,16→4,16→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference,downstream,MMLU,Acc,true,0.6000,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (3B),SageBwd Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5945,,,Attention bits show training to inference.
+2505.11594,v3,Table 5,9,Qwen2.5 (3B),SageBwd Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.6032,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (1.5B),INT8 Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5232,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (1.5B),INT8 Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.4934,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (1.5B),FP8 Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5031,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (1.5B),FP8 Fine-tuning,,8→4,8→4,16 (inference),(a) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.4689,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (3B),INT8 Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5945,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (3B),INT8 Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.6032,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (3B),FP8 Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,GSM8K,Acc,true,0.5868,,,Attention bits show training to inference.
+2505.11594,v3,Table 8,10,Qwen2.5 (3B),FP8 Fine-tuning,,8→4,8→4,16 (inference),(b) 1000 steps; SageAttention3 FP4 inference; SageBwd dO V^T FP16,downstream,MMLU,Acc,true,0.5907,,,Attention bits show training to inference.
+2505.11594,v3,Table 6,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dQ,L1,false,0.0290,,,
+2505.11594,v3,Table 6,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dK,L1,false,0.0317,,,
+2505.11594,v3,Table 6,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dV,L1,false,0.0423,,,
+2505.11594,v3,Table 6,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dQ,L1,false,0.0696,,,
+2505.11594,v3,Table 6,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dK,L1,false,0.0999,,,
+2505.11594,v3,Table 6,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dV,L1,false,0.0873,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dQ,CosSim,true,0.9987,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dK,CosSim,true,0.9993,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,INT8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dV,CosSim,true,0.9995,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dQ,CosSim,true,0.9880,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dK,CosSim,true,0.9910,,,
+2505.11594,v3,Table 7,10,CogVideoX-2B,FP8 SageBwd,,8,8,,all layers; dO V^T FP16,gradient accuracy,dV,CosSim,true,0.9955,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; seed=42; dO V^T FP16,downstream,GSM8K,Acc,true,0.5133,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; seed=42,downstream,GSM8K,Acc,true,0.5125,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,DROP,F1,true,0.7316,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,DROP,F1,true,0.7364,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; seed=233; dO V^T FP16,downstream,GSM8K,Acc,true,0.5027,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; seed=233,downstream,GSM8K,Acc,true,0.5042,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,DROP,F1,true,0.7269,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,DROP,F1,true,0.7295,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1234; dO V^T FP16,downstream,GSM8K,Acc,true,0.4973,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; seed=1234,downstream,GSM8K,Acc,true,0.4973,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,DROP,F1,true,0.7329,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,DROP,F1,true,0.7342,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; seed=5678; dO V^T FP16,downstream,GSM8K,Acc,true,0.5201,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; seed=5678,downstream,GSM8K,Acc,true,0.5208,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,DROP,F1,true,0.7340,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,DROP,F1,true,0.7332,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1; dO V^T FP16,downstream,GSM8K,Acc,true,0.5049,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; seed=1,downstream,GSM8K,Acc,true,0.5057,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,DROP,F1,true,0.7278,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,DROP,F1,true,0.7404,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; Avg; dO V^T FP16,downstream,GSM8K,Acc Avg,true,0.5077,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; Avg,downstream,GSM8K,Acc Avg,true,0.5081,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,DROP,F1 Avg,true,0.7307,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,DROP,F1 Avg,true,0.7348,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 32; Std; dO V^T FP16,downstream,GSM8K,Acc Std,,0.0090,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 32; Std,downstream,GSM8K,Acc Std,,0.0089,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,DROP,F1 Std,,0.0032,,,
+2505.11594,v3,Table 9,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,DROP,F1 Std,,0.0040,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,MMLU,Acc,true,0.5814,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,MMLU,Acc,true,0.5873,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9089,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,HellaSwag,Acc,true,0.9065,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,MMLU,Acc,true,0.5746,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,MMLU,Acc,true,0.5785,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9082,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,HellaSwag,Acc,true,0.9049,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,MMLU,Acc,true,0.5805,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,MMLU,Acc,true,0.5836,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9025,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,HellaSwag,Acc,true,0.9047,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,MMLU,Acc,true,0.5736,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,MMLU,Acc,true,0.5693,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9112,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,HellaSwag,Acc,true,0.9053,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,MMLU,Acc,true,0.5830,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,MMLU,Acc,true,0.5823,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9058,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,HellaSwag,Acc,true,0.9075,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,MMLU,Acc Avg,true,0.5786,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,MMLU,Acc Avg,true,0.5802,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,HellaSwag,Acc Avg,true,0.9073,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,HellaSwag,Acc Avg,true,0.9058,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,MMLU,Acc Std,,0.0043,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,MMLU,Acc Std,,0.0069,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,HellaSwag,Acc Std,,0.0033,,,
+2505.11594,v3,Table 10,20,Qwen2.5 (1.5B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,HellaSwag,Acc Std,,0.0012,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; seed=42; dO V^T FP16,downstream,GSM8K,Acc,true,0.5982,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; seed=42,downstream,GSM8K,Acc,true,0.6232,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,DROP,F1,true,0.7800,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,DROP,F1,true,0.7812,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; seed=233; dO V^T FP16,downstream,GSM8K,Acc,true,0.5997,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; seed=233,downstream,GSM8K,Acc,true,0.5974,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,DROP,F1,true,0.7786,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,DROP,F1,true,0.7812,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1234; dO V^T FP16,downstream,GSM8K,Acc,true,0.6156,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; seed=1234,downstream,GSM8K,Acc,true,0.6103,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,DROP,F1,true,0.7786,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,DROP,F1,true,0.7824,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; seed=5678; dO V^T FP16,downstream,GSM8K,Acc,true,0.6065,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; seed=5678,downstream,GSM8K,Acc,true,0.6012,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,DROP,F1,true,0.7816,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,DROP,F1,true,0.7853,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1; dO V^T FP16,downstream,GSM8K,Acc,true,0.6171,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; seed=1,downstream,GSM8K,Acc,true,0.6073,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,DROP,F1,true,0.7813,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,DROP,F1,true,0.7832,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; Avg; dO V^T FP16,downstream,GSM8K,Acc Avg,true,0.6074,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; Avg,downstream,GSM8K,Acc Avg,true,0.6079,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,DROP,F1 Avg,true,0.7800,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,DROP,F1 Avg,true,0.7827,,,
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 32; Std; dO V^T FP16,downstream,GSM8K,Acc Std,,0.0001,,,Printed Std suspect. 
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 32; Std,downstream,GSM8K,Acc Std,,0.0001,,,Printed Std suspect. 
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,DROP,F1 Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 11,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,DROP,F1 Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,MMLU,Acc,true,0.6434,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,MMLU,Acc,true,0.6425,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9419,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,HellaSwag,Acc,true,0.9402,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,MMLU,Acc,true,0.6431,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,MMLU,Acc,true,0.6437,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9405,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,HellaSwag,Acc,true,0.9402,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,MMLU,Acc,true,0.6492,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,MMLU,Acc,true,0.6492,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9414,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,HellaSwag,Acc,true,0.9429,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,MMLU,Acc,true,0.6531,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,MMLU,Acc,true,0.6400,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9430,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,HellaSwag,Acc,true,0.9440,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,MMLU,Acc,true,0.6510,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,MMLU,Acc,true,0.6454,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,HellaSwag,Acc,true,0.9446,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,HellaSwag,Acc,true,0.9434,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,MMLU,Acc Avg,true,0.6480,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,MMLU,Acc Avg,true,0.6442,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,HellaSwag,Acc Avg,true,0.9423,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,HellaSwag,Acc Avg,true,0.9421,,,
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,MMLU,Acc Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,MMLU,Acc Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,HellaSwag,Acc Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 12,20,Qwen2.5 (3B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,HellaSwag,Acc Std,,0.0000,,,Printed Std suspect. 
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; seed=42; dO V^T FP16,downstream,GSM8K,Acc,true,0.2722,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; seed=42,downstream,GSM8K,Acc,true,0.2547,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,DROP,F1,true,0.6367,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,DROP,F1,true,0.6447,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; seed=233; dO V^T FP16,downstream,GSM8K,Acc,true,0.2661,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; seed=233,downstream,GSM8K,Acc,true,0.2570,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,DROP,F1,true,0.6456,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,DROP,F1,true,0.6424,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1234; dO V^T FP16,downstream,GSM8K,Acc,true,0.2616,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; seed=1234,downstream,GSM8K,Acc,true,0.2873,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,DROP,F1,true,0.6439,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,DROP,F1,true,0.6352,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; seed=5678; dO V^T FP16,downstream,GSM8K,Acc,true,0.2684,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; seed=5678,downstream,GSM8K,Acc,true,0.2585,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,DROP,F1,true,0.6372,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,DROP,F1,true,0.6409,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; seed=1; dO V^T FP16,downstream,GSM8K,Acc,true,0.2646,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; seed=1,downstream,GSM8K,Acc,true,0.2335,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,DROP,F1,true,0.6393,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,DROP,F1,true,0.6441,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; Avg; dO V^T FP16,downstream,GSM8K,Acc Avg,true,0.2666,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; Avg,downstream,GSM8K,Acc Avg,true,0.2582,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,DROP,F1 Avg,true,0.6405,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,DROP,F1 Avg,true,0.6414,,,Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 32; Std; dO V^T FP16,downstream,GSM8K,Acc Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 32; Std,downstream,GSM8K,Acc Std,,0.0003,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,DROP,F1 Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 13,21,Llama3.2 (1B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,DROP,F1 Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,MMLU,Acc,true,0.4665,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,MMLU,Acc,true,0.4705,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=42; dO V^T FP16,downstream,HellaSwag,Acc,true,0.8230,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=42,downstream,HellaSwag,Acc,true,0.8319,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,MMLU,Acc,true,0.4646,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,MMLU,Acc,true,0.4560,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=233; dO V^T FP16,downstream,HellaSwag,Acc,true,0.8327,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=233,downstream,HellaSwag,Acc,true,0.8256,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,MMLU,Acc,true,0.4702,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,MMLU,Acc,true,0.4757,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1234; dO V^T FP16,downstream,HellaSwag,Acc,true,0.8202,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1234,downstream,HellaSwag,Acc,true,0.8243,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,MMLU,Acc,true,0.4580,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,MMLU,Acc,true,0.4639,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=5678; dO V^T FP16,downstream,HellaSwag,Acc,true,0.8232,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=5678,downstream,HellaSwag,Acc,true,0.8276,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,MMLU,Acc,true,0.4666,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,MMLU,Acc,true,0.4691,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; seed=1; dO V^T FP16,downstream,HellaSwag,Acc,true,0.8218,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; seed=1,downstream,HellaSwag,Acc,true,0.8236,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,MMLU,Acc Avg,true,0.4652,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,MMLU,Acc Avg,true,0.4670,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Avg; dO V^T FP16,downstream,HellaSwag,Acc Avg,true,0.8242,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; Avg,downstream,HellaSwag,Acc Avg,true,0.8266,,,Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,MMLU,Acc Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,MMLU,Acc Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),SageBwd,,8,8,,fine-tuning; batch 128; Std; dO V^T FP16,downstream,HellaSwag,Acc Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 14,21,Llama3.2 (3B),BF16,,16,16,,fine-tuning; batch 128; Std,downstream,HellaSwag,Acc Std,,0.0000,,,Printed Std suspect. Size per caption; see record.
+2505.11594,v3,Table 15,21,CogVideoX-2B,Use SageAttention3 directly,,4,4,16,SageAttention3; layer 1,accumulated error,layer 1,L1,false,0.0076,,,
+2505.11594,v3,Table 15,21,CogVideoX-2B,Use SageAttention3 directly,,4,4,16,SageAttention3; layer 10,accumulated error,layer 10,L1,false,0.0922,,,
+2505.11594,v3,Table 15,21,CogVideoX-2B,Use SageAttention3 directly,,4,4,16,SageAttention3; layer 20,accumulated error,layer 20,L1,false,0.1146,,,
+2505.11594,v3,Table 15,21,CogVideoX-2B,Use SageAttention3 directly,,4,4,16,SageAttention3; layer 30,accumulated error,layer 30,L1,false,0.0571,,,
+2505.11594,v3,Table 15,21,CogVideoX-2B,Keep 3 most sensitive layers in FP16,,4/16,4/16,16,SageAttention3; layer 1,accumulated error,layer 1,L1,false,0.0076,,,Which layers use FP16 is not specified.
+2505.11594,v3,Table 15,21,CogVideoX-2B,Keep 3 most sensitive layers in FP16,,4/16,4/16,16,SageAttention3; layer 10,accumulated error,layer 10,L1,false,0.0447,,,Which layers use FP16 is not specified.
+2505.11594,v3,Table 15,21,CogVideoX-2B,Keep 3 most sensitive layers in FP16,,4/16,4/16,16,SageAttention3; layer 20,accumulated error,layer 20,L1,false,0.0773,,,Which layers use FP16 is not specified.
+2505.11594,v3,Table 15,21,CogVideoX-2B,Keep 3 most sensitive layers in FP16,,4/16,4/16,16,SageAttention3; layer 30,accumulated error,layer 30,L1,false,0.0429,,,Which layers use FP16 is not specified.
+2505.11594,v3,Table 16,22,CogVideoX-2B,None,,4,4,16,SageAttention3; all layers,attention accuracy,O,CosSim,true,0.915642,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,None,,4,4,16,SageAttention3; all layers,attention accuracy,O,L1 Error,false,0.335867,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,None,,4,4,16,SageAttention3; all layers,attention accuracy,O,RMSE,false,0.303483,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,SmoothQuant,,4,4,16,SageAttention3; all layers,attention accuracy,O,CosSim,true,0.930125,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,SmoothQuant,,4,4,16,SageAttention3; all layers,attention accuracy,O,L1 Error,false,0.267617,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,SmoothQuant,,4,4,16,SageAttention3; all layers,attention accuracy,O,RMSE,false,0.252883,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Hadamard,,4,4,16,SageAttention3; all layers,attention accuracy,O,CosSim,true,0.941222,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Hadamard,,4,4,16,SageAttention3; all layers,attention accuracy,O,L1 Error,false,0.262047,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Hadamard,,4,4,16,SageAttention3; all layers,attention accuracy,O,RMSE,false,0.223970,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_Q,,4,4,16,SageAttention3; all layers,attention accuracy,O,CosSim,true,0.982848,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_Q,,4,4,16,SageAttention3; all layers,attention accuracy,O,L1 Error,false,0.115658,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_Q,,4,4,16,SageAttention3; all layers,attention accuracy,O,RMSE,false,0.125862,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_K,,4,4,16,SageAttention3; all layers,attention accuracy,O,CosSim,true,0.991176,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_K,,4,4,16,SageAttention3; all layers,attention accuracy,O,L1 Error,false,0.094832,,,
+2505.11594,v3,Table 16,22,CogVideoX-2B,Smoothing_K,,4,4,16,SageAttention3; all layers,attention accuracy,O,RMSE,false,0.097668,,,
+2505.11594,v3,Table 17,22,,FlashAttention3,,,,,NVIDIA documentation estimate (A.8),throughput,B300,TOPS,true,2500,TOPS,,
+2505.11594,v3,Table 17,22,,FlashAttention3,,,,,NVIDIA documentation estimate (A.8),throughput,B200,TOPS,true,2500,TOPS,,
+2505.11594,v3,Table 17,22,,FlashAttention3,,,,,NVIDIA documentation estimate (A.8),throughput,RTX5090,TOPS,true,209.5,TOPS,,
+2505.11594,v3,Table 17,22,,FlashAttenion3 (FP8),,8,8,,NVIDIA documentation estimate (A.8),throughput,B300,TOPS,true,5000,TOPS,,
+2505.11594,v3,Table 17,22,,FlashAttenion3 (FP8),,8,8,,NVIDIA documentation estimate (A.8),throughput,B200,TOPS,true,5000,TOPS,,
+2505.11594,v3,Table 17,22,,FlashAttenion3 (FP8),,8,8,,NVIDIA documentation estimate (A.8),throughput,RTX5090,TOPS,true,419,TOPS,,
+2505.11594,v3,Table 17,22,,SageAttention3 (FP4),,4,4,16,NVIDIA documentation estimate (A.8),throughput,B300,TOPS,true,15000,TOPS,,
+2505.11594,v3,Table 17,22,,SageAttention3 (FP4),,4,4,16,NVIDIA documentation estimate (A.8),throughput,B200,TOPS,true,10000,TOPS,,
+2505.11594,v3,Table 17,22,,SageAttention3 (FP4),,4,4,16,NVIDIA documentation estimate (A.8),throughput,RTX5090,TOPS,true,1676,TOPS,,
+2505.11594,v3,Table 18,22,,FlashAttention2,,,,,called theoretical in A.9,throughput,RTX5090,TOPS,true,214,TOPS,,
+2505.11594,v3,Table 18,22,,FlashAttention2,,,,,called theoretical in A.9,throughput,H100,TOPS,true,338,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,FlashAttention2,,,,,all layers,attention accuracy,O,CosSim,true,100.000%,%,,
+2505.11594,v3,Table 18,22,,FlashAttention3 (16bit),,16,16,,called theoretical in A.9,throughput,H100,TOPS,true,470,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,FlashAttention3 (16bit),,16,16,,all layers,attention accuracy,O,CosSim,true,100.000%,%,,
+2505.11594,v3,Table 18,22,,FlashAttention3 (8bit),,8,8,,called theoretical in A.9,throughput,H100,TOPS,true,890,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,FlashAttention3 (8bit),,8,8,,all layers,attention accuracy,O,CosSim,true,98.570%,%,,
+2505.11594,v3,Table 18,22,,SageAttention1,,,,,called theoretical in A.9,throughput,RTX5090,TOPS,true,479,TOPS,,
+2505.11594,v3,Table 18,22,,SageAttention1,,,,,called theoretical in A.9,throughput,H100,TOPS,true,518,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,SageAttention1,,,,,all layers,attention accuracy,O,CosSim,true,99.996%,%,,
+2505.11594,v3,Table 18,22,,SageAttention2 (8bit),,8,8,,called theoretical in A.9,throughput,RTX5090,TOPS,true,643,TOPS,,
+2505.11594,v3,Table 18,22,,SageAttention2 (8bit),,8,8,,called theoretical in A.9,throughput,H100,TOPS,true,885,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,SageAttention2 (8bit),,8,8,,all layers,attention accuracy,O,CosSim,true,99.995%,%,,
+2505.11594,v3,Table 18,22,,SageAttention3 (4bit),,4,4,16,called theoretical in A.9,throughput,RTX5090,TOPS,true,1038,TOPS,,
+2505.11594,v3,Table 18,22,CogVideoX-2B,SageAttention3 (4bit),,4,4,16,all layers,attention accuracy,O,CosSim,true,99.551%,%,,

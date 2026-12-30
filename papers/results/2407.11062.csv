@@ -1,0 +1,949 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2407.11062,v3,Table 1,6,Llama-2-7B,FP16,16,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,64.86,%,,Differs from appendix. See record.
+2407.11062,v3,Table 1,6,Llama-2-13B,FP16,16,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,67.81,%,,
+2407.11062,v3,Table 1,6,Llama-2-70B,FP16,16,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,72.41,%,,
+2407.11062,v3,Table 1,6,Llama-3-8B,FP16,16,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,68.58,%,,
+2407.11062,v3,Table 1,6,Llama-3-70B,FP16,16,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,75.33,%,,
+2407.11062,v3,Table 1,6,Llama-2-7B,RTN,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,62.06,%,,
+2407.11062,v3,Table 1,6,Llama-2-13B,RTN,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,65.77,%,,
+2407.11062,v3,Table 1,6,Llama-2-70B,RTN,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,70.83,%,,
+2407.11062,v3,Table 1,6,Llama-3-8B,RTN,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,58.72,%,,
+2407.11062,v3,Table 1,6,Llama-3-70B,RTN,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,65.29,%,,
+2407.11062,v3,Table 1,6,Llama-2-7B,GPTQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,62.48,%,Intel AutoRound docs/acc.md,Differs from appendix. See record.
+2407.11062,v3,Table 1,6,Llama-2-13B,GPTQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,66.18,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,GPTQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.47,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-3-8B,GPTQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,60.58,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 1,6,Llama-3-70B,GPTQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.28,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 1,6,Llama-2-7B,AWQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,62.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-13B,AWQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,66.14,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,AWQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.41,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-3-8B,AWQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,64.82,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 1,6,Llama-3-70B,AWQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,73.65,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 1,6,Llama-2-7B,OmniQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,62.42,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-13B,OmniQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,66.18,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,OmniQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.07,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-3-8B,OmniQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,64.09,%,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 1,6,Llama-3-70B,OmniQ,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.90,%,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 1,6,Llama-2-7B,AutoRound,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,63.72,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-13B,AutoRound,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,66.68,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,AutoRound,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.24,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-7B,QuIP#,3,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,63.52,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-13B,QuIP#,3,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,66.26,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-70B,QuIP#,3,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,72.13,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-7B,EfficientQAT,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,64.02,%,,
+2407.11062,v3,Table 1,6,Llama-2-13B,EfficientQAT,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,67.28,%,,
+2407.11062,v3,Table 1,6,Llama-2-70B,EfficientQAT,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,71.76,%,,
+2407.11062,v3,Table 1,6,Llama-3-8B,EfficientQAT,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,67.35,%,,
+2407.11062,v3,Table 1,6,Llama-3-70B,EfficientQAT,3,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,73.96,%,,
+2407.11062,v3,Table 1,6,Llama-2-7B,OmniQ,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,46.98,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-13B,OmniQ,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,53.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,OmniQ,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,54.87,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-3-8B,OmniQ,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,52.66,%,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 1,6,Llama-3-70B,OmniQ,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,60.06,%,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 1,6,Llama-2-7B,AutoRound,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,54.50,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-13B,AutoRound,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,60.72,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-70B,AutoRound,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,67.70,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 1,6,Llama-2-7B,EfficientQAT,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,59.50,%,,
+2407.11062,v3,Table 1,6,Llama-2-13B,EfficientQAT,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,63.88,%,,
+2407.11062,v3,Table 1,6,Llama-2-70B,EfficientQAT,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,68.93,%,,
+2407.11062,v3,Table 1,6,Llama-3-8B,EfficientQAT,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,59.37,%,,
+2407.11062,v3,Table 1,6,Llama-3-70B,EfficientQAT,2,,,128,0-shot,commonsense,Five-task mean,mean accuracy,true,67.57,%,,
+2407.11062,v3,Table 1,6,Llama-2-7B,AQLM,2,,,2x8,0-shot,commonsense,Five-task mean,mean accuracy,true,57.61,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 1,6,Llama-2-13B,AQLM,2,,,2x8,0-shot,commonsense,Five-task mean,mean accuracy,true,62.22,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 1,6,Llama-2-70B,AQLM,2,,,2x8,0-shot,commonsense,Five-task mean,mean accuracy,true,69.85,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 1,6,Llama-2-7B,QuIP#,2,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,60.61,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-13B,QuIP#,2,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,64.44,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-70B,QuIP#,2,,,,0-shot,commonsense,Five-task mean,mean accuracy,true,70.91,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 1,6,Llama-2-7B,DB-LLM,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,56.93,%,Huang et al. (2024),
+2407.11062,v3,Table 1,6,Llama-2-13B,DB-LLM,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,61.61,%,Huang et al. (2024),
+2407.11062,v3,Table 1,6,Llama-2-70B,DB-LLM,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,68.01,%,Huang et al. (2024),
+2407.11062,v3,Table 1,6,Llama-3-8B,DB-LLM,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,51.74,%,Huang et al. (2024),
+2407.11062,v3,Table 1,6,Llama-2-7B,EfficientQAT,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,60.14,%,,
+2407.11062,v3,Table 1,6,Llama-2-13B,EfficientQAT,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,64.48,%,,Differs from appendix. See record.
+2407.11062,v3,Table 1,6,Llama-2-70B,EfficientQAT,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,69.48,%,,
+2407.11062,v3,Table 1,6,Llama-3-8B,EfficientQAT,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,60.76,%,,
+2407.11062,v3,Table 1,6,Llama-3-70B,EfficientQAT,2,,,64,0-shot,commonsense,Five-task mean,mean accuracy,true,67.89,%,,
+2407.11062,v3,Table 2,7,Llama-2-7B,FP16,16,,,,context 2048,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,FP16,16,,,,context 2048,language modeling,WikiText2,perplexity,false,4.88,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,FP16,16,,,,context 2048,language modeling,WikiText2,perplexity,false,3.32,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,FP16,16,,,,context 2048,language modeling,WikiText2,perplexity,false,6.14,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,FP16,16,,,,context 2048,language modeling,WikiText2,perplexity,false,2.85,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,FP16,16,,,,context 2048,language modeling,C4,perplexity,false,6.97,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,FP16,16,,,,context 2048,language modeling,C4,perplexity,false,6.47,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,FP16,16,,,,context 2048,language modeling,C4,perplexity,false,5.52,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,FP16,16,,,,context 2048,language modeling,C4,perplexity,false,8.88,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,FP16,16,,,,context 2048,language modeling,C4,perplexity,false,6.73,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,GPTQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.29,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,GPTQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.42,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,GPTQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,3.85,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,GPTQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,9.58,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-3-70B,GPTQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.25,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,GPTQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.89,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,GPTQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.00,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,GPTQ,3,,,128,context 2048,language modeling,C4,perplexity,false,5.85,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,GPTQ,3,,,128,context 2048,language modeling,C4,perplexity,false,11.66,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-3-70B,GPTQ,3,,,128,context 2048,language modeling,C4,perplexity,false,8.64,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,AWQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.24,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,AWQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.32,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,AWQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,3.74,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,AWQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,8.16,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-3-70B,AWQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,4.69,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,AWQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.84,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,AWQ,3,,,128,context 2048,language modeling,C4,perplexity,false,6.94,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,AWQ,3,,,128,context 2048,language modeling,C4,perplexity,false,5.81,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,AWQ,3,,,128,context 2048,language modeling,C4,perplexity,false,11.49,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-3-70B,AWQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.91,PPL,,Authors used public implementation (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,OmniQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.03,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,OmniQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.28,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,OmniQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,3.78,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,OmniQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,8.27,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-3-70B,OmniQ,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,4.99,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-2-7B,OmniQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.75,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,OmniQ,3,,,128,context 2048,language modeling,C4,perplexity,false,6.98,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,OmniQ,3,,,128,context 2048,language modeling,C4,perplexity,false,5.85,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,OmniQ,3,,,128,context 2048,language modeling,C4,perplexity,false,11.66,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-3-70B,OmniQ,3,,,128,context 2048,language modeling,C4,perplexity,false,7.97,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-2-7B,BitDistiller,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.97,PPL,"BitDistiller (Du et al., 2024)",
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.81,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,5.12,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,3.61,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,7.09,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,3,,,128,context 2048,language modeling,WikiText2,perplexity,false,4.21,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,3,,,128,context 2048,language modeling,C4,perplexity,false,7.34,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,3,,,128,context 2048,language modeling,C4,perplexity,false,6.73,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,3,,,128,context 2048,language modeling,C4,perplexity,false,5.71,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,3,,,128,context 2048,language modeling,C4,perplexity,false,10.06,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,3,,,128,context 2048,language modeling,C4,perplexity,false,7.46,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,OmniQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,11.06,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,OmniQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,8.26,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,OmniQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.55,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,OmniQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,18.50,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-3-70B,OmniQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,16.79,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-2-7B,OmniQ,2,,,128,context 2048,language modeling,C4,perplexity,false,15.02,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-13B,OmniQ,2,,,128,context 2048,language modeling,C4,perplexity,false,11.05,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-2-70B,OmniQ,2,,,128,context 2048,language modeling,C4,perplexity,false,8.52,PPL,"OmniQuant (Shao et al., 2023)",
+2407.11062,v3,Table 2,7,Llama-3-8B,OmniQ,2,,,128,context 2048,language modeling,C4,perplexity,false,22.46,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-3-70B,OmniQ,2,,,128,context 2048,language modeling,C4,perplexity,false,15.06,PPL,,Llama-3 OmniQ source unspecified.
+2407.11062,v3,Table 2,7,Llama-2-7B,ApiQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,8.25,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-13B,ApiQ,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.71,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-7B,ApiQ,2,,,128,context 2048,language modeling,C4,perplexity,false,12.04,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-13B,ApiQ,2,,,128,context 2048,language modeling,C4,perplexity,false,9.13,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-7B,BitDistiller,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,8.08,PPL,"BitDistiller (Du et al., 2024)",
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,7.19,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.08,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,4.61,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,9.80,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,2,,,128,context 2048,language modeling,WikiText2,perplexity,false,6.38,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,2,,,128,context 2048,language modeling,C4,perplexity,false,8.79,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,2,,,128,context 2048,language modeling,C4,perplexity,false,7.75,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,2,,,128,context 2048,language modeling,C4,perplexity,false,6.48,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,2,,,128,context 2048,language modeling,C4,perplexity,false,13.22,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,2,,,128,context 2048,language modeling,C4,perplexity,false,9.53,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,AQLM,2,,,2x8,context 2048,language modeling,WikiText2,perplexity,false,7.24,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-13B,AQLM,2,,,2x8,context 2048,language modeling,WikiText2,perplexity,false,6.06,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-70B,AQLM,2,,,2x8,context 2048,language modeling,WikiText2,perplexity,false,4.49,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-7B,AQLM,2,,,2x8,context 2048,language modeling,C4,perplexity,false,8.96,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-13B,AQLM,2,,,2x8,context 2048,language modeling,C4,perplexity,false,7.80,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-70B,AQLM,2,,,2x8,context 2048,language modeling,C4,perplexity,false,6.36,PPL,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 2,7,Llama-2-7B,QuIP#,2,,,,context 2048,language modeling,WikiText2,perplexity,false,6.66,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-13B,QuIP#,2,,,,context 2048,language modeling,WikiText2,perplexity,false,5.74,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-70B,QuIP#,2,,,,context 2048,language modeling,WikiText2,perplexity,false,4.16,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,QuIP#,2,,,,context 2048,language modeling,C4,perplexity,false,8.35,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-13B,QuIP#,2,,,,context 2048,language modeling,C4,perplexity,false,7.45,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-70B,QuIP#,2,,,,context 2048,language modeling,C4,perplexity,false,6.12,PPL,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 2,7,Llama-2-7B,ApiQ,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,7.59,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-13B,ApiQ,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,6.44,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-7B,ApiQ,2,,,64,context 2048,language modeling,C4,perplexity,false,10.56,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-13B,ApiQ,2,,,64,context 2048,language modeling,C4,perplexity,false,8.92,PPL,"Liao and Monz (2024), called IR-ApiQ in App. D",
+2407.11062,v3,Table 2,7,Llama-2-7B,CBQ,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,8.01,PPL,,Source unspecified in App. D.
+2407.11062,v3,Table 2,7,Llama-2-7B,CBQ,2,,,64,context 2048,language modeling,C4,perplexity,false,11.30,PPL,,Source unspecified in App. D.
+2407.11062,v3,Table 2,7,Llama-2-7B,DB-LLM,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,7.23,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-13B,DB-LLM,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,6.19,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-70B,DB-LLM,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,4.64,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-3-8B,DB-LLM,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,13.60,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-7B,DB-LLM,2,,,64,context 2048,language modeling,C4,perplexity,false,9.62,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-13B,DB-LLM,2,,,64,context 2048,language modeling,C4,perplexity,false,8.38,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-70B,DB-LLM,2,,,64,context 2048,language modeling,C4,perplexity,false,6.77,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-3-8B,DB-LLM,2,,,64,context 2048,language modeling,C4,perplexity,false,19.20,PPL,Huang et al. (2024),
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,6.86,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,5.96,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,4.52,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,9.41,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,2,,,64,context 2048,language modeling,WikiText2,perplexity,false,6.07,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-7B,EfficientQAT,2,,,64,context 2048,language modeling,C4,perplexity,false,8.50,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-13B,EfficientQAT,2,,,64,context 2048,language modeling,C4,perplexity,false,7.59,PPL,,
+2407.11062,v3,Table 2,7,Llama-2-70B,EfficientQAT,2,,,64,context 2048,language modeling,C4,perplexity,false,6.38,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-8B,EfficientQAT,2,,,64,context 2048,language modeling,C4,perplexity,false,12.77,PPL,,
+2407.11062,v3,Table 2,7,Llama-3-70B,EfficientQAT,2,,,64,context 2048,language modeling,C4,perplexity,false,9.23,PPL,,
+2407.11062,v3,Table 3,7,Llama-1-7B,FP16,16,,,,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,34.6,%,,Baseline printed as dash.
+2407.11062,v3,Table 3,7,Llama-1-13B,FP16,16,,,,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,46.3,%,,Baseline printed as dash.
+2407.11062,v3,Table 3,7,Llama-1-7B,PEQA,4,,,-1,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,35.8,%,"PEQA (Kim et al., 2023a)",
+2407.11062,v3,Table 3,7,Llama-1-13B,PEQA,4,,,-1,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,45.0,%,"PEQA (Kim et al., 2023a)",
+2407.11062,v3,Table 3,7,Llama-1-7B,EfficientQAT,4,,,-1,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,38.8,%,,
+2407.11062,v3,Table 3,7,Llama-1-13B,EfficientQAT,4,,,-1,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,48.2,%,,
+2407.11062,v3,Table 3,7,Llama-1-7B,QLoRA,4+16,,,,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,38.4,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QLoRA,4+16,,,,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,48.4,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,QLoRA w/ GPTQ,4,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,36.0,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QLoRA w/ GPTQ,4,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,48.0,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,QA-LoRA,4,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,39.4,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QA-LoRA,4,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,49.2,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,PEQA,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,39.4,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-13B,PEQA,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,47.4,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-7B,IR-QLoRA,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,40.8,%,"IR-QLoRA (Qin et al., 2024)",
+2407.11062,v3,Table 3,7,Llama-1-13B,IR-QLoRA,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,49.3,%,"IR-QLoRA (Qin et al., 2024)",
+2407.11062,v3,Table 3,7,Llama-1-7B,EfficientQAT,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,41.2,%,,
+2407.11062,v3,Table 3,7,Llama-1-13B,EfficientQAT,4,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,49.5,%,,
+2407.11062,v3,Table 3,7,Llama-1-7B,QLoRA w/ GPTQ,3,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,34.0,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QLoRA w/ GPTQ,3,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,46.1,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,QA-LoRA,3,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,37.4,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QA-LoRA,3,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,47.3,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,IR-QLoRA,3,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,38.4,%,"IR-QLoRA (Qin et al., 2024)",
+2407.11062,v3,Table 3,7,Llama-1-7B,PEQA,3,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,38.5,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-13B,PEQA,3,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,46.3,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-7B,EfficientQAT,3,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,40.0,%,,
+2407.11062,v3,Table 3,7,Llama-1-13B,EfficientQAT,3,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,48.2,%,,
+2407.11062,v3,Table 3,7,Llama-1-7B,QLoRA w/ GPTQ,2,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,25.8,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QLoRA w/ GPTQ,2,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,30.9,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,QA-LoRA,2,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,27.5,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-13B,QA-LoRA,2,,,32,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,36.9,%,"QA-LoRA (Xu et al., 2023b)",
+2407.11062,v3,Table 3,7,Llama-1-7B,IR-QLoRA,2,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,27.8,%,"IR-QLoRA (Qin et al., 2024)",
+2407.11062,v3,Table 3,7,Llama-1-7B,PEQA,2,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,28.1,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-13B,PEQA,2,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,32.2,%,,Authors reproduced in own codebase (App. D).
+2407.11062,v3,Table 3,7,Llama-1-7B,EfficientQAT,2,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,32.6,%,,
+2407.11062,v3,Table 3,7,Llama-1-13B,EfficientQAT,2,,,64,"5-shot, Alpaca tuning comparison",instruction tuning,MMLU,mean accuracy,true,40.9,%,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=False, E2E-QP=False",ablation,WikiText2 and C4,mean perplexity,false,453.49,PPL,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=False, E2E-QP=False",ablation,Five-task mean,mean zero-shot accuracy,true,40.69,%,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=True, E2E-QP=False",ablation,WikiText2 and C4,mean perplexity,false,8.53,PPL,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=True, E2E-QP=False",ablation,Five-task mean,mean zero-shot accuracy,true,58.99,%,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=False, E2E-QP=True",ablation,WikiText2 and C4,mean perplexity,false,9.33,PPL,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=False, E2E-QP=True",ablation,Five-task mean,mean zero-shot accuracy,true,55.71,%,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=True, E2E-QP=True",ablation,WikiText2 and C4,mean perplexity,false,7.68,PPL,,
+2407.11062,v3,Table 4,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP=True, E2E-QP=True",ablation,Five-task mean,mean zero-shot accuracy,true,60.14,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train clipping",ablation,Block-AP,trainable parameters per block,,6.3,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train clipping",ablation,Block-AP,training memory,false,6.4,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train clipping",ablation,WikiText2 and C4,mean perplexity,false,11.28,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train clipping",ablation,Five-task mean,mean zero-shot accuracy,true,53.20,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z",ablation,Block-AP,trainable parameters per block,,6.3,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z",ablation,Block-AP,training memory,false,6.4,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z",ablation,WikiText2 and C4,mean perplexity,false,10.26,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z",ablation,Five-task mean,mean zero-shot accuracy,true,55.20,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train round",ablation,Block-AP,trainable parameters per block,,202.4,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train round",ablation,Block-AP,training memory,false,8.6,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train round",ablation,WikiText2 and C4,mean perplexity,false,15.50,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train round",ablation,Five-task mean,mean zero-shot accuracy,true,45.32,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train W",ablation,Block-AP,trainable parameters per block,,202.4,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train W",ablation,Block-AP,training memory,false,8.5,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train W",ablation,WikiText2 and C4,mean perplexity,false,14.32,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train W",ablation,Five-task mean,mean zero-shot accuracy,true,46.50,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,round",ablation,Block-AP,trainable parameters per block,,208.7,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,round",ablation,Block-AP,training memory,false,9.3,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,round",ablation,WikiText2 and C4,mean perplexity,false,9.17,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,round",ablation,Five-task mean,mean zero-shot accuracy,true,57.14,%,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,W",ablation,Block-AP,trainable parameters per block,,208.7,M,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,W",ablation,Block-AP,training memory,false,8.5,GB,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,W",ablation,WikiText2 and C4,mean perplexity,false,8.53,PPL,,
+2407.11062,v3,Table 5,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, train s,z,W",ablation,Five-task mean,mean zero-shot accuracy,true,58.99,%,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train s,ablation,weight storage,average bits,false,2.28,bits/weight,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train s,ablation,WikiText2 and C4,mean perplexity,false,7.68,PPL,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train s,ablation,Five-task mean,mean zero-shot accuracy,true,60.14,%,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train z,ablation,weight storage,average bits,false,2.50,bits/weight,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train z,ablation,WikiText2 and C4,mean perplexity,false,7.69,PPL,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,Block-AP then E2E-QP train z,ablation,Five-task mean,mean zero-shot accuracy,true,60.08,%,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP then E2E-QP train s,z",ablation,weight storage,average bits,false,2.50,bits/weight,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP then E2E-QP train s,z",ablation,WikiText2 and C4,mean perplexity,false,7.68,PPL,,
+2407.11062,v3,Table 6,8,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP then E2E-QP train s,z",ablation,Five-task mean,mean zero-shot accuracy,true,60.18,%,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,time,false,3.3,h,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,memory,false,8.5,GB,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,,,,,one A100-80GB,training,E2E-QP,time,false,∼1.5,h,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,,,,,one A100-80GB,training,total,time,false,4.8,h,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,4,,,,one A100-80GB,training,E2E-QP,memory,false,7.0,GB,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,3,,,,one A100-80GB,training,E2E-QP,memory,false,6.4,GB,,
+2407.11062,v3,Table 7,9,Llama-2-7B,EfficientQAT,2,,,,one A100-80GB,training,E2E-QP,memory,false,5.6,GB,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,time,false,5.6,h,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,memory,false,10.3,GB,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,,,,,one A100-80GB,training,E2E-QP,time,false,∼2.9,h,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,,,,,one A100-80GB,training,total,time,false,8.5,h,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,4,,,,one A100-80GB,training,E2E-QP,memory,false,11.7,GB,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,3,,,,one A100-80GB,training,E2E-QP,memory,false,10.6,GB,,
+2407.11062,v3,Table 7,9,Llama-2-13B,EfficientQAT,2,,,,one A100-80GB,training,E2E-QP,memory,false,9.1,GB,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,time,false,26.6,h,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,,,,,one A100-80GB,training,Block-AP,memory,false,29.9,GB,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,,,,,one A100-80GB,training,E2E-QP,time,false,∼14.3,h,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,,,,,one A100-80GB,training,total,time,false,40.9,h,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,4,,,,one A100-80GB,training,E2E-QP,memory,false,48.4,GB,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,3,,,,one A100-80GB,training,E2E-QP,memory,false,42.0,GB,,
+2407.11062,v3,Table 7,9,Llama-2-70B,EfficientQAT,2,,,,one A100-80GB,training,E2E-QP,memory,false,34.2,GB,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=128",ablation,WikiText2 and C4,mean perplexity,false,8.09,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=128",ablation,Five-task mean,mean zero-shot accuracy,true,59.03,%,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=512",ablation,WikiText2 and C4,mean perplexity,false,7.88,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=512",ablation,Five-task mean,mean zero-shot accuracy,true,59.81,%,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=2048",ablation,WikiText2 and C4,mean perplexity,false,7.75,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=2048",ablation,Five-task mean,mean zero-shot accuracy,true,60.13,%,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=4096",ablation,WikiText2 and C4,mean perplexity,false,7.68,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=4096",ablation,Five-task mean,mean zero-shot accuracy,true,60.14,%,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=8192",ablation,WikiText2 and C4,mean perplexity,false,7.63,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=8192",ablation,Five-task mean,mean zero-shot accuracy,true,60.19,%,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=32764",ablation,WikiText2 and C4,mean perplexity,false,7.50,PPL,,
+2407.11062,v3,Table 8,9,Llama-2-7B,EfficientQAT,2,,,64,"with Block-AP, E2E-QP samples=32764",ablation,Five-task mean,mean zero-shot accuracy,true,60.31,%,,
+2407.11062,v3,Table 9,9,Llama-2-70B,LLM-QAT,,,,,One A100-80GB=no,training,quantization,GPU hours,false,900,h,"BitDistiller (Du et al., 2024)",App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,QuiP#,,,,,One A100-80GB=no,training,quantization,GPU hours,false,300,h,,App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,AQLM,,,,,One A100-80GB=yes,training,quantization,GPU hours,false,336,h,,App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,BitDistiller,,,,,One A100-80GB=no,training,quantization,GPU hours,false,64,h,"BitDistiller (Du et al., 2024)",App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,PB-LLM,,,,,One A100-80GB=no,training,quantization,GPU hours,false,90,h,Huang et al. (2024),App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,DB-LLM,,,,,One A100-80GB=no,training,quantization,GPU hours,false,82,h,Huang et al. (2024),App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 9,9,Llama-2-70B,EfficientQAT,,,,,One A100-80GB=yes,training,quantization,GPU hours,false,41,h,,App. D gives method-level provenance only. Timing source not itemized.
+2407.11062,v3,Table 10,15,Llama-2-7B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=4096x4096",inference,linear GEMV,latency,false,25,us,,
+2407.11062,v3,Table 10,15,Llama-2-7B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=4096x4096",inference,linear GEMV,latency,false,9,us,,
+2407.11062,v3,Table 10,15,Llama-2-7B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=4096x4096",inference,linear GEMV,speedup over FP16,true,3.1,x,,
+2407.11062,v3,Table 10,15,Llama-2-7B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=11008x4096",inference,linear GEMV,latency,false,61,us,,
+2407.11062,v3,Table 10,15,Llama-2-7B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=11008x4096",inference,linear GEMV,latency,false,21,us,,
+2407.11062,v3,Table 10,15,Llama-2-7B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=11008x4096",inference,linear GEMV,speedup over FP16,true,2.9,x,,
+2407.11062,v3,Table 10,15,Llama-2-13B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=5120x5120",inference,linear GEMV,latency,false,38,us,,
+2407.11062,v3,Table 10,15,Llama-2-13B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=5120x5120",inference,linear GEMV,latency,false,11,us,,
+2407.11062,v3,Table 10,15,Llama-2-13B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=5120x5120",inference,linear GEMV,speedup over FP16,true,3.6,x,,
+2407.11062,v3,Table 10,15,Llama-2-13B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=13824x5120",inference,linear GEMV,latency,false,90,us,,
+2407.11062,v3,Table 10,15,Llama-2-13B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=13824x5120",inference,linear GEMV,latency,false,26,us,,
+2407.11062,v3,Table 10,15,Llama-2-13B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=13824x5120",inference,linear GEMV,speedup over FP16,true,3.5,x,,
+2407.11062,v3,Table 10,15,Llama-2-70B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=8192x8192",inference,linear GEMV,latency,false,91,us,,
+2407.11062,v3,Table 10,15,Llama-2-70B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=8192x8192",inference,linear GEMV,latency,false,24,us,,
+2407.11062,v3,Table 10,15,Llama-2-70B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=8192x8192",inference,linear GEMV,speedup over FP16,true,3.9,x,,
+2407.11062,v3,Table 10,15,Llama-2-70B,FP16 (PyTorch),16,,,,"A100-80GB, out x in=28672x8192",inference,linear GEMV,latency,false,286,us,,
+2407.11062,v3,Table 10,15,Llama-2-70B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=28672x8192",inference,linear GEMV,latency,false,67,us,,
+2407.11062,v3,Table 10,15,Llama-2-70B,INT2 (BitBLAS),2,,,,"A100-80GB, out x in=28672x8192",inference,linear GEMV,speedup over FP16,true,4.4,x,,
+2407.11062,v3,Table 11,16,Llama-2-7B,FP16,16,,,,,storage,model size,bits/param,false,16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,FP16,16,,,,,storage,model size,size,false,12.55,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,32,,storage,model size,bits/param,false,4.63,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,32,,storage,model size,size,false,3.98,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,32,,storage,model size,compression ratio,true,68.33,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,64,,storage,model size,bits/param,false,4.31,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,64,,storage,model size,size,false,3.74,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,64,,storage,model size,compression ratio,true,70.20,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,128,,storage,model size,bits/param,false,4.16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,128,,storage,model size,size,false,3.62,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,4,,,128,,storage,model size,compression ratio,true,71.14,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,32,,storage,model size,bits/param,false,3.59,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,32,,storage,model size,size,false,3.35,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,32,,storage,model size,compression ratio,true,73.28,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,64,,storage,model size,bits/param,false,3.30,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,64,,storage,model size,size,false,3.13,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,64,,storage,model size,compression ratio,true,75.08,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,128,,storage,model size,bits/param,false,3.15,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,128,,storage,model size,size,false,3.01,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,3,,,128,,storage,model size,compression ratio,true,75.98,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,32,,storage,model size,bits/param,false,2.56,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,32,,storage,model size,size,false,2.42,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,32,,storage,model size,compression ratio,true,80.71,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,64,,storage,model size,bits/param,false,2.28,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,64,,storage,model size,size,false,2.21,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,64,,storage,model size,compression ratio,true,82.40,%,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,128,,storage,model size,bits/param,false,2.14,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,128,,storage,model size,size,false,2.10,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-7B,EfficientQAT,2,,,128,,storage,model size,compression ratio,true,83.25,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,FP16,16,,,,,storage,model size,bits/param,false,16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,FP16,16,,,,,storage,model size,size,false,24.24,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,32,,storage,model size,bits/param,false,4.63,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,32,,storage,model size,size,false,7.44,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,32,,storage,model size,compression ratio,true,69.30,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,64,,storage,model size,bits/param,false,4.31,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,64,,storage,model size,size,false,6.98,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,64,,storage,model size,compression ratio,true,71.21,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,128,,storage,model size,bits/param,false,4.16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,128,,storage,model size,size,false,6.75,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,4,,,128,,storage,model size,compression ratio,true,72.16,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,32,,storage,model size,bits/param,false,3.59,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,32,,storage,model size,size,false,6.22,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,32,,storage,model size,compression ratio,true,74.33,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,64,,storage,model size,bits/param,false,3.30,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,64,,storage,model size,size,false,5.78,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,64,,storage,model size,compression ratio,true,76.16,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,128,,storage,model size,bits/param,false,3.15,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,128,,storage,model size,size,false,5.56,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,3,,,128,,storage,model size,compression ratio,true,77.07,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,32,,storage,model size,bits/param,false,2.56,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,32,,storage,model size,size,false,4.40,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,32,,storage,model size,compression ratio,true,81.87,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,64,,storage,model size,bits/param,false,2.28,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,64,,storage,model size,size,false,3.98,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,64,,storage,model size,compression ratio,true,83.58,%,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,128,,storage,model size,bits/param,false,2.14,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,128,,storage,model size,size,false,3.77,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-13B,EfficientQAT,2,,,128,,storage,model size,compression ratio,true,84.44,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,FP16,16,,,,,storage,model size,bits/param,false,16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,FP16,16,,,,,storage,model size,size,false,128.48,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,32,,storage,model size,bits/param,false,4.63,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,32,,storage,model size,size,false,37.83,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,32,,storage,model size,compression ratio,true,70.55,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,64,,storage,model size,bits/param,false,4.31,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,64,,storage,model size,size,false,35.34,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,64,,storage,model size,compression ratio,true,72.49,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,128,,storage,model size,bits/param,false,4.16,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,128,,storage,model size,size,false,34.10,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,4,,,128,,storage,model size,compression ratio,true,73.46,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,32,,storage,model size,bits/param,false,3.59,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,32,,storage,model size,size,false,31.26,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,32,,storage,model size,compression ratio,true,75.67,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,64,,storage,model size,bits/param,false,3.30,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,64,,storage,model size,size,false,28.87,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,64,,storage,model size,compression ratio,true,77.53,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,128,,storage,model size,bits/param,false,3.15,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,128,,storage,model size,size,false,27.67,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,3,,,128,,storage,model size,compression ratio,true,78.46,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,32,,storage,model size,bits/param,false,2.56,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,32,,storage,model size,size,false,21.40,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,32,,storage,model size,compression ratio,true,83.34,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,64,,storage,model size,bits/param,false,2.28,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,64,,storage,model size,size,false,19.16,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,64,,storage,model size,compression ratio,true,85.09,%,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,128,,storage,model size,bits/param,false,2.14,bits/param,,Bits/param formula applies to quantized weights.
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,128,,storage,model size,size,false,18.04,GiB,,
+2407.11062,v3,Table 11,16,Llama-2-70B,EfficientQAT,2,,,128,,storage,model size,compression ratio,true,85.96,%,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,32,group size sweep,ablation,weight storage,average bits,false,2.56,bits/weight,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,32,group size sweep,ablation,WikiText2 and C4,mean perplexity,false,7.59,PPL,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,32,group size sweep,ablation,Five-task mean,mean zero-shot accuracy,true,60.28,%,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,64,group size sweep,ablation,weight storage,average bits,false,2.28,bits/weight,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,64,group size sweep,ablation,WikiText2 and C4,mean perplexity,false,7.68,PPL,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,64,group size sweep,ablation,Five-task mean,mean zero-shot accuracy,true,60.14,%,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,128,group size sweep,ablation,weight storage,average bits,false,2.10,bits/weight,,Printed 2.10 conflicts with Table 11.
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,128,group size sweep,ablation,WikiText2 and C4,mean perplexity,false,7.99,PPL,,Printed 2.10 conflicts with Table 11.
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,128,group size sweep,ablation,Five-task mean,mean zero-shot accuracy,true,59.50,%,,Printed 2.10 conflicts with Table 11.
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,256,group size sweep,ablation,weight storage,average bits,false,2.07,bits/weight,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,256,group size sweep,ablation,WikiText2 and C4,mean perplexity,false,8.18,PPL,,
+2407.11062,v3,Table 12,16,Llama-2-7B,EfficientQAT,2,,,256,group size sweep,ablation,Five-task mean,mean zero-shot accuracy,true,58.67,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=WikiText2",ablation,WikiText2,perplexity,false,5.72,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=WikiText2",ablation,C4,perplexity,false,7.52,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=WikiText2",ablation,Five-task mean,mean zero-shot accuracy,true,63.24,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=C4",ablation,WikiText2,perplexity,false,5.92,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=C4",ablation,C4,perplexity,false,7.38,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=C4",ablation,Five-task mean,mean zero-shot accuracy,true,63.82,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=Redpajama",ablation,WikiText2,perplexity,false,5.91,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=Redpajama",ablation,C4,perplexity,false,7.41,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,3,,,128,"Block-AP only, calibration=Redpajama",ablation,Five-task mean,mean zero-shot accuracy,true,63.50,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=WikiText2",ablation,WikiText2,perplexity,false,6.73,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=WikiText2",ablation,C4,perplexity,false,9.89,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=WikiText2",ablation,Five-task mean,mean zero-shot accuracy,true,58.26,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=C4",ablation,WikiText2,perplexity,false,7.87,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=C4",ablation,C4,perplexity,false,9.30,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=C4",ablation,Five-task mean,mean zero-shot accuracy,true,59.24,%,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=Redpajama",ablation,WikiText2,perplexity,false,7.70,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=Redpajama",ablation,C4,perplexity,false,9.36,PPL,,
+2407.11062,v3,Table 13,17,Llama-2-7B,EfficientQAT,2,,,64,"Block-AP only, calibration=Redpajama",ablation,Five-task mean,mean zero-shot accuracy,true,58.99,%,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,66.1,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,73.8,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,30.2,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,68.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,59.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,64.1,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,72.8,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,30.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,68.0,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,58.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,63.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,72.0,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,29.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,67.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,58.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,64.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MME,score,true,73.2,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,30.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,68.1,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,58.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,+0.5,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,62.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,71.8,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,29.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,66.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,57.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,63.2,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MME,score,true,71.4,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,30.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,67.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,58.2,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,+0.5,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,53.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,64.3,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,28.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,60.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,51.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,62.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MME,score,true,68.0,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,27.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,63.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,55.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-7B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,+3.5,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,68.5,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,77.1,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,38.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,71.2,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,LoRA,16,,,,"training bits=16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,63.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,67.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,76.9,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,36.0,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,69.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA,16,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,62.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,67.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,76.6,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,35.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,69.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,4,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,62.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,67.5,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MME,score,true,74.8,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,35.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,70.2,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,62.0,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,4,,,,"training bits=4, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,-0.4,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,66.8,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,75.5,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,34.5,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,68.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,3,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,61.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,67.4,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MME,score,true,74.8,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,35.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,69.3,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,61.7,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,3,,,,"training bits=3, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,+0.4,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,62.5,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MME,score,true,72.1,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,32.5,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,65.0,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,QLoRA + Block-AP,2,,,,"training bits=4+16, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,58.0,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MMBench,score,true,63.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MME,score,true,73.1,%,,Perception normalized to 100 percent.
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,MM-Vet,score,true,33.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,ScienceQA,score,true,68.6,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean score,true,59.9,points,,
+2407.11062,v3,Table 14,17,LLaVA-1.5-13B,EfficientQAT,2,,,,"training bits=2, weight_bits gives inference",multimodal instruction tuning,Four-task mean,mean difference vs QLoRA + Block-AP,true,+1.9,points,,Parenthetical delta as printed.
+2407.11062,v3,Table 15,18,Llama-2-7B,GPTQ,3,,,128,training samples=64,language modeling,C4,perplexity,false,7.91,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,GPTQ,3,,,128,training samples=128,language modeling,C4,perplexity,false,7.89,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,GPTQ,3,,,128,training samples=256,language modeling,C4,perplexity,false,7.90,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,GPTQ,3,,,128,training samples=512,language modeling,C4,perplexity,false,7.89,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,3,,,128,training samples=64,language modeling,C4,perplexity,false,7.70,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,3,,,128,training samples=128,language modeling,C4,perplexity,false,7.75,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,3,,,128,training samples=256,language modeling,C4,perplexity,false,7.73,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,3,,,128,training samples=512,language modeling,C4,perplexity,false,7.74,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,3,,,128,training samples=64,language modeling,C4,perplexity,false,7.40,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,3,,,128,training samples=128,language modeling,C4,perplexity,false,7.37,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,3,,,128,training samples=256,language modeling,C4,perplexity,false,7.36,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,3,,,128,training samples=512,language modeling,C4,perplexity,false,7.35,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,2,,,128,training samples=64,language modeling,C4,perplexity,false,15.23,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,2,,,128,training samples=128,language modeling,C4,perplexity,false,15.02,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,2,,,128,training samples=256,language modeling,C4,perplexity,false,14.95,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,OmniQuant,2,,,128,training samples=512,language modeling,C4,perplexity,false,14.93,PPL,,App. H sample sweep. Per-cell provenance unspecified.
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,2,,,128,training samples=64,language modeling,C4,perplexity,false,9.01,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,2,,,128,training samples=128,language modeling,C4,perplexity,false,8.95,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,2,,,128,training samples=256,language modeling,C4,perplexity,false,8.85,PPL,,
+2407.11062,v3,Table 15,18,Llama-2-7B,EfficientQAT,2,,,128,training samples=512,language modeling,C4,perplexity,false,8.83,PPL,,
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,69.22,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.16,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,43.52,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,76.26,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.07,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.85,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,67.56,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,54.90,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,38.57,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,72.98,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.28,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,62.06,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,68.59,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,53.66,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,40.19,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,73.74,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.01,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,62.44,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,67.40,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,54.98,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,41.64,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.07,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.01,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,62.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,66.69,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,54.42,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,39.85,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.37,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.77,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,62.42,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,68.27,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.33,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,42.92,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,75.25,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,63.72,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,68.19,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.85,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,41.89,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.62,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.04,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,63.52,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,69.14,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.90,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,42.83,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.66,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.58,%,,
+2407.11062,v3,Table 16,19,Llama-2-7B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.02,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.22,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,60.07,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,48.29,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,79.42,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.05,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.81,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.72,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.74,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,44.62,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.69,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.07,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,65.77,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.88,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.83,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,45.65,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.99,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,66.18,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,71.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,58.58,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,44.62,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.95,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.75,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,66.14,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.01,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,58.46,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,46.16,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.86,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.40,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,66.18,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,71.59,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,59.11,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,45.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,78.58,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.29,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,66.68,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.45,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,58.26,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,44.62,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.90,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.07,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,66.26,%,,Bits and Group printed as - and 3. Precision from Table 1 and table context. Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.06,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,59.01,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,47.95,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,79.00,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.40,%,,
+2407.11062,v3,Table 16,19,Llama-2-13B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.28,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,77.98,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,64.77,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,54.44,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,82.70,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.15,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,72.41,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,77.90,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,61.98,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.39,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.10,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,80.79,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,70.83,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,77.66,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,62.94,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,53.67,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.65,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.45,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.47,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,76.48,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,63.75,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,53.67,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.40,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.77,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.41,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,76.48,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,63.54,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.82,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.02,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.50,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,OmniQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.07,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,76.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,63.83,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.73,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.50,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,AutoRound,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.24,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,76.24,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,64.22,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,55.89,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,82.11,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.21,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,QuIP#,3,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,72.13,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,77.27,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,64.20,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,53.75,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.73,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.83,%,,
+2407.11062,v3,Table 16,19,Llama-2-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.76,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.61,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,60.17,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,50.43,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,80.09,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.60,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,68.58,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,66.54,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,50.87,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,36.69,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,65.36,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,74.16,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,58.72,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.88,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.13,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,37.80,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,65.24,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,73.83,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,60.58,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.96,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.43,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,44.20,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,75.84,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.69,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.82,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,71.51,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.81,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,48.81,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,80.01,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.63,%,,
+2407.11062,v3,Table 16,19,Llama-3-8B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.35,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,80.51,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,66.36,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,60.41,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,86.99,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.37,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,75.33,%,,Baseline printed as dash.
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.90,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,54.22,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,48.46,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,78.83,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.05,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,RTN,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,65.29,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,78.14,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,62.58,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.99,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,82.07,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,80.63,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,GPTQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,71.28,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,78.85,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,64.26,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,58.36,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,84.51,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.26,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,AWQ,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,73.65,%,,Authors used public implementation (App. D).
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,78.65,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,65.58,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,58.53,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,84.72,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.32,%,,
+2407.11062,v3,Table 16,19,Llama-3-70B,EfficientQAT,3,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,73.96,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,69.22,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.16,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,43.52,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,76.26,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.07,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.85,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,55.17,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,32.59,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,21.25,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,40.45,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,58.32,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,41.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,55.88,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,40.28,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,23.46,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,50.13,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,65.13,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,46.98,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,61.01,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,40.28,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,32.25,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,65.99,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,72.96,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,54.50,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.27,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,49.96,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,32.85,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,66.92,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,73.07,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,57.61,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.19,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,53.42,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,39.68,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.07,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.88,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,61.85,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.67,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,52.19,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,37.88,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,71.84,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,75.46,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,60.61,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,66.22,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,50.84,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,36.52,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,69.78,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,74.16,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,59.50,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.98,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,51.58,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,36.86,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,70.96,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,75.30,%,,
+2407.11062,v3,Table 17,20,Llama-2-7B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,60.14,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.22,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,60.07,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,48.29,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,79.42,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.05,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.81,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,55.80,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,41.06,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,21.93,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,55.60,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,67.08,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,48.29,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,57.93,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,46.23,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,30.29,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,63.22,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,70.13,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,53.56,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,64.33,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,53.35,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,38.57,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,71.17,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.17,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,60.72,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,66.22,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,54.62,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,40.10,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,73.06,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.09,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,62.22,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,70.09,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,57.62,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,43.52,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,75.25,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,78.29,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.95,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,69.06,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,56.53,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,42.92,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,75.72,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.97,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.44,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,68.90,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.66,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,42.83,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,75.04,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.99,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,63.88,%,,
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,68.36,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.27,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,41.89,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.83,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.04,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-13B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,63.48,%,,Table 1 gives 64.48.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,77.98,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,64.77,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,54.44,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,82.70,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.15,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,72.41,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,49.57,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,25.04,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,22.70,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,25.08,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,49.51,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,GPTQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,34.38,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,64.33,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,35.45,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,33.28,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,67.21,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,74.10,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,OmniQ,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,54.87,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,74.90,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,59.65,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,46.59,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,78.37,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.00,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AutoRound,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.70,%,Intel AutoRound docs/acc.md,
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,75.61,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,61.94,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,51.45,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,79.76,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,80.47,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,2x8,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,69.85,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,76.01,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,62.78,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.99,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.36,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.07,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,70.84,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,75.77,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,62.86,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,52.65,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,81.90,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,81.39,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,QuIP#,2,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,70.91,%,,Authors evaluated official checkpoints (App. D).
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,73.64,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,61.58,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,49.23,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,80.01,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,80.20,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,68.93,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,74.59,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,61.78,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,50.77,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,80.13,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,80.14,%,,
+2407.11062,v3,Table 17,20,Llama-2-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,69.48,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,72.61,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,60.17,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,50.43,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,80.09,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.60,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,68.58,%,,Bits and Group printed as - and 16. Precision from Table 1 and table context. Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,71.82,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,55.44,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,41.21,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,74.24,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.80,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,64.10,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,65.67,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,50.74,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,36.01,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,69.15,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,75.30,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,59.37,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,67.72,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,51.86,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,37.03,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,71.17,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,76.03,%,,
+2407.11062,v3,Table 17,20,Llama-3-8B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,60.76,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,80.51,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,66.36,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,60.41,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,86.99,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,82.37,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,FP16,16,,,,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,75.33,%,,Baseline printed as dash.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,78.22,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,63.47,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,50.34,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,78.83,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.65,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,AQLM,2,,,1x16,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,70.10,%,,Authors evaluated official checkpoints (App. D). Group column gives codebook configuration.
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,69.46,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,60.75,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,48.81,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,79.25,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,79.60,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,128,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.57,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,WinoGrande,accuracy,true,74.03,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,HellaSwag,accuracy,true,61.60,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Challenge,accuracy,true,49.06,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,ARC-Easy,accuracy,true,77.40,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,PIQA,accuracy,true,77.37,%,,
+2407.11062,v3,Table 17,20,Llama-3-70B,EfficientQAT,2,,,64,"0-shot lm_eval v0.4.2, acc",commonsense,Five-task mean,mean accuracy,true,67.89,%,,

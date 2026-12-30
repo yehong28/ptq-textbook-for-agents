@@ -1,0 +1,778 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,7.22,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,68.07,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,FP16,16,,,,,perplexity,WikiText2,PPL,false,8.70,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,70.24,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.88,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,78.57,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.92,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,70.68,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,RTN,2,,,,,perplexity,WikiText2,PPL,false,638509,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.64,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,RTN,2,,,,,perplexity,WikiText2,PPL,false,765922,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.89,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,RTN,2,,,,,perplexity,WikiText2,PPL,false,274952,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.27,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,RTN,2,,,,,perplexity,WikiText2,PPL,false,174653,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.12,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,12.69,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,49.07,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,438.42,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,33.06,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,5.69,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,67.56,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,8.49,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,58.04,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,583542,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,34.64,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,37465,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,28.94,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,13.43,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,40.16,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,25893,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.59,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,VQ,2,,,,,perplexity,WikiText2,PPL,false,26.95,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,47.84,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,VQ,2,,,,,perplexity,WikiText2,PPL,false,115.30,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,30.61,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,VQ,2,,,,,perplexity,WikiText2,PPL,false,5.99,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,59.22,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,VQ,2,,,,,perplexity,WikiText2,PPL,false,10.96,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,49.85,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,9.61,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,62.78,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,11.87,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,63.37,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,5.39,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,75.69,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,7.94,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,63.10,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,RTN,3,,,,,perplexity,WikiText2,PPL,false,116689,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.68,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,RTN,3,,,,,perplexity,WikiText2,PPL,false,68657,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.84,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,RTN,3,,,,,perplexity,WikiText2,PPL,false,45136,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.80,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,RTN,3,,,,,perplexity,WikiText2,PPL,false,97.75,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,33.32,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,7.58,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.36,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,11.32,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,63.51,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,4.17,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,77.43,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,6.98,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,68.89,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,7.87,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.79,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,24.85,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,37.32,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,5.45,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,72.21,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,7.52,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.34,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,VQ,3,,,,,perplexity,WikiText2,PPL,false,11.47,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,55.94,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,VQ,3,,,,,perplexity,WikiText2,PPL,false,18.72,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,52.06,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,VQ,3,,,,,perplexity,WikiText2,PPL,false,5.52,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,73.98,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,VQ,3,,,,,perplexity,WikiText2,PPL,false,7.94,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,62.26,%,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,7.74,,,
+2602.11184,2,Table 1,8,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,67.99,%,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,9.26,,,
+2602.11184,2,Table 1,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,69.09,%,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,4.07,,,
+2602.11184,2,Table 1,8,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,78.35,%,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,6.95,,,
+2602.11184,2,Table 1,8,DeepseekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,68.73,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,perplexity,WikiText2,PPL,false,8.70,,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,79.25,%,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,56.40,%,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,HE,accuracy,true,59.60,%,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,80.30,%,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,WI,accuracy,true,70.48,%,,FP16 HE differs from Table 11.
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",perplexity,WikiText2,PPL,false,18.72,,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",zero-shot,ARC-E,accuracy,true,57.83,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",zero-shot,ARC-C,accuracy,true,40.87,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",zero-shot,HE,accuracy,true,63.23,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",zero-shot,PIQA,accuracy,true,71.82,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ,3,,,,"IDRE off, BCOS off",zero-shot,WI,accuracy,true,57.70,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",perplexity,WikiText2,PPL,false,11.67,,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",zero-shot,ARC-E,accuracy,true,71.35,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",zero-shot,ARC-C,accuracy,true,50.55,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",zero-shot,HE,accuracy,true,73.51,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",zero-shot,PIQA,accuracy,true,77.75,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + IDRE,3,,,,"IDRE on, BCOS off",zero-shot,WI,accuracy,true,66.92,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",perplexity,WikiText2,PPL,false,14.32,,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",zero-shot,ARC-E,accuracy,true,65.49,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",zero-shot,ARC-C,accuracy,true,47.33,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",zero-shot,HE,accuracy,true,68.37,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",zero-shot,PIQA,accuracy,true,75.52,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,VQ + BCOS,3,,,,"IDRE off, BCOS on",zero-shot,WI,accuracy,true,60.42,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",perplexity,WikiText2,PPL,false,9.26,,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",zero-shot,ARC-E,accuracy,true,77.27,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",zero-shot,ARC-C,accuracy,true,53.24,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",zero-shot,HE,accuracy,true,75.53,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",zero-shot,PIQA,accuracy,true,78.89,%,,
+2602.11184,2,Table 2,8,Qwen3-30B-A3B,KBVQ-MoE,3,,,,"IDRE on, BCOS on",zero-shot,WI,accuracy,true,70.01,%,,
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,perplexity,WikiText2,PPL,false,14.03,,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,zero-shot,ARC-E,accuracy,true,68.21,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,zero-shot,ARC-C,accuracy,true,43.59,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,zero-shot,HE,accuracy,true,67.32,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,zero-shot,PIQA,accuracy,true,76.60,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,SVD+VQ,2,,,,,zero-shot,WI,accuracy,true,66.80,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,perplexity,WikiText2,PPL,false,11.87,,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,zero-shot,ARC-E,accuracy,true,70.33,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,zero-shot,ARC-C,accuracy,true,47.61,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,zero-shot,HE,accuracy,true,67.49,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,zero-shot,PIQA,accuracy,true,76.66,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 3,8,Qwen1.5-MoE-A2.7B,KLT-SVD+VQ,2,,,,,zero-shot,WI,accuracy,true,66.46,%,,Model as printed. KLT row matches Qwen3 in Table 11.
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.01,,,,k/n=0.0,storage,,Bit,false,2.01,bits/weight,,Reported average for nominal 2-bit.
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.01,,,,k/n=0.0,perplexity,WikiText2,PPL,false,15.30,,,
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.08,,,,k/n=1/128,storage,,Bit,false,2.08,bits/weight,,Reported average for nominal 2-bit.
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.08,,,,k/n=1/128,perplexity,WikiText2,PPL,false,11.87,,,
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.11,,,,k/n=1/64,storage,,Bit,false,2.11,bits/weight,,Reported average for nominal 2-bit.
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.11,,,,k/n=1/64,perplexity,WikiText2,PPL,false,11.30,,,
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.20,,,,k/n=1/32,storage,,Bit,false,2.20,bits/weight,,Reported average for nominal 2-bit.
+2602.11184,2,Table 4,9,Qwen3-30B-A3B,KBVQ-MoE,2.20,,,,k/n=1/32,perplexity,WikiText2,PPL,false,11.01,,,
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,GPTVQ,2,,,,"IDRE off, BCOS off",perplexity,WikiText2,PPL,false,12.88,,,Caption says 2-bit. Prose says 3-bit for GPTVQ.
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,GPTVQ,2,,,,"IDRE on, BCOS off",perplexity,WikiText2,PPL,false,11.03,,,Caption says 2-bit. Prose says 3-bit for GPTVQ.
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,GPTVQ,2,,,,"IDRE off, BCOS on",perplexity,WikiText2,PPL,false,11.97,,,Caption says 2-bit. Prose says 3-bit for GPTVQ.
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,GPTVQ,2,,,,"IDRE on, BCOS on",perplexity,WikiText2,PPL,false,9.43,,,Caption says 2-bit. Prose says 3-bit for GPTVQ.
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,VPTQ,2,,,,"IDRE off, BCOS off",perplexity,WikiText2,PPL,false,10.17,,,
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,VPTQ,2,,,,"IDRE on, BCOS off",perplexity,WikiText2,PPL,false,9.21,,,
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,VPTQ,2,,,,"IDRE off, BCOS on",perplexity,WikiText2,PPL,false,9.77,,,
+2602.11184,2,Table 5,9,Qwen1.5-MoE-A2.7B,VPTQ,2,,,,"IDRE on, BCOS on",perplexity,WikiText2,PPL,false,8.78,,,
+2602.11184,2,Table 6,9,Qwen1.5-MoE-A2.7B,BF16,16,,,,1k input tokens,speed,Decoder,Decoder Speed,true,22.31,Tokens/s,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 6,9,Qwen1.5-MoE-A2.7B,Quantized,2,,,,1k input tokens,speed,Decoder,Decoder Speed,true,35.24,Tokens/s,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 6,9,Qwen1.5-MoE-A2.7B,Quantized,2,,,,1k input tokens,speed,Decoder,Speed Up,true,1.58,x,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 6,9,Qwen3-30B-A3B,BF16,16,,,,1k input tokens,speed,Decoder,Decoder Speed,true,10.85,Tokens/s,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 6,9,Qwen3-30B-A3B,Quantized,,,,,1k input tokens,speed,Decoder,Decoder Speed,true,17.37,Tokens/s,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 6,9,Qwen3-30B-A3B,Quantized,,,,,1k input tokens,speed,Decoder,Speed Up,true,1.60,x,,Relative to BF16. Only Qwen1.5 explicitly tied to 2-bit KBVQ-MoE in text.
+2602.11184,2,Table 7,16,,KBVQ-MoE,,,,,k=1/256,storage,,Compress Ratio,false,2.05,,,One common row. Values resemble average bits in Table 4.
+2602.11184,2,Table 7,16,,KBVQ-MoE,,,,,k=1/128,storage,,Compress Ratio,false,2.08,,,One common row. Values resemble average bits in Table 4.
+2602.11184,2,Table 7,16,,KBVQ-MoE,,,,,k=1/64,storage,,Compress Ratio,false,2.11,,,One common row. Values resemble average bits in Table 4.
+2602.11184,2,Table 7,16,,KBVQ-MoE,,,,,k=1/48,storage,,Compress Ratio,false,2.15,,,One common row. Values resemble average bits in Table 4.
+2602.11184,2,Table 7,16,,KBVQ-MoE,,,,,k=1/32,storage,,Compress Ratio,false,2.2,,,One common row. Values resemble average bits in Table 4.
+2602.11184,2,Table 7,16,Qwen1.5-MoE-A2.7B,KBVQ-MoE,,,,,k=1/256,perplexity,,PPL,false,20.71,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen1.5-MoE-A2.7B,KBVQ-MoE,,,,,k=1/128,perplexity,,PPL,false,9.61,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen1.5-MoE-A2.7B,KBVQ-MoE,,,,,k=1/64,perplexity,,PPL,false,9.60,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen1.5-MoE-A2.7B,KBVQ-MoE,,,,,k=1/48,perplexity,,PPL,false,9.58,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen1.5-MoE-A2.7B,KBVQ-MoE,,,,,k=1/32,perplexity,,PPL,false,9.58,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen3-30B-A3B,KBVQ-MoE,,,,,k=1/256,perplexity,,PPL,false,15.30,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen3-30B-A3B,KBVQ-MoE,,,,,k=1/128,perplexity,,PPL,false,11.87,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen3-30B-A3B,KBVQ-MoE,,,,,k=1/64,perplexity,,PPL,false,11.30,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen3-30B-A3B,KBVQ-MoE,,,,,k=1/48,perplexity,,PPL,false,11.30,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 7,16,Qwen3-30B-A3B,KBVQ-MoE,,,,,k=1/32,perplexity,,PPL,false,11.01,,,A.3 discusses perplexity. Table omits benchmark and metric label.
+2602.11184,2,Table 8,17,,FP16,16,,,,,storage,,Bit,false,16,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,FP16,16,,,,,storage,,Compress ratio,true,0%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,FP16,16,,,,,storage,,storage,false,27.9GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,FP16,16,,,,,storage,,storage,false,59.1GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,FP16,16,,,,,storage,,storage,false,89.6GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,FP16,16,,,,,storage,,storage,false,29.3GB,GB,,
+2602.11184,2,Table 8,17,,RTN,2,,,,,storage,,Bit,false,2,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,RTN,2,,,,,storage,,Compress ratio,true,87.5%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,RTN,2,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,RTN,2,,,,,storage,,storage,false,8.4GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,RTN,2,,,,,storage,,storage,false,12.6GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,RTN,2,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,,GPTQ,2.25,,,,,storage,,Bit,false,2.25,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,GPTQ,2.25,,,,,storage,,Compress ratio,true,85.9%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,GPTQ,2.25,,,,,storage,,storage,false,4.7GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,GPTQ,2.25,,,,,storage,,storage,false,9.3GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,GPTQ,2.25,,,,,storage,,storage,false,13.5GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,GPTQ,2.25,,,,,storage,,storage,false,4.7GB,GB,,
+2602.11184,2,Table 8,17,,MoeQuant,2,,,,,storage,,Bit,false,2,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,MoeQuant,2,,,,,storage,,Compress ratio,true,87.5%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,MoeQuant,2,,,,,storage,,storage,false,8.4GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,MoeQuant,2,,,,,storage,,storage,false,12.6GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,MoeQuant,2,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,,VQ,2.08,,,,,storage,,Bit,false,2.08,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,VQ,2.08,,,,,storage,,Compress ratio,true,87%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,VQ,2.08,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,VQ,2.08,,,,,storage,,storage,false,8.7GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,VQ,2.08,,,,,storage,,storage,false,13GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,VQ,2.08,,,,,storage,,storage,false,4.4GB,GB,,
+2602.11184,2,Table 8,17,,KBVQ-MoE,2.08,,,,,storage,,Bit,false,2.08,bits/weight,,One reported bit figure across models.
+2602.11184,2,Table 8,17,,KBVQ-MoE,2.08,,,,,storage,,Compress ratio,true,87%,%,,One saving percentage across models.
+2602.11184,2,Table 8,17,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2.08,,,,,storage,,storage,false,4.3GB,GB,,
+2602.11184,2,Table 8,17,Qwen3-30B-A3B,KBVQ-MoE,2.08,,,,,storage,,storage,false,8.7GB,GB,,
+2602.11184,2,Table 8,17,Mixtral-8x7B,KBVQ-MoE,2.08,,,,,storage,,storage,false,13GB,GB,,
+2602.11184,2,Table 8,17,DeepseekV2-Lite,KBVQ-MoE,2.08,,,,,storage,,storage,false,4.4GB,GB,,
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,7.22,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,69.53,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,44.03,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,80.47,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,WI,accuracy,true,69.30,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,RTN,4,,,,,perplexity,WikiText2,PPL,false,10.83,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,RTN,4,,,,,zero-shot,ARC-C,accuracy,true,64.95,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,RTN,4,,,,,zero-shot,ARC-E,accuracy,true,41.12,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,RTN,4,,,,,zero-shot,PIQA,accuracy,true,76.84,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,RTN,4,,,,,zero-shot,WI,accuracy,true,67.28,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,GPTQ,4,,,,,perplexity,WikiText2,PPL,false,7.43,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,GPTQ,4,,,,,zero-shot,ARC-C,accuracy,true,68.03,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,GPTQ,4,,,,,zero-shot,ARC-E,accuracy,true,43.78,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,GPTQ,4,,,,,zero-shot,PIQA,accuracy,true,78.90,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,GPTQ,4,,,,,zero-shot,WI,accuracy,true,68.14,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,MoeQuant,4,,,,,perplexity,WikiText2,PPL,false,7.55,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,MoeQuant,4,,,,,zero-shot,ARC-C,accuracy,true,68.97,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,MoeQuant,4,,,,,zero-shot,ARC-E,accuracy,true,44.04,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,MoeQuant,4,,,,,zero-shot,PIQA,accuracy,true,79.76,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,MoeQuant,4,,,,,zero-shot,WI,accuracy,true,67.86,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,VQ,4,,,,,perplexity,WikiText2,PPL,false,8.92,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,VQ,4,,,,,zero-shot,ARC-C,accuracy,true,64.68,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,VQ,4,,,,,zero-shot,ARC-E,accuracy,true,40.88,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,VQ,4,,,,,zero-shot,PIQA,accuracy,true,77.20,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,VQ,4,,,,,zero-shot,WI,accuracy,true,64.91,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,KBVQ-MoE,4,,,,,perplexity,WikiText2,PPL,false,7.59,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,KBVQ-MoE,4,,,,,zero-shot,ARC-C,accuracy,true,69.05,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,KBVQ-MoE,4,,,,,zero-shot,ARC-E,accuracy,true,44.39,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,KBVQ-MoE,4,,,,,zero-shot,PIQA,accuracy,true,80.33,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Qwen1.5-MoE-A2.7B,KBVQ-MoE,4,,,,,zero-shot,WI,accuracy,true,68.56,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.84,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,85.39,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,66.38,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,85.20,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,FP16,16,,,,,zero-shot,WI,accuracy,true,76.72,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,RTN,4,,,,,perplexity,WikiText2,PPL,false,5.41,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,RTN,4,,,,,zero-shot,ARC-C,accuracy,true,75.84,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,RTN,4,,,,,zero-shot,ARC-E,accuracy,true,55.48,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,RTN,4,,,,,zero-shot,PIQA,accuracy,true,77.84,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,RTN,4,,,,,zero-shot,WI,accuracy,true,70.73,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,GPTQ,4,,,,,perplexity,WikiText2,PPL,false,4.03,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,GPTQ,4,,,,,zero-shot,ARC-C,accuracy,true,84.89,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,GPTQ,4,,,,,zero-shot,ARC-E,accuracy,true,63.78,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,GPTQ,4,,,,,zero-shot,PIQA,accuracy,true,84.21,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,GPTQ,4,,,,,zero-shot,WI,accuracy,true,74.97,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,MoeQuant,4,,,,,perplexity,WikiText2,PPL,false,4.12,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,MoeQuant,4,,,,,zero-shot,ARC-C,accuracy,true,83.88,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,MoeQuant,4,,,,,zero-shot,ARC-E,accuracy,true,63.70,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,MoeQuant,4,,,,,zero-shot,PIQA,accuracy,true,84.20,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,MoeQuant,4,,,,,zero-shot,WI,accuracy,true,75.02,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,VQ,4,,,,,perplexity,WikiText2,PPL,false,4.27,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,VQ,4,,,,,zero-shot,ARC-C,accuracy,true,84.18,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,VQ,4,,,,,zero-shot,ARC-E,accuracy,true,64.21,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,VQ,4,,,,,zero-shot,PIQA,accuracy,true,84.93,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,VQ,4,,,,,zero-shot,WI,accuracy,true,74.81,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,KBVQ-MoE,4,,,,,perplexity,WikiText2,PPL,false,4.16,,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,KBVQ-MoE,4,,,,,zero-shot,ARC-C,accuracy,true,84.97,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,KBVQ-MoE,4,,,,,zero-shot,ARC-E,accuracy,true,65.04,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,KBVQ-MoE,4,,,,,zero-shot,PIQA,accuracy,true,84.84,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 9,18,Mixtral-8x7B,KBVQ-MoE,4,,,,,zero-shot,WI,accuracy,true,74.17,%,,ARC headers preserved despite apparent reversal.
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,7.22,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,69.53,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,44.03,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,HE,accuracy,true,77.26,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,LAMBADA-O,accuracy,true,71.28,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,LAMBADA-S,accuracy,true,64.62,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,80.47,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,WI,accuracy,true,69.30,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,68.07,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,perplexity,WikiText2,PPL,false,638509,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,ARC-E,accuracy,true,24.87,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,ARC-C,accuracy,true,27.90,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,HE,accuracy,true,26.39,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,PIQA,accuracy,true,51.47,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,WI,accuracy,true,48.86,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.64,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,12.69,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,ARC-E,accuracy,true,47.14,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,ARC-C,accuracy,true,30.89,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,HE,accuracy,true,60.77,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,43.72,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,34.81,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,PIQA,accuracy,true,69.97,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,WI,accuracy,true,56.20,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,49.07,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,583542,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,ARC-E,accuracy,true,34.54,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,ARC-C,accuracy,true,35.09,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,HE,accuracy,true,35.55,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,LAMBADA-O,accuracy,true,12.03,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,LAMBADA-S,accuracy,true,8.05,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,PIQA,accuracy,true,59.08,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,WI,accuracy,true,58.21,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,34.64,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,perplexity,WikiText2,PPL,false,26.95,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,ARC-E,accuracy,true,58.16,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,ARC-C,accuracy,true,34.64,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,HE,accuracy,true,63.35,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,28.90,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,22.92,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,PIQA,accuracy,true,71.82,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,WI,accuracy,true,55.09,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,47.84,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,9.61,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,ARC-E,accuracy,true,65.66,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,ARC-C,accuracy,true,39.59,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,HE,accuracy,true,64.52,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-O,accuracy,true,67.16,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-S,accuracy,true,60.20,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,PIQA,accuracy,true,77.20,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,WI,accuracy,true,65.11,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,62.78,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,perplexity,WikiText2,PPL,false,116689,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,ARC-E,accuracy,true,25.84,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,ARC-C,accuracy,true,24.66,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,HE,accuracy,true,27.52,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,LAMBADA-O,accuracy,true,0.14,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,LAMBADA-S,accuracy,true,0.02,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,PIQA,accuracy,true,51.69,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,WI,accuracy,true,49.88,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.68,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,7.58,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,ARC-E,accuracy,true,68.60,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,ARC-C,accuracy,true,43.34,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,HE,accuracy,true,75.35,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,68.68,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,62.80,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,PIQA,accuracy,true,79.22,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,WI,accuracy,true,66.54,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.36,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,7.87,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,ARC-E,accuracy,true,68.56,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,ARC-C,accuracy,true,44.21,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,HE,accuracy,true,74.29,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,LAMBADA-O,accuracy,true,70.54,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,LAMBADA-S,accuracy,true,64.97,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,PIQA,accuracy,true,79.51,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,WI,accuracy,true,65.45,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.79,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,perplexity,WikiText2,PPL,false,11.47,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,ARC-E,accuracy,true,60.86,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,ARC-C,accuracy,true,36.18,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,HE,accuracy,true,60.56,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,54.67,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,41.30,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,PIQA,accuracy,true,75.57,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,WI,accuracy,true,62.43,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,55.94,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,7.74,,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,ARC-E,accuracy,true,68.90,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,ARC-C,accuracy,true,44.54,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,HE,accuracy,true,75.08,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-O,accuracy,true,72.81,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-S,accuracy,true,66.64,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,PIQA,accuracy,true,80.14,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,WI,accuracy,true,67.80,%,,
+2602.11184,2,Table 10,19,Qwen1.5-MoE-A2.7B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,67.99,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,perplexity,WikiText2,PPL,false,8.70,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,79.25,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,56.40,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,HE,accuracy,true,79.60,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,LAMBADA-O,accuracy,true,64.70,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,LAMBADA-S,accuracy,true,62.91,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,80.30,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,WI,accuracy,true,70.48,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,70.24,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,perplexity,WikiText2,PPL,false,765922,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,ARC-E,accuracy,true,24.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,ARC-C,accuracy,true,26.71,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,HE,accuracy,true,25.93,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,PIQA,accuracy,true,51.31,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,WI,accuracy,true,52.80,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.89,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,438.42,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,ARC-E,accuracy,true,34.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,ARC-C,accuracy,true,27.85,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,HE,accuracy,true,33.89,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,14.62,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,18.11,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,PIQA,accuracy,true,52.23,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,WI,accuracy,true,50.23,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,33.06,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,37465,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,ARC-E,accuracy,true,29.81,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,ARC-C,accuracy,true,26.59,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,HE,accuracy,true,25.38,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,LAMBADA-O,accuracy,true,7.93,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,LAMBADA-S,accuracy,true,11.78,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,PIQA,accuracy,true,50.74,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,WI,accuracy,true,50.41,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,28.94,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,perplexity,WikiText2,PPL,false,115.30,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,ARC-E,accuracy,true,33.08,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,ARC-C,accuracy,true,24.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,HE,accuracy,true,35.74,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,6.79,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,7.35,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,PIQA,accuracy,true,56.86,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,WI,accuracy,true,49.96,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,30.61,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,11.87,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,ARC-E,accuracy,true,70.33,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,ARC-C,accuracy,true,47.61,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,HE,accuracy,true,67.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-O,accuracy,true,60.68,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-S,accuracy,true,54.34,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,PIQA,accuracy,true,76.66,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,WI,accuracy,true,66.46,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,63.37,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,perplexity,WikiText2,PPL,false,68657,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,ARC-E,accuracy,true,27.48,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,ARC-C,accuracy,true,24.91,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,HE,accuracy,true,27.38,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,LAMBADA-O,accuracy,true,0.02,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,LAMBADA-S,accuracy,true,0.21,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,PIQA,accuracy,true,51.80,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,WI,accuracy,true,49.09,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.84,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,11.32,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,ARC-E,accuracy,true,75.92,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,ARC-C,accuracy,true,50.29,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,HE,accuracy,true,71.32,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,59.83,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,53.93,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,PIQA,accuracy,true,69.12,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,WI,accuracy,true,64.19,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,63.51,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,24.85,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,ARC-E,accuracy,true,30.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,ARC-C,accuracy,true,37.77,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,HE,accuracy,true,31.49,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,LAMBADA-O,accuracy,true,18.38,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,LAMBADA-S,accuracy,true,35.11,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,PIQA,accuracy,true,55.82,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,WI,accuracy,true,52.23,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,37.32,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,perplexity,WikiText2,PPL,false,18.72,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,ARC-E,accuracy,true,57.83,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,ARC-C,accuracy,true,40.87,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,HE,accuracy,true,63.23,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,40.44,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,32.51,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,PIQA,accuracy,true,71.82,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,WI,accuracy,true,57.70,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,52.06,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,9.26,,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,ARC-E,accuracy,true,77.27,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,ARC-C,accuracy,true,53.24,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,HE,accuracy,true,75.53,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-O,accuracy,true,66.37,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-S,accuracy,true,62.35,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,PIQA,accuracy,true,78.89,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,WI,accuracy,true,70.01,%,,
+2602.11184,2,Table 11,19,Qwen3-30B-A3B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,69.09,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.88,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,85.39,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,66.38,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,HE,accuracy,true,85.95,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,LAMBADA-O,accuracy,true,77.28,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,LAMBADA-S,accuracy,true,73.06,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,PIQA,accuracy,true,85.20,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,WI,accuracy,true,76.72,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,78.57,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,perplexity,WikiText2,PPL,false,274952,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,ARC-E,accuracy,true,25.38,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,ARC-C,accuracy,true,28.41,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,HE,accuracy,true,26.09,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,PIQA,accuracy,true,50.76,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,WI,accuracy,true,46.25,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.27,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,5.69,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,ARC-E,accuracy,true,72.35,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,ARC-C,accuracy,true,48.89,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,HE,accuracy,true,76.95,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,68.39,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,61.44,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,PIQA,accuracy,true,77.15,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,WI,accuracy,true,67.72,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,67.56,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,13.43,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,ARC-E,accuracy,true,49.85,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,ARC-C,accuracy,true,38.93,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,HE,accuracy,true,40.12,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,LAMBADA-O,accuracy,true,22.98,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,LAMBADA-S,accuracy,true,18.94,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,PIQA,accuracy,true,60.38,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,WI,accuracy,true,49.91,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,40.16,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,perplexity,WikiText2,PPL,false,5.99,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,ARC-E,accuracy,true,72.73,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,ARC-C,accuracy,true,44.62,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,HE,accuracy,true,70.08,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,50.46,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,36.70,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,PIQA,accuracy,true,74.42,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,WI,accuracy,true,65.51,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,59.22,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,5.39,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,ARC-E,accuracy,true,81.52,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,ARC-C,accuracy,true,58.19,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,HE,accuracy,true,80.62,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-O,accuracy,true,80.57,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-S,accuracy,true,72.48,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,PIQA,accuracy,true,82.59,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,WI,accuracy,true,73.88,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,75.69,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,perplexity,WikiText2,PPL,false,45136,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,ARC-E,accuracy,true,26.39,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,ARC-C,accuracy,true,28.50,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,HE,accuracy,true,25.58,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,PIQA,accuracy,true,51.58,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,WI,accuracy,true,48.54,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,25.80,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,4.17,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,ARC-E,accuracy,true,84.01,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,ARC-C,accuracy,true,64.42,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,HE,accuracy,true,85.12,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,76.77,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,71.76,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,PIQA,accuracy,true,83.79,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,WI,accuracy,true,76.16,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,77.43,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,5.45,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,ARC-E,accuracy,true,80.23,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,ARC-C,accuracy,true,57.39,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,HE,accuracy,true,80.91,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,LAMBADA-O,accuracy,true,71.18,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,LAMBADA-S,accuracy,true,64.95,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,PIQA,accuracy,true,78.91,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,WI,accuracy,true,71.91,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,72.21,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,perplexity,WikiText2,PPL,false,5.52,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,ARC-E,accuracy,true,81.65,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,ARC-C,accuracy,true,58.45,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,HE,accuracy,true,82.12,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,72.97,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,67.44,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,PIQA,accuracy,true,81.88,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,WI,accuracy,true,73.48,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,73.98,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,4.07,,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,ARC-E,accuracy,true,84.89,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,ARC-C,accuracy,true,63.05,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,HE,accuracy,true,84.99,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-O,accuracy,true,80.50,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-S,accuracy,true,75.53,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,PIQA,accuracy,true,83.90,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,WI,accuracy,true,75.61,%,,
+2602.11184,2,Table 12,19,Mixtral-8x7B,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,78.35,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.92,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,ARC-E,accuracy,true,76.22,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,ARC-C,accuracy,true,48.98,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,HE,accuracy,true,77.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,LAMBADA-O,accuracy,true,72.33,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,LAMBADA-S,accuracy,true,67.90,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,PIQA,accuracy,true,80.20,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,WI,accuracy,true,71.19,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,FP16,16,,,,,zero-shot,7 tasks,Avg Acc,true,70.68,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,perplexity,WikiText2,PPL,false,174653,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,ARC-E,accuracy,true,24.12,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,ARC-C,accuracy,true,26.45,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,HE,accuracy,true,26.30,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,PIQA,accuracy,true,49.89,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,WI,accuracy,true,49.09,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.12,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,8.49,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,ARC-E,accuracy,true,63.47,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,ARC-C,accuracy,true,37.63,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,HE,accuracy,true,65.45,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,52.53,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,48.55,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,PIQA,accuracy,true,74.59,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,WI,accuracy,true,64.09,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,58.04,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,perplexity,WikiText2,PPL,false,25893,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,ARC-E,accuracy,true,26.94,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,ARC-C,accuracy,true,25.40,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,HE,accuracy,true,25.45,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,LAMBADA-O,accuracy,true,0,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,LAMBADA-S,accuracy,true,0,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,PIQA,accuracy,true,50.14,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,WI,accuracy,true,51.29,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,2,,,,,zero-shot,7 tasks,Avg Acc,true,25.59,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,perplexity,WikiText2,PPL,false,10.96,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,ARC-E,accuracy,true,53.99,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,ARC-C,accuracy,true,38.71,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,HE,accuracy,true,50.92,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,LAMBADA-O,accuracy,true,48.19,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,LAMBADA-S,accuracy,true,40.11,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,PIQA,accuracy,true,57.73,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,WI,accuracy,true,59.33,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,2,,,,,zero-shot,7 tasks,Avg Acc,true,49.85,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,perplexity,WikiText2,PPL,false,7.94,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,ARC-E,accuracy,true,68.47,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,ARC-C,accuracy,true,40.60,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,HE,accuracy,true,67.93,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-O,accuracy,true,64.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,LAMBADA-S,accuracy,true,55.94,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,PIQA,accuracy,true,75.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,WI,accuracy,true,67.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,2,,,,,zero-shot,7 tasks,Avg Acc,true,63.10,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,perplexity,WikiText2,PPL,false,97.75,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,ARC-E,accuracy,true,43.64,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,ARC-C,accuracy,true,27.05,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,HE,accuracy,true,42.56,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,LAMBADA-O,accuracy,true,2.68,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,LAMBADA-S,accuracy,true,1.84,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,PIQA,accuracy,true,66.00,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,WI,accuracy,true,49.49,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,RTN,3,,,,,zero-shot,7 tasks,Avg Acc,true,33.32,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,perplexity,WikiText2,PPL,false,6.98,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,ARC-E,accuracy,true,74.04,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,ARC-C,accuracy,true,46.35,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,HE,accuracy,true,76.44,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,70.4,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,65.65,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,PIQA,accuracy,true,79.05,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,WI,accuracy,true,70.27,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,GPTQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,68.89,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,perplexity,WikiText2,PPL,false,7.52,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,ARC-E,accuracy,true,70.25,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,ARC-C,accuracy,true,42.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,HE,accuracy,true,71.19,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,LAMBADA-O,accuracy,true,70.04,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,LAMBADA-S,accuracy,true,65.32,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,PIQA,accuracy,true,76.84,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,WI,accuracy,true,67.83,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,MoeQuant,3,,,,,zero-shot,7 tasks,Avg Acc,true,66.34,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,perplexity,WikiText2,PPL,false,7.94,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,ARC-E,accuracy,true,67.91,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,ARC-C,accuracy,true,43.22,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,HE,accuracy,true,68.81,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,LAMBADA-O,accuracy,true,67.90,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,LAMBADA-S,accuracy,true,60.30,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,PIQA,accuracy,true,67.82,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,WI,accuracy,true,59.83,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,VQ,3,,,,,zero-shot,7 tasks,Avg Acc,true,62.26,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,perplexity,WikiText2,PPL,false,6.95,,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,ARC-E,accuracy,true,73.74,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,ARC-C,accuracy,true,45.73,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,HE,accuracy,true,74.36,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-O,accuracy,true,72.62,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,LAMBADA-S,accuracy,true,66.33,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,PIQA,accuracy,true,79.05,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,WI,accuracy,true,69.30,%,,
+2602.11184,2,Table 13,19,DeepSeekV2-Lite,KBVQ-MoE,3,,,,,zero-shot,7 tasks,Avg Acc,true,68.73,%,,
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,w/o KLT,perplexity,WikiText2,PPL,false,11.77,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,w/o KLT,zero-shot,HE,accuracy,true,35.89,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,w/o KLT,zero-shot,WI,accuracy,true,63.01,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,KLT,perplexity,WikiText2,PPL,false,9.61,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,KLT,zero-shot,HE,accuracy,true,39.59,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 14,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,KLT,zero-shot,WI,accuracy,true,65.11,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance off",perplexity,WikiText2,PPL,false,11.03,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance off",zero-shot,HE,accuracy,true,35.18,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance off",zero-shot,WI,accuracy,true,63.49,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance off",perplexity,WikiText2,PPL,false,11.01,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance off",zero-shot,HE,accuracy,true,35.35,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance off",zero-shot,WI,accuracy,true,63.40,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance on",perplexity,WikiText2,PPL,false,10.38,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance on",zero-shot,HE,accuracy,true,36.70,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean off, variance on",zero-shot,WI,accuracy,true,64.23,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance on",perplexity,WikiText2,PPL,false,9.61,,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance on",zero-shot,HE,accuracy,true,39.59,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 15,21,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,"mean on, variance on",zero-shot,WI,accuracy,true,65.11,%,,HE as printed. Full HE matches Table 10 ARC-C.
+2602.11184,2,Table 16,22,Mixtral-8x7B,Sub-MoE,,,,,,storage,,Memory saving,true,50%,%,,Saving as interpreted in discussion. Definition conflicts.
+2602.11184,2,Table 16,22,Mixtral-8x7B,Sub-MoE,,,,,,perplexity,WikiText2,PPL,false,6.97,,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,Sub-MoE,,,,,,zero-shot,ARC_C,accuracy,true,0.45,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,Sub-MoE,,,,,,zero-shot,ARC_E,accuracy,true,0.75,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,Sub-MoE,,,,,,zero-shot,WinG,accuracy,true,0.72,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,D2-MoE,,,,,,storage,,Memory saving,true,60%,%,,Saving as interpreted in discussion. Definition conflicts.
+2602.11184,2,Table 16,22,Mixtral-8x7B,D2-MoE,,,,,,perplexity,WikiText2,PPL,false,6.46,,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,D2-MoE,,,,,,zero-shot,ARC_C,accuracy,true,0.38,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,D2-MoE,,,,,,zero-shot,ARC_E,accuracy,true,0.72,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,D2-MoE,,,,,,zero-shot,WinG,accuracy,true,0.71,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,EAC-MoE,,,,,,storage,,Memory saving,true,84%,%,,Saving as interpreted in discussion. Definition conflicts.
+2602.11184,2,Table 16,22,Mixtral-8x7B,EAC-MoE,,,,,,perplexity,WikiText2,PPL,false,4.58,,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,EAC-MoE,,,,,,zero-shot,ARC_C,accuracy,true,0.55,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,EAC-MoE,,,,,,zero-shot,ARC_E,accuracy,true,0.81,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,EAC-MoE,,,,,,zero-shot,WinG,accuracy,true,0.75,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,KBVQ-MoE (ours),,,,,,storage,,Memory saving,true,87%,%,,Saving as interpreted in discussion. Definition conflicts.
+2602.11184,2,Table 16,22,Mixtral-8x7B,KBVQ-MoE (ours),,,,,,perplexity,WikiText2,PPL,false,4.07,,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,KBVQ-MoE (ours),,,,,,zero-shot,ARC_C,accuracy,true,0.63,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,KBVQ-MoE (ours),,,,,,zero-shot,ARC_E,accuracy,true,0.85,fraction,,
+2602.11184,2,Table 16,22,Mixtral-8x7B,KBVQ-MoE (ours),,,,,,zero-shot,WinG,accuracy,true,0.76,fraction,,
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,FP16,16,,,,,reasoning,MMLU,,true,59.60,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,FP16,16,,,,,reasoning,MathQA,,true,37.55,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,FP16,16,,,,,reasoning,GSM8K,,true,62.55,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,FP16,16,,,,,code,HumanEval,,true,32.32,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,reasoning,MMLU,,true,26.94,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,reasoning,MathQA,,true,19.33,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,reasoning,GSM8K,,true,15.42,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,GPTQ,2,,,,,code,HumanEval,,true,13.88,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,reasoning,MMLU,,true,34.75,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,reasoning,MathQA,,true,22.42,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,reasoning,GSM8K,,true,23.21,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,MoeQuant,2,,,,,code,HumanEval,,true,18.12,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,VQ,2,,,,,reasoning,MMLU,,true,48.79,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,VQ,2,,,,,reasoning,MathQA,,true,28.34,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,VQ,2,,,,,reasoning,GSM8K,,true,46.51,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,VQ,2,,,,,code,HumanEval,,true,28.03,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,reasoning,MMLU,,true,52.16,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,reasoning,MathQA,,true,30.75,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,reasoning,GSM8K,,true,56.39,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen1.5-MoE-A2.7B,KBVQ-MoE,2,,,,,code,HumanEval,,true,30.11,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,FP16,16,,,,,reasoning,MMLU,,true,79.5,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,FP16,16,,,,,reasoning,MathQA,,true,58.53,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,FP16,16,,,,,reasoning,GSM8K,,true,85.44,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,FP16,16,,,,,code,HumanEval,,true,71.5,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,GPTQ,2,,,,,reasoning,MMLU,,true,42.11,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,GPTQ,2,,,,,reasoning,MathQA,,true,34.9,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,GPTQ,2,,,,,reasoning,GSM8K,,true,49.34,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,GPTQ,2,,,,,code,HumanEval,,true,50.12,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,MoeQuant,2,,,,,reasoning,MMLU,,true,45.1,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,MoeQuant,2,,,,,reasoning,MathQA,,true,39.86,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,MoeQuant,2,,,,,reasoning,GSM8K,,true,57.38,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,MoeQuant,2,,,,,code,HumanEval,,true,55.32,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,VQ,2,,,,,reasoning,MMLU,,true,60.94,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,VQ,2,,,,,reasoning,MathQA,,true,49.87,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,VQ,2,,,,,reasoning,GSM8K,,true,64.83,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,VQ,2,,,,,code,HumanEval,,true,61.2,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,reasoning,MMLU,,true,68.19,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,reasoning,MathQA,,true,50.11,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,reasoning,GSM8K,,true,78.92,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Qwen3-30B-A3B,KBVQ-MoE,2,,,,,code,HumanEval,,true,66.89,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,FP16,16,,,,,reasoning,MMLU,,true,44.60,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,FP16,16,,,,,reasoning,MathQA,,true,31.49,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,FP16,16,,,,,reasoning,GSM8K,,true,20.16,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,FP16,16,,,,,code,HumanEval,,true,26.83,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,GPTQ,2,,,,,reasoning,MMLU,,true,28.48,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,GPTQ,2,,,,,reasoning,MathQA,,true,18.82,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,GPTQ,2,,,,,reasoning,GSM8K,,true,11.26,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,GPTQ,2,,,,,code,HumanEval,,true,14.87,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,MoeQuant,2,,,,,reasoning,MMLU,,true,34.82,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,MoeQuant,2,,,,,reasoning,MathQA,,true,24.93,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,MoeQuant,2,,,,,reasoning,GSM8K,,true,12.88,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,MoeQuant,2,,,,,code,HumanEval,,true,16.95,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,VQ,2,,,,,reasoning,MMLU,,true,30.78,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,VQ,2,,,,,reasoning,MathQA,,true,24.49,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,VQ,2,,,,,reasoning,GSM8K,,true,13.55,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,VQ,2,,,,,code,HumanEval,,true,17.89,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,KBVQ-MoE,2,,,,,reasoning,MMLU,,true,41.39,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,KBVQ-MoE,2,,,,,reasoning,MathQA,,true,28.97,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,KBVQ-MoE,2,,,,,reasoning,GSM8K,,true,17.32,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,DeepSeekMoE-16B,KBVQ-MoE,2,,,,,code,HumanEval,,true,22.62,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,FP16,16,,,,,reasoning,MMLU,,true,70.50,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,FP16,16,,,,,reasoning,MathQA,,true,42.41,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,FP16,16,,,,,reasoning,GSM8K,,true,65.88,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,FP16,16,,,,,code,HumanEval,,true,32.93,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,GPTQ,2,,,,,reasoning,MMLU,,true,40.80,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,GPTQ,2,,,,,reasoning,MathQA,,true,22.96,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,GPTQ,2,,,,,reasoning,GSM8K,,true,5.89,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,GPTQ,2,,,,,code,HumanEval,,true,9.97,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,MoeQuant,2,,,,,reasoning,MMLU,,true,49.39,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,MoeQuant,2,,,,,reasoning,MathQA,,true,27.11,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,MoeQuant,2,,,,,reasoning,GSM8K,,true,20.67,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,MoeQuant,2,,,,,code,HumanEval,,true,14.74,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,VQ,2,,,,,reasoning,MMLU,,true,55.84,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,VQ,2,,,,,reasoning,MathQA,,true,30.83,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,VQ,2,,,,,reasoning,GSM8K,,true,49.4,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,VQ,2,,,,,code,HumanEval,,true,23.21,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,KBVQ-MoE,2,,,,,reasoning,MMLU,,true,61.11,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,KBVQ-MoE,2,,,,,reasoning,MathQA,,true,34.8,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,KBVQ-MoE,2,,,,,reasoning,GSM8K,,true,57.86,,,A.11 gives task names only. Model as printed.
+2602.11184,2,Table 17,23,Mixtral-7x8B,KBVQ-MoE,2,,,,,code,HumanEval,,true,29.9,,,A.11 gives task names only. Model as printed.

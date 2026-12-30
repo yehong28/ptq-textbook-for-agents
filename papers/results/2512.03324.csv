@@ -1,0 +1,388 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2512.03324,v2,Table 1,8,Qwen3-4B,FullKV,,,,,target output=0.5k; greedy,procedural generation,LongProc / CountDown,accuracy,true,96.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,FullKV,,,,,target output=2k; greedy,procedural generation,LongProc / CountDown,accuracy,true,90.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,FullKV,,,,,target output=8k; greedy,procedural generation,LongProc / CountDown,accuracy,true,69.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,FullKV,,,,,target output=0.5k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,50.8,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,FullKV,,,,,target output=2k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,25.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / CountDown,accuracy,true,7.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / CountDown,accuracy,true,5.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / CountDown,accuracy,true,5.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,20.6,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,1.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,H2O,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / CountDown,accuracy,true,12.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,H2O,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / CountDown,accuracy,true,7.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,H2O,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / CountDown,accuracy,true,2.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,H2O,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,33.7,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,H2O,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,0.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / CountDown,accuracy,true,57.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / CountDown,accuracy,true,49.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / CountDown,accuracy,true,13.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,42.7,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,4.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / CountDown,accuracy,true,88.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / CountDown,accuracy,true,81.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / CountDown,accuracy,true,63.0,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,48.2,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Pseudo to Code,accuracy,true,2.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / CountDown,accuracy,true,96.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=2k; greedy; math-trained gates,procedural generation,LongProc / CountDown,accuracy,true,93.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=8k; greedy; math-trained gates,procedural generation,LongProc / CountDown,accuracy,true,66.5,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / Pseudo to Code,accuracy,true,49.3,%,,
+2512.03324,v2,Table 1,8,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=2k; greedy; math-trained gates,procedural generation,LongProc / Pseudo to Code,accuracy,true,18.0,%,,
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / En.MultiChoice,,true,20.52,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / Retr.KV,,true,66.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / ICL.ManyShot,,true,95.57,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / Math.Find,,true,32.60,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / En.QA,,true,28.78,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / Code.RepoQA,,true,53.86,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / En.Sum,,true,36.48,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / Mix.Sum+NIAH,,true,38.33,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,Full KV,,,,,,long context,SCBench / Retr.MultiHop,,true,49.60,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / En.MultiChoice,,true,5.68,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / Retr.KV,,true,2.20,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / ICL.ManyShot,,true,100.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / Math.Find,,true,13.20,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / En.QA,,true,6.84,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / Code.RepoQA,,true,2.96,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / En.Sum,,true,29.21,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / Mix.Sum+NIAH,,true,28.25,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096,long context,SCBench / Retr.MultiHop,,true,0.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / En.MultiChoice,,true,4.80,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / Retr.KV,,true,0.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / ICL.ManyShot,,true,100.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / Math.Find,,true,8.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / En.QA,,true,3.70,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / Code.RepoQA,,true,0.46,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / En.Sum,,true,8.97,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / Mix.Sum+NIAH,,true,6.51,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,H2O,,,,,KV budget=4096,long context,SCBench / Retr.MultiHop,,true,0.27,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / En.MultiChoice,,true,10.04,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / Retr.KV,,true,0.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / ICL.ManyShot,,true,100.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / Math.Find,,true,18.60,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / En.QA,,true,6.29,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / Code.RepoQA,,true,0.23,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / En.Sum,,true,27.90,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / Mix.Sum+NIAH,,true,29.28,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096,long context,SCBench / Retr.MultiHop,,true,0.31,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / En.MultiChoice,,true,23.58,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / Retr.KV,,true,0.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / ICL.ManyShot,,true,100.00,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / Math.Find,,true,13.40,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / En.QA,,true,13.68,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / Code.RepoQA,,true,3.86,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / En.Sum,,true,34.02,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / Mix.Sum+NIAH,,true,35.44,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 2,9,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; training M=1024,long context,SCBench / Retr.MultiHop,,true,49.16,,,Table 2 gives task scores without metric names or units.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,49.4,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,27.6,%,,Tables 3 and 8 swap the two baseline overall values at 32768. Preserved as printed.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,27.8,%,,Tables 3 and 8 swap the two baseline overall values at 32768. Preserved as printed.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,44.8,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,19.0,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,18.2,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,38.6,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,13.0,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,15.8,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 3,10,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,34.0,%,,Overall also appears in Table 8.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Acc,true,28.79,,,Summary repeated in Table 10.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Δ vs Full KV,true,0.00,%,,Summary repeated in Table 10.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Acc,true,28.03,,,Summary repeated in Table 10.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Δ vs Full KV,true,-2.64,%,,Summary repeated in Table 10.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Acc,true,34.09,,,Summary repeated in Table 10.
+2512.03324,v2,Table 4,10,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Δ vs Full KV,true,+18.41,%,,Summary repeated in Table 10.
+2512.03324,v2,Table 5,10,Qwen3-4B,Full KV,,,,,KV budget=32768; objective ablation; 64 samples per §5.1,mathematical reasoning,AIME24,pass@1,true,65.5,%,,
+2512.03324,v2,Table 5,10,Qwen3-4B,TRIM-KV,,,,,KV budget=4096; objective ablation; 64 samples per §5.1,mathematical reasoning,AIME24,pass@1,true,75.8,%,,
+2512.03324,v2,Table 5,10,Qwen3-4B,TRIM-KV − L_KL,,,,,KV budget=4096; objective ablation; 64 samples per §5.1,mathematical reasoning,AIME24,pass@1,true,72.1,%,,
+2512.03324,v2,Table 5,10,Qwen3-4B,TRIM-KV − L_NTP,,,,,KV budget=4096; objective ablation; 64 samples per §5.1,mathematical reasoning,AIME24,pass@1,true,72.5,%,,
+2512.03324,v2,Table 5,10,Qwen3-4B,TRIM-KV − L_cap,,,,,KV budget=4096; objective ablation; 64 samples per §5.1,mathematical reasoning,AIME24,pass@1,true,42.9,%,,
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=32786; generation length=1024; batch=4,inference speed,,Throughput,true,68.44,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=32786; generation length=1024; batch=4,inference speed,,Decode Time,false,59.84,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,68.93,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,59.41,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,124.67,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,33.00,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,130.48,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=32786; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,31.39,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=16378; generation length=1024; batch=4,inference speed,,Throughput,true,114.39,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=16378; generation length=1024; batch=4,inference speed,,Decode Time,false,35.8,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,100.45,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,40.77,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,153.21,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,26.73,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Throughput,true,151.04,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=16378; generation length=1024; batch=4; M=1024,inference speed,,Decode Time,false,27.11,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=16378; generation length=1024; batch=8,inference speed,,Throughput,true,138.97,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,FullKV,,,,,single H200; context length=16378; generation length=1024; batch=8,inference speed,,Decode Time,false,58.94,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Throughput,true,139.34,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SeerAttn-R,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Decode Time,false,58.78,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Throughput,true,244.60,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,SnapKV,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Decode Time,false,33.49,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Throughput,true,279.90,tok/sec,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 6,16,,TRIM-KV,,,,,single H200; context length=16378; generation length=1024; batch=8; M=1024,inference speed,,Decode Time,false,29.26,s,,Model unspecified. Literal context length from four-method block.
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,49.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,41.6,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,13.9,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,33.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,10.5,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,FullKV,,,,,target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,37.1,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,9.3,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.1,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,26.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,7.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,28.3,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,6.4,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.4,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,38.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,7.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,38.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,7.1,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.5,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,26.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,7.5,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=8192; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,48.7,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=2k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,31.2,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=8k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,7.5,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,32.5,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=2k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,10.5,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=8k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=2k; greedy; math-trained gates,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=8192; target output=8k; greedy; math-trained gates,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,1.2,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,2.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,StreamingLLM,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,1.5,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.2,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,15.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,SnapKV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.4,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.8,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,7.6,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,H2O,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,1.6,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.1,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=0.5k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,3.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=2k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,R-KV,,,,,KV budget=2048; target output=8k; greedy,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,14.7,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=2k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,3.9,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=8k; greedy; math-trained gates,procedural generation,LongProc / HTML to TSV,row-level F1,true,0.0,,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=0.5k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,18.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=2k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,0.5,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=8k; greedy; math-trained gates,procedural generation,LongProc / Thought of Mind,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=2k; greedy; math-trained gates,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 7,18,Qwen3-4B,TRIM-KV,,,,,KV budget=2048; target output=8k; greedy; math-trained gates,procedural generation,LongProc / Travel Planning,accuracy,true,0.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,49.4,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,25.6,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,68.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,62.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,93.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,85.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,Full KV,,,,,KV budget=131072; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,30.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,27.8,%,,Tables 3 and 8 swap the two baseline overall values at 32768. Preserved as printed.
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,15.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,50.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,32.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,56.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,33.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,15.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,27.6,%,,Tables 3 and 8 swap the two baseline overall values at 32768. Preserved as printed.
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,15.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,42.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,24.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,73.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,28.6,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,21.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,44.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Multi,accuracy,true,24.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,69.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-User,accuracy,true,47.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,76.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,73.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=32768; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Temporal,accuracy,true,30.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,19.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,12.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,35.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,24.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,26.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,17.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,11.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,18.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,9.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,25.6,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,17.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,70.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,12.5,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,14.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,38.6,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Multi,accuracy,true,15.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,69.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-User,accuracy,true,44.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,73.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,60.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=16384; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Temporal,accuracy,true,27.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,13.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,9.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,25.6,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,15.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,16.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,10.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,8.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,15.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,9.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,19.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,12.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,70.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,7.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,12.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,34.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Multi,accuracy,true,13.5,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,53.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-User,accuracy,true,41.4,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,73.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,50.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=8192; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Temporal,accuracy,true,21.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,10.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,9.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,14.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,14.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,16.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,7.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,StreamingLLM,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,6.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Overall,accuracy,true,13.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Multi,accuracy,true,11.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,14.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-User,accuracy,true,14.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,56.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,7.1,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,SnapKV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query,conversational long memory,LongMemEval_S / Temporal,accuracy,true,9.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Overall,accuracy,true,26.8,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Multi,accuracy,true,12.0,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Knowledge,accuracy,true,46.2,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-User,accuracy,true,25.7,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Pref,accuracy,true,63.3,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / SS-Assist,accuracy,true,33.9,%,,
+2512.03324,v2,Table 8,19,Qwen3-4B-Instruct,TRIM-KV,,,,,KV budget=4096; judge=Qwen3-4B-Instruct; compress history before query; training M=1024,conversational long memory,LongMemEval_S / Temporal,accuracy,true,19.6,%,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / 2wikimqa,,true,33.37,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / gov_report,,true,33.35,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / hotpotqa,,true,43.06,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / lcc,,true,51.86,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / multi_news,,true,26.57,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / mfieldqa,,true,49.82,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / musique,,true,19.82,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / narrativeqa,,true,18.21,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / pssg_count,,true,2.97,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / pssg_retrv,,true,93.50,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / qasper,,true,41.07,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / qmsum,,true,19.51,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / repobench-p,,true,58.02,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / samsum,,true,23.15,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV*,,,,,,long context,LongBench / triviaqa,,true,86.38,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / 2wikimqa,,true,35.93,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / gov_report,,true,33.46,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / hotpotqa,,true,48.70,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / lcc,,true,52.61,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / multi_news,,true,26.41,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / mfieldqa,,true,52.77,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / musique,,true,25.12,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / narrativeqa,,true,24.56,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / pssg_count,,true,3.00,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / pssg_retrv,,true,83.00,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / qasper,,true,40.17,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / qmsum,,true,23.35,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / repobench-p,,true,57.16,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / samsum,,true,26.37,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet*,,,,,,long context,LongBench / triviaqa,,true,82.39,,"Huang et al. (2024), LocRet, Table 6, https://arxiv.org/abs/2410.01805",Starred row copied by the authors. Original template uncertain.
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / 2wikimqa,,true,37.01,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / gov_report,,true,33.35,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / hotpotqa,,true,53.35,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / lcc,,true,33.35,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / multi_news,,true,26.02,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / mfieldqa,,true,54.45,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / musique,,true,25.90,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / narrativeqa,,true,26.17,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / pssg_count,,true,5.00,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / pssg_retrv,,true,96.50,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / qasper,,true,40.18,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / qmsum,,true,24.08,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / repobench-p,,true,34.08,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / samsum,,true,38.77,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench / triviaqa,,true,85.50,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template,long context,LongBench,average relative change vs Full KV,true,0.00,%,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / 2wikimqa,,true,37.24,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / gov_report,,true,32.80,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / hotpotqa,,true,48.67,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / lcc,,true,28.60,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / multi_news,,true,26.77,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / mfieldqa,,true,54.12,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / musique,,true,26.63,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / narrativeqa,,true,22.96,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / pssg_count,,true,3.50,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / pssg_retrv,,true,87.50,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / qasper,,true,39.39,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / qmsum,,true,22.98,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / repobench-p,,true,37.28,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / samsum,,true,37.99,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench / triviaqa,,true,83.29,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000,long context,LongBench,average relative change vs Full KV,true,-4.82,%,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / 2wikimqa,,true,36.86,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / gov_report,,true,33.45,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / hotpotqa,,true,52.84,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / lcc,,true,32.97,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / multi_news,,true,26.07,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / mfieldqa,,true,53.92,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / musique,,true,26.12,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / narrativeqa,,true,23.77,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / pssg_count,,true,4.00,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / pssg_retrv,,true,89.00,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / qasper,,true,40.17,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / qmsum,,true,23.96,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / repobench-p,,true,34.74,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / samsum,,true,38.74,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench / triviaqa,,true,85.25,,,
+2512.03324,v2,Table 9,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; training M=512,long context,LongBench,average relative change vs Full KV,true,-2.54,%,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Acc. Short,true,33.71,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Acc. Medium,true,18.60,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Acc. Easy,true,34.44,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Acc. Hard,true,25.86,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Avg. Acc,true,28.79,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,Full KV,,,,,default Phi-3-mini-128K chat template; context below 128K,long context,LongBench-V2,Avg. Δ vs Full KV,true,0.00,%,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Acc. Short,true,32.02,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Acc. Medium,true,19.78,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Acc. Easy,true,26.67,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Acc. Hard,true,28.74,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Avg. Acc,true,28.03,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,LocRet,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K,long context,LongBench-V2,Avg. Δ vs Full KV,true,-2.64,%,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Acc. Short,true,35.39,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Acc. Medium,true,31.39,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Acc. Easy,true,37.78,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Acc. Hard,true,32.18,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Avg. Acc,true,34.09,,,
+2512.03324,v2,Table 10,20,Phi3-mini-128K,TRIM-KV,,,,,default Phi-3-mini-128K chat template; chunk=3072; KV budget=6000; context below 128K; training M=512,long context,LongBench-V2,Avg. Δ vs Full KV,true,+18.41,%,,

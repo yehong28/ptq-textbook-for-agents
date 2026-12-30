@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantization paper library</title>
+<style>:root{--bg:#f8faf9;--fg:#213a35;--line:#c7d2ce;--link:#006452;--soft:#5c706b;--code:#e9efed;color-scheme:light dark}@media(prefers-color-scheme:dark){:root{--bg:#14201d;--fg:#dfe9e6;--line:#34473f;--link:#7fd1bd;--soft:#9db0aa;--code:#1f2e2a}}
+body{font:18px/1.65 Georgia,serif;background:var(--bg);color:var(--fg);margin:auto;max-width:760px;padding:24px 20px 80px;overflow-wrap:break-word}nav,.m,table,h1,h2,h3,h4{font-family:system-ui}nav{font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px 18px}a{color:var(--link)}.m{font-size:.85rem;color:var(--soft);border-bottom:1px solid var(--line);padding-bottom:14px}
+h1{font-size:1.8rem;line-height:1.2}h2{margin-top:2em;font-size:1.35rem}h3{margin-top:1.6em;font-size:1.1rem}blockquote{border-left:3px solid var(--link);margin:1.2em 0;padding:0 0 0 18px}code{font-size:.85em;background:var(--code);padding:1px 4px;border-radius:3px}pre{background:var(--code);padding:14px;overflow:auto;border-radius:6px;line-height:1.45}pre code{padding:0;background:none}
+.scroll,.eq{overflow-x:auto;max-width:100%}.eq{margin:1em 0;padding:4px 0}table{border-collapse:collapse;font-size:.82rem;line-height:1.4;margin:1em 0}th,td{border-bottom:1px solid var(--line);padding:6px 10px;text-align:left;vertical-align:top}math{font-family:"Cambria Math","STIX Two Math",math}.right{text-align:right}.center{text-align:center}</style>
+<script src="lib/katex.min.js"></script><script src="lib/markdown.js"></script></head><body><nav id="nav"><a href="index.html">← All papers</a></nav><div class="m" id="m"></div><main id="o">Loading…</main>
+<script>
+const $=i=>document.getElementById(i);let L;const a=(x,h)=>{const e=document.createElement("a");e.textContent=x;e.href=h;return e};
+async function show(){const [id,k]=location.hash.slice(1).split("/"),rec=k==="record";
+ try{L=L||await (await fetch("data/papers.json")).json();const p=L.find(x=>x.id===id);if(!p||(!rec&&!p.human))throw 0;const f=(rec?"records/":"human/")+id+".md";
+ document.title=p.name+(rec?" (agent record)":"");const n=$("nav");n.replaceChildren(a("← All papers","index.html"));if(p.human)n.append(a(rec?"Explanation for people":"Agent record","#"+id+(rec?"":"/record")));else if(!rec)n.append(a("Agent record","#"+id+"/record"));n.append(a("Markdown file",f),a("Results (CSV)","results/"+id+".csv"),a("arXiv",p.url));
+ const m=$("m");m.replaceChildren();const l=document.createElement("p");l.append("From “"+p.title+"” by "+p.authors.join(", ")+", version "+p.version+", licensed ",a(p.license,p.license_url),". Written and adapted by an AI model. Confirm anything important in the paper."+(/SA/.test(p.license)?" This adaptation is shared under the same license.":""));m.append(l);
+ const r=await fetch(f);if(!r.ok)throw 0;const t=await r.text();$("o").textContent="Loading…";await new Promise(z=>setTimeout(z,0));$("o").innerHTML=mdRender(t.replace(/^\uFEFF/,""));scrollTo(0,0)}
+ catch(e){$("o").textContent="This page could not be found. Go back to the list of all papers."}}
+onhashchange=show;show();
+</script></body></html>

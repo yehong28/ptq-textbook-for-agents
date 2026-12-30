@@ -1,0 +1,374 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,7.36,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,9.47,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,64.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,66.4,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,73.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,60.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,31.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,storage,,Avg Bits,false,2.1,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=4096,language modeling,WikiText2,perplexity,false,7.37,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=4096,language modeling,C4,perplexity,false,9.74,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,Winogrande,accuracy,true,63.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,RTE,accuracy,true,62.1,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,PiQA,accuracy,true,72.3,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Easy,accuracy,true,60.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Challenge,accuracy,true,31.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,storage,,Avg Bits,false,2.2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=4096,language modeling,WikiText2,perplexity,false,6.76,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=4096,language modeling,C4,perplexity,false,8.83,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,Winogrande,accuracy,true,63.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,RTE,accuracy,true,59.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,PiQA,accuracy,true,75.1,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Easy,accuracy,true,65.1,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Challenge,accuracy,true,34.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,6.19,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,8.14,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,66.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,60.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,75.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,63.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,34.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,7.73,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,10.0,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,63.1,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,66.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,71.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,63.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,31.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,WikiText2,perplexity,false,8.23,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,C4,perplexity,false,10.8,,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,61.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,57.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,69.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,61.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,29.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,storage,,Avg Bits,false,2.08,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08; PPL context=4096,language modeling,WikiText2,perplexity,false,6.04,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08; PPL context=4096,language modeling,C4,perplexity,false,7.98,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,zero-shot accuracy,Winogrande,accuracy,true,66.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,zero-shot accuracy,RTE,accuracy,true,61.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,zero-shot accuracy,PiQA,accuracy,true,76.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,zero-shot accuracy,ARC-Easy,accuracy,true,69.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.08,zero-shot accuracy,ARC-Challenge,accuracy,true,37.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,storage,,Avg Bits,false,2.16,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16; PPL context=4096,language modeling,WikiText2,perplexity,false,5.72,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16; PPL context=4096,language modeling,C4,perplexity,false,7.66,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,zero-shot accuracy,Winogrande,accuracy,true,67.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,zero-shot accuracy,RTE,accuracy,true,58.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,zero-shot accuracy,PiQA,accuracy,true,76.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,zero-shot accuracy,ARC-Easy,accuracy,true,68.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.16,zero-shot accuracy,ARC-Challenge,accuracy,true,38.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,storage,,Avg Bits,false,2.32,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32; PPL context=4096,language modeling,WikiText2,perplexity,false,5.41,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32; PPL context=4096,language modeling,C4,perplexity,false,7.21,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,zero-shot accuracy,Winogrande,accuracy,true,66.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,zero-shot accuracy,RTE,accuracy,true,62.1,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,zero-shot accuracy,PiQA,accuracy,true,76.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,zero-shot accuracy,ARC-Easy,accuracy,true,70.3,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.32,zero-shot accuracy,ARC-Challenge,accuracy,true,40.4,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,WikiText2,perplexity,false,6.06,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,C4,perplexity,false,8.07,,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,63.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,54.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,74.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,68.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 13B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,36.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,storage,,Avg Bits,false,2.1,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=4096,language modeling,WikiText2,perplexity,false,4.11,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=4096,language modeling,C4,perplexity,false,5.95,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,Winogrande,accuracy,true,75.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,RTE,accuracy,true,69.3,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,PiQA,accuracy,true,79.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Easy,accuracy,true,76.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Challenge,accuracy,true,47.7,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,storage,,Avg Bits,false,2.2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=4096,language modeling,WikiText2,perplexity,false,3.98,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=4096,language modeling,C4,perplexity,false,5.76,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,Winogrande,accuracy,true,77.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,RTE,accuracy,true,71.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,PiQA,accuracy,true,79.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Easy,accuracy,true,79.5,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Challenge,accuracy,true,47.4,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,WikiText2,perplexity,false,4.16,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=4096,language modeling,C4,perplexity,false,6.01,,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,74.2,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,70.0,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,78.8,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,77.9,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 70B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,48.6,%,,
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,storage,,Avg Bits,false,16,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,WikiText2,perplexity,false,5.12,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,C4,perplexity,false,6.63,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,Winogrande,accuracy,true,67.3,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,RTE,accuracy,true,63.2,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,PiQA,accuracy,true,78.5,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Easy,accuracy,true,69.3,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 7B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Challenge,accuracy,true,40.0,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,storage,,Avg Bits,false,16,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,WikiText2,perplexity,false,4.57,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,C4,perplexity,false,6.05,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,Winogrande,accuracy,true,69.5,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,RTE,accuracy,true,61.7,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,PiQA,accuracy,true,78.8,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Easy,accuracy,true,73.2,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 13B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Challenge,accuracy,true,45.6,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,storage,,Avg Bits,false,16,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,WikiText2,perplexity,false,3.12,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=4096,language modeling,C4,perplexity,false,4.97,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,Winogrande,accuracy,true,77.0,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,RTE,accuracy,true,67.9,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,PiQA,accuracy,true,81.1,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Easy,accuracy,true,77.7,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 1,8,LLaMa-2 70B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Challenge,accuracy,true,51.1,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,9.22,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,10.5,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,68.9,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,63.9,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,72.9,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,69.9,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,36.5,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,storage,,Avg Bits,false,2.1,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=8192,language modeling,WikiText2,perplexity,false,10.6,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1; PPL context=8192,language modeling,C4,perplexity,false,11.8,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,Winogrande,accuracy,true,66.9,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,RTE,accuracy,true,58.5,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,PiQA,accuracy,true,71.8,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Easy,accuracy,true,68.2,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=No; Avg Bits=2.1,zero-shot accuracy,ARC-Challenge,accuracy,true,34.3,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,storage,,Avg Bits,false,2.2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=8192,language modeling,WikiText2,perplexity,false,9.21,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2; PPL context=8192,language modeling,C4,perplexity,false,10.5,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,Winogrande,accuracy,true,67.6,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,RTE,accuracy,true,69.7,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,PiQA,accuracy,true,74.4,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Easy,accuracy,true,71.8,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=No; Avg Bits=2.2,zero-shot accuracy,ARC-Challenge,accuracy,true,36.3,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,8.22,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,9.56,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,69.7,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,65.0,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,75.1,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,73.2,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,40.0,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,10.9,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,11.8,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,66.5,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,57.0,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,69.6,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,63.8,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=No; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,31.0,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=8192,language modeling,WikiText2,perplexity,false,13.8,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2; PPL context=8192,language modeling,C4,perplexity,false,15.6,,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,63.2,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,52.7,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,67.6,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,57.6,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,28.2,%,,
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,storage,,Avg Bits,false,16,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=8192,language modeling,WikiText2,perplexity,false,5.54,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16; PPL context=8192,language modeling,C4,perplexity,false,7.01,,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,Winogrande,accuracy,true,73.5,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,RTE,accuracy,true,68.6,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,PiQA,accuracy,true,79.7,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Easy,accuracy,true,80.1,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 2,8,LLaMa-3 8B,Unquantized,16,,,,rank=0; Avg Bits=16,zero-shot accuracy,ARC-Challenge,accuracy,true,50.2,%,,App. E.3: mixture of QuIP# [36] and own HF inference. Source per cell unspecified.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,6.22,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,8.23,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,64.2,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,63.2,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,76.1,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,63.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,34.7,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,storage,,Avg Bits,false,2.1,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1; PPL context=4096,language modeling,WikiText2,perplexity,false,6.30,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1; PPL context=4096,language modeling,C4,perplexity,false,8.32,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,Winogrande,accuracy,true,64.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,RTE,accuracy,true,65.7,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,PiQA,accuracy,true,75.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,ARC-Easy,accuracy,true,63.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,ARC-Challenge,accuracy,true,35.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,storage,,Avg Bits,false,2.2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2; PPL context=4096,language modeling,WikiText2,perplexity,false,6.09,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2; PPL context=4096,language modeling,C4,perplexity,false,8.06,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,Winogrande,accuracy,true,65.1,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,RTE,accuracy,true,61.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,PiQA,accuracy,true,76.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,ARC-Easy,accuracy,true,65.1,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,ARC-Challenge,accuracy,true,35.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,5.84,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,7.75,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,65.7,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,60.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,76.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,64.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,35.9,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,WikiText2,perplexity,false,6.32,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=4096,language modeling,C4,perplexity,false,8.31,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,64.9,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,66.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,75.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,65.2,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,34.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2; PPL context=4096,language modeling,WikiText2,perplexity,false,6.58,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2; PPL context=4096,language modeling,C4,perplexity,false,8.62,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,64.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,53.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,75.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,64.8,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 3,9,LLaMa-2 7B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,34.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,7.63,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,8.9,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,70.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,70.8,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,75.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,72.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,39.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,storage,,Avg Bits,false,2.1,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1; PPL context=8192,language modeling,WikiText2,perplexity,false,8.06,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1; PPL context=8192,language modeling,C4,perplexity,false,9.34,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,Winogrande,accuracy,true,69.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,RTE,accuracy,true,64.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,PiQA,accuracy,true,76.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,ARC-Easy,accuracy,true,71.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=64; BL=BR=4; RHT FT=Yes; Avg Bits=2.1,zero-shot accuracy,ARC-Challenge,accuracy,true,40.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,storage,,Avg Bits,false,2.2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2; PPL context=8192,language modeling,WikiText2,perplexity,false,7.76,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2; PPL context=8192,language modeling,C4,perplexity,false,9.02,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,Winogrande,accuracy,true,69.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,RTE,accuracy,true,63.9,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,PiQA,accuracy,true,76.0,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,ARC-Easy,accuracy,true,73.7,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=128; BL=BR=4; RHT FT=Yes; Avg Bits=2.2,zero-shot accuracy,ARC-Challenge,accuracy,true,41.8,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,7.34,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,8.68,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,70.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,70.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,76.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,73.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,CALDERA,2,,,,rank=256; BL=BR=4; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,42.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,WikiText2,perplexity,false,7.92,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4; PPL context=8192,language modeling,C4,perplexity,false,9.15,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,Winogrande,accuracy,true,68.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,RTE,accuracy,true,58.1,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,PiQA,accuracy,true,74.9,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Easy,accuracy,true,72.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=64; BL=BR=16; RHT FT=Yes; Avg Bits=2.4,zero-shot accuracy,ARC-Challenge,accuracy,true,40.4,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2; PPL context=8192,language modeling,WikiText2,perplexity,false,8.44,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2; PPL context=8192,language modeling,C4,perplexity,false,9.75,,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,Winogrande,accuracy,true,67.5,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,RTE,accuracy,true,57.8,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,PiQA,accuracy,true,72.9,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,ARC-Easy,accuracy,true,67.6,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 4,9,LLaMa-3 8B,QuIP#,2,,,,rank=0; RHT FT=Yes; Avg Bits=2,zero-shot accuracy,ARC-Challenge,accuracy,true,37.3,%,,"End-to-end only, see p.8 footnote 1."
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,6.06,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,82.31,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,84.06,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.91,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,84.48,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,85.56,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.89,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,85.19,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,85.32,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.88,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,86.28,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=16; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.16,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,6.01,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,81.23,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,84.06,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,8.33,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,85.56,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=No; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.40,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,storage,,Avg Bits,false,2.4,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.91,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,85.56,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,83.42,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.96,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,RTE,accuracy,true,87.00,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=64; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.4; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.40,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,storage,,Avg Bits,false,2.5,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.84,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,sequence classification,RTE,accuracy,true,83.75,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,85.32,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.84,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,sequence classification,RTE,accuracy,true,84.84,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=No; Avg Bits=2.5; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.63,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,storage,,Avg Bits,false,2.5,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.77,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,sequence classification,RTE,accuracy,true,84.12,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,85.00,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.68,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,sequence classification,RTE,accuracy,true,86.64,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=128; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.5; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.00,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,storage,,Avg Bits,false,2.7,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.61,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,sequence classification,RTE,accuracy,true,83.75,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,85.4,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.44,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,sequence classification,RTE,accuracy,true,86.28,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=No; Avg Bits=2.7; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,88.08,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B / LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,storage,,Avg Bits,false,2.7,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,5.55,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,sequence classification,RTE,accuracy,true,86.28,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,84.93,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,language modeling,WikiText2,perplexity,false,7.44,,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,sequence classification,RTE,accuracy,true,85.20,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-3 8B,CALDERA,2,,,,rank=256; initial BL=BR=4; RHT FT=Yes; Avg Bits=2.7; task FT r=64 BF16,sequence classification,Winogrande,accuracy,true,89.19,%,,Best of ten checkpoints (§5.3).
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LoftQ,2,,,,rank=64; initial BL=BR=16; Avg Bits=2.4,storage,,Avg Bits,false,2.4,bits/parameter,LoftQ [22] arXiv:2310.08659,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LoftQ,2,,,,rank=64; initial BL=BR=16; Avg Bits=2.4,language modeling,WikiText2,perplexity,false,7.85,,LoftQ [22] arXiv:2310.08659,
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LoftQ,2.5,,,,rank=64; initial BL=BR=16; Avg Bits=2.9,storage,,Avg Bits,false,2.9,bits/parameter,LoftQ [22] arXiv:2310.08659,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LoftQ,2.5,,,,rank=64; initial BL=BR=16; Avg Bits=2.9,language modeling,WikiText2,perplexity,false,5.78,,LoftQ [22] arXiv:2310.08659,
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LQ-LoRA,2.75,,,,rank=64; initial BL=BR=8; Avg Bits=2.95,storage,,Avg Bits,false,2.95,bits/parameter,LQ-LoRA [13] arXiv:2311.12023,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LQ-LoRA,2.75,,,,rank=64; initial BL=BR=8; Avg Bits=2.95,language modeling,WikiText2,perplexity,false,5.67,,LQ-LoRA [13] arXiv:2311.12023,
+2405.18886,v2,Table 5,10,LLaMa-2 7B,LQ-LoRA,2.75,,,,rank=64; initial BL=BR=8; Avg Bits=2.95,sequence classification,Winogrande,accuracy,true,72.4,%,LQ-LoRA [13] arXiv:2311.12023,"FT on C4/WikiText2, not Winogrande (E.4)."
+2405.18886,v2,Table 6,10,LLaMa-2 7B,Uncompressed,16,,,,"NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,31.75,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 7B,CALDERA,2,,,,"rank=64; BL=BR=16; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,61.68,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 7B,CALDERA,2,,,,"rank=64; BL=BR=4; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,46.29,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 7B,CALDERA,2,,,,"rank=128; BL=BR=4; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,46.19,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 7B,CALDERA,2,,,,"rank=256; BL=BR=4; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,45.89,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 7B,QuIP#,2,,,,"rank=0; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,87.74,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 70B,CALDERA,2,,,,"rank=128; BL=BR=4; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,5.33,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 70B,CALDERA,2,,,,"rank=256; BL=BR=4; NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,4.66,tok/s,,
+2405.18886,v2,Table 6,10,LLaMa-2 70B,QuIP#,2,,,,"NVIDIA A10G, batch=1, sequence=1",throughput,Generation,throughput,true,18.18,tok/s,,
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,storage,,Avg Bits,false,2.19,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,language modeling,WikiText2,perplexity,false,6.01,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,language modeling,C4,perplexity,false,8.92,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,zero-shot accuracy,Winogrande,acc,true,71.51,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,zero-shot accuracy,PiQA,acc_norm,true,78.02,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,zero-shot accuracy,ARC-Easy,acc_norm,true,75.21,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=128; BL=BR=4; Avg Bits=2.19,zero-shot accuracy,ARC-Challenge,acc_norm,true,46.59,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,storage,,Avg Bits,false,2.38,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,language modeling,WikiText2,perplexity,false,5.71,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,language modeling,C4,perplexity,false,8.44,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,zero-shot accuracy,Winogrande,acc,true,70.24,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,zero-shot accuracy,PiQA,acc_norm,true,79.92,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,zero-shot accuracy,ARC-Easy,acc_norm,true,74.92,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,CALDERA,2,,,,rank=256; BL=BR=4; Avg Bits=2.38,zero-shot accuracy,ARC-Challenge,acc_norm,true,46.93,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,storage,,Avg Bits,false,2,bits/parameter,,One printed budget per row. See E.5 for CALDERA accounting.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,language modeling,WikiText2,perplexity,false,6.19,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,language modeling,C4,perplexity,false,9.09,,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,Winogrande,acc,true,69.30,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,PiQA,acc_norm,true,78.45,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Easy,acc_norm,true,72.90,%,,Calibration data released by QuIP# authors.
+2405.18886,v2,Table 9,29,Mistral 7B,QuIP#,2,,,,rank=0; RHT FT=No; Avg Bits=2,zero-shot accuracy,ARC-Challenge,acc_norm,true,44.80,%,,Calibration data released by QuIP# authors.

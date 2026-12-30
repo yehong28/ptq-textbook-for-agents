@@ -1,0 +1,686 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,79.11,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,77.71,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,76.02,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,74.49,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,46.33,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,69.14,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,70.47,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,51.96,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,39.72,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,29.25,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,31.36,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,23.46,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,52.33,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,38.01,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",language modeling,WikiText2,perplexity,false,132.97,PPL,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,50.27,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,37.83,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,25.81,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,25.00,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,27.73,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,49.25,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,35.98,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,5868.24,PPL,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,63.38,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,63.27,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,47.71,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,50.93,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,29.44,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,54.70,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,51.57,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,12.94,PPL,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,68.77,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,66.39,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,55.46,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,55.98,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,32.17,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,60.22,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,56.49,%,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,9.23,PPL,,
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,68.93,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,67.31,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,58.22,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,55.93,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,34.22,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,61.48,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,53.45,%,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,8.40,PPL,,Printed Avg. differs from mean of printed tasks (57.682).
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,80.52,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,80.55,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,79.37,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,77.48,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,49.15,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,72.14,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,73.20,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,4.88,PPL,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,55.01,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,62.26,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,30.00,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,31.10,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,22.44,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,51.07,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,41.98,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",language modeling,WikiText2,perplexity,false,72.53,PPL,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,51.36,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,38.29,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,26.40,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,26.18,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,27.56,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,49.49,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,36.54,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,2289.41,PPL,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,71.27,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,70.83,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,60.99,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,61.87,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,36.60,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,62.90,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,60.74,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,7.89,PPL,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,72.74,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,69.17,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,63.85,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,65.95,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,38.31,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,64.17,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,62.37,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,7.29,PPL,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,72.91,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,71.25,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,64.74,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,65.57,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,37.88,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,63.22,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,62.60,%,,
+2509.11177,v2,Table 1,7,Llama2-13B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,7.06,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,82.70,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,83.76,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,83.81,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,81.06,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,57.25,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,77.98,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,77.76,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,3.32,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,67.74,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,66.27,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,56.55,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,50.67,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,30.63,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,62.43,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,55.72,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",language modeling,WikiText2,perplexity,false,8.19,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,51.52,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,38.56,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,27.67,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,27.06,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,23.21,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,50.04,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,36.34,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,169.67,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,79.11,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,76.79,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,77.20,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,77.61,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,51.19,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,73.95,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.64,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,4.78,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,78.67,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,75.93,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,76.09,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,77.57,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,51.96,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,74.51,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.45,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,4.84,PPL,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,79.22,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,76.91,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,77.23,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,77.53,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,50.68,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,74.11,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.61,%,,
+2509.11177,v2,Table 1,7,Llama2-70B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,4.69,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,80.85,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,80.98,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,79.17,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,77.74,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,53.24,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,73.40,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,74.23,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,6.13,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,55.28,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,39.72,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,30.78,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,30.72,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,21.76,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,50.36,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,38.10,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot(quant-only),3,4,4,,"QuaRot, sparsity 0%",language modeling,WikiText2,perplexity,false,196.23,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,49.62,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,37.95,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,26.42,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,27.02,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,23.98,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,47.83,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,35.47,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,QuaRot+WANDA,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,1927.29,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,66.21,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,65.41,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,53.58,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,50.67,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,29.52,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,57.22,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,53.77,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,16.40,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,67.95,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,64.98,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,54.06,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,52.57,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,30.89,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,55.96,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,54.40,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_RTN,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,14.47,PPL,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,66.87,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,65.23,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,55.41,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,54.63,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,30.03,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,58.80,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,55.16,%,,
+2509.11177,v2,Table 1,7,Llama3-8B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,13.92,PPL,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,84.49,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,85.38,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,84.96,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,86.11,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,64.16,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,80.51,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,80.93,%,,
+2509.11177,v2,Table 1,7,Llama3-70B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,2.85,PPL,,
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,52.77,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,51.99,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,30.65,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,31.23,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,23.12,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,50.51,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,40.05,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot(quant-only),3,4,16,,"QuaRot, sparsity 0%",language modeling,WikiText2,perplexity,false,80.25,PPL,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,50.82,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,37.83,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,26.25,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,25.38,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,26.96,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,45.70,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,35.49,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,QuaRot+WANDA,4,4,16,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,23245.17,PPL,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,60.12,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,52.81,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,35.02,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,38.30,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,23.29,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,53.51,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,43.84,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,SparseGPT+GPTQ,4,4,16,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,41.39,PPL,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,61.92,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,56.54,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,37.81,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,43.77,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,25.17,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,52.01,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,46.20,%,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_RTN,4,4,16,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,33.38,PPL,,KV16 exception per caption.
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,67.36,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,64.40,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,55.26,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,55.64,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,33.11,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,50.59,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,55.96,%,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 1,7,Llama3-70B,OBR_GPTQ,4,4,16,,"QuaRot, sparsity 50%",language modeling,WikiText2,perplexity,false,16.69,PPL,,KV16 exception per caption. Printed Avg. differs from mean of printed tasks (54.393).
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot(quant-only),4,8,8,,sparsity 0%,language modeling,WikiText2,perplexity,false,80.525,PPL,,Uses W4 column header as printed.
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot(quant-only),4,8,8,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,39.98,%,,Uses W4 column header as printed.
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot(quant-only),4,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,80.25,PPL,,Uses W4 column header as printed.
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot(quant-only),4,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,40.04,%,,Uses W4 column header as printed.
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot+WANDA,4,8,8,,sparsity 50%,language modeling,WikiText2,perplexity,false,5278.13,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot+WANDA,4,8,8,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,35.95,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot+WANDA,4,16,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,5272.07,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,Quarot+WANDA,4,16,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,35.92,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,SparseGPT+GPTQ,4,8,8,,sparsity 50%,language modeling,WikiText2,perplexity,false,8.53,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,SparseGPT+GPTQ,4,8,8,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,59.41,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,SparseGPT+GPTQ,4,16,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,8.53,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,SparseGPT+GPTQ,4,16,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,59.47,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_RTN,4,8,8,,sparsity 50%,language modeling,WikiText2,perplexity,false,7.24,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_RTN,4,8,8,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,62.16,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_RTN,4,16,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,7.24,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_RTN,4,16,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,62.27,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_GPTQ,4,8,8,,sparsity 50%,language modeling,WikiText2,perplexity,false,6.87,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_GPTQ,4,8,8,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,63.39,%,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_GPTQ,4,16,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,6.86,PPL,,
+2509.11177,v2,Table 2,8,Llama2-7B,OBR_GPTQ,4,16,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,63.33,%,,
+2509.11177,v2,Table 3,9,Llama2-7B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,8.24,PPL,,
+2509.11177,v2,Table 3,9,Llama2-7B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,58.95,%,,
+2509.11177,v2,Table 3,9,Llama2-13B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,6.39,PPL,,
+2509.11177,v2,Table 3,9,Llama2-13B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,66.78,%,,
+2509.11177,v2,Table 3,9,Llama2-70B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,4.21,PPL,,
+2509.11177,v2,Table 3,9,Llama2-70B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,74.09,%,,
+2509.11177,v2,Table 3,9,Llama3-8B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,10.50,PPL,,
+2509.11177,v2,Table 3,9,Llama3-8B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,60.29,%,,
+2509.11177,v2,Table 3,9,Llama3-70B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,9.64,PPL,,
+2509.11177,v2,Table 3,9,Llama3-70B,SpinQuant(quant-only),3,4,4,,"SpinQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,63.64,%,,
+2509.11177,v2,Table 3,9,Llama2-7B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,1589.54,PPL,,
+2509.11177,v2,Table 3,9,Llama2-7B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,36.17,%,,
+2509.11177,v2,Table 3,9,Llama2-13B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,648.59,PPL,,
+2509.11177,v2,Table 3,9,Llama2-13B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,35.94,%,,
+2509.11177,v2,Table 3,9,Llama2-70B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,26.99,PPL,,
+2509.11177,v2,Table 3,9,Llama2-70B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,43.77,%,,
+2509.11177,v2,Table 3,9,Llama3-8B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,703.05,PPL,,
+2509.11177,v2,Table 3,9,Llama3-8B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,39.05,%,,
+2509.11177,v2,Table 3,9,Llama3-70B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,18565.64,PPL,,
+2509.11177,v2,Table 3,9,Llama3-70B,SpinQuant+WANDA,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,36.27,%,,
+2509.11177,v2,Table 3,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,22.57,PPL,,
+2509.11177,v2,Table 3,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,45.42,%,,
+2509.11177,v2,Table 3,9,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,8.47,PPL,,
+2509.11177,v2,Table 3,9,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,57.39,%,,
+2509.11177,v2,Table 3,9,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,4.75,PPL,,
+2509.11177,v2,Table 3,9,Llama2-70B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.75,%,,
+2509.11177,v2,Table 3,9,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,16.37,PPL,,
+2509.11177,v2,Table 3,9,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,53.67,%,,
+2509.11177,v2,Table 3,9,Llama3-70B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,21.74,PPL,,
+2509.11177,v2,Table 3,9,Llama3-70B,SparseGPT+GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,51.14,%,,
+2509.11177,v2,Table 3,9,Llama2-7B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,10.40,PPL,,
+2509.11177,v2,Table 3,9,Llama2-7B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,53.11,%,,
+2509.11177,v2,Table 3,9,Llama2-13B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,7.57,PPL,,
+2509.11177,v2,Table 3,9,Llama2-13B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,60.72,%,,
+2509.11177,v2,Table 3,9,Llama2-70B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,4.71,PPL,,
+2509.11177,v2,Table 3,9,Llama2-70B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.85,%,,
+2509.11177,v2,Table 3,9,Llama3-8B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,13.10,PPL,,
+2509.11177,v2,Table 3,9,Llama3-8B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,55.22,%,,
+2509.11177,v2,Table 3,9,Llama3-70B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,18.18,PPL,,
+2509.11177,v2,Table 3,9,Llama3-70B,OBR_RTN,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,49.30,%,,
+2509.11177,v2,Table 3,9,Llama2-7B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,10.70,PPL,,
+2509.11177,v2,Table 3,9,Llama2-7B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,53.45,%,,
+2509.11177,v2,Table 3,9,Llama2-13B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,7.17,PPL,,
+2509.11177,v2,Table 3,9,Llama2-13B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,61.50,%,,
+2509.11177,v2,Table 3,9,Llama2-70B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,4.60,PPL,,
+2509.11177,v2,Table 3,9,Llama2-70B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,72.88,%,,
+2509.11177,v2,Table 3,9,Llama3-8B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,13.34,PPL,,
+2509.11177,v2,Table 3,9,Llama3-8B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,55.28,%,,
+2509.11177,v2,Table 3,9,Llama3-70B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,11.60,PPL,,
+2509.11177,v2,Table 3,9,Llama3-70B,OBR_GPTQ,4,4,4,,"SpinQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,60.64,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,Floating-point,,,,,,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,Floating-point,,,,,,zero-shot commonsense,Six-task average,accuracy,true,70.46,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 4:8",language modeling,WikiText2,perplexity,false,20.29,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 4:8",zero-shot commonsense,Six-task average,accuracy,true,44.99,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 4:8",language modeling,WikiText2,perplexity,false,11.45,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 4:8",zero-shot commonsense,Six-task average,accuracy,true,51.60,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 4:8",language modeling,WikiText2,perplexity,false,10.61,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 4:8",zero-shot commonsense,Six-task average,accuracy,true,52.02,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 2:4",language modeling,WikiText2,perplexity,false,34.76,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"QuaRot, sparsity 2:4",zero-shot commonsense,Six-task average,accuracy,true,40.52,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 2:4",language modeling,WikiText2,perplexity,false,15.96,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_RTN,4,4,4,,"QuaRot, sparsity 2:4",zero-shot commonsense,Six-task average,accuracy,true,46.38,%,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 2:4",language modeling,WikiText2,perplexity,false,13.32,PPL,,
+2509.11177,v2,Table 4,9,Llama2-7B,OBR_GPTQ,4,4,4,,"QuaRot, sparsity 2:4",zero-shot commonsense,Six-task average,accuracy,true,48.67,%,,
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask Magnitude",language modeling,WikiText2,perplexity,false,8.92,PPL,,Final quantizer unspecified.
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask Magnitude",zero-shot commonsense,Six-task average,accuracy,true,56.51,%,,Final quantizer unspecified.
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask SparseGPT",language modeling,WikiText2,perplexity,false,9.28,PPL,,Final quantizer unspecified.
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask SparseGPT",zero-shot commonsense,Six-task average,accuracy,true,55.45,%,,Final quantizer unspecified.
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask WANDA",language modeling,WikiText2,perplexity,false,8.40,PPL,,Final quantizer unspecified.
+2509.11177,v2,Table 5,9,Llama2-7B,OBR,4,4,4,,"QuaRot, sparsity 50%, mask WANDA",zero-shot commonsense,Six-task average,accuracy,true,53.45,%,,Final quantizer unspecified. Also printed in Table 1 with inconsistent average.
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=75%, 1-alpha=25%",language modeling,WikiText2,perplexity,false,9.96,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=75%, 1-alpha=25%",zero-shot commonsense,Six-task average,accuracy,true,53.56,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=75%, 1-alpha=25%",language modeling,WikiText2,perplexity,false,7.70,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=75%, 1-alpha=25%",zero-shot commonsense,Six-task average,accuracy,true,60.22,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=50%, 1-alpha=50%",language modeling,WikiText2,perplexity,false,9.23,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=50%, 1-alpha=50%",zero-shot commonsense,Six-task average,accuracy,true,56.49,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=50%, 1-alpha=50%",language modeling,WikiText2,perplexity,false,7.29,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=50%, 1-alpha=50%",zero-shot commonsense,Six-task average,accuracy,true,62.37,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=25%, 1-alpha=75%",language modeling,WikiText2,perplexity,false,9.07,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=25%, 1-alpha=75%",zero-shot commonsense,Six-task average,accuracy,true,57.06,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=25%, 1-alpha=75%",language modeling,WikiText2,perplexity,false,7.09,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=25%, 1-alpha=75%",zero-shot commonsense,Six-task average,accuracy,true,63.20,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=20%, 1-alpha=80%",language modeling,WikiText2,perplexity,false,8.89,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-7B,OBR,,,,,"alpha=20%, 1-alpha=80%",zero-shot commonsense,Six-task average,accuracy,true,56.79,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=20%, 1-alpha=80%",language modeling,WikiText2,perplexity,false,7.43,PPL,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 6,9,Llama2-13B,OBR,,,,,"alpha=20%, 1-alpha=80%",zero-shot commonsense,Six-task average,accuracy,true,61.53,%,,"Bits, sparsity and final quantizer not stated here."
+2509.11177,v2,Table 7,10,,Floating-point,16,16,16,,,language modeling,WikiText2,perplexity,false,5.47,PPL,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,Floating-point,16,16,16,,,zero-shot commonsense,Six-task average,accuracy,true,70.47,%,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,GPTQ,4,4,4,,quantization only,language modeling,WikiText2,perplexity,false,6.33,PPL,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,GPTQ,4,4,4,,quantization only,zero-shot commonsense,Six-task average,accuracy,true,66.09,%,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,RTN,4,4,4,,quantization only,language modeling,WikiText2,perplexity,false,9.04,PPL,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,RTN,4,4,4,,quantization only,zero-shot commonsense,Six-task average,accuracy,true,60.10,%,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,OBR+RTN,4,4,4,,quantization only,language modeling,WikiText2,perplexity,false,6.87,PPL,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 7,10,,OBR+RTN,4,4,4,,quantization only,zero-shot commonsense,Six-task average,accuracy,true,63.98,%,,Model not identified in Table 7 or discussion.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,76.55,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,80.43,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,68.39,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,74.66,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,49.40,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,72.22,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,70.27,%,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,BitNet-2B-4T,BitNet-2B-4T,1.58,8,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,13.67,PPL,,BitNet citation does not establish source of numbers.
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,PIQA,accuracy,true,68.99,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,BoolQ,accuracy,true,66.88,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,HellaSwag,accuracy,true,52.68,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,ARC-easy,accuracy,true,62.50,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,ARC-challenge,accuracy,true,35.24,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,WinoGrande,accuracy,true,60.77,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,57.84,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,8,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,15.06,PPL,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,PIQA,accuracy,true,67.25,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,BoolQ,accuracy,true,68.01,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,HellaSwag,accuracy,true,51.18,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,ARC-easy,accuracy,true,56.99,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,ARC-challenge,accuracy,true,32.94,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,WinoGrande,accuracy,true,55.96,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,55.38,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-1.5B-Instruct,OBR,4,4,4,,sparsity 50%,language modeling,WikiText2,perplexity,false,14.92,PPL,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,PIQA,accuracy,true,74.05,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,BoolQ,accuracy,true,77.19,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,HellaSwag,accuracy,true,62.86,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,ARC-easy,accuracy,true,60.06,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,ARC-challenge,accuracy,true,41.30,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,WinoGrande,accuracy,true,62.90,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,63.06,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,8,16,,sparsity 50%,language modeling,WikiText2,perplexity,false,11.07,PPL,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,PIQA,accuracy,true,72.14,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,BoolQ,accuracy,true,76.67,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,HellaSwag,accuracy,true,60.43,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,ARC-easy,accuracy,true,60.69,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,ARC-challenge,accuracy,true,41.13,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,WinoGrande,accuracy,true,65.59,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,zero-shot commonsense,Six-task average,accuracy,true,62.77,%,,
+2509.11177,v2,Table 8,15,Qwen2.5-3B-Instruct,OBR,4,4,4,,sparsity 50%,language modeling,WikiText2,perplexity,false,11.79,PPL,,
+2509.11177,v2,Table 9,15,Llama2-7B,SparseGPT+GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,12.94,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,SparseGPT+GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,51.57,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,SparseGPT+GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,7.89,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,SparseGPT+GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,60.74,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,SparseGPT+GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,16.40,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,SparseGPT+GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,53.77,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_RTN,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,9.23,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_RTN,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,56.49,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_RTN,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,7.29,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_RTN,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,62.37,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_RTN,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,14.47,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_RTN,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,54.40,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,8.40,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,53.45,%,,Other settings held fixed per caption. Bits not restated. Also printed in Table 1 with inconsistent average.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,7.06,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,62.60,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_GPTQ,,,,,calibration WikiText2,language modeling,WikiText2,perplexity,false,13.92,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_GPTQ,,,,,calibration WikiText2,zero-shot commonsense,Six-task average,accuracy,true,55.16,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,SparseGPT+GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,18.36,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,SparseGPT+GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,51.18,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,SparseGPT+GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,9.69,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,SparseGPT+GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,60.48,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,SparseGPT+GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,23.02,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,SparseGPT+GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,53.87,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_RTN,,,,,calibration C4,language modeling,WikiText2,perplexity,false,10.74,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_RTN,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,58.00,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_RTN,,,,,calibration C4,language modeling,WikiText2,perplexity,false,8.74,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_RTN,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,62.88,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_RTN,,,,,calibration C4,language modeling,WikiText2,perplexity,false,18.23,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_RTN,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,56.02,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,10.40,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-7B,OBR_GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,57.95,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,8.22,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama2-13B,OBR_GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,63.16,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_GPTQ,,,,,calibration C4,language modeling,WikiText2,perplexity,false,17.90,PPL,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 9,15,Llama3-8B,OBR_GPTQ,,,,,calibration C4,zero-shot commonsense,Six-task average,accuracy,true,57.12,%,,Other settings held fixed per caption. Bits not restated.
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,79.11,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,77.71,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,76.02,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,74.49,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,46.33,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,69.14,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,70.47,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,77.48,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,74.62,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,73.64,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,72.56,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,43.00,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,68.27,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,68.26,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,5.79,PPL,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,75.68,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,73.94,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,69.44,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,67.85,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,40.96,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,64.17,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,65.34,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,6.74,PPL,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,73.56,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,50.40,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,65.36,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,61.11,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,34.73,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,62.75,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,57.99,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,7.75,PPL,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,74.32,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,72.91,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,65.88,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,64.94,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,37.88,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,65.82,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,63.62,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,6.88,PPL,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,74.37,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,71.41,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,65.92,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,64.06,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,38.82,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,66.38,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,63.49,%,,
+2509.11177,v2,Table 10,16,Llama2-7B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,6.87,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,80.52,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,80.55,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,79.37,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,77.48,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,49.15,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,72.14,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,73.20,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,4.88,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,79.00,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,79.39,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,77.44,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,76.47,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,48.72,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,70.17,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,71.86,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,5.11,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,78.56,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,78.04,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,75.35,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,70.66,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,44.97,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,70.09,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,69.61,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,5.70,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,75.90,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,74.53,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,69.81,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,68.86,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,40.19,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,67.09,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,66.06,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,6.13,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,76.66,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,73.94,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,71.44,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,71.30,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,42.06,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,68.27,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,67.27,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,5.84,PPL,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,76.61,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,73.27,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,71.39,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,72.10,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,42.49,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,68.43,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,67.38,%,,
+2509.11177,v2,Table 10,16,Llama2-13B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,5.84,PPL,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,80.85,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,80.98,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,79.17,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,77.74,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,53.24,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,73.40,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,74.23,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,6.13,PPL,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,79.33,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,79.36,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,76.64,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,75.21,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,48.46,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,72.06,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,71.84,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,6.97,PPL,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,75.68,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,69.42,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,71.21,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,67.47,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,39.85,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,67.40,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,65.17,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,9.14,PPL,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,69.97,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,74.95,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,63.59,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,57.03,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,34.64,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,65.19,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,60.89,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,13.32,PPL,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,74.16,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,77.61,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,66.86,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,68.81,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,40.78,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,0.6661,%,,Printed Avg. differs from mean of printed tasks (54.814). Apparent fraction in percent column. No rescaling.
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,65.80,%,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,9.12,PPL,,Printed Avg. differs from mean of printed tasks (54.814).
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,73.99,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,77.16,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,66.74,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,69.11,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,41.30,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,68.19,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,66.08,%,,
+2509.11177,v2,Table 10,16,Llama3-8B,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,9.10,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,80.14,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,85.96,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,79.57,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,76.47,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,51.19,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,69.46,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,73.78,%,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,8.35,PPL,,Printed Avg. differs from mean of printed tasks (73.798).
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,78.13,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,85.87,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,78.48,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,77.23,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,51.02,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,68.82,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,73.25,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,8.40,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,73.23,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,82.20,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,74.51,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,69.78,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,48.29,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,63.06,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,68.51,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,10.08,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,73.56,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,83.70,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,68.50,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,68.10,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,42.49,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,64.01,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,66.72,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,14.53,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,74.70,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,85.41,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,71.22,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,74.49,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,49.83,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,66.30,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,70.32,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,9.55,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,76.66,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,85.08,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,70.68,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,74.12,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,50.85,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,67.56,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,70.82,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-7B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,9.51,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,PIQA,accuracy,true,81.39,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,BoolQ,accuracy,true,90.54,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,HellaSwag,accuracy,true,85.25,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-easy,accuracy,true,77.02,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,ARC-challenge,accuracy,true,58.62,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,WinoGrande,accuracy,true,73.16,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,zero-shot commonsense,Six-task average,accuracy,true,77.66,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,Floating-point,16,16,16,,sparsity 0%,language modeling,WikiText2,perplexity,false,5.32,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,80.96,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,89.39,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,83.86,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,79.17,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,57.94,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,73.95,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,77.54,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),4,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,5.82,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,PIQA,accuracy,true,78.94,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,BoolQ,accuracy,true,87.83,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,HellaSwag,accuracy,true,81.45,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-easy,accuracy,true,74.87,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,ARC-challenge,accuracy,true,54.69,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,WinoGrande,accuracy,true,67.64,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",zero-shot commonsense,Six-task average,accuracy,true,74.23,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,FlatQuant(quant-only),3,4,4,,"FlatQuant, sparsity 0%",language modeling,WikiText2,perplexity,false,6.79,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,80.20,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,89.94,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,0.7986,%,,Printed Avg. differs from mean of printed tasks (61.585). Apparent fraction in percent column. No rescaling.
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,73.78,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,52.65,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,72.14,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,74.76,%,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,SparseGPT+GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,8.06,PPL,,Printed Avg. differs from mean of printed tasks (61.585).
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,77.86,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,90.00,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,80.00,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,78.45,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,57.17,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,72.77,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,76.04,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_RTN,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,6.81,PPL,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,PIQA,accuracy,true,79.11,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,BoolQ,accuracy,true,89.45,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,HellaSwag,accuracy,true,80.00,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-easy,accuracy,true,77.31,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,ARC-challenge,accuracy,true,59.22,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,WinoGrande,accuracy,true,72.61,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",zero-shot commonsense,Six-task average,accuracy,true,76.28,%,,
+2509.11177,v2,Table 10,16,Qwen2.5-32B-Instruct,OBR_GPTQ,4,4,4,,"FlatQuant, sparsity 50%",language modeling,WikiText2,perplexity,false,6.79,PPL,,
+2509.11177,v2,Table 11,17,Llama2-7B,SparseGPT+GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,45min,min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-13B,SparseGPT+GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,54min,min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-70B,SparseGPT+GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,1h53min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-8B,SparseGPT+GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,48min,min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-70B,SparseGPT+GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,2h9min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-7B,OBR_RTN,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,2h10min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-13B,OBR_RTN,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,4h12min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-70B,OBR_RTN,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,35h30min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-8B,OBR_RTN,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,2h30min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-70B,OBR_RTN,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,35h28min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-7B,OBR_GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,2h18min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-13B,OBR_GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,4h30min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama2-70B,OBR_GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,35h45min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-8B,OBR_GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,2h40min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.
+2509.11177,v2,Table 11,17,Llama3-70B,OBR_GPTQ,,,,,"QuaRot, one A100",compression cost,QuaRot calibration,calibration time,false,35h47min,h/min,,Appendix C describes W4A4KV4 + 50% generally. Per-model bits not given here.

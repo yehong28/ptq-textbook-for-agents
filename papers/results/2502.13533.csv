@@ -1,0 +1,245 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2502.13533,v2,Table 1,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,32.60,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,24.26,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,32.93,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,23.35,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,w/o FT,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,29.61,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,22.82,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,30.95,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,13.87,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-7B,LoRA,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.93,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,33.77,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,27.22,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,32.83,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,25.93,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Rand,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,33.80,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,24.64,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,33.07,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,24.49,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Stru,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,31.76,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,36.92,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,33.07,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,27.29,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Semi,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.95,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,30.12,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,31.92,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,32.70,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,26.61,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRAM-Unst,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.16,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 1,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.53,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,52.01,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.53,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,52.01,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-70B,w/o FT,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,32.03,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,36.69,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,33.63,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,25.70,%,,
+2502.13533,v2,Table 1,8,LLaMA-2-13B,LoRA,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,5.30,×,,
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.66,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,57.62,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.40,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,55.72,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.77,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,57.16,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 1-shot greedy",mathematical reasoning,MathQA,Accuracy,true,39.73,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 8-shot CoT greedy strict match",mathematical reasoning,GSM8K,Accuracy,true,54.44,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 1,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.28,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.30,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.28,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.30,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,w/o FT,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,61.51,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,61.42,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.30,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-7B,LoRA,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.93,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.64,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.49,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.30,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Rand,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.42,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.32,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Stru,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.38,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,▲ Theoretical only. Dense zeros in training (Table 1). Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.73,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.30,percentage points,,▲ Theoretical only. Dense zeros in training (Table 1). Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Semi,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.95,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.12,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,▲ Theoretical only. Dense zeros in training (Table 1). Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,64.68,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,▲ Theoretical only. Dense zeros in training (Table 1). Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRAM-Unst,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.16,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 2,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,68.69,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,68.69,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,w/o FT,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,65.05,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,65.40,%,,
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.29,percentage points,,Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-13B,LoRA,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,5.30,×,,
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,68.99,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,NF4 applies to the training base. Inference uses original weights plus recovered update. Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,68.46,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,NF4 applies to the training base. Inference uses original weights plus recovered update. Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,69.10,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,NF4 applies to the training base. Inference uses original weights plus recovered update. Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,Mean accuracy,true,68.94,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 6 tasks 1-shot greedy",commonsense reasoning,CSR,STD as labeled,,1.27,percentage points,,NF4 applies to the training base. Inference uses original weights plus recovered update. Printed after ±. Released helper uses RMS of standard errors.
+2502.13533,v2,Table 2,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,17.68,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenHermes column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,35.37,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,17.68,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,w/o FT,16,,,,"Reduction vs 13B, OpenOrca column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,35.37,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,w/o FT,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,15.24,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,28.04,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,15.85,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-7B,LoRA,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,26.21,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-7B,LoRA,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.93,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,19.51,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,33.54,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,19.51,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Rand,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,32.32,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Rand,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,17.68,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,35.37,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,17.07,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Stru,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,31.71,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Stru,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,20.12,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,35.37,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,18.29,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Semi,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,39.63,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Semi,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,1.95,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,22.56,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,34.15,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,18.29,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Unst,16,,,,"Reduction vs 13B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,37.20,%,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRAM-Unst,16,,,,Reduction vs 13B,storage,,Parameter reduction ratio,true,2.16,×,,▲ Theoretical only. Dense zeros in training (Table 1).
+2502.13533,v2,Table 3,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,31.71,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenHermes column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,58.54,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,31.71,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-70B,w/o FT,16,,,,"Reduction vs 70B, OpenOrca column (no tuning), 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,58.54,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-70B,w/o FT,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,18.29,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,35.98,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,18.29,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRA,16,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,39.02,%,,
+2502.13533,v2,Table 3,8,LLaMA-2-13B,LoRA,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,5.30,×,,
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,29.27,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,57.32,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,31.71,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,56.71,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Rand,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,32.32,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenHermes, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,58.54,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@1,true,32.32,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, SFT on OpenOrca, 0-shot best of temperatures {0.0,0.2,0.4,0.6,0.8} top-p 0.95",code generation,HumanEval,Pass@10,true,59.15,%,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 3,8,LLaMA-2-70B,QLoRAM-Stru,4,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,12.84,×,,NF4 applies to the training base. Inference uses original weights plus recovered update.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Semi,16,,,,Pruning ratio 0.50,storage,,#Orig. Params,,13015864320,parameters,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Semi,16,,,,Pruning ratio 0.50,configuration,,Pruning Ratio,,0.50,fraction,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Semi,16,,,,Pruning ratio 0.50,storage,,#Pruned Params,false,6738415616,parameters,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Semi,16,,,,Pruning ratio 0.50,storage,,Parameter reduction ratio,true,1.93,×,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Semi,16,,,,Pruning ratio 0.50,storage,,HBM,false,12.55,GB,,Theoretical sparse accounting. Dense zeros in training (Table 1). Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Unst,16,,,,Pruning ratio 0.55,storage,,#Orig. Params,,13015864320,parameters,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Unst,16,,,,Pruning ratio 0.55,configuration,,Pruning Ratio,,0.55,fraction,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Unst,16,,,,Pruning ratio 0.55,storage,,#Pruned Params,false,6037628912,parameters,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Unst,16,,,,Pruning ratio 0.55,storage,,Parameter reduction ratio,true,2.16,×,,Theoretical sparse accounting. Dense zeros in training (Table 1).
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Unst,16,,,,Pruning ratio 0.55,storage,,HBM,false,11.25,GB,,Theoretical sparse accounting. Dense zeros in training (Table 1). Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,#Orig. Params,,13015864320,parameters,,Base only.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,configuration,,Pruning Ratio,,0.65,fraction,,Base only.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,#Pruned Params,false,6005662720,parameters,,Base only.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,Parameter reduction ratio,true,2.17,×,,Base only.
+2502.13533,v2,Table 4,20,LLaMA-2-13B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,HBM,false,11.19,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,#Orig. Params,,68976648192,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,configuration,,Pruning Ratio,,0.65,fraction,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,#Pruned Params,false,28099436544,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,Parameter reduction ratio,true,2.45,×,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.65,storage,,HBM,false,52.34,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.75,storage,,#Orig. Params,,68976648192,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.75,configuration,,Pruning Ratio,,0.75,fraction,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.75,storage,,#Pruned Params,false,21488738304,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.75,storage,,Parameter reduction ratio,true,3.21,×,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.75,storage,,HBM,false,40.03,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,#Orig. Params,,68976648192,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,configuration,,Pruning Ratio,,0.85,fraction,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,#Pruned Params,false,16272924672,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,Parameter reduction ratio,true,4.24,×,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,HBM,false,30.31,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.95,storage,,#Orig. Params,,68976648192,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.95,configuration,,Pruning Ratio,,0.95,fraction,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.95,storage,,#Pruned Params,false,9662226432,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.95,storage,,Parameter reduction ratio,true,7.14,×,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-2-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.95,storage,,HBM,false,18.00,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 5,20,LLaMA-3.1-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,#Orig. Params,,70553706496,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-3.1-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,configuration,,Pruning Ratio,,0.85,fraction,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-3.1-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,#Pruned Params,false,17849982976,parameters,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-3.1-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,Parameter reduction ratio,true,3.95,×,,Base only.
+2502.13533,v2,Table 5,20,LLaMA-3.1-70B,LoRAM-Rand & Stru,16,,,,Pruning ratio 0.85,storage,,HBM,false,33.25,GB,,Base only. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.65,storage,,#Orig. Params,,68976648192,parameters,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.65,configuration,,Pruning Ratio,,0.65,fraction,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.65,storage,,#Pruned Params,false,7024859136,16-bit parameter equivalents,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.65,storage,,Parameter reduction ratio,true,9.82,×,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.65,storage,,HBM,false,13.08,GB,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.75,storage,,#Orig. Params,,68976648192,parameters,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.75,configuration,,Pruning Ratio,,0.75,fraction,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.75,storage,,#Pruned Params,false,5372184576,16-bit parameter equivalents,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.75,storage,,Parameter reduction ratio,true,12.84,×,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.75,storage,,HBM,false,10.01,GB,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,#Orig. Params,,68976648192,parameters,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,configuration,,Pruning Ratio,,0.85,fraction,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,#Pruned Params,false,4068231168,16-bit parameter equivalents,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,Parameter reduction ratio,true,16.95,×,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,HBM,false,7.58,GB,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.95,storage,,#Orig. Params,,68976648192,parameters,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.95,configuration,,Pruning Ratio,,0.95,fraction,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.95,storage,,#Pruned Params,false,2415556608,16-bit parameter equivalents,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.95,storage,,Parameter reduction ratio,true,28.56,×,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-2-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.95,storage,,HBM,false,4.50,GB,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 6,20,LLaMA-3.1-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,#Orig. Params,,70553706496,parameters,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-3.1-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,configuration,,Pruning Ratio,,0.85,fraction,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-3.1-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,#Pruned Params,false,4462495744,16-bit parameter equivalents,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-3.1-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,Parameter reduction ratio,true,15.81,×,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count.
+2502.13533,v2,Table 6,20,LLaMA-3.1-70B,QLoRAM-Rand & Stru,4,,,,Pruning ratio 0.85,storage,,HBM,false,8.31,GB,,Ideal 4-bit accounting. #Pruned Params is a 16-bit equivalent count. Printed GB. Arithmetic corresponds to GiB.
+2502.13533,v2,Table 7,28,LLaMA-3.1-8B,w/o Fine-Tuning,16,,,,"Reduction vs 70B, test split",mathematical reasoning,GSM8K,Accuracy,true,55.27,%,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-8B,w/o Fine-Tuning,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,8.79,×,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-8B,LoRA,16,,,,"Reduction vs 70B, SFT OpenHermes 400, test split",mathematical reasoning,GSM8K,Accuracy,true,55.80,%,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-8B,LoRA,16,,,,"Reduction vs 70B, SFT OpenHermes 400",storage,,Parameter reduction ratio,true,8.79,×,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,w/o Fine-Tuning,16,,,,"Reduction vs 70B, test split",mathematical reasoning,GSM8K,Accuracy,true,75.28,%,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,w/o Fine-Tuning,16,,,,Reduction vs 70B,storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT OpenHermes 400, test split",mathematical reasoning,GSM8K,Accuracy,true,80.36,%,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT OpenHermes 400",storage,,Parameter reduction ratio,true,15.81,×,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT GSM8K 100, test split",mathematical reasoning,GSM8K,Accuracy,true,77.18,%,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT GSM8K 100",storage,,Parameter reduction ratio,true,15.81,×,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT GSM8K 200, test split",mathematical reasoning,GSM8K,Accuracy,true,79.15,%,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,QLoRAM-Stru,4,,,,"Reduction vs 70B, alignment 400, SFT GSM8K 200",storage,,Parameter reduction ratio,true,15.81,×,,NF4 training base only.
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,LoRA,16,,,,"Reduction vs 70B, SFT OpenHermes 400, test split",mathematical reasoning,GSM8K,Accuracy,true,80.74,%,,
+2502.13533,v2,Table 7,28,LLaMA-3.1-70B,LoRA,16,,,,"Reduction vs 70B, SFT OpenHermes 400",storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 8,29,LLaMA-2-7B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,#Model Params,,6.73,B parameters,,
+2502.13533,v2,Table 8,29,LLaMA-2-7B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,Parameter reduction ratio,true,1.93,×,,
+2502.13533,v2,Table 8,29,LLaMA-2-7B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Peak memory,false,"30,517",MiB,,
+2502.13533,v2,Table 8,29,LLaMA-2-7B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Latency,false,134.27,s,,
+2502.13533,v2,Table 8,29,LLaMA-2-7B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Throughput,true,7.626,samples/s,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,#Model Params,,13.02,B parameters,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,Parameter reduction ratio,true,1.00,×,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Peak memory,false,"51,661",MiB,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Latency,false,206.07,s,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRA,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Throughput,true,4.969,samples/s,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRAM-Stru,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,#Model Params,,6.01,B parameters,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRAM-Stru,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",storage,,Parameter reduction ratio,true,2.17,×,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRAM-Stru,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Peak memory,false,"29,799",MiB,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRAM-Stru,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Latency,false,147.86,s,,
+2502.13533,v2,Table 8,29,LLaMA-2-13B,LoRAM-Stru,16,,,,"Online training, OpenHermes 1024 samples, batch 128, micro-batch 4, length 512, A100-80GB, reduction vs 13B",training efficiency,OpenHermes,Throughput,true,6.925,samples/s,,

@@ -1,0 +1,727 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,20.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,25.11,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,85.60,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,6.06,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,84.69,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.81,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,36.36,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,9.97,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,73.17,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,6.50,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,60.13,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,10.09,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,4.17,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,51.53,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,54.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,24.27,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,68.76,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,9.54,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,31.82,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,23.67,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,10.37,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,39.31,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,33.82,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,29.66,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,AIME,Accuracy,true,4.17,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,AIME,CoT length,false,47.53,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,58.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,18.48,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,70.81,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,6.22,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,27.27,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,21.14,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,20.73,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",code generation,HumanEval,CoT length,false,32.16,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,36.24,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,25.11,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+2.42,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−15.34,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,5.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,42.55,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,61.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,14.06,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,71.49,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,3.11,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,30.81,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,20.64,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,18.29,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,29.90,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,37.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,22.05,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+3.58,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−25.66,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,7.50,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,55.53,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,44.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,36.13,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,61.18,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,22.16,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,23.23,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,36.56,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,17.68,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,39.81,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,30.88,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,38.04,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,AIME,Accuracy,true,6.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,AIME,CoT length,false,41.60,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,56.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,19.36,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,68.54,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,8.17,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,28.28,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,28.76,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,29.27,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",code generation,HumanEval,CoT length,false,31.43,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,37.79,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,25.86,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+6.91,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=4 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−32.02,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,6.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,32.52,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,62.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,13.86,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,72.18,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,3.63,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,26.26,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,19.87,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,35.37,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,22.68,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,40.66,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,18.51,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+9.78,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−51.34,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,42.50,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,14.27,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,93.60,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,3.83,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,91.96,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.50,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,52.02,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.60,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,85.98,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,4.87,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,73.21,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,6.61,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,25.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,33.84,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,86.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,11.06,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,88.63,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,3.55,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,39.39,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,11.50,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,71.95,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,9.49,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,62.35,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,13.89,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,AIME,Accuracy,true,24.17,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,AIME,CoT length,false,34.57,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,84.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,9.25,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,88.25,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,2.43,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,42.93,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,11.74,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,81.10,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",code generation,HumanEval,CoT length,false,6.70,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,64.25,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,12.94,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+1.90,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−6.84,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,25.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,29.15,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,89.60,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,6.30,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,88.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.37,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,45.96,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,9.81,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,75.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,7.36,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,64.96,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,11.00,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+2.61,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−20.81,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,30.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,19.91,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,87.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,6.40,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,89.69,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.33,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,43.43,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,9.96,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,76.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,8.34,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,65.72,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,9.39,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,AIME,Accuracy,true,31.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,AIME,CoT length,false,17.62,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,89.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,5.50,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,90.14,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,1.85,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,46.46,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,9.16,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,81.10,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",code generation,HumanEval,CoT length,false,7.76,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,67.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,8.38,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+1.95,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=1.5 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−10.76,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,32.50,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,16.41,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,88.60,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,5.07,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,89.46,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.82,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,45.96,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.45,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,81.10,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,4.98,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,67.52,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,7.34,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+1.80,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-7B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−21.83,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,52.50,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,13.01,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,95.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,3.74,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,94.47,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.44,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,62.12,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.21,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,93.29,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,3.18,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,79.52,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,5.92,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,36.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,14.92,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,92.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,4.06,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,92.34,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.42,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,48.48,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,7.18,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,93.90,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,4.23,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,72.72,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,6.36,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,AIME,Accuracy,true,43.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,AIME,CoT length,false,13.27,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,91.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,3.92,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,92.95,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,1.30,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,53.54,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,7.48,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,95.12,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",code generation,HumanEval,CoT length,false,3.77,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,75.19,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,5.95,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+2.47,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−6.45,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,35.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,11.55,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,91.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,3.21,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,92.95,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.10,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,57.58,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,6.19,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,92.68,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,2.74,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,74.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,4.96,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+1.28,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−22.01,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,39.17,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,14.29,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,93.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,4.52,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,93.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.77,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,54.55,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.65,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,92.68,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,4.50,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,74.59,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,6.75,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,AIME,Accuracy,true,38.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,AIME,CoT length,false,16.09,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,92.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,4.43,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,93.63,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,1.68,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,50.51,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,8.44,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,91.46,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",code generation,HumanEval,CoT length,false,4.36,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,73.19,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,7.00,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,−1.40,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=0.5 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,+3.70,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,40.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,14.08,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,92.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,3.65,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,93.48,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.28,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,55.05,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,7.32,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,90.85,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,3.20,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,74.52,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,5.91,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,−0.07,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Qwen-14B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−12.44,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,35.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,16.26,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,89.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,4.75,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,87.87,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.81,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,46.97,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,9.20,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,81.10,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,3.88,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,68.15,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,BF16,16,,,,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,7.18,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,15.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,24.57,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,73.60,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,8.62,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,74.37,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.73,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,34.85,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,10.80,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,70.73,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,7.99,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,53.71,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,10.74,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,AIME,Accuracy,true,15.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,AIME,CoT length,false,24.81,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,73.20,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,6.30,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,75.06,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,1.38,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,37.88,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,10.60,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,68.90,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",code generation,HumanEval,CoT length,false,7.11,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,54.01,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,10.04,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+0.30,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−6.52,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,15.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,23.58,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,71.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,6.33,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,73.77,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.52,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,37.37,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,9.64,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,75.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,6.80,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,54.51,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,9.57,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+0.80,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−10.89,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,18.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,16.40,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,78.00,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,5.39,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,83.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.43,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,34.34,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.14,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,72.56,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,5.99,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,57.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,7.67,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,AIME,Accuracy,true,15.83,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,AIME,CoT length,false,12.93,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,75.40,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,5.78,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,82.11,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,1.93,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,33.33,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,7.82,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,73.78,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",code generation,HumanEval,CoT length,false,4.94,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,56.09,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,6.68,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,−1.24,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, generation budget 65536, fixed lambda=3 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−12.91,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,16.67,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,17.87,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,76.80,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,4.95,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,83.32,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.06,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,36.36,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,8.03,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,73.78,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,3.77,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,57.39,%,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,7.33,k tokens,,
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+0.06,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,DeepSeek-R1-Distill-Llama-8B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−4.43,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,Accuracy,true,71.67,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,CoT length,false,16.91,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,Accuracy,true,97.40,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,CoT length,false,5.35,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,Accuracy,true,94.39,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,CoT length,false,2.32,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,Accuracy,true,52.02,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,CoT length,false,6.60,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,Accuracy,true,90.85,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,CoT length,false,4.60,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy,true,81.27,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,BF16,16,,,,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,CoT length,false,7.15,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,Accuracy,true,16.67,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,CoT length,false,32.10,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,Accuracy,true,81.20,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,CoT length,false,12.05,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,Accuracy,true,90.52,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,CoT length,false,3.41,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,Accuracy,true,35.35,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,CoT length,false,15.30,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,Accuracy,true,54.88,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,CoT length,false,20.20,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy,true,55.72,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,CoT length,false,16.61,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,AIME,Accuracy,true,20.00,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,AIME,CoT length,false,31.08,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,80.20,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,11.70,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,90.90,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,3.27,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,32.32,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,15.19,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,57.93,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",code generation,HumanEval,CoT length,false,18.36,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,56.27,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,15.92,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+0.55,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−4.15,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,Accuracy,true,19.17,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,CoT length,false,28.53,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,Accuracy,true,80.40,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,CoT length,false,10.72,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,Accuracy,true,90.52,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,CoT length,false,2.98,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,Accuracy,true,35.86,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,CoT length,false,12.80,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,Accuracy,true,70.12,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,CoT length,false,13.65,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy,true,59.21,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,CoT length,false,13.74,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy change,true,+3.49,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Relative CoT length change,false,−17.28,%,,Against GPTQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,Accuracy,true,26.67,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,CoT length,false,23.90,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,Accuracy,true,85.60,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,CoT length,false,7.94,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,Accuracy,true,89.69,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,CoT length,false,3.65,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,Accuracy,true,38.38,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,CoT length,false,9.62,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,Accuracy,true,71.95,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,CoT length,false,12.28,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy,true,62.46,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,CoT length,false,11.48,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,AIME,Accuracy,true,25.00,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,AIME,CoT length,false,22.75,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,MATH-500,Accuracy,true,87.40,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,MATH-500,CoT length,false,7.30,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GSM8K,Accuracy,true,91.43,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GSM8K,CoT length,false,3.11,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GPQA-Diamond,Accuracy,true,40.91,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning,GPQA-Diamond,CoT length,false,10.34,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",code generation,HumanEval,Accuracy,true,76.22,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",code generation,HumanEval,CoT length,false,10.82,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy,true,64.19,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,CoT length,false,10.87,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Accuracy change,true,+1.73,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + Lotfi et al. (2026),3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960, fixed lambda=1 (TeX comment line 3)",reasoning and code generation,Avg.,Relative CoT length change,false,−5.31,%,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,Accuracy,true,26.67,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,AIME,CoT length,false,22.36,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,Accuracy,true,86.60,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,MATH-500,CoT length,false,7.01,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,Accuracy,true,90.60,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GSM8K,CoT length,false,2.95,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,Accuracy,true,37.88,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning,GPQA-Diamond,CoT length,false,8.81,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,Accuracy,true,76.22,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",code generation,HumanEval,CoT length,false,8.89,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy,true,63.59,%,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,CoT length,false,10.00,k tokens,,
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Accuracy change,true,+1.13,pp,,Against AWQ without intervention
+2609.39801,v1,Table 1,7,Qwen3-4B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, thinking mode, total context 40960",reasoning and code generation,Avg.,Relative CoT length change,false,−12.89,%,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,23.23,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,36.56,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,7.50,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,55.53,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,61.18,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,22.16,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,44.80,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,36.13,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,17.68,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,39.81,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,30.88,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,38.04,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GPQA-Diamond,Accuracy,true,29.80,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GPQA-Diamond,CoT length,false,32.37,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,AIME,Accuracy,true,4.17,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,AIME,CoT length,false,48.73,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GSM8K,Accuracy,true,69.29,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GSM8K,CoT length,false,9.17,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,MATH-500,Accuracy,true,59.40,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,MATH-500,CoT length,false,20.21,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",code generation,HumanEval,Accuracy,true,34.76,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",code generation,HumanEval,CoT length,false,29.86,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Accuracy,true,39.48,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,CoT length,false,28.07,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Accuracy change,true,+8.60,pp,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Relative CoT length change,false,−26.21,%,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GPQA-Diamond,Accuracy,true,29.29,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GPQA-Diamond,CoT length,false,26.25,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,AIME,Accuracy,true,4.17,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,AIME,CoT length,false,42.11,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GSM8K,Accuracy,true,70.36,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GSM8K,CoT length,false,4.08,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,MATH-500,Accuracy,true,62.60,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,MATH-500,CoT length,false,14.10,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",code generation,HumanEval,Accuracy,true,31.10,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",code generation,HumanEval,CoT length,false,26.39,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Accuracy,true,39.50,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,CoT length,false,22.59,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Accuracy change,true,+8.62,pp,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Relative CoT length change,false,−40.62,%,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GPQA-Diamond,Accuracy,true,20.71,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GPQA-Diamond,CoT length,false,31.74,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,AIME,Accuracy,true,7.50,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,AIME,CoT length,false,47.74,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GSM8K,Accuracy,true,66.19,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GSM8K,CoT length,false,10.20,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,MATH-500,Accuracy,true,59.00,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,MATH-500,CoT length,false,20.21,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",code generation,HumanEval,Accuracy,true,33.54,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",code generation,HumanEval,CoT length,false,28.25,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Accuracy,true,37.39,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,CoT length,false,27.63,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Accuracy change,true,+6.51,pp,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Relative CoT length change,false,−27.37,%,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,26.26,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,19.87,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,6.67,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,32.52,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,72.18,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,3.63,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,62.80,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,13.86,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,35.37,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,22.68,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,40.66,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,18.51,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+9.78,pp,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,AWQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−51.34,%,,Against AWQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,31.82,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,23.67,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,4.17,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,51.53,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,68.76,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,9.54,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,54.00,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,24.27,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,10.37,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,39.31,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,33.82,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,29.66,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GPQA-Diamond,Accuracy,true,30.30,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GPQA-Diamond,CoT length,false,24.70,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,AIME,Accuracy,true,5.83,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,AIME,CoT length,false,48.91,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GSM8K,Accuracy,true,72.18,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,GSM8K,CoT length,false,4.79,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,MATH-500,Accuracy,true,57.20,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning,MATH-500,CoT length,false,18.74,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",code generation,HumanEval,Accuracy,true,17.68,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",code generation,HumanEval,CoT length,false,31.72,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Accuracy,true,36.64,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,CoT length,false,25.77,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Accuracy change,true,+2.82,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=0.5",reasoning and code generation,Avg.,Relative CoT length change,false,−13.12,%,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GPQA-Diamond,Accuracy,true,30.30,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GPQA-Diamond,CoT length,false,22.81,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,AIME,Accuracy,true,6.67,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,AIME,CoT length,false,40.04,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GSM8K,Accuracy,true,72.25,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,GSM8K,CoT length,false,3.13,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,MATH-500,Accuracy,true,61.00,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning,MATH-500,CoT length,false,15.29,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",code generation,HumanEval,Accuracy,true,23.17,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",code generation,HumanEval,CoT length,false,28.29,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Accuracy,true,38.68,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,CoT length,false,21.91,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Accuracy change,true,+4.86,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + QRBA,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, uniform lambda=1.0",reasoning and code generation,Avg.,Relative CoT length change,false,−26.13,%,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GPQA-Diamond,Accuracy,true,33.84,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GPQA-Diamond,CoT length,false,19.76,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,AIME,Accuracy,true,2.50,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,AIME,CoT length,false,46.07,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GSM8K,Accuracy,true,71.04,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,GSM8K,CoT length,false,5.93,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,MATH-500,Accuracy,true,57.80,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning,MATH-500,CoT length,false,19.63,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",code generation,HumanEval,Accuracy,true,19.51,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",code generation,HumanEval,CoT length,false,32.20,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Accuracy,true,36.94,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,CoT length,false,24.72,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Accuracy change,true,+3.12,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + TSPD,3,,,128,"T=0.6, top-p=0.95, generation budget 65536, 50 Lotfi markers with TSPD",reasoning and code generation,Avg.,Relative CoT length change,false,−16.66,%,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,30.81,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,20.64,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,5.00,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,42.55,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,71.49,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,3.11,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,61.40,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,14.06,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,18.29,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,29.90,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,37.40,%,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,22.05,k tokens,,
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+3.58,pp,,Against GPTQ without intervention
+2609.39801,v1,Table 2,9,DeepSeek-R1-Distill-Qwen-1.5B,GPTQ + RATIO,3,,,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−25.66,%,,Against GPTQ without intervention
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,34.34,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,25.68,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,8.33,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,37.20,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,74.37,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,4.06,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,65.40,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,16.47,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,43.90,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,14.64,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,45.27,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,19.61,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,30.30,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,20.81,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,11.67,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,39.26,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,75.66,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,2.83,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,69.80,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,13.30,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,48.17,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,11.75,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,47.12,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,17.59,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+1.85,pp,,Against FlatQuant without intervention
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + Lotfi et al. (2026),4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−10.30,%,,Against FlatQuant without intervention
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,Accuracy,true,30.81,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GPQA-Diamond,CoT length,false,22.16,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,Accuracy,true,11.67,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,AIME,CoT length,false,37.77,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,Accuracy,true,75.51,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,GSM8K,CoT length,false,1.69,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,Accuracy,true,73.20,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning,MATH-500,CoT length,false,11.87,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,Accuracy,true,51.22,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",code generation,HumanEval,CoT length,false,11.90,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy,true,48.48,%,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,CoT length,false,17.08,k tokens,,
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Accuracy change,true,+3.21,pp,,Against FlatQuant without intervention
+2609.39801,v1,Table 3,13,DeepSeek-R1-Distill-Qwen-1.5B,FlatQuant + RATIO,4,4,4,128,"T=0.6, top-p=0.95, generation budget 65536",reasoning and code generation,Avg.,Relative CoT length change,false,−12.90,%,,Against FlatQuant without intervention
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_but",calibration,,Normalized penalty (lambda_k),,1.22,,,Token _but (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_but",calibration,,Normalized penalty (lambda_k),,1.06,,,Token _but (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_back",calibration,,Normalized penalty (lambda_k),,1.00,,,Token _back (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_but",calibration,,Normalized penalty (lambda_k),,1.00,,,Token _but (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_what",calibration,,Normalized penalty (lambda_k),,1.21,,,Token _what (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_back",calibration,,Normalized penalty (lambda_k),,0.58,,,Token _back (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_try",calibration,,Normalized penalty (lambda_k),,0.90,,,Token _try (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_what",calibration,,Normalized penalty (lambda_k),,1.04,,,Token _what (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_try",calibration,,Normalized penalty (lambda_k),,0.73,,,Token _try (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_check",calibration,,Normalized penalty (lambda_k),,0.48,,,Token _check (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_well",calibration,,Normalized penalty (lambda_k),,0.86,,,Token _well (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_think",calibration,,Normalized penalty (lambda_k),,0.71,,,Token _think (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_again",calibration,,Normalized penalty (lambda_k),,1.16,,,Token _again (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_But",calibration,,Normalized penalty (lambda_k),,1.15,,,Token _But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_check",calibration,,Normalized penalty (lambda_k),,0.93,,,Token _check (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_But",calibration,,Normalized penalty (lambda_k),,1.23,,,Token _But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_well",calibration,,Normalized penalty (lambda_k),,0.88,,,Token _well (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_something",calibration,,Normalized penalty (lambda_k),,1.09,,,Token _something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_But",calibration,,Normalized penalty (lambda_k),,1.12,,,Token _But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_something",calibration,,Normalized penalty (lambda_k),,1.57,,,Token _something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_But",calibration,,Normalized penalty (lambda_k),,1.09,,,Token _But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_might",calibration,,Normalized penalty (lambda_k),,0.75,,,Token _might (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_something",calibration,,Normalized penalty (lambda_k),,1.34,,,Token _something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_question",calibration,,Normalized penalty (lambda_k),,0.80,,,Token _question (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_something",calibration,,Normalized penalty (lambda_k),,1.12,,,Token _something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_question",calibration,,Normalized penalty (lambda_k),,1.32,,,Token _question (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_thought",calibration,,Normalized penalty (lambda_k),,0.85,,,Token _thought (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_actually",calibration,,Normalized penalty (lambda_k),,1.05,,,Token _actually (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_might",calibration,,Normalized penalty (lambda_k),,1.03,,,Token _might (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_wait",calibration,,Normalized penalty (lambda_k),,0.92,,,Token _wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_question",calibration,,Normalized penalty (lambda_k),,1.10,,,Token _question (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_wait",calibration,,Normalized penalty (lambda_k),,0.92,,,Token _wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=No",calibration,,Normalized penalty (lambda_k),,0.74,,,Token No (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=But",calibration,,Normalized penalty (lambda_k),,1.00,,,Token But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_actually",calibration,,Normalized penalty (lambda_k),,0.95,,,Token _actually (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=But",calibration,,Normalized penalty (lambda_k),,1.14,,,Token But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_thought",calibration,,Normalized penalty (lambda_k),,0.78,,,Token _thought (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_trying",calibration,,Normalized penalty (lambda_k),,0.64,,,Token _trying (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_wait",calibration,,Normalized penalty (lambda_k),,0.96,,,Token _wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_correct",calibration,,Normalized penalty (lambda_k),,0.92,,,Token _correct (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=But",calibration,,Normalized penalty (lambda_k),,1.09,,,Token But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_ensure",calibration,,Normalized penalty (lambda_k),,0.67,,,Token _ensure (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=But",calibration,,Normalized penalty (lambda_k),,1.07,,,Token But (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_trying",calibration,,Normalized penalty (lambda_k),,0.71,,,Token _trying (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_correct",calibration,,Normalized penalty (lambda_k),,1.00,,,Token _correct (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=but",calibration,,Normalized penalty (lambda_k),,1.04,,,Token but (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_correct",calibration,,Normalized penalty (lambda_k),,1.13,,,Token _correct (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_seems",calibration,,Normalized penalty (lambda_k),,0.88,,,Token _seems (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_ensure",calibration,,Normalized penalty (lambda_k),,1.00,,,Token _ensure (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Wait",calibration,,Normalized penalty (lambda_k),,1.18,,,Token _Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_seems",calibration,,Normalized penalty (lambda_k),,1.11,,,Token _seems (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_maybe",calibration,,Normalized penalty (lambda_k),,0.77,,,Token _maybe (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Yes",calibration,,Normalized penalty (lambda_k),,0.90,,,Token Yes (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Wait",calibration,,Normalized penalty (lambda_k),,1.12,,,Token Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_maybe",calibration,,Normalized penalty (lambda_k),,0.93,,,Token _maybe (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_confirm",calibration,,Normalized penalty (lambda_k),,0.69,,,Token _confirm (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=However",calibration,,Normalized penalty (lambda_k),,1.04,,,Token However (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Thus",calibration,,Normalized penalty (lambda_k),,0.37,,,Token _Thus (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_perhaps",calibration,,Normalized penalty (lambda_k),,0.96,,,Token _perhaps (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_perhaps",calibration,,Normalized penalty (lambda_k),,0.96,,,Token _perhaps (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Wait",calibration,,Normalized penalty (lambda_k),,0.96,,,Token _Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Thus",calibration,,Normalized penalty (lambda_k),,0.36,,,Token Thus (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Wait",calibration,,Normalized penalty (lambda_k),,1.14,,,Token _Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Wait",calibration,,Normalized penalty (lambda_k),,1.33,,,Token _Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Wait",calibration,,Normalized penalty (lambda_k),,1.12,,,Token Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-7B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Hmm",calibration,,Normalized penalty (lambda_k),,1.03,,,Token Hmm (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Llama-8B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=something",calibration,,Normalized penalty (lambda_k),,1.29,,,Token something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Wait",calibration,,Normalized penalty (lambda_k),,1.32,,,Token Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_conclude",calibration,,Normalized penalty (lambda_k),,1.02,,,Token _conclude (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=something",calibration,,Normalized penalty (lambda_k),,1.78,,,Token something (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Thus",calibration,,Normalized penalty (lambda_k),,0.48,,,Token Thus (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Thus",calibration,,Normalized penalty (lambda_k),,0.36,,,Token Thus (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Hmm",calibration,,Normalized penalty (lambda_k),,0.97,,,Token Hmm (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Hmm",calibration,,Normalized penalty (lambda_k),,1.23,,,Token Hmm (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-1.5B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=Alternatively",calibration,,Normalized penalty (lambda_k),,0.97,,,Token Alternatively (initial underscore denotes whitespace)
+2609.39801,v1,Table 4,13,DeepSeek-R1-Distill-Qwen-14B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, token=_Hmm",calibration,,Normalized penalty (lambda_k),,1.25,,,Token _Hmm (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_but",calibration,,Normalized penalty (lambda_k),,1.11,,,Token _but (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_question",calibration,,Normalized penalty (lambda_k),,1.11,,,Token _question (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_what",calibration,,Normalized penalty (lambda_k),,1.03,,,Token _what (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=But",calibration,,Normalized penalty (lambda_k),,1.06,,,Token But (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_back",calibration,,Normalized penalty (lambda_k),,0.83,,,Token _back (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_However",calibration,,Normalized penalty (lambda_k),,0.94,,,Token _However (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_think",calibration,,Normalized penalty (lambda_k),,0.81,,,Token _think (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=but",calibration,,Normalized penalty (lambda_k),,1.00,,,Token but (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_But",calibration,,Normalized penalty (lambda_k),,1.05,,,Token _But (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_perhaps",calibration,,Normalized penalty (lambda_k),,0.84,,,Token _perhaps (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_something",calibration,,Normalized penalty (lambda_k),,1.00,,,Token _something (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=Wait",calibration,,Normalized penalty (lambda_k),,1.02,,,Token Wait (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_looking",calibration,,Normalized penalty (lambda_k),,0.82,,,Token _looking (initial underscore denotes whitespace)
+2609.39801,v1,Table 5,14,Qwen3-4B,AWQ and GPTQ + RATIO,3,,,128,"shared across both W3 variants, thinking mode, token=_mistake",calibration,,Normalized penalty (lambda_k),,0.79,,,Token _mistake (initial underscore denotes whitespace)

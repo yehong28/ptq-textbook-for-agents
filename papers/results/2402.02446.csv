@@ -1,0 +1,892 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2402.02446,v3,Table 2,6,OPT-1.3B,MXINT,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,16.42,PPL,,
+2402.02446,v3,Table 2,6,OPT-1.3B,LQER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,15.28,PPL,,
+2402.02446,v3,Table 2,6,OPT-1.3B,L²QER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,15.02,PPL,,
+2402.02446,v3,Table 2,6,OPT-1.3B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,14.63,PPL,,
+2402.02446,v3,Table 2,6,OPT-1.3B,MXINT,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+1.78,PPL,,Printed delta retained.
+2402.02446,v3,Table 2,6,OPT-1.3B,LQER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+0.65,PPL,,Printed delta retained.
+2402.02446,v3,Table 2,6,OPT-1.3B,L²QER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+0.39,PPL,,Printed delta retained.
+2402.02446,v3,Table 2,6,LLaMA-7B,MXINT,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,6.17,PPL,,
+2402.02446,v3,Table 2,6,LLaMA-7B,LQER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,6.06,PPL,,
+2402.02446,v3,Table 2,6,LLaMA-7B,L²QER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,perplexity,false,5.89,PPL,,
+2402.02446,v3,Table 2,6,LLaMA-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.67,PPL,,
+2402.02446,v3,Table 2,6,LLaMA-7B,MXINT,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+0.50,PPL,,Printed delta retained.
+2402.02446,v3,Table 2,6,LLaMA-7B,LQER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+0.39,PPL,,Printed delta retained.
+2402.02446,v3,Table 2,6,LLaMA-7B,L²QER,4,8,,16,MXINT; W4A8 ablation,language modeling,WikiText-2,Δ PPL vs FP16,false,+0.22,PPL,,Printed delta retained.
+2402.02446,v3,Table 3,7,OPT-6.7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,10.86,PPL,,
+2402.02446,v3,Table 3,7,OPT-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,10.13,PPL,,
+2402.02446,v3,Table 3,7,OPT-30B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,9.56,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.67,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.10,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-33B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,4.10,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.48,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,4.90,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-70B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,3.32,PPL,,
+2402.02446,v3,Table 3,7,,FP16,16,16,,,FP16,storage,Weight storage,Avg. w bits,false,16,bits,,
+2402.02446,v3,Table 3,7,,FP16,16,16,,,FP16,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,1,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,11.39,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.31,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-30B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.63,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,6.12,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.21,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-33B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.24,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.69,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.98,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-70B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,3.51,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.22,PPL,,Across models. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,GPTQ,4,16,,128,w-only INT4 g128,storage,Weight storage,Avg. w bits,false,4.1,bits,,
+2402.02446,v3,Table 3,7,,GPTQ,4,16,,128,w-only INT4 g128,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,13.99,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.93,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.21,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-30B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.59,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.78,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.20,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-33B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.22,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.61,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.98,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-70B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,3.42,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.09,PPL,,Across models. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,AWQ,4,16,,128,w-only INT4 g128,storage,Weight storage,Avg. w bits,false,4.1,bits,,
+2402.02446,v3,Table 3,7,,AWQ,4,16,,128,w-only INT4 g128,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,13.99,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.99,PPL,,
+2402.02446,v3,Table 3,7,OPT-13B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.24,PPL,,
+2402.02446,v3,Table 3,7,OPT-30B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.57,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-7B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.89,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-13B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.20,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-33B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.24,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-7B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.58,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-13B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.96,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-70B,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,3.42,PPL,,
+2402.02446,v3,Table 3,7,,L²QER-INT,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.11,PPL,,Across models.
+2402.02446,v3,Table 3,7,,L²QER-INT,4,16,,128,w-only INT4 g128,storage,Weight storage,Avg. w bits,false,4.3,bits,,
+2402.02446,v3,Table 3,7,,L²QER-INT,4,16,,128,w-only INT4 g128,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,1.34,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,11.23,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,10.39,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,OPT-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,10.01,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,6.05,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,5.31,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-33B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,4.33,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,5.77,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,5.06,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,LLaMA-2-70B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,3.51,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.29,PPL,,Across models. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,storage,Weight storage,Avg. w bits,false,16,bits,,
+2402.02446,v3,Table 3,7,,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,21.23,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,10.96,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,OPT-13B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,10.21,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,OPT-30B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,9.62,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-7B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,5.96,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-13B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,5.28,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-33B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,4.38,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-2-7B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,5.87,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-2-13B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,5.14,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,LLaMA-2-70B,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,perplexity,false,3.72,PPL,"Shao et al. (2023), OmniQuant (also reproduced per §4.3)",Paper does not separate reported and rerun PPL by cell.
+2402.02446,v3,Table 3,7,,OmniQuant,6,6,,,W6A6 per-channel/token,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.20,PPL,,Across models. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 3,7,,OmniQuant,6,6,,,W6A6 per-channel/token,storage,Weight storage,Avg. w bits,false,6.0,bits,,
+2402.02446,v3,Table 3,7,,OmniQuant,6,6,,,W6A6 per-channel/token,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,0.39,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,13.42,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,OPT-13B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,12.19,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,OPT-30B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,11.08,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,LLaMA-7B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,6.69,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,LLaMA-13B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,5.81,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,LLaMA-33B,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,perplexity,false,5.14,PPL,"Lee et al. (2023a), AQAS (Table 3 ‡; §4.1)",
+2402.02446,v3,Table 3,7,,AQAS,4,8,,,W4A8 per-channel/token,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,1.45,PPL,,Across models; AQAS lacks LLaMA-2.
+2402.02446,v3,Table 3,7,,AQAS,4,8,,,W4A8 per-channel/token,storage,Weight storage,Avg. w bits,false,4.0,bits,,
+2402.02446,v3,Table 3,7,,AQAS,4,8,,,W4A8 per-channel/token,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,0.45,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,11.10,PPL,,
+2402.02446,v3,Table 3,7,OPT-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,10.38,PPL,,
+2402.02446,v3,Table 3,7,OPT-30B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,9.72,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,6.09,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.31,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-33B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,4.35,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.85,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.10,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-70B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,3.51,PPL,,
+2402.02446,v3,Table 3,7,,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.25,PPL,,Across models.
+2402.02446,v3,Table 3,7,,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),storage,Weight storage,Avg. w bits,false,4.1,bits,,
+2402.02446,v3,Table 3,7,,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,0.33,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,11.03,PPL,,
+2402.02446,v3,Table 3,7,OPT-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,10.32,PPL,,
+2402.02446,v3,Table 3,7,OPT-30B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,9.72,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,5.92,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,5.24,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-33B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,4.28,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,5.73,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,5.05,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-70B,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,perplexity,false,3.46,PPL,,
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,6,,16,W4A6 MXINT,language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.18,PPL,,Across models.
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,6,,16,W4A6 MXINT,storage,Weight storage,Avg. w bits,false,4.3,bits,,
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,6,,16,W4A6 MXINT,hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,0.23,× FP16,,
+2402.02446,v3,Table 3,7,OPT-6.7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,11.00,PPL,,
+2402.02446,v3,Table 3,7,OPT-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,10.27,PPL,,
+2402.02446,v3,Table 3,7,OPT-30B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,9.69,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.89,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.21,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-33B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,4.25,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.69,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,5.02,PPL,,
+2402.02446,v3,Table 3,7,LLaMA-2-70B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,perplexity,false,3.44,PPL,,
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),language modeling,WikiText-2,Avg. Δ PPL vs FP16,false,0.15,PPL,,Across models.
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),storage,Weight storage,Avg. w bits,false,4.3,bits,,
+2402.02446,v3,Table 3,7,,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),hardware area,Alveo U250; 16 MAC/cycle,Circuit area,false,0.33,× FP16,,
+2402.02446,v3,Table 4,8,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.6,%,,
+2402.02446,v3,Table 4,8,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,
+2402.02446,v3,Table 4,8,OPT-30B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,59.1,%,,
+2402.02446,v3,Table 4,8,LLaMA-7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.2,%,,
+2402.02446,v3,Table 4,8,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.0,%,,
+2402.02446,v3,Table 4,8,LLaMA-33B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.4,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.5,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.5,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-70B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.9,%,,
+2402.02446,v3,Table 4,8,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,60.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-33B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-70B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-0.9,percentage points,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-33B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-70B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-0.4,percentage points,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,OPT-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-33B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-2-70B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-0.7,percentage points,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 4,8,LLaMA-7B,OmniQuant,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.4,%,"Shao et al. (2023), four tasks only (Table 4 †)",Hybrid estimate substitutes FP16 LAMBADA and OpenBookQA.
+2402.02446,v3,Table 4,8,LLaMA-13B,OmniQuant,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,59.2,%,"Shao et al. (2023), four tasks only (Table 4 †)",Hybrid estimate substitutes FP16 LAMBADA and OpenBookQA.
+2402.02446,v3,Table 4,8,LLaMA-33B,OmniQuant,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,61.0,%,"Shao et al. (2023), four tasks only (Table 4 †)",Hybrid estimate substitutes FP16 LAMBADA and OpenBookQA.
+2402.02446,v3,Table 4,8,,OmniQuant,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-6.0,percentage points,"Shao et al. (2023), four tasks only (Table 4 †)",Hybrid estimate substitutes FP16 LAMBADA and OpenBookQA.
+2402.02446,v3,Table 4,8,OPT-6.7B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.4,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,OPT-13B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.1,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,OPT-30B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.6,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-7B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,47.0,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-13B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,48.2,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-33B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,49.9,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-2-7B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,47.2,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-2-13B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,49.4,%,,Authors’ replication.
+2402.02446,v3,Table 4,8,LLaMA-2-70B,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.6,%,,Authors’ replication. Printed without % sign.
+2402.02446,v3,Table 4,8,,OmniQuant-r,6,6,,,W6A6 per-channel/token,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-11.0,percentage points,,Authors’ replication.
+2402.02446,v3,Table 4,8,OPT-6.7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,54.1,%,,
+2402.02446,v3,Table 4,8,OPT-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,
+2402.02446,v3,Table 4,8,OPT-30B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,57.7,%,,
+2402.02446,v3,Table 4,8,LLaMA-7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,61.7,%,,
+2402.02446,v3,Table 4,8,LLaMA-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.4,%,,
+2402.02446,v3,Table 4,8,LLaMA-33B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.4,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-7B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-13B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-70B,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.7,%,,
+2402.02446,v3,Table 4,8,,L²QER-INT,4,8,,128,W4A8 INT g128; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-1.0,percentage points,,
+2402.02446,v3,Table 4,8,OPT-6.7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,54.7,%,,
+2402.02446,v3,Table 4,8,OPT-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,
+2402.02446,v3,Table 4,8,OPT-30B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.5,%,,
+2402.02446,v3,Table 4,8,LLaMA-7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.7,%,,
+2402.02446,v3,Table 4,8,LLaMA-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.9,%,,
+2402.02446,v3,Table 4,8,LLaMA-33B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.8,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-7B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.0,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-13B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.8,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-70B,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.9,%,,
+2402.02446,v3,Table 4,8,,L²QER-MXINT,4,6,,16,W4A6 MXINT,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-0.5,percentage points,,
+2402.02446,v3,Table 4,8,OPT-6.7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.1,%,,
+2402.02446,v3,Table 4,8,OPT-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.5,%,,
+2402.02446,v3,Table 4,8,OPT-30B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.4,%,,
+2402.02446,v3,Table 4,8,LLaMA-7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.0,%,,
+2402.02446,v3,Table 4,8,LLaMA-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.8,%,,
+2402.02446,v3,Table 4,8,LLaMA-33B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.0,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-7B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.1,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-13B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.1,%,,
+2402.02446,v3,Table 4,8,LLaMA-2-70B,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,69.9,%,,
+2402.02446,v3,Table 4,8,,L²QER-MXINT,4,8,,16,W4A8 MXINT; k=32 (§4.1),downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. Δ accuracy vs FP16,true,-0.3,percentage points,,
+2402.02446,v3,Table 5,8,LLaMA-2-7B-Chat,L²QER,,,,,vs AWQ; GPT-4 Turbo judge; all samples,instruction following,AlpacaEval,Length-controlled win rate,true,56.06,%,,
+2402.02446,v3,Table 5,8,LLaMA-2-7B-Chat,L²QER,,,,,vs AWQ; GPT-4 Turbo judge; all samples,instruction following,AlpacaEval,Win rate,true,55.32,%,,
+2402.02446,v3,Table 5,8,LLaMA-2-13B-Chat,L²QER,,,,,vs AWQ; GPT-4 Turbo judge; all samples,instruction following,AlpacaEval,Length-controlled win rate,true,52.90,%,,
+2402.02446,v3,Table 5,8,LLaMA-2-13B-Chat,L²QER,,,,,vs AWQ; GPT-4 Turbo judge; all samples,instruction following,AlpacaEval,Win rate,true,52.51,%,,
+2402.02446,v3,Table 6,9,7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.67,PPL,,Size-only header; LLaMA correspondence in Table 10.
+2402.02446,v3,Table 6,9,13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.10,PPL,,Size-only header; LLaMA correspondence in Table 10.
+2402.02446,v3,Table 6,9,7B,AWQ,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,2.6e5,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,13B,AWQ,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,2.8e5,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,7B,QuiP#,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,10.97,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,13B,QuiP#,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,8.43,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,7B,OmniQuant,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,12.97,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,13B,OmniQuant,2,16,,128,w-only INT2 g128,language modeling,WikiText-2,perplexity,false,10.36,PPL,,Size-only header; LLaMA correspondence in Table 10. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 6,9,7B,L²QER,2,8,,16,W2A8 MXINT k=256 (§4.1),language modeling,WikiText-2,perplexity,false,10.30,PPL,,Size-only header; LLaMA correspondence in Table 10.
+2402.02446,v3,Table 6,9,13B,L²QER,2,8,,16,W2A8 MXINT k=256 (§4.1),language modeling,WikiText-2,perplexity,false,8.42,PPL,,Size-only header; LLaMA correspondence in Table 10.
+2402.02446,v3,Table 10,14,OPT-125M,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,27.65,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,OPT-1.3B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,14.63,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,OPT-2.7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,12.47,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,LLaMA-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.67,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,LLaMA-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.10,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,OPT-125M,OmniQuant,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,75.43,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-1.3B,OmniQuant,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,23.95,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-2.7B,OmniQuant,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,18.13,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,LLaMA-7B,OmniQuant,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,12.97,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,LLaMA-13B,OmniQuant,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,10.36,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-125M,Quip,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,347.40,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-1.3B,Quip,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,41.64,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-2.7B,Quip,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,2998.00,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,LLaMA-7B,Quip,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,10.97,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,LLaMA-13B,Quip,2,,,,2-bit w-only per caption,language modeling,WikiText-2,perplexity,false,8.43,PPL,,Metric via §4.4 and Table 6; Quip label as printed. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 10,14,OPT-125M,L²QER,2,,,,"2-bit; caption says w-only, conflicts with §4.1 W2A8",language modeling,WikiText-2,perplexity,false,45.29,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,OPT-1.3B,L²QER,2,,,,"2-bit; caption says w-only, conflicts with §4.1 W2A8",language modeling,WikiText-2,perplexity,false,29.82,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,OPT-2.7B,L²QER,2,,,,"2-bit; caption says w-only, conflicts with §4.1 W2A8",language modeling,WikiText-2,perplexity,false,23.76,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,LLaMA-7B,L²QER,2,,,,"2-bit; caption says w-only, conflicts with §4.1 W2A8",language modeling,WikiText-2,perplexity,false,10.30,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 10,14,LLaMA-13B,L²QER,2,,,,"2-bit; caption says w-only, conflicts with §4.1 W2A8",language modeling,WikiText-2,perplexity,false,8.42,PPL,,Metric via §4.4 and Table 6; Quip label as printed.
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,GEMM_l + casting,component area,false,106959,LUTs,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Scatter + gather,component area,false,11579,LUTs,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,GEMM_h,component area,false,404,LUTs,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Other,component area,false,13604,LUTs,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,GEMM_l + casting,area share,,80.7,%,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Scatter + gather,area share,,8.8,%,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,GEMM_h,area share,,3.0,%,,
+2402.02446,v3,Table 7,13,,LLM.int4(),,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Other,area share,,10.3,%,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Dequantize,component area,false,62907,LUTs,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul,component area,false,11476,LUTs,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Other,component area,false,11131,LUTs,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Dequantize,area share,,73.6,%,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul,area share,,13.4,%,,
+2402.02446,v3,Table 8,13,,AWQ,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Other,area share,,13.0,%,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul2 (XA_k),component area,false,1782,LUTs,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul1 (XW_q),component area,false,1028,LUTs,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul3 ((XA_k)B_k),component area,false,992,LUTs,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul2 (XA_k),area share,,34.5,%,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul1 (XW_q),area share,,19.9,%,,
+2402.02446,v3,Table 9,13,,L²QER,,,,,Xilinx Alveo U250; Vivado 2023.1; 16 MAC/cycle,hardware area,Matmul3 ((XA_k)B_k),area share,,19.2,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,10.86,PPL,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,65.6,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,30.5,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,67.7,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,76.3,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,66.1,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,27.6,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.6,%,,
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.95,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,65.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,31.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,68.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,76.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,65.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,26.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.93,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,65.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,30.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,67.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,76.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,65.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,26.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,11.23,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,65.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,30.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,67.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,76.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,65.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,26.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,10.96,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,65.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,30.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,66.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,76.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,66.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,26.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,11.10,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,63.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,29.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,65.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,75.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,63.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,26.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,54.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,11.03,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,65.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,30.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,65.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,75.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,64.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,27.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,54.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,11.00,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,65.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,30.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,66.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,75.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,65.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,27.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 11,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,10.13,PPL,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,67.1,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,32.9,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,68.6,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,76.0,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,65.8,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,27.0,%,,
+2402.02446,v3,Table 12,15,OPT-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.31,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,67.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,32.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,68.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,76.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,65.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,27.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,10.21,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,66.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,33.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,68.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,75.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,66.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,28.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,10.39,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,66.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,33.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,67.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,76.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,67.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,24.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,55.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,10.96,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,67.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,33.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,68.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,76.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,65.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,26.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,10.38,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,66.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,33.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,67.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,75.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,67.9,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,26.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,10.32,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,67.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,32.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,67.9,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,75.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,68.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,25.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,10.27,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,67.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,32.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,68.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,76.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,68.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,26.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 12,15,OPT-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,56.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,9.56,PPL,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,70.0,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,34.6,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,71.5,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,77.6,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,70.5,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,30.2,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,59.1,%,,Caption retained; TeX label opt-30b.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.63,PPL,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,62.2,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,29.4,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,74.9,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,67.6,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,69.1,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,23.8,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,54.5,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.59,PPL,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,69.7,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,34.6,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,71.6,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,77.3,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,70.4,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,30.0,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.9,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,10.01,PPL,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,69.0,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,32.8,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,71.3,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,76.9,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,70.2,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,27.8,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.0,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,9.62,PPL,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,70.1,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,34.2,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,70.4,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,77.3,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,70.2,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,29.6,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.6,%,,Caption retained; TeX label opt-30b. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,9.72,PPL,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER. Seven accuracy cells empty.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,9.72,PPL,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,0.6990740741,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,0.3421501706,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,0.7050261983,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,0.7725788901,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,0.6923547401,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,0.298,fraction,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.5,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,9.67,PPL,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,69.4,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,34.4,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,70.4,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,77.3,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,69.5,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,29.6,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 13,15,OPT-6.7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,58.4,%,,Caption retained; TeX label opt-30b. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.10,PPL,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,77.4,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,46.4,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,76.2,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,79.1,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,78.0,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,33.2,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.0,%,,Caption retained; values align with 13B in Tables 3–4.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.21,PPL,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,76.9,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,46.8,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,75.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,79.3,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,76.4,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,34.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.7,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.20,PPL,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,77.2,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,46.4,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,75.6,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,79.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,77.8,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,32.8,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.8,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,5.31,PPL,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,77.2,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,46.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,75.4,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,78.9,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,77.1,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,32.8,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.6,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,5.28,PPL,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,72.5,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,42.9,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,78.2,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,66.4,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,29.0,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,48.2,%,,Caption retained; values align with 13B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,5.31,PPL,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,76.9,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,45.9,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,74.0,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,78.7,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,77.2,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,33.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.4,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,5.24,PPL,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,77.1,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,46.2,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,75.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,79.2,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,77.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,33.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.9,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,5.21,PPL,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,77.0,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,46.3,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,75.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,79.6,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,77.3,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,33.2,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 14,15,llama-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,64.8,%,,Caption retained; values align with 13B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.67,PPL,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,75.4,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,41.9,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,73.5,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,78.7,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,75.1,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,34.4,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.2,%,,Caption retained; many values align with 7B in Tables 3–4.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.63,PPL,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,73.6,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,40.4,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,70.0,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,77.7,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,73.0,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,30.0,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,60.8,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,9.59,PPL,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,75.5,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,41.1,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,72.5,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,78.6,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,74.9,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,32.2,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.5,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,10.01,PPL,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,74.6,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,42.1,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,70.3,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,78.6,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,74.8,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,32.8,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,9.62,PPL,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,66.4,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,38.8,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,76.7,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,72.8,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,27.2,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,47.0,%,,Caption retained; many values align with 7B in Tables 3–4. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,6.09,PPL,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,73.9,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,40.6,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,73.4,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,77.7,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,74.0,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,30.6,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,61.7,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,5.92,PPL,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,74.8,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,41.5,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,73.4,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,78.2,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,75.2,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,33.0,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.7,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,5.89,PPL,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,74.9,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,41.6,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,73.3,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,78.6,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,76.1,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,33.6,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 15,16,LLaMA-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.0,%,,Caption retained; many values align with 7B in Tables 3–4. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,4.10,PPL,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,80.4,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,52.8,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,77.6,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,81.1,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,82.7,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,36.0,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.4,%,,Caption says 30B; main tables say 33B.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.24,PPL,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,80.7,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,50.2,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,77.6,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,80.5,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,83.1,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,35.8,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.22,PPL,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,74.1,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,46.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,79.5,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,68.3,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,31.4,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,49.9,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,4.33,PPL,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,79.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,48.9,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,75.8,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,80.2,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,82.4,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,33.6,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.7,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,4.38,PPL,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,74.1,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,46.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,79.5,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,68.3,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,31.4,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,49.9,%,,Caption says 30B; main tables say 33B. §4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,4.35,PPL,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,80.1,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,49.7,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,77.0,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,80.7,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,81.5,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,35.2,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.4,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,4.28,PPL,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,80.1,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,50.9,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,77.4,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,80.6,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,82.4,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,35.4,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.8,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,4.25,PPL,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,80.0,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,50.8,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,77.6,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,80.7,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,82.5,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,36.2,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 16,16,LLaMA-30B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.0,%,,Caption says 30B; main tables say 33B. Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.48,PPL,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,76.3,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,43.6,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,73.9,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,78.1,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,77.7,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,31.4,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.5,%,,
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.69,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,75.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,42.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,72.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,77.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,76.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,30.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.61,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,75.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,43.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,72.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,77.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,77.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,31.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,5.77,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,75.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,42.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,71.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,77.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,76.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,32.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,5.87,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,67.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,39.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,77.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,69.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,29.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,47.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,5.85,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,74.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,42.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,71.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,76.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,76.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,32.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,5.73,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,75.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,43.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,73.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,77.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,76.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,32.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,5.69,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,75.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,42.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,73.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,77.9,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,76.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,32.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 17,16,LLaMA-2-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,4.90,PPL,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,79.4,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,48.3,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,76.7,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,79.1,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,80.6,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,35.0,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.5,%,,
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,5.06,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,78.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,47.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,76.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,78.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,80.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,34.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,GPTQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,language modeling,WikiText-2,perplexity,false,4.98,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (easy),accuracy,true,78.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC (challenge),accuracy,true,46.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,LAMBADA,accuracy,true,76.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,PIQA,accuracy,true,78.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,BoolQ,accuracy,true,80.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,OpenBookQA,accuracy,true,34.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,AWQ,4,16,,128,w-only INT4 g128,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,language modeling,WikiText-2,perplexity,false,4.98,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (easy),accuracy,true,77.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC (challenge),accuracy,true,47.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,LAMBADA,accuracy,true,76.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,PIQA,accuracy,true,78.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,BoolQ,accuracy,true,80.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,OpenBookQA,accuracy,true,34.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LLM.int4(),4,,,,τ=6.0; mixed precision; FP16 storage per Table 3,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,language modeling,WikiText-2,perplexity,false,5.14,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (easy),accuracy,true,71.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC (challenge),accuracy,true,43.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,LAMBADA,accuracy,true,0.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,PIQA,accuracy,true,78.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,BoolQ,accuracy,true,69.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,OpenBookQA,accuracy,true,33.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,OmniQuant,6,6,,,W6A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,49.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,language modeling,WikiText-2,perplexity,false,5.10,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (easy),accuracy,true,78.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC (challenge),accuracy,true,47.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,LAMBADA,accuracy,true,75.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,PIQA,accuracy,true,78.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,BoolQ,accuracy,true,81.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,OpenBookQA,accuracy,true,34.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-INT,4,8,,,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.9,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,language modeling,WikiText-2,perplexity,false,5.05,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (easy),accuracy,true,78.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC (challenge),accuracy,true,46.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,LAMBADA,accuracy,true,76.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,PIQA,accuracy,true,78.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,BoolQ,accuracy,true,80.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,OpenBookQA,accuracy,true,34.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,6,,16,W4A6,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,65.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,5.02,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,78.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,47.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,76.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,78.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,81.3,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,34.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 18,16,LLaMA-2-13B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,6.78,PPL,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,75.6,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,43.3,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,71.1,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,77.3,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,80.9,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,33.0,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.5,%,,
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,language modeling,WikiText-2,perplexity,false,7.07,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,75.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,41.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,69.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,PIQA,accuracy,true,76.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,BoolQ,accuracy,true,81.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,33.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,GPTQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,language modeling,WikiText-2,perplexity,false,7.00,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,75.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,41.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,70.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,PIQA,accuracy,true,77.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,BoolQ,accuracy,true,81.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,32.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,AWQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,62.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,language modeling,WikiText-2,perplexity,false,7.14,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC (easy),accuracy,true,75.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC (challenge),accuracy,true,42.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,LAMBADA,accuracy,true,69.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,PIQA,accuracy,true,76.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,BoolQ,accuracy,true,81.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,OpenBookQA,accuracy,true,34.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,7.01,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,75.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,42.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,68.9,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,77.1,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,81.6,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,33.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 19,17,Vicuna-7B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,63.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,5.92,PPL,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,78.7,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,47.8,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,73.4,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,78.9,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,85.2,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,36.8,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.8,%,,
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,language modeling,WikiText-2,perplexity,false,6.00,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,77.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,46.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,72.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,PIQA,accuracy,true,78.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,BoolQ,accuracy,true,85.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,36.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,GPTQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,language modeling,WikiText-2,perplexity,false,6.03,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,78.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,48.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,72.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,PIQA,accuracy,true,78.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,BoolQ,accuracy,true,84.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,36.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,AWQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,language modeling,WikiText-2,perplexity,false,6.09,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC (easy),accuracy,true,77.5,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC (challenge),accuracy,true,47.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,LAMBADA,accuracy,true,73.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,PIQA,accuracy,true,78.3,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,BoolQ,accuracy,true,85.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,OpenBookQA,accuracy,true,36.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LLM.int4(),4,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,6.04,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,78.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,46.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,72.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,77.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,85.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,36.4,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 20,17,Vicuna-13B-v1.5,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,66.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,language modeling,WikiText-2,perplexity,false,6.47,PPL,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (easy),accuracy,true,82.7,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,ARC (challenge),accuracy,true,53.5,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,LAMBADA,accuracy,true,70.7,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,PIQA,accuracy,true,80.4,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,BoolQ,accuracy,true,86.2,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,OpenBookQA,accuracy,true,32.8,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,FP16,16,16,,,FP16,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.7,%,,
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,language modeling,WikiText-2,perplexity,false,8.13,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,81.1,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,55.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,72.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,PIQA,accuracy,true,80.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,BoolQ,accuracy,true,86.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,36.0,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,GPTQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,language modeling,WikiText-2,perplexity,false,6.64,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,ARC (easy),accuracy,true,81.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,ARC (challenge),accuracy,true,53.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,LAMBADA,accuracy,true,71.8,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,PIQA,accuracy,true,80.7,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,BoolQ,accuracy,true,86.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,OpenBookQA,accuracy,true,37.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,AWQ,,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,language modeling,WikiText-2,perplexity,false,6.66,PPL,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,ARC (easy),accuracy,true,81.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,ARC (challenge),accuracy,true,53.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,LAMBADA,accuracy,true,70.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,PIQA,accuracy,true,81.2,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,BoolQ,accuracy,true,86.4,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,OpenBookQA,accuracy,true,34.6,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LLM.int4(),4,,,,,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,67.9,%,,§4.1 uses original results where available; cell provenance unspecified.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,language modeling,WikiText-2,perplexity,false,6.71,PPL,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (easy),accuracy,true,81.7,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC (challenge),accuracy,true,53.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,LAMBADA,accuracy,true,71.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,PIQA,accuracy,true,81.0,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,BoolQ,accuracy,true,86.5,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,OpenBookQA,accuracy,true,34.8,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.
+2402.02446,v3,Table 21,17,Mistral-7B,LQER-MXINT,4,8,,16,W4A8,downstream accuracy,ARC-easy + ARC-challenge + LAMBADA + PIQA + BoolQ + OpenBookQA,Avg. accuracy,true,68.2,%,,Printed LQER; §4.3 and Appendix E discuss L²QER.

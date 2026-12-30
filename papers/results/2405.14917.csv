@@ -1,0 +1,777 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2405.14917,v2,Table 1,7,LLaMA-1-7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.68,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.09,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,FP16,16,,,,,perplexity,WikiText2,PPL,false,4.10,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.53,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.47,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,FP16,16,,,,,perplexity,WikiText2,PPL,false,4.88,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.31,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.75,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,FP16,16,,,,,perplexity,WikiText2,PPL,false,2.9,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,APTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.76,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,LLM-MQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,8.54,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,7.01,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.88,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.87,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.24,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.66,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.51,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,3.97,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,27.91,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,RTN,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,11.84,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.46,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.51,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.63,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,3.99,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.24,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.32,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,8.22,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,AWQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.81,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.55,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.62,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.80,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.17,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.29,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.42,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,3.85,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,8.19,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,GPTQ,3,,,,statistic quantizer,perplexity,WikiText2,PPL,false,5.22,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,6.40,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-13B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,5.48,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-30B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,4.61,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-65B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,3.99,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-7B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,6.24,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-13B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,5.26,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-70B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,3.67,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-3-8B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,7.16,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-3-70B,SliM-LLM,3,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,4.08,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-13B,LLM-MQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,12.17,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,1.9e3,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,781.20,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,68.04,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,15.08,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.2e3,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,122.08,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,27.27,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,1.9e3,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,RTN,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,4.6e5,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,2.6e5,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,2.8e5,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,2.4e5,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,7.4e4,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,2.2e5,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,1.2e5,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,1.7e6,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,AWQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,1.7e6,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,152.31,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,20.44,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,13.01,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,9.51,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,60.45,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,28.14,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,8.78,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,210.00,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,GPTQ,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,11.90,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,29.74,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,12.48,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,11.57,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,7.83,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,39.73,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,13.48,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,6.64,,,
+2405.14917,v2,Table 1,7,LLaMA-3-8B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,84.97,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,QuIP,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,13.03,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,24.61,,,
+2405.14917,v2,Table 1,7,LLaMA-1-13B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,17.73,,,
+2405.14917,v2,Table 1,7,LLaMA-1-30B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,12.65,,,
+2405.14917,v2,Table 1,7,LLaMA-1-65B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,7.85,,,
+2405.14917,v2,Table 1,7,LLaMA-2-7B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,25.37,,,
+2405.14917,v2,Table 1,7,LLaMA-2-13B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,49.81,,,
+2405.14917,v2,Table 1,7,LLaMA-2-70B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,NAN,,,Printed nonnumeric result.
+2405.14917,v2,Table 1,7,LLaMA-3-8B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,44.12,,,
+2405.14917,v2,Table 1,7,LLaMA-3-70B,PB-LLM,2,,,,statistic quantizer,perplexity,WikiText2,PPL,false,11.68,,,
+2405.14917,v2,Table 1,7,LLaMA-1-7B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,14.58,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-13B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,8.87,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-30B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,7.33,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-1-65B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,5.90,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-7B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,16.01,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-13B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,9.41,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-2-70B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,6.28,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-3-8B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,39.66,,,Group size from §4 general setup.
+2405.14917,v2,Table 1,7,LLaMA-3-70B,SliM-LLM,2,,,128,statistic quantizer,perplexity,WikiText2,PPL,false,9.46,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.68,,,
+2405.14917,v2,Table 2,7,LLaMA-1-13B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.09,,,
+2405.14917,v2,Table 2,7,LLaMA-1-30B,FP16,16,,,,,perplexity,WikiText2,PPL,false,4.10,,,
+2405.14917,v2,Table 2,7,LLaMA-1-65B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.53,,,
+2405.14917,v2,Table 2,7,LLaMA-2-7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,5.47,,,
+2405.14917,v2,Table 2,7,LLaMA-2-13B,FP16,16,,,,,perplexity,WikiText2,PPL,false,4.88,,,
+2405.14917,v2,Table 2,7,LLaMA-2-70B,FP16,16,,,,,perplexity,WikiText2,PPL,false,3.31,,,
+2405.14917,v2,Table 2,7,LLaMA-1-7B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.15,,,
+2405.14917,v2,Table 2,7,LLaMA-1-13B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,5.44,,,
+2405.14917,v2,Table 2,7,LLaMA-1-30B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,4.56,,,
+2405.14917,v2,Table 2,7,LLaMA-1-65B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,3.94,,,
+2405.14917,v2,Table 2,7,LLaMA-2-7B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.03,,,
+2405.14917,v2,Table 2,7,LLaMA-2-13B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,5.28,,,
+2405.14917,v2,Table 2,7,LLaMA-2-70B,OmniQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,3.78,,,
+2405.14917,v2,Table 2,7,LLaMA-1-7B,AffineQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.14,,,
+2405.14917,v2,Table 2,7,LLaMA-1-13B,AffineQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,5.45,,,
+2405.14917,v2,Table 2,7,LLaMA-1-30B,AffineQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,4.59,,,
+2405.14917,v2,Table 2,7,LLaMA-2-7B,AffineQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.08,,,
+2405.14917,v2,Table 2,7,LLaMA-2-13B,AffineQuant,3,,,,learnable quantizer,perplexity,WikiText2,PPL,false,5.28,,,
+2405.14917,v2,Table 2,7,LLaMA-1-7B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,6.07,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-13B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,5.37,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-30B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,4.34,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-65B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,3.72,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-7B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,5.94,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-13B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,5.11,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-70B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,3.35,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-7B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,9.72,,,
+2405.14917,v2,Table 2,7,LLaMA-1-13B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,7.93,,,
+2405.14917,v2,Table 2,7,LLaMA-1-30B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,7.12,,,
+2405.14917,v2,Table 2,7,LLaMA-1-65B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,5.95,,,
+2405.14917,v2,Table 2,7,LLaMA-2-7B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,11.06,,,
+2405.14917,v2,Table 2,7,LLaMA-2-13B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,8.26,,,
+2405.14917,v2,Table 2,7,LLaMA-2-70B,OmniQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.55,,,
+2405.14917,v2,Table 2,7,LLaMA-1-7B,AffineQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,13.51,,,
+2405.14917,v2,Table 2,7,LLaMA-1-13B,AffineQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,7.22,,,
+2405.14917,v2,Table 2,7,LLaMA-1-30B,AffineQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,6.49,,,
+2405.14917,v2,Table 2,7,LLaMA-2-7B,AffineQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,10.87,,,
+2405.14917,v2,Table 2,7,LLaMA-2-13B,AffineQuant,2,,,,learnable quantizer,perplexity,WikiText2,PPL,false,7.64,,,
+2405.14917,v2,Table 2,7,LLaMA-1-7B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,9.68,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-13B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,7.17,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-30B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,6.41,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-1-65B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,5.74,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-7B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,10.87,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-13B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,7.59,,,Group size from §4 general setup.
+2405.14917,v2,Table 2,7,LLaMA-2-70B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,WikiText2,PPL,false,6.44,,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,PIQA,accuracy,true,77.47,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,ARC-e,accuracy,true,52.48,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,ARC-c,accuracy,true,41.46,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,BoolQ,accuracy,true,73.08,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,73.00,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,Winogrande,accuracy,true,67.07,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,FP16,16,,,,zero-shot,zero-shot,Avg.,accuracy,true,64.09,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,55.49,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,31.02,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,22.17,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,53.49,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,33.84,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,41.91,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,GPTQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,39.65,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,47.78,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,28.77,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,21.31,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,31.19,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,24.47,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,40.03,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,AWQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,32.26,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,57.83,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,33.46,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,25.09,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,56.05,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,36.70,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,52.64,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,43.84,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,63.63,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,43.91,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,27.32,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,58.02,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,48.78,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,52.97,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-7B,OmniQuant,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,49.11,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,64.96,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,45.66,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,28.67,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,64.59,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,48.86,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,53.35,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-7B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,51.02,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,PIQA,accuracy,true,79.10,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,ARC-e,accuracy,true,59.89,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,ARC-c,accuracy,true,44.45,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,BoolQ,accuracy,true,68.01,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,76.21,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,Winogrande,accuracy,true,70.31,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,FP16,16,,,,zero-shot,zero-shot,Avg.,accuracy,true,66.33,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,70.37,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,47.74,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,35.88,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,51.57,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,61.39,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,60.84,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,GPTQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,54.63,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,49.23,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,30.01,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,29.49,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,30.88,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,26.72,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,46.30,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,AWQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,35.44,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,73.19,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,47.95,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,36.27,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,55.92,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,63.04,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,61.79,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,56.36,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,73.14,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,49.38,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,36.93,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,63.34,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,62.19,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,61.77,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-13B,OmniQuant,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,57.64,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,74.15,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,50.26,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,37.04,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,64.31,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,63.57,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,63.11,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-13B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,58.74,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,PIQA,accuracy,true,80.08,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,ARC-e,accuracy,true,58.92,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,ARC-c,accuracy,true,45.47,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,BoolQ,accuracy,true,68.44,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,79.21,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,Winogrande,accuracy,true,72.53,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,FP16,16,,,,zero-shot,zero-shot,Avg.,accuracy,true,67.44,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,71.92,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,48.27,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,36.20,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,61.27,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,65.76,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,63.11,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,GPTQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,57.76,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,49.17,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,28.56,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,25.97,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,34.73,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,24.97,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,46.99,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,AWQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,35.07,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,75.52,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,51.29,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,39.29,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,62.01,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,66.10,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,64.07,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,59.71,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,76.23,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,53.23,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,39.52,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,63.34,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,65.57,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,64.82,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-30B,OmniQuant,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,60.22,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,76.31,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,54.07,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,39.79,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,63.35,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,67.14,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,64.93,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-30B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,60.91,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,PIQA,accuracy,true,80.79,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,ARC-e,accuracy,true,58.71,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,ARC-c,accuracy,true,46.24,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,BoolQ,accuracy,true,82.29,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,80.72,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,Winogrande,accuracy,true,77.50,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,FP16,16,,,,zero-shot,zero-shot,Avg.,accuracy,true,71.04,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,76.16,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,52.48,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,40.14,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,77.23,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,71.96,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,70.22,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,GPTQ,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,64.70,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,77.09,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,53.72,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,40.25,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,77.51,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,72.05,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,70.91,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,65.26,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,PIQA,accuracy,true,77.78,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-e,accuracy,true,53.71,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,ARC-c,accuracy,true,40.90,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,BoolQ,accuracy,true,78.04,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,HellaSwag,accuracy,true,74.55,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,Winogrande,accuracy,true,68.85,%,,
+2405.14917,v2,Table 3,8,LLaMA-1-65B,OmniQuant,2,,,,zero-shot,zero-shot,Avg.,accuracy,true,65.64,%,,Printed average.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,PIQA,accuracy,true,78.06,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-e,accuracy,true,53.90,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,ARC-c,accuracy,true,41.18,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,BoolQ,accuracy,true,78.33,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,HellaSwag,accuracy,true,75.59,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Winogrande,accuracy,true,69.99,%,,Group size from §4 general setup.
+2405.14917,v2,Table 3,8,LLaMA-1-65B,SliM-LLM+,2,,,128,zero-shot,zero-shot,Avg.,accuracy,true,66.18,%,,Group size from §4 general setup. Printed average.
+2405.14917,v2,Table 4,8,LLaMA-1-7B,ILP,2,,,128,group allocation,perplexity,WikiText2,PPL,false,17.55,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-13B,ILP,2,,,128,group allocation,perplexity,WikiText2,PPL,false,9.51,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-30B,ILP,2,,,128,group allocation,perplexity,WikiText2,PPL,false,9.27,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-65B,ILP,2,,,128,group allocation,perplexity,WikiText2,PPL,false,7.46,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-7B,SBA,2,,,128,group allocation,perplexity,WikiText2,PPL,false,14.58,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-13B,SBA,2,,,128,group allocation,perplexity,WikiText2,PPL,false,8.87,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-30B,SBA,2,,,128,group allocation,perplexity,WikiText2,PPL,false,7.33,,,Group size from §4 general setup.
+2405.14917,v2,Table 4,8,LLaMA-1-65B,SBA,2,,,128,group allocation,perplexity,WikiText2,PPL,false,5.90,,,Group size from §4 general setup.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,FP16,16,,,,A800 GPU,deployment,,WM,false,12.6G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,FP16,16,,,,A800 GPU,deployment,,RM,false,14.4G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,FP16,16,,,,A800 GPU,deployment,,PPL,false,5.68,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,FP16,16,,,,A800 GPU,deployment,,Token/s,true,69.2,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,FP16,16,,,,A800 GPU,deployment,,WM,false,24.3G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,FP16,16,,,,A800 GPU,deployment,,RM,false,27.1G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,FP16,16,,,,A800 GPU,deployment,,PPL,false,5.09,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-13B,FP16,16,,,,A800 GPU,deployment,,Token/s,true,52.5,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,3,,,128,A800 GPU,deployment,,WM,false,3.2G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,3,,,128,A800 GPU,deployment,,RM,false,5.1G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,3,,,128,A800 GPU,deployment,,PPL,false,6.55,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,3,,,128,A800 GPU,deployment,,Token/s,true,83.4,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,3,,,128,A800 GPU,deployment,,WM,false,5.8G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,3,,,128,A800 GPU,deployment,,RM,false,8.7G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,3,,,128,A800 GPU,deployment,,PPL,false,5.62,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,3,,,128,A800 GPU,deployment,,Token/s,true,57.6,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,3,,,128,A800 GPU,deployment,,WM,false,3.2G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,3,,,128,A800 GPU,deployment,,RM,false,5.2G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,3,,,128,A800 GPU,deployment,,PPL,false,6.40,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,3,,,128,A800 GPU,deployment,,Token/s,true,79.1,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,3,,,128,A800 GPU,deployment,,WM,false,5.8G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,3,,,128,A800 GPU,deployment,,RM,false,8.8G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,3,,,128,A800 GPU,deployment,,PPL,false,5.48,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,3,,,128,A800 GPU,deployment,,Token/s,true,48.5,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,2,,,128,A800 GPU,deployment,,WM,false,2.2G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,2,,,128,A800 GPU,deployment,,RM,false,4.4G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,2,,,128,A800 GPU,deployment,,PPL,false,152.31,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,GPTQ,2,,,128,A800 GPU,deployment,,Token/s,true,83.9,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,2,,,128,A800 GPU,deployment,,WM,false,4.0G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,2,,,128,A800 GPU,deployment,,RM,false,7.6G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,2,,,128,A800 GPU,deployment,,PPL,false,20.44,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-13B,GPTQ,2,,,128,A800 GPU,deployment,,Token/s,true,92.6,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,2,,,128,A800 GPU,deployment,,WM,false,2.3G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,2,,,128,A800 GPU,deployment,,RM,false,4.4G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,2,,,128,A800 GPU,deployment,,PPL,false,14.58,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-7B,SliM-LLM,2,,,128,A800 GPU,deployment,,Token/s,true,61.2,tokens/s,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,2,,,128,A800 GPU,deployment,,WM,false,4.1G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,2,,,128,A800 GPU,deployment,,RM,false,7.8G,G,,
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,2,,,128,A800 GPU,deployment,,PPL,false,8.87,,,Corpus unspecified in table.
+2405.14917,v2,Table 5,8,LLaMA-1-13B,SliM-LLM,2,,,128,A800 GPU,deployment,,Token/s,true,73.7,tokens/s,,
+2405.14917,v2,Table 6,15,OPT-1.3B,MSE,2,,,128,SBA objective,,,,,32.50,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-2.7B,MSE,2,,,128,SBA objective,,,,,27.58,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-6.7B,MSE,2,,,128,SBA objective,,,,,15.14,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-13B,MSE,2,,,128,SBA objective,,,,,13.28,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,LLaMA-1-7B,MSE,2,,,128,SBA objective,,,,,21.94,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,LLaMA-2-7B,MSE,2,,,128,SBA objective,,,,,16.86,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-1.3B,KL Divergence,2,,,128,SBA objective,,,,,30.71,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-2.7B,KL Divergence,2,,,128,SBA objective,,,,,13.26,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-6.7B,KL Divergence,2,,,128,SBA objective,,,,,11.27,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,OPT-13B,KL Divergence,2,,,128,SBA objective,,,,,10.12,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,LLaMA-1-7B,KL Divergence,2,,,128,SBA objective,,,,,14.58,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 6,15,LLaMA-2-7B,KL Divergence,2,,,128,SBA objective,,,,,16.01,,,Group size from §4 general setup. Table does not name metric or corpus.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,3,,,512,group size ablation,perplexity,,PPL,false,11.65,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,3,,,512,group size ablation,perplexity,,PPL,false,6.96,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,3,,,512,group size ablation,perplexity,,PPL,false,6.69,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,3,,,512,group size ablation,perplexity,,PPL,false,8.87,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,3,,,256,group size ablation,perplexity,,PPL,false,11.33,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,3,,,256,group size ablation,perplexity,,PPL,false,6.92,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,3,,,256,group size ablation,perplexity,,PPL,false,6.94,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,3,,,256,group size ablation,perplexity,,PPL,false,8.14,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,3,,,128,group size ablation,perplexity,,PPL,false,11.27,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,3,,,128,group size ablation,perplexity,,PPL,false,6.40,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,3,,,128,group size ablation,perplexity,,PPL,false,6.24,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,3,,,128,group size ablation,perplexity,,PPL,false,7.62,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,2,,,128,group size ablation,perplexity,,PPL,false,14.41,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,2,,,128,group size ablation,perplexity,,PPL,false,14.58,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,2,,,128,group size ablation,perplexity,,PPL,false,16.01,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,2,,,128,group size ablation,perplexity,,PPL,false,39.66,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,2,,,64,group size ablation,perplexity,,PPL,false,13.95,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,2,,,64,group size ablation,perplexity,,PPL,false,13.41,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,2,,,64,group size ablation,perplexity,,PPL,false,15.02,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,2,,,64,group size ablation,perplexity,,PPL,false,29.84,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,OPT-6.7B,SliM-LLM,2,,,32,group size ablation,perplexity,,PPL,false,12.47,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-1-7B,SliM-LLM,2,,,32,group size ablation,perplexity,,PPL,false,11.91,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-2-7B,SliM-LLM,2,,,32,group size ablation,perplexity,,PPL,false,11.95,,,Corpus unspecified in table.
+2405.14917,v2,Table 7,15,LLaMA-3-8B,SliM-LLM,2,,,32,group size ablation,perplexity,,PPL,false,16.93,,,Corpus unspecified in table.
+2405.14917,v2,Table 8,19,OPT-1.3B,FP16,16,,,,,perplexity,WikiText2,PPL,false,14.63,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,12.47,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,FP16,16,,,,,perplexity,WikiText2,PPL,false,10.86,,,
+2405.14917,v2,Table 8,19,OPT-13B,FP16,16,,,,,perplexity,WikiText2,PPL,false,10.12,,,
+2405.14917,v2,Table 8,19,OPT-30B,FP16,16,,,,,perplexity,WikiText2,PPL,false,9.56,,,
+2405.14917,v2,Table 8,19,OPT-66B,FP16,16,,,,,perplexity,WikiText2,PPL,false,9.34,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,1.2e2,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,3.0e2,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,23.54,,,
+2405.14917,v2,Table 8,19,OPT-13B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,46.03,,,
+2405.14917,v2,Table 8,19,OPT-30B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,18.80,,,
+2405.14917,v2,Table 8,19,OPT-66B,RTN,3,,,128,,perplexity,WikiText2,PPL,false,1.4e6,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,16.47,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,13.69,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,11.65,,,
+2405.14917,v2,Table 8,19,OPT-13B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,10.35,,,
+2405.14917,v2,Table 8,19,OPT-30B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,9.73,,,
+2405.14917,v2,Table 8,19,OPT-66B,GPTQ,3,,,128,,perplexity,WikiText2,PPL,false,10.96,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,16.32,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,13.58,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,11.41,,,
+2405.14917,v2,Table 8,19,OPT-13B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,10.68,,,
+2405.14917,v2,Table 8,19,OPT-30B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,9.85,,,
+2405.14917,v2,Table 8,19,OPT-66B,AWQ,3,,,128,,perplexity,WikiText2,PPL,false,9.60,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,16.21,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,13.79,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,11.51,,,
+2405.14917,v2,Table 8,19,OPT-13B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,10.50,,,
+2405.14917,v2,Table 8,19,OPT-30B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,9.75,,,
+2405.14917,v2,Table 8,19,OPT-66B,QuIP,3,,,128,,perplexity,WikiText2,PPL,false,9.59,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,15.91,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,13.26,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,11.27,,,
+2405.14917,v2,Table 8,19,OPT-13B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,10.26,,,
+2405.14917,v2,Table 8,19,OPT-30B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,9.70,,,
+2405.14917,v2,Table 8,19,OPT-66B,SliM-LLM,3,,,128,,perplexity,WikiText2,PPL,false,9.48,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,15.72,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,13.18,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,11.27,,,
+2405.14917,v2,Table 8,19,OPT-13B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,10.47,,,
+2405.14917,v2,Table 8,19,OPT-30B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,9.79,,,
+2405.14917,v2,Table 8,19,OPT-66B,OmniQuant,3,,,128,,perplexity,WikiText2,PPL,false,9.53,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,AffineQuant,3,,,128,,perplexity,WikiText2,PPL,false,15.61,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,AffineQuant,3,,,128,,perplexity,WikiText2,PPL,false,12.98,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,AffineQuant,3,,,128,,perplexity,WikiText2,PPL,false,11.18,,,
+2405.14917,v2,Table 8,19,OPT-13B,AffineQuant,3,,,128,,perplexity,WikiText2,PPL,false,10.51,,,
+2405.14917,v2,Table 8,19,OPT-30B,AffineQuant,3,,,128,,perplexity,WikiText2,PPL,false,9.81,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,15.58,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,12.84,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,11.18,,,
+2405.14917,v2,Table 8,19,OPT-13B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,10.44,,,
+2405.14917,v2,Table 8,19,OPT-30B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,9.67,,,
+2405.14917,v2,Table 8,19,OPT-66B,SliM-LLM+,3,,,128,,perplexity,WikiText2,PPL,false,9.51,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,1.3e4,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,5.7e4,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,7.8e3,,,
+2405.14917,v2,Table 8,19,OPT-13B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,7.6e4,,,
+2405.14917,v2,Table 8,19,OPT-30B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,1.3e4,,,
+2405.14917,v2,Table 8,19,OPT-66B,RTN,2,,,128,,perplexity,WikiText2,PPL,false,3.6e5,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,1.1e2,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,61.59,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,20.18,,,
+2405.14917,v2,Table 8,19,OPT-13B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,21.36,,,
+2405.14917,v2,Table 8,19,OPT-30B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,12.71,,,
+2405.14917,v2,Table 8,19,OPT-66B,GPTQ,2,,,128,,perplexity,WikiText2,PPL,false,82.10,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,47.97,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,28.50,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,16.20,,,
+2405.14917,v2,Table 8,19,OPT-13B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,14.32,,,
+2405.14917,v2,Table 8,19,OPT-30B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,12.31,,,
+2405.14917,v2,Table 8,19,OPT-66B,AWQ,2,,,128,,perplexity,WikiText2,PPL,false,14.54,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,41.64,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,28.98,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,18.57,,,
+2405.14917,v2,Table 8,19,OPT-13B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,16.02,,,
+2405.14917,v2,Table 8,19,OPT-30B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,11.48,,,
+2405.14917,v2,Table 8,19,OPT-66B,QuIP,2,,,128,,perplexity,WikiText2,PPL,false,10.76,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,45.92,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,39.71,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,20.37,,,
+2405.14917,v2,Table 8,19,OPT-13B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,19.11,,,
+2405.14917,v2,Table 8,19,OPT-30B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,17.01,,,
+2405.14917,v2,Table 8,19,OPT-66B,PB-LLM,2,,,128,,perplexity,WikiText2,PPL,false,16.36,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,30.71,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,24.08,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,14.41,,,
+2405.14917,v2,Table 8,19,OPT-13B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,13.68,,,
+2405.14917,v2,Table 8,19,OPT-30B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,11.34,,,
+2405.14917,v2,Table 8,19,OPT-66B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,10.94,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,23.95,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,18.13,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,14.43,,,
+2405.14917,v2,Table 8,19,OPT-13B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,12.94,,,
+2405.14917,v2,Table 8,19,OPT-30B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,11.39,,,
+2405.14917,v2,Table 8,19,OPT-66B,OmniQuant,2,,,128,,perplexity,WikiText2,PPL,false,30.84,,,
+2405.14917,v2,Table 8,19,OPT-1.3B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,24.57,,,
+2405.14917,v2,Table 8,19,OPT-2.7B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,17.98,,,
+2405.14917,v2,Table 8,19,OPT-6.7B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,14.22,,,
+2405.14917,v2,Table 8,19,OPT-13B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,12.16,,,
+2405.14917,v2,Table 8,19,OPT-30B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,11.27,,,
+2405.14917,v2,Table 8,19,OPT-66B,SliM-LLM+,2,,,128,,perplexity,WikiText2,PPL,false,14.98,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,FP16,16,,,,,perplexity,C4,PPL,false,7.08,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,FP16,16,,,,,perplexity,C4,PPL,false,6.61,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,FP16,16,,,,,perplexity,C4,PPL,false,5.98,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,FP16,16,,,,,perplexity,C4,PPL,false,5.62,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,FP16,16,,,,,perplexity,C4,PPL,false,6.97,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,FP16,16,,,,,perplexity,C4,PPL,false,6.46,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,FP16,16,,,,,perplexity,C4,PPL,false,5.52,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,FP16,16,,,,,perplexity,C4,PPL,false,9.22,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,FP16,16,,,,,perplexity,C4,PPL,false,6.85,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,APTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.24,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,8.62,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.49,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.58,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.10,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,8.40,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.18,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.02,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,1.1e2,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,RTN,3,,,128,statistic quantizer,perplexity,C4,PPL,false,22.39,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.92,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.07,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.37,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,5.94,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.84,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.94,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,11.62,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,AWQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,8.03,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.85,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.10,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.47,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.00,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.89,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.00,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,5.85,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,13.67,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,GPTQ,3,,,128,statistic quantizer,perplexity,C4,PPL,false,10.52,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.14,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.05,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,6.33,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,5.94,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,7.74,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,5.26,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,5.09,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,13.10,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,SliM-LLM,3,,,128,statistic quantizer,perplexity,C4,PPL,false,8.64,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.0e3,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,4.5e2,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,99.45,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,17.15,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,4.9e3,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.4e2,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,42.13,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,2.5e4,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,RTN,2,,,128,statistic quantizer,perplexity,C4,PPL,false,4.6e5,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.9e5,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,2.3e5,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,2.4e5,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,7.5e4,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.7e5,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,9.4e4,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,2.1e6,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,AWQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.4e6,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,34.63,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,15.29,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,11.93,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,11.99,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,33.70,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,20.97,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,NAN,,,Printed nonnumeric result.
+2405.14917,v2,Table 9,19,LLaMA-3-8B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,4.1e4,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,GPTQ,2,,,128,statistic quantizer,perplexity,C4,PPL,false,21.82,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,33.74,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,21.94,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,10.95,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,13.99,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,31.94,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,16.16,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,8.17,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.3e2,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,QuIP,2,,,128,statistic quantizer,perplexity,C4,PPL,false,22.24,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,49.73,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,26.93,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,17.93,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,11.85,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,29.84,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,19.82,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,8.95,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,79.21,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,PB-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,33.91,,,
+2405.14917,v2,Table 9,19,LLaMA-1-7B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,32.91,,,
+2405.14917,v2,Table 9,19,LLaMA-1-13B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,13.85,,,
+2405.14917,v2,Table 9,19,LLaMA-1-30B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,11.27,,,
+2405.14917,v2,Table 9,19,LLaMA-1-65B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,10.95,,,
+2405.14917,v2,Table 9,19,LLaMA-2-7B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,16.00,,,
+2405.14917,v2,Table 9,19,LLaMA-2-13B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,9.41,,,
+2405.14917,v2,Table 9,19,LLaMA-2-70B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,7.01,,,
+2405.14917,v2,Table 9,19,LLaMA-3-8B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,1.1e2,,,
+2405.14917,v2,Table 9,19,LLaMA-3-70B,SliM-LLM,2,,,128,statistic quantizer,perplexity,C4,PPL,false,15.92,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,FP16,16,,,,,perplexity,C4,PPL,false,7.08,,,
+2405.14917,v2,Table 10,19,LLaMA-1-13B,FP16,16,,,,,perplexity,C4,PPL,false,6.61,,,
+2405.14917,v2,Table 10,19,LLaMA-1-30B,FP16,16,,,,,perplexity,C4,PPL,false,5.98,,,
+2405.14917,v2,Table 10,19,LLaMA-1-65B,FP16,16,,,,,perplexity,C4,PPL,false,5.62,,,
+2405.14917,v2,Table 10,19,LLaMA-2-7B,FP16,16,,,,,perplexity,C4,PPL,false,6.97,,,
+2405.14917,v2,Table 10,19,LLaMA-2-13B,FP16,16,,,,,perplexity,C4,PPL,false,6.46,,,
+2405.14917,v2,Table 10,19,LLaMA-2-70B,FP16,16,,,,,perplexity,C4,PPL,false,5.52,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.75,,,
+2405.14917,v2,Table 10,19,LLaMA-1-13B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.05,,,
+2405.14917,v2,Table 10,19,LLaMA-1-30B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,6.37,,,
+2405.14917,v2,Table 10,19,LLaMA-1-65B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,5.93,,,
+2405.14917,v2,Table 10,19,LLaMA-2-7B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.75,,,
+2405.14917,v2,Table 10,19,LLaMA-2-13B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,6.98,,,
+2405.14917,v2,Table 10,19,LLaMA-2-70B,OmniQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,5.85,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,AffineQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.75,,,
+2405.14917,v2,Table 10,19,LLaMA-1-13B,AffineQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.04,,,
+2405.14917,v2,Table 10,19,LLaMA-1-30B,AffineQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,6.40,,,
+2405.14917,v2,Table 10,19,LLaMA-2-7B,AffineQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,7.83,,,
+2405.14917,v2,Table 10,19,LLaMA-2-13B,AffineQuant,3,,,,learnable quantizer,perplexity,C4,PPL,false,6.99,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,7.75,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-13B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,6.91,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-30B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,6.36,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-65B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,5.96,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-7B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,7.71,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-13B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,6.90,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-70B,SliM-LLM+,3,,,128,learnable quantizer,perplexity,C4,PPL,false,5.85,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-7B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,12.97,,,
+2405.14917,v2,Table 10,19,LLaMA-1-13B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,10.36,,,
+2405.14917,v2,Table 10,19,LLaMA-1-30B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,9.36,,,
+2405.14917,v2,Table 10,19,LLaMA-1-65B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,8.00,,,
+2405.14917,v2,Table 10,19,LLaMA-2-7B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,15.02,,,
+2405.14917,v2,Table 10,19,LLaMA-2-13B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,11.05,,,
+2405.14917,v2,Table 10,19,LLaMA-2-70B,OmniQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,8.52,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,AffineQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,14.92,,,
+2405.14917,v2,Table 10,19,LLaMA-1-13B,AffineQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,12.64,,,
+2405.14917,v2,Table 10,19,LLaMA-1-30B,AffineQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,9.66,,,
+2405.14917,v2,Table 10,19,LLaMA-2-7B,AffineQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,16.02,,,
+2405.14917,v2,Table 10,19,LLaMA-2-13B,AffineQuant,2,,,,learnable quantizer,perplexity,C4,PPL,false,10.98,,,
+2405.14917,v2,Table 10,19,LLaMA-1-7B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,14.99,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-13B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,10.22,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-30B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,9.33,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-1-65B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,7.52,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-7B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,18.18,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-13B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,10.24,,,Group size from §4 general setup.
+2405.14917,v2,Table 10,19,LLaMA-2-70B,SliM-LLM+,2,,,128,learnable quantizer,perplexity,C4,PPL,false,8.40,,,Group size from §4 general setup.
+2405.14917,v2,Table 11,19,Gemma2-9B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,186.77,,,
+2405.14917,v2,Table 11,19,Gemma2-9B,AWQ,2,,,,,perplexity,WikiText2,PPL,false,217.83,,,
+2405.14917,v2,Table 11,19,Gemma2-9B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,26.30,,,Group size from §4 general setup.
+2405.14917,v2,Table 11,19,Mixtral 8x7B,GPTQ,2,,,,,perplexity,WikiText2,PPL,false,16.38,,,
+2405.14917,v2,Table 11,19,Mixtral 8x7B,AWQ,2,,,,,perplexity,WikiText2,PPL,false,3.2e5,,,
+2405.14917,v2,Table 11,19,Mixtral 8x7B,SliM-LLM,2,,,128,,perplexity,WikiText2,PPL,false,7.44,,,Group size from §4 general setup.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,FP16,16,,,,,perplexity,,PPL,false,5.68,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-13B,FP16,16,,,,,perplexity,,PPL,false,5.09,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,FP16,16,,,,,perplexity,,PPL,false,5.47,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-13B,FP16,16,,,,,perplexity,,PPL,false,4.88,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-3-8B,FP16,16,,,,,perplexity,,PPL,false,5.75,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,AWQ,4,,,,,perplexity,,PPL,false,5.81,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-13B,AWQ,4,,,,,perplexity,,PPL,false,5.30,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,AWQ,4,,,,,perplexity,,PPL,false,5.62,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-13B,AWQ,4,,,,,perplexity,,PPL,false,4.97,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-3-8B,AWQ,4,,,,,perplexity,,PPL,false,6.63,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,GPTQ,4,,,,,perplexity,,PPL,false,5.85,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-13B,GPTQ,4,,,,,perplexity,,PPL,false,5.20,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,GPTQ,4,,,,,perplexity,,PPL,false,5.61,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-13B,GPTQ,4,,,,,perplexity,,PPL,false,4.98,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-3-8B,GPTQ,4,,,,,perplexity,,PPL,false,6.50,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,SliM-LLM,4,,,128,,perplexity,,PPL,false,5.83,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-13B,SliM-LLM,4,,,128,,perplexity,,PPL,false,5.16,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,SliM-LLM,4,,,128,,perplexity,,PPL,false,5.59,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-13B,SliM-LLM,4,,,128,,perplexity,,PPL,false,4.95,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-3-8B,SliM-LLM,4,,,128,,perplexity,,PPL,false,6.42,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,Omniquant,4,,,,,perplexity,,PPL,false,5.77,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,Omniquant,4,,,,,perplexity,,PPL,false,5.58,,,Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-1-7B,SliM-LLM+,4,,,128,,perplexity,,PPL,false,5.75,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 12,20,LLaMA-2-7B,SliM-LLM+,4,,,128,,perplexity,,PPL,false,5.57,,,Group size from §4 general setup. Corpus unspecified in table.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,24.87,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,21.84,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,knowledge,MMLU STEM,accuracy,true,21.79,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,knowledge,MMLU Other,accuracy,true,24.01,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,knowledge,MMLU,accuracy,true,23.32,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,GPTQ,2,,,,,reasoning,MathQA,accuracy,true,21.11,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,24.21,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,21.71,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,knowledge,MMLU STEM,accuracy,true,21.25,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,knowledge,MMLU Other,accuracy,true,23.98,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,knowledge,MMLU,accuracy,true,22.95,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,AWQ,2,,,,,reasoning,MathQA,accuracy,true,22.21,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,knowledge,MMLU Humanities,accuracy,true,24.94,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,knowledge,MMLU Social Sciences,accuracy,true,23.60,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,knowledge,MMLU STEM,accuracy,true,23.40,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,knowledge,MMLU Other,accuracy,true,25.50,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,knowledge,MMLU,accuracy,true,25.10,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-7B,SliM-LLM,2,,,128,,reasoning,MathQA,accuracy,true,23.74,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,24.23,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,23.20,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,knowledge,MMLU STEM,accuracy,true,22.99,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,knowledge,MMLU Other,accuracy,true,24.78,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,knowledge,MMLU,accuracy,true,23.85,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,GPTQ,2,,,,,reasoning,MathQA,accuracy,true,21.68,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,24.17,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,31.07,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,knowledge,MMLU STEM,accuracy,true,28.61,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,knowledge,MMLU Other,accuracy,true,25.14,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,knowledge,MMLU,accuracy,true,26.89,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,AWQ,2,,,,,reasoning,MathQA,accuracy,true,21.98,%,,
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,knowledge,MMLU Humanities,accuracy,true,25.12,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,knowledge,MMLU Social Sciences,accuracy,true,31.74,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,knowledge,MMLU STEM,accuracy,true,29.19,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,knowledge,MMLU Other,accuracy,true,26.17,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,knowledge,MMLU,accuracy,true,27.05,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-1-13B,SliM-LLM,2,,,128,,reasoning,MathQA,accuracy,true,23.17,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,25.02,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,22.13,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,knowledge,MMLU STEM,accuracy,true,22.61,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,knowledge,MMLU Other,accuracy,true,23.17,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,knowledge,MMLU,accuracy,true,23.44,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,GPTQ,2,,,,,reasoning,MathQA,accuracy,true,21.07,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,25.12,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,22.79,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,knowledge,MMLU STEM,accuracy,true,24.26,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,knowledge,MMLU Other,accuracy,true,24.01,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,knowledge,MMLU,accuracy,true,24.51,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,AWQ,2,,,,,reasoning,MathQA,accuracy,true,19.06,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,knowledge,MMLU Humanities,accuracy,true,26.60,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,knowledge,MMLU Social Sciences,accuracy,true,23.23,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,knowledge,MMLU STEM,accuracy,true,25.70,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,knowledge,MMLU Other,accuracy,true,25.70,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,knowledge,MMLU,accuracy,true,25.81,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-7B,SliM-LLM,2,,,128,,reasoning,MathQA,accuracy,true,22.55,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,23.91,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,27.17,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,knowledge,MMLU STEM,accuracy,true,26.10,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,knowledge,MMLU Other,accuracy,true,25.78,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,knowledge,MMLU,accuracy,true,25.53,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,GPTQ,2,,,,,reasoning,MathQA,accuracy,true,20.87,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,knowledge,MMLU Humanities,accuracy,true,24.17,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,knowledge,MMLU Social Sciences,accuracy,true,31.07,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,knowledge,MMLU STEM,accuracy,true,28.61,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,knowledge,MMLU Other,accuracy,true,25.14,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,knowledge,MMLU,accuracy,true,26.89,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,AWQ,2,,,,,reasoning,MathQA,accuracy,true,19.53,%,,
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,knowledge,MMLU Humanities,accuracy,true,26.27,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,knowledge,MMLU Social Sciences,accuracy,true,32.20,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,knowledge,MMLU STEM,accuracy,true,29.98,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,knowledge,MMLU Other,accuracy,true,26.46,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,knowledge,MMLU,accuracy,true,27.34,%,,Group size from §4 general setup.
+2405.14917,v2,Table 13,20,LLaMA-2-13B,SliM-LLM,2,,,128,,reasoning,MathQA,accuracy,true,23.48,%,,Group size from §4 general setup.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,3,,,128,GPU,deployment,,WM,false,28.0G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,3,,,128,GPU,deployment,,RM,false,34.9G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,3,,,128,GPU,deployment,,PPL,false,3.85,,,Corpus unspecified in table.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,3,,,128,GPU,deployment,,Token/s,true,6.5,tokens/s,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,3,,,128,GPU,deployment,,WM,false,28.0G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,3,,,128,GPU,deployment,,RM,false,35.2G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,3,,,128,GPU,deployment,,PPL,false,3.67,,,Corpus unspecified in table.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,3,,,128,GPU,deployment,,Token/s,true,6.2,tokens/s,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,2,,,128,GPU,deployment,,WM,false,16.4G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,2,,,128,GPU,deployment,,RM,false,23.3G,G,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,2,,,128,GPU,deployment,,PPL,false,8.78,,,Corpus unspecified in table.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,GPTQ,2,,,128,GPU,deployment,,Token/s,true,9.7,tokens/s,,
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,2,,,128,GPU,deployment,,WM,false,23.5G,G,,WM and RM appear inconsistent. Printed values retained.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,2,,,128,GPU,deployment,,RM,false,4.4G,G,,WM and RM appear inconsistent. Printed values retained.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,2,,,128,GPU,deployment,,PPL,false,6.28,,,Corpus unspecified in table. WM and RM appear inconsistent. Printed values retained.
+2405.14917,v2,Table 14,20,LLaMA-2-70B,SliM-LLM,2,,,128,GPU,deployment,,Token/s,true,8.4,tokens/s,,WM and RM appear inconsistent. Printed values retained.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,3,,,128,,vision-language,AI2D,accuracy,true,66.2,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,3,,,128,,vision-language,ChartQA,accuracy,true,65.1,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,3,,,128,,vision-language,DocVQA,accuracy,true,75.6,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,3,,,128,,vision-language,MMBench,accuracy,true,67.4,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,2,,,128,,vision-language,AI2D,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,2,,,128,,vision-language,ChartQA,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,2,,,128,,vision-language,DocVQA,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,GPTQ,2,,,128,,vision-language,MMBench,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,3,,,128,,vision-language,AI2D,accuracy,true,67.7,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,3,,,128,,vision-language,ChartQA,accuracy,true,65.4,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,3,,,128,,vision-language,DocVQA,accuracy,true,74.4,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,3,,,128,,vision-language,MMBench,accuracy,true,68.0,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,2,,,128,,vision-language,AI2D,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,2,,,128,,vision-language,ChartQA,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,2,,,128,,vision-language,DocVQA,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,AWQ,2,,,128,,vision-language,MMBench,accuracy,true,N,,,No reasonable output per Appendix K. Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,3,,,128,,vision-language,AI2D,accuracy,true,68.2,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,3,,,128,,vision-language,ChartQA,accuracy,true,67.5,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,3,,,128,,vision-language,DocVQA,accuracy,true,74.8,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,3,,,128,,vision-language,MMBench,accuracy,true,68.9,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,2,,,128,,vision-language,AI2D,accuracy,true,57.2,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,2,,,128,,vision-language,ChartQA,accuracy,true,49.3,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,2,,,128,,vision-language,DocVQA,accuracy,true,60.6,,,Model and accuracy per Appendix K. Unit unspecified.
+2405.14917,v2,Table 15,20,LLaVA-Next-8B,SliM-LLM,2,,,128,,vision-language,MMBench,accuracy,true,60.9,,,Model and accuracy per Appendix K. Unit unspecified.

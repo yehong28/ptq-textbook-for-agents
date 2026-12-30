@@ -1,0 +1,663 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,80.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,74.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,64.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,50.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,35.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,27.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,78.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,72.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,60.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,44.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,32.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,25.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,73.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,61.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,45.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,32.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,24.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,79.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,74.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,64.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,48.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,35.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,26.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,78.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,73.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,62.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,45.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,31.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,27.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,78.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,76.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,57.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,42.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,77.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,74.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,55.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,41.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,77.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,74.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,55.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,43.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,78.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,75.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,56.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,40.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,77.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,74.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,55.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,40.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,78.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,75.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,57.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,45.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,76.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,73.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,55.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,42.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,76.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,73.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,55.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,45.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,77.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,74.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,55.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,44.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,80.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,77.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,74.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,54.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,44.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,87.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,65.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,54.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,86.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,64.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,54.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,86.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,64.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,51.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,87.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,79.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,65.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,54.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,86.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,64.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,52.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,85.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,82.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,67.6,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,67.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,85.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,82.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,67.0,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,66.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,84.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,81.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,65.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,65.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,85.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,82.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,67.2,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,67.1,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,85.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,82.7,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,67.4,points,,wmt22-comet-da
+2508.20893,v1,Table 1,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,66.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,77.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,78.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,76.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,43.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,78.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,76.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,75.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,73.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,44.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,78.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,81.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,77.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,76.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,74.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,43.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,79.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,81.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,77.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,78.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,75.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,43.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,79.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,77.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,76.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,74.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-1.7B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,42.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,83.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,54.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,83.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,83.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,81.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,52.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,83.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,83.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,54.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,83.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,82.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,53.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,83.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,82.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-8B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,52.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,79.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,72.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,71.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,58.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,78.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,78.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,68.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,62.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,57.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,77.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,77.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,64.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,62.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,56.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,78.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,78.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,68.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,68.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,57.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,77.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,78.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,61.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,67.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.1-8B-Instruct,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,57.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,84.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,62.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,84.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,62.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,83.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,BnB,4,,,,NF4 nested quantization | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,62.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,83.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,62.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,84.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Qwen3-32B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,61.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,83.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,82.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,82.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,66.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,83.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,82.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,82.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AWQ,4,,,128,AutoAWQ zero points | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,66.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,80.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,78.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,79.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,BnB,4,,,,NF4 nested quantization | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,60.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,83.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,82.6,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,82.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,66.3,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,83.4,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,82.7,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,82.0,points,,wmt22-comet-da
+2508.20893,v1,Table 2,6,Llama-3.3-70B,AutoRound,4,,,128,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,66.3,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,80.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,74.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,64.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,50.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,35.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,27.3,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,69.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,66.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,48.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,30.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,23.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,31.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,33.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,34.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,32.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,28.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,24.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,27.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,85.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,78.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,76.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,57.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,42.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,83.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,79.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,72.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,59.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,40.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,37.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,47.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,63.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,49.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,34.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,31.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,32.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,78.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,75.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,57.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,45.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,72.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,73.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,66.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,46.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,39.3,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,35.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,39.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,45.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,39.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,32.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,27.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,29.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,87.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,81.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,65.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,54.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,86.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,78.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,74.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,56.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,44.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ja_JP,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→fr_FR,COMET,true,75.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→pl_PL,COMET,true,68.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→bn_IN,COMET,true,54.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→ml_IN,COMET,true,37.3,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ en→zu_ZA,COMET,true,39.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,85.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,82.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,67.6,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,67.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,84.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,79.8,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,78.9,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,63.2,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,58.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ja_JP,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,78.7,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→pl_PL,COMET,true,75.5,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,68.4,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→ml_IN,COMET,true,54.0,points,,wmt22-comet-da
+2508.20893,v1,Table 3,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ en→zu_ZA,COMET,true,41.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,77.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,78.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,76.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,43.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,71.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,77.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,70.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,59.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,56.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,41.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,43.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,43.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,37.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,42.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,38.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-1.7B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,35.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,83.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,82.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,54.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,82.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,79.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,81.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,79.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,44.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,71.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,74.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,70.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,64.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,58.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-8B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,38.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,79.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,72.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,71.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,58.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,76.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,79.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,76.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,70.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,68.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,47.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,55.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,54.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,50.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,37.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,43.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.1-8B-Instruct,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,38.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,82.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,84.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,82.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,84.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,84.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,Original,,,,,greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,62.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,81.0,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,83.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,78.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,79.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,79.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,57.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ja_JP→en,COMET,true,80.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ fr_FR→en,COMET,true,82.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ pl_PL→en,COMET,true,79.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ bn_IN→en,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ ml_IN→en,COMET,true,79.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Qwen3-32B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7 | reasoning disabled,machine translation,WMT24++ zu_ZA→en,COMET,true,51.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,83.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,82.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,82.2,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,Original,,,,,greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,66.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,80.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,82.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,80.3,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,80.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,80.7,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,61.8,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ja_JP→en,COMET,true,79.9,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ pl_PL→en,COMET,true,79.4,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ ml_IN→en,COMET,true,80.1,points,,wmt22-comet-da
+2508.20893,v1,Table 4,7,Llama-3.3-70B,AutoRound,2,,,32,512 samples max length 4096 iterations 512 | greedy per §7,machine translation,WMT24++ zu_ZA→en,COMET,true,59.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,79.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,72.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,79.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,72.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,79.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,71.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,78.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,71.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,77.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,70.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,79.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,72.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,72.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,71.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,71.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,78.7,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,67.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,78.7,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,67.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,78.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,67.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,78.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,66.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,77.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,66.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.7,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,67.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,67.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,78.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,67.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,77.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,81.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,66.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,76.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,80.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,70.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,76.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,70.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,76.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,79.6,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,69.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,75.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,79.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,69.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,COMET,true,74.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,COMET,true,79.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,COMET,true,67.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,76.1,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,80.0,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,70.3,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,76.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,79.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,69.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,75.8,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,79.5,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,69.9,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,COMET,true,75.2,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,COMET,true,79.4,points,,wmt22-comet-da
+2508.20893,v1,Table 5,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,COMET,true,69.0,points,,wmt22-comet-da
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,45.5,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.93,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,32.61,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,45.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,59.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,32.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,45.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,31.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,44.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,31.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,44.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,31.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,44.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,31.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,45.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,31.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,44.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,31.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,44.1,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,Original,,,,,T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,31.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,43.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,59.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,18.7,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,44.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.7,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,18.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,43.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,18.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,43.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,19.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,42.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,58.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,19.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,43.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,59.0,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,19.1,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,43.7,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,19.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,43.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,58.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,20.1,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,42.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,57.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,19.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,41.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,56.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.0 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,34.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,41.5,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,56.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,34.7,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,41.4,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,56.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,33.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,41.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,55.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,34.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ ja_JP→en,chrF,true,38.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ fr_FR→en,chrF,true,55.3,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=1.0,machine translation,WMT24++ bn_IN→en,chrF,true,33.7,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,41.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,56.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.2 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,33.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,41.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,56.5,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.4 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,33.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,41.2,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,56.5,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.6 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,34.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ ja_JP→en,chrF,true,40.6,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ fr_FR→en,chrF,true,55.9,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 6,8,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix WikiText (20k samples context 512 batch 512 per §4.3) | T=0.8 top-p=0.95,machine translation,WMT24++ bn_IN→en,chrF,true,34.8,points,,SacreBLEU 2.5.1
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.7,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,75.6,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.2,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,75.1,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,77.3,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,75.1,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,73.8,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,44.9,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→fr_FR,COMET,true,73.5,points,,wmt22-comet-da
+2508.20893,v1,Table 7,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ en→bn_IN,COMET,true,48.0,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.7,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,Original,,,,,greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,72.4,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,63.9,points,,Table 8 as printed despite §6 prose
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,81.6,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q4_K_M,4,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,65.8,points,,Table 8 as printed despite §6 prose
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,79.8,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 English (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,72.3,points,,Table 8 as printed despite §6 prose
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ fr_FR→en,COMET,true,80.2,points,,wmt22-comet-da
+2508.20893,v1,Table 8,9,Llama-3.1-8B-Instruct,GGUF Q2_K,2,,,,imatrix FineWeb-2 Bengali (10k tokens per fn. 19) | greedy per §7,machine translation,WMT24++ bn_IN→en,COMET,true,71.5,points,,Table 8 as printed despite §6 prose

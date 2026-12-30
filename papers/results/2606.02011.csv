@@ -1,0 +1,563 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Pearson r (Δ accuracy, Δ Loop rate)",,−0.85,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Spearman ρ (Δ accuracy, Δ Loop rate)",,−0.88,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Pearson r (Δ accuracy, Δ Hit max)",,−0.83,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Spearman ρ (Δ accuracy, Δ Hit max)",,−0.89,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Pearson r (Δ accuracy, Δ Reasoning length)",,−0.73,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Spearman ρ (Δ accuracy, Δ Reasoning length)",,−0.73,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Pearson r (Δ accuracy, Δ Think closed)",,+0.73,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Spearman ρ (Δ accuracy, Δ Think closed)",,+0.90,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Pearson r (Δ accuracy, Δ TTFA)",,+0.70,,,
+2606.02011,2,Table 1,3,Qwen3,FP16 to GPTQ W2A16,16 → 2,16,,,"FP16 to W2A16 | 32K, T=0.6 (paper defaults)",reasoning,,"Spearman ρ (Δ accuracy, Δ TTFA)",,+0.62,,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy,true,94.78,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy std,,0.22,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy,true,94.36,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy std,,0.23,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,relative accuracy loss d,false,0.44,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,think-closed rate,true,99.92,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy,true,94.82,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy std,,0.22,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy gain vs direct W2,true,+0.46,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy,true,94.19,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy std,,0.23,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy gain vs direct W2,true,−0.17,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy,true,94.61,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy std,,0.23,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-Easy,accuracy gain vs direct W2,true,+0.25,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,95.22,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.31,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,93.43,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,relative accuracy loss d,false,1.88,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,think-closed rate,true,99.83,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,93.77,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+0.34,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,93.60,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+0.17,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,93.69,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+0.26,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,95.83,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.27,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,93.33,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.35,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,relative accuracy loss d,false,2.61,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,think-closed rate,true,99.77,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,92.49,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.35,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,−0.84,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,93.48,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.35,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,+0.15,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,92.65,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.35,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,−0.68,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,95.28,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,93.71,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,relative accuracy loss d,false,1.64,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,99.84,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,93.70,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,−0.01,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,93.76,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.05,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,93.65,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,−0.06,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,93.74,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.29,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,88.25,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.38,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,relative accuracy loss d,false,5.86,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,think-closed rate,true,99.67,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,88.52,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.38,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+0.27,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,88.47,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.38,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+0.22,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,89.01,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.36,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+0.76,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,78.89,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.89,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,73.36,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,relative accuracy loss d,false,7.01,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,think-closed rate,true,99.85,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,73.22,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,−0.14,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,73.51,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,+0.15,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,72.93,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.95,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,−0.43,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,88.48,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.44,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,77.51,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.60,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,relative accuracy loss d,false,12.40,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,think-closed rate,true,98.03,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,78.06,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.57,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+0.55,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,78.45,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.57,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+0.94,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,78.53,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.57,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+1.02,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,87.04,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,79.71,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,relative accuracy loss d,false,8.42,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,99.18,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,79.93,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.23,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,80.14,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.44,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,80.16,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.45,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,93.00,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,0.72,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,65.00,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,1.22,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,relative accuracy loss d,false,30.11,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,think-closed rate,true,84.20,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,80.60,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,0.92,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+15.60,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,73.20,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,1.11,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+8.20,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,87.20,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,0.87,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+22.20,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,66.16,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,42.93,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,relative accuracy loss d,false,35.11,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,think-closed rate,true,80.81,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,48.15,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+5.22,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,52.53,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+9.60,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,51.85,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+8.92,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy,true,94.32,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy std,,0.23,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy,true,85.14,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,relative accuracy loss d,false,9.73,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,think-closed rate,true,85.77,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy,true,89.31,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy std,,0.32,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy gain vs direct W2,true,+4.17,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy,true,86.08,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy std,,0.35,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy gain vs direct W2,true,+0.94,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy,true,88.34,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy std,,0.33,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-E,accuracy gain vs direct W2,true,+3.20,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,93.09,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.37,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,75.60,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.62,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,relative accuracy loss d,false,18.79,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,think-closed rate,true,76.02,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,81.31,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.56,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+5.71,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,76.45,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.62,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+0.85,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy,true,80.03,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy std,,0.60,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,ARC-C,accuracy gain vs direct W2,true,+4.43,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,96.13,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.27,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,52.69,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.69,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,relative accuracy loss d,false,45.19,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,think-closed rate,true,27.14,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,65.73,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.65,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,+13.04,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,74.45,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.60,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,+21.76,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy,true,80.06,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy std,,0.55,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,GSM8K,accuracy gain vs direct W2,true,+27.37,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,88.36,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.38,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,67.63,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.55,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,relative accuracy loss d,false,23.46,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,think-closed rate,true,53.10,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,71.80,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.52,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+4.17,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,67.79,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.55,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+0.16,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy,true,72.60,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy std,,0.52,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,PIQA,accuracy gain vs direct W2,true,+4.97,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,73.65,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.91,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,62.74,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,1.02,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,relative accuracy loss d,false,14.81,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,think-closed rate,true,81.08,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,64.05,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,1.02,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,+1.31,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,67.54,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.95,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,+4.80,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy,true,68.56,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy std,,0.95,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,StrategyQA,accuracy gain vs direct W2,true,+5.82,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,81.29,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.55,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,52.41,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.70,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,relative accuracy loss d,false,35.53,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,think-closed rate,true,31.97,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,54.59,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.71,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+2.18,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,58.33,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.69,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+5.92,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy,true,58.33,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy std,,0.69,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,WinoGrande,accuracy gain vs direct W2,true,+5.92,pp,,
+2606.02011,2,Table 2,6,Qwen3,FP16,16,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,85.75,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,63.02,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,relative accuracy loss d,false,26.59,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,65.01,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,69.44,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+6.43,pp,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,69.55,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+6.53,pp,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,73.37,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+10.36,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy,true,70.00,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy std,,6.67,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy,true,16.67,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy std,,5.77,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,relative accuracy loss d,false,76.19,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,think-closed rate,true,66.67,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy,true,16.67,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy std,,5.77,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy gain vs direct W2,true,+0.00,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy,true,36.67,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy std,,6.67,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy gain vs direct W2,true,+20.00,pp,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy,true,40.00,%,,
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy std,,6.67,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,AIME2026,accuracy gain vs direct W2,true,+23.33,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,92.40,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,0.72,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,17.20,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,0.92,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,relative accuracy loss d,false,81.39,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,think-closed rate,true,23.60,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,26.40,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,1.06,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+9.20,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,74.20,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,1.06,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+57.00,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,76.20,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy std,,1.06,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy gain vs direct W2,true,+59.00,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,59.09,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,17.17,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.34,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,relative accuracy loss d,false,70.94,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,think-closed rate,true,31.31,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,17.17,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.34,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+0.00,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,47.98,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+30.81,pp,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy,true,52.53,%,,
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy std,,1.82,pp,,± over three seeds
+2606.02011,2,Table 2,6,Qwen3-8B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,GPQA,accuracy gain vs direct W2,true,+35.36,pp,,
+2606.02011,2,Table 2,6,Qwen3,FP16,16,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,73.83,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,17.01,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,relative accuracy loss d,false,76.17,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,40.53,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,20.08,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+3.07,pp,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,52.95,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+35.94,pp,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,56.24,%,,
+2606.02011,2,Table 2,6,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+39.23,pp,,
+2606.02011,2,Table 3,7,Qwen3-32B,FP16,16,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,861,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,FP16,16,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,689,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,1027,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,492,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,1455,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,552,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,736,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,484,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓28.3%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓1.6%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,982,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,547,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓4.4%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↑11.2%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,FP16,16,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,396,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,FP16,16,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,333,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,738,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,283,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,870,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,347,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,373,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,282,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓49.5%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓0.4%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,477,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,343,tokens,,
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓35.4%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↑21.2%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,FP16,16,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,1792,tokens,,
+2606.02011,2,Table 3,7,Qwen3,FP16,16,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,1380,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,12222,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,11964,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,8615,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,6105,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,949,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,754,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓92.2%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓93.7%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,1568,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,1085,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓87.2%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓90.9%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,FP16,16,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,9111,tokens,,
+2606.02011,2,Table 3,7,Qwen3,FP16,16,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,8026,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,24978,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,29164,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,25053,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,30754,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,4678,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,3908,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓81.3%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓86.6%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,4589,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median reasoning length,false,4197,tokens,,
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,↓81.6%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 3,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,median length change vs direct W2,false,↓85.6%,%,,"↓ decrease, ↑ increase"
+2606.02011,2,Table 4,7,Qwen3-32B,,,,,,"Regime I | weighted | 32K, T=0.6 (paper defaults)",reasoning,,N,,4867,examples,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,93.86,%,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,2.59,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.43,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,0.00,pp,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,3.40,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.93,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,0.00,pp,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,2.22,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.36,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,,,,,,"Regime II | weighted | 32K, T=0.6 (paper defaults)",reasoning,,N,,3792,examples,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,81.96,%,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.63,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,0.90,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.45,pp,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,3.08,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.74,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.63,pp,,
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.93,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.25,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,,,,,,"Regime III | weighted | 32K, T=0.6 (paper defaults)",reasoning,,N,,9357,examples,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime III | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,67.89,%,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime III | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,0.23,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime III | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,0.22,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+5.24,pp,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,2.21,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.98,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+8.80,pp,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.81,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.46,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,,,,,,"Regime IV | weighted | 32K, T=0.6 (paper defaults)",reasoning,,N,,728,examples,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,17.17,%,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,0.44,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,0.42,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+48.35,pp,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.09,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.03,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | weighted | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+51.10,pp,,
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | weighted | batch 1 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.08,×,,Estimated from token counts and throughput
+2606.02011,2,Table 4,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | weighted | batch 8 | 32K, T=0.6 (paper defaults)",speed,,speedup vs FP16,true,1.02,×,,Estimated from token counts and throughput
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + marker suppression,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,−4.7,pp,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + marker suppression,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+4.0,pp,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + marker suppression,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+1.0,pp,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + marker suppression,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+7.3,pp,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + marker suppression,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,+2.8%,%,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + marker suppression,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,+4.1%,%,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + marker suppression,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−7.5%,%,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + marker suppression,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−4.1%,%,,Best penalty per model–regime group
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.1,pp,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.4,pp,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+6.5,pp,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+35.9,pp,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−28.3%,%,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−49.5%,%,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−92.2%,%,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−81.3%,%,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,−0.1,pp,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+0.5,pp,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+10.4,pp,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy gain vs direct W2,true,+39.2,pp,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime I | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−4.4%,%,,
+2606.02011,2,Table 5,7,Qwen3-32B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−35.4%,%,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−87.2%,%,,
+2606.02011,2,Table 5,7,Qwen3,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean length change vs direct W2,false,−81.6%,%,,
+2606.02011,2,Table 6,10,Qwen3-8B,FP16,16,16,,,A100 80 GB | batch 1,speed,,decoding throughput,true,79,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-8B,GPTQ W2A16,2,16,,,A100 80 GB | batch 1,speed,,decoding throughput,true,128,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-8B,GPTQ W2A16 / FP16,2 / 16,16,,,A100 80 GB | batch 1,speed,,throughput ratio,true,1.62×,×,,
+2606.02011,2,Table 6,10,Qwen3-8B,FP16,16,16,,,A100 80 GB | batch 8,speed,,decoding throughput,true,433,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-8B,GPTQ W2A16,2,16,,,A100 80 GB | batch 8,speed,,decoding throughput,true,679,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-8B,GPTQ W2A16 / FP16,2 / 16,16,,,A100 80 GB | batch 8,speed,,throughput ratio,true,1.57×,×,,
+2606.02011,2,Table 6,10,Qwen3-32B,FP16,16,16,,,A100 80 GB | batch 1,speed,,decoding throughput,true,23,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-32B,GPTQ W2A16,2,16,,,A100 80 GB | batch 1,speed,,decoding throughput,true,70,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-32B,GPTQ W2A16 / FP16,2 / 16,16,,,A100 80 GB | batch 1,speed,,throughput ratio,true,3.04×,×,,
+2606.02011,2,Table 6,10,Qwen3-32B,FP16,16,16,,,A100 80 GB | batch 8,speed,,decoding throughput,true,117,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-32B,GPTQ W2A16,2,16,,,A100 80 GB | batch 8,speed,,decoding throughput,true,197,generated tokens/s,,
+2606.02011,2,Table 6,10,Qwen3-32B,GPTQ W2A16 / FP16,2 / 16,16,,,A100 80 GB | batch 8,speed,,throughput ratio,true,1.68×,×,,
+2606.02011,2,Table 7,10,Qwen3-32B,FP16,16,16,,," | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,93,%,,
+2606.02011,2,Table 7,10,Qwen3-32B,GPTQ W2A16,2,16,,," | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,65,%,,
+2606.02011,2,Table 7,10,Qwen3-32B,GPTQ W2A16 + loop rescue (uncertainty),2,16,,," | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,69,%,,
+2606.02011,2,Table 7,10,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,," | 32K, T=0.6 (paper defaults)",reasoning,MATH-500,accuracy,true,73,%,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime I | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,trigger rate,,0.08,%,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime I | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,95.28,%,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime I | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy change vs direct FP16,true,0.00,pp,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime II | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,trigger rate,,0.18,%,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime II | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,87.06,%,,
+2606.02011,2,Table 8,10,Qwen3-32B,FP16 + loop rescue replay,16,16,,,"Regime II | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy change vs direct FP16,true,+0.02,pp,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime III | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,trigger rate,,0.64,%,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime III | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,85.73,%,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime III | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy change vs direct FP16,true,−0.02,pp,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime IV | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,trigger rate,,2.18,%,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime IV | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,73.83,%,,
+2606.02011,2,Table 8,10,Qwen3,FP16 + loop rescue replay,16,16,,,"Regime IV | FP16 replay | 32K, T=0.6 (paper defaults)",reasoning,,accuracy change vs direct FP16,true,0.00,pp,,
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit rate,,0.67,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit contribution to accuracy gain vs direct W2,true,+0.01,pp,,
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit token savings,true,14.33,%,,Share of all W2 tokens
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback rate,,1.15,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime I | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback contribution to accuracy gain vs direct W2,true,+0.04,pp,,
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit rate,,0.98,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit contribution to accuracy gain vs direct W2,true,+0.08,pp,,
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit token savings,true,24.85,%,,Share of all W2 tokens
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback rate,,1.04,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3-32B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback contribution to accuracy gain vs direct W2,true,+0.36,pp,,
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit rate,,27.78,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit contribution to accuracy gain vs direct W2,true,−1.02,pp,,
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit token savings,true,59.22,%,,Share of all W2 tokens
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback rate,,13.85,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback contribution to accuracy gain vs direct W2,true,+7.55,pp,,
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit rate,,21.08,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit contribution to accuracy gain vs direct W2,true,−0.33,pp,,
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Commit token savings,true,19.89,%,,Share of all W2 tokens
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback rate,,56.62,%,,All problems per pair
+2606.02011,2,Table 9,11,Qwen3,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | macro over model–benchmark pairs | 32K, T=0.6 (paper defaults)",reasoning,,Fallback contribution to accuracy gain vs direct W2,true,+36.27,pp,,
+2606.02011,2,Table 10,11,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer accuracy,true,46.7,%,,
+2606.02011,2,Table 10,11,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime I | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer minus full-generation accuracy,true,+3.7,pp,,
+2606.02011,2,Table 10,11,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer accuracy,true,69.9,%,,
+2606.02011,2,Table 10,11,Qwen3-32B,GPTQ W2A16,2,16,,,"Regime II | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer minus full-generation accuracy,true,+2.9,pp,,
+2606.02011,2,Table 10,11,Qwen3,GPTQ W2A16,2,16,,,"Regime III | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer accuracy,true,48.0,%,,
+2606.02011,2,Table 10,11,Qwen3,GPTQ W2A16,2,16,,,"Regime III | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer minus full-generation accuracy,true,−5.1,pp,,
+2606.02011,2,Table 10,11,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer accuracy,true,19.3,%,,
+2606.02011,2,Table 10,11,Qwen3,GPTQ W2A16,2,16,,,"Regime IV | Loops with pre-trigger answer only | 32K, T=0.6 (paper defaults)",reasoning,,first-answer minus full-generation accuracy,true,−1.1,pp,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,88.6,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,79.2,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,99.3,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,82.7,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,81.0,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,83.5,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,79.5,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,50.2,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,88.2,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,61.0,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,66.2,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,70.2,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,63.0,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,21.8,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,think-closed rate,true,56.3,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,27.5,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,56.4,%,,
+2606.02011,2,Table 11,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,accuracy,true,57.4,%,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,650,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,1026,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,717,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,758,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime II | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,570,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,2120,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,6450,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,4026,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,2934,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime III | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,2376,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,FP16,16,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,5854,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,17281,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,15224,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,7502,tokens,,
+2606.02011,2,Table 12,11,R1-Distill-Llama-8B / R1-Distill-Qwen-14B,GPTQ W2A16 + FP16 planning + loop rescue,2,16,,,"Regime IV | 32K, T=0.6 (paper defaults)",reasoning,,mean reasoning length,false,7598,tokens,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,16,,B200 | 32k maximum generation | FP16 KV,capacity,,maximum feasible batch,true,9,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,8,,B200 | 32k maximum generation | FP8 KV,capacity,,maximum feasible batch,true,19,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,4,,B200 | 32k maximum generation | NVFP4 KV,capacity,,maximum feasible batch,true,39,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,16,,B200 | 32k maximum generation | FP16 KV | batch 8,speed,,throughput,true,456,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,8,,B200 | 32k maximum generation | FP8 KV | batch 8,speed,,throughput,true,528,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,FP16,16,16,4,,B200 | 32k maximum generation | NVFP4 KV | batch 8,speed,,throughput,true,523,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,16,,B200 | 32k maximum generation | FP16 KV,capacity,,maximum feasible batch,true,15,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,8,,B200 | 32k maximum generation | FP8 KV,capacity,,maximum feasible batch,true,30,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,4,,B200 | 32k maximum generation | NVFP4 KV,capacity,,maximum feasible batch,true,61,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,16,,B200 | 32k maximum generation | FP16 KV | batch 8,speed,,throughput,true,614,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,8,,B200 | 32k maximum generation | FP8 KV | batch 8,speed,,throughput,true,740,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W4A16,4,16,4,,B200 | 32k maximum generation | NVFP4 KV | batch 8,speed,,throughput,true,738,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,16,,B200 | 32k maximum generation | FP16 KV,capacity,,maximum feasible batch,true,16,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,8,,B200 | 32k maximum generation | FP8 KV,capacity,,maximum feasible batch,true,32,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,4,,B200 | 32k maximum generation | NVFP4 KV,capacity,,maximum feasible batch,true,65,sequences,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,16,,B200 | 32k maximum generation | FP16 KV | batch 8,speed,,throughput,true,414,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,8,,B200 | 32k maximum generation | FP8 KV | batch 8,speed,,throughput,true,467,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-32B,GPTQ W2A16,2,16,4,,B200 | 32k maximum generation | NVFP4 KV | batch 8,speed,,throughput,true,466,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,16,,B200 | 32k maximum generation | FP16 KV,capacity,,maximum feasible batch,true,29,sequences,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,8,,B200 | 32k maximum generation | FP8 KV,capacity,,maximum feasible batch,true,59,sequences,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,4,,B200 | 32k maximum generation | NVFP4 KV,capacity,,maximum feasible batch,true,119,sequences,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,16,,B200 | 32k maximum generation | FP16 KV | batch 8,speed,,throughput,true,1312,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,8,,B200 | 32k maximum generation | FP8 KV | batch 8,speed,,throughput,true,1634,generated tokens/s,,
+2606.02011,2,Table 13,12,Qwen3-8B,GPTQ W4A16,4,16,4,,B200 | 32k maximum generation | NVFP4 KV | batch 8,speed,,throughput,true,1639,generated tokens/s,,
+2606.02011,2,Table 14,12,Qwen3-8B,FP16,16,16,,,B200,reasoning,,macro accuracy,true,82.98,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-8B,FP16,16,16,,,B200,reasoning,,think-closed rate,true,100.0,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-8B,NVFP4,4,4,,,B200,reasoning,,macro accuracy,true,80.90,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-8B,NVFP4,4,4,,,B200,reasoning,,think-closed rate,true,100.0,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-32B,FP16,16,16,,,B200,reasoning,,macro accuracy,true,85.36,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-32B,FP16,16,16,,,B200,reasoning,,think-closed rate,true,100.0,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-32B,NVFP4,4,4,,,B200,reasoning,,macro accuracy,true,85.29,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 14,12,Qwen3-32B,NVFP4,4,4,,,B200,reasoning,,think-closed rate,true,99.9,%,,"Selected setups, benchmark mix and KV unspecified"
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,accuracy,true,70.6,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,loop rate,false,28.8,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,HitMax rate,false,26.2,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,average generation length,false,10248,tokens,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,accuracy,true,76.0,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,loop rate,false,18.0,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,HitMax rate,false,13.2,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-32B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,average generation length,false,7325,tokens,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,accuracy,true,16.0,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,loop rate,false,94.6,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,HitMax rate,false,98.0,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.0,reasoning,,average generation length,false,30140,tokens,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,accuracy,true,17.2,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,loop rate,false,90.2,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,HitMax rate,false,93.4,%,,Benchmark unspecified
+2606.02011,2,Table 15,12,Qwen3-8B,GPTQ W2A16,2,16,,,temperature 0.6,reasoning,,average generation length,false,28814,tokens,,Benchmark unspecified

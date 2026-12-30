@@ -1,0 +1,832 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,13.98,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,13.08,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,8.71,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,7.68,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,7.55,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,3.06,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,32.82,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,41.13,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,13.33,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,10.25,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,18.96,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ perplexity,WikiText2,perplexity,false,16.46,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,21.95,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,20.63,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,22.99,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,21.37,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,14.51,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,15.14,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.18,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,9.13,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,12.39,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.90,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.85,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,LQER,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.69,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,21.03±0.05,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,20.22±0.09,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,21.67±0.17,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,20.92±0.17,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,11.22±0.09,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.03±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.09±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,8.97±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,12.37±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.61±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.71±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,LQER + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.63±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,21.68,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,20.52,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,23.31,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,21.83,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,11.15,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,10.99,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.11,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,9.04,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,12.51,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.72,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.77,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-approx,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.64,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,20.53±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,19.39±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,22.68±0.13,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,19.16±0.15,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,10.91±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,10.69±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.05±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,8.92±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,12.06±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.43±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.70±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-approx + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.60±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,20.10,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,19.59,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,20.10,PPL,,
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,19.36,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,10.84,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,10.68,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.04,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,8.97,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,11.37,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,11.00,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.68,PPL,,
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.55,PPL,,
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,19.62±0.02,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,18.71±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,19.33±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,18.30±0.05,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,10.76±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,10.59±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,9.00±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,8.91±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,11.24±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,10.78±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ perplexity,WikiText2,perplexity,false,6.63±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 1,6,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ perplexity,WikiText2,perplexity,false,6.46±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 2,6,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,46.38,%,,
+2602.02001,v2,Table 2,6,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,59.26,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,58.90,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,63.32,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,67.34,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,74.83,%,,
+2602.02001,v2,Table 2,6,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,42.01,%,,
+2602.02001,v2,Table 2,6,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,45.12,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,52.50,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,56.98,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,51.17,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,66.02,%,,
+2602.02001,v2,Table 2,6,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,45.15,%,,
+2602.02001,v2,Table 2,6,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,52.15,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,55.28,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,60.48,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,59.05,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,71.08,%,,
+2602.02001,v2,Table 2,6,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,46.79,%,,
+2602.02001,v2,Table 2,6,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,54.38,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,56.56,%,,
+2602.02001,v2,Table 2,6,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,61.58,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,60.79,%,,
+2602.02001,v2,Table 2,6,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,71.39,%,,
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE MNLI,accuracy,true,87.62±0.04,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE QNLI,accuracy,true,93.03±0.04,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE RTE,accuracy,true,76.53±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE SST-2,accuracy,true,95.18±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE MRPC,accuracy,true,89.95±0.25,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE CoLA,Matthews correlation,true,61.79±0.43,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE QQP,accuracy,true,91.55±0.02,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE STSB,Pearson correlation,true,90.28±0.13,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE STSB,Spearman correlation,true,90.05±0.14,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,Full FT,16,,,,5 epochs,fine-tuning,GLUE Avg.,GLUE average,true,85.73,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,87.59±0.04,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,92.68±0.05,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,72.80±0.21,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,95.07±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,89.79±0.14,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,61.08±0.54,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.95±0.03,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,90.09±0.16,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,89.84±0.15,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoRA,16,,,,"r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,84.99,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,86.91±0.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,92.29±0.10,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,66.06±0.63,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,94.15±0.20,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,86.76±0.49,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,56.24±1.32,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.45±0.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,88.95±0.39,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,88.82±0.41,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,82.72,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,87.13±0.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,91.63±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,64.26±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,93.46±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,87.75±0.42,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,59.07±1.20,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.46±0.07,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,88.95±0.35,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,88.84±0.34,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,82.83,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,87.07±0.07,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,92.20±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,64.98±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,94.15±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,87.99±0.39,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,58.55±1.14,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.45±0.07,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,89.86±0.33,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,89.68±0.31,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,83.15,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,85.89±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,90.96±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.15±0.63,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,92.32±0.20,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,82.35±0.49,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,42.60±1.44,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,88.67±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,85.89±0.42,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,85.73±0.44,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,77.84,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MNLI,accuracy,true,87.15±0.07,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QNLI,accuracy,true,92.67±0.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE RTE,accuracy,true,72.68±0.42,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE SST-2,accuracy,true,94.27±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MRPC,accuracy,true,89.71±0.46,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE CoLA,Matthews correlation,true,60.07±1.02,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QQP,accuracy,true,90.49±0.06,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Pearson correlation,true,90.00±0.30,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Spearman correlation,true,89.82±0.28,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,84.62,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,86.14±0.13,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,90.76±0.17,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.87±0.72,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,90.83±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,78.92±0.72,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,10.83±2.11,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.91±0.13,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,86.77±0.59,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,86.28±0.62,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,73.60,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,86.38±0.12,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,90.24±0.15,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,57.04±0.72,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,91.63±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,81.13±0.74,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,14.52±1.92,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.27±0.12,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,86.55±0.56,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,86.24±0.54,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,74.58,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,86.49±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,89.46±0.15,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,57.40±0.72,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,91.74±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,84.56±0.65,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,28.98±1.82,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.26±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,87.90±0.53,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,87.61±0.55,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,76.96,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,84.70±0.14,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,88.74±0.18,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.51±0.96,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,91.63±0.30,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,74.75±0.85,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,24.37±2.30,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,87.61±0.14,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,85.16±0.67,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,85.31±0.64,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,73.94,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MNLI,accuracy,true,86.54±0.10,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QNLI,accuracy,true,91.48±0.13,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE RTE,accuracy,true,62.82±0.63,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE SST-2,accuracy,true,93.12±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MRPC,accuracy,true,87.75±0.65,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE CoLA,Matthews correlation,true,53.17±1.63,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QQP,accuracy,true,90.05±0.11,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Pearson correlation,true,88.18±0.48,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Spearman correlation,true,87.82±0.46,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,81.62,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,75.29±0.25,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,83.55±0.33,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,52.71±2.37,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,87.50±0.50,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,68.87±2.34,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,0.00±0.00,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,87.73±0.25,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,58.23±1.85,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,57.90±1.92,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,64.21,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,80.52±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,83.93±0.29,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,50.18±1.30,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,89.68±0.46,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,68.95±1.35,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,0.00±0.00,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,87.95±0.23,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,82.51±1.05,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,80.17±1.05,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,67.82,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,82.41±0.22,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,86.08±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.39±1.27,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,90.94±0.41,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,74.75±1.30,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,18.72±3.42,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.46±0.22,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,84.12±1.00,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,82.50±0.93,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,72.51,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,82.07±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,85.22±0.35,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,51.99±1.65,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,88.72±0.54,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,68.38±1.61,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,0.00±0.00,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,88.20±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,77.27±1.26,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,77.80±1.19,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,67.76,points,,
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE MNLI,accuracy,true,84.63±0.19,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE QNLI,accuracy,true,89.82±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE RTE,accuracy,true,58.84±1.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE SST-2,accuracy,true,92.09±0.40,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE MRPC,accuracy,true,86.27±1.12,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE CoLA,Matthews correlation,true,39.48±5.00,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE QQP,accuracy,true,90.02±0.19,%,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Pearson correlation,true,86.46±0.84,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Spearman correlation,true,86.06±0.89,points,,mean±std over 3 runs.
+2602.02001,v2,Table 3,7,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,78.43,points,,
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoRA,16,,,,"r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,6.27±0.05,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoRA,16,,,,"r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,35.41±0.30,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoRA,16,,,,"r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,8.11±0.06,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoRA,16,,,,"r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,57.24±0.21,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,6.48±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,32.21±0.25,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,8.78±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QLoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,54.20±0.22,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,6.52±0.06,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,28.35±0.81,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,8.88±0.08,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoftQ,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,54.16±0.49,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,6.49±0.06,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,32.13±0.51,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,8.77±0.09,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,54.06±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,6.66±0.08,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,29.82±0.42,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,9.59±0.11,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LQ-LoRA,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,48.16±0.56,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps, gamma=0.1",fine-tuning perplexity,SlimPajama,perplexity,false,6.46±0.05,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs, gamma=0.1",fine-tuning reasoning,GSM8K,exact-match accuracy,true,34.18±0.37,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 1000 steps, gamma=0.1",fine-tuning perplexity,SlimPajama,perplexity,false,8.68±0.05,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=64, 10 epochs, gamma=0.1",fine-tuning reasoning,GSM8K,exact-match accuracy,true,54.34±0.17,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,11.84±0.20,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,13.59±1.06,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,24.46±0.37,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QLoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,20.02±0.84,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,11.74±0.14,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,14.67±0.88,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,23.26±0.19,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LoftQ,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,21.53±0.73,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,10.87±0.09,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,16.83±0.43,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,21.94±0.14,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,25.11±0.59,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,11.46±0.13,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,15.91±0.57,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps",fine-tuning perplexity,SlimPajama,perplexity,false,22.07±0.22,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,LQ-LoRA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs",fine-tuning reasoning,GSM8K,exact-match accuracy,true,24.16±0.45,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps, gamma=0.1",fine-tuning perplexity,SlimPajama,perplexity,false,10.72±0.12,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-2 7B,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs, gamma=0.1",fine-tuning reasoning,GSM8K,exact-match accuracy,true,18.29±0.69,%,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=8, 1000 steps, gamma=0.1",fine-tuning perplexity,SlimPajama,perplexity,false,19.62±0.18,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 4,7,LLaMA-3.1 8B,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 10 epochs, gamma=0.1",fine-tuning reasoning,GSM8K,exact-match accuracy,true,26.87±0.61,%,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,8.71,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,BF16,16,,,,,PTQ perplexity,WikiText2,perplexity,false,7.55,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,w-only,3,,,128,GPTQ,PTQ perplexity,WikiText2,perplexity,false,10.29,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,w-only,2,,,,QuIP#,PTQ perplexity,WikiText2,perplexity,false,15.97,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,w-only,3,,,128,GPTQ,PTQ perplexity,WikiText2,perplexity,false,9.69,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,w-only,2,,,,QuIP#,PTQ perplexity,WikiText2,perplexity,false,16.59,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,LQER,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,10.07,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,LQER,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,15.53,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,LQER,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.48,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,LQER,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,15.28,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,LQER + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,10.05±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,LQER + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.91±0.04,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,LQER + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.47±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,LQER + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.73±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-approx,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,10.07,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-approx,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,15.20,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-approx,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.50,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-approx,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,15.16,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-approx + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,10.01±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-approx + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.62±0.03,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-approx + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.44±0.00,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-approx + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.67±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-exact,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,10.06,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-exact,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,15.03,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-exact,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.42,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-exact,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.84,PPL,,
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-exact + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.98±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-2 7B,QERA-exact + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,14.55±0.02,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-exact + SRR,3,,,128,"GPTQ, r=64",PTQ perplexity,WikiText2,perplexity,false,9.37±0.01,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 5,8,LLaMA-3.1 8B,QERA-exact + SRR,2,,,,"QuIP#, r=64",PTQ perplexity,WikiText2,perplexity,false,13.73±0.02,PPL,,mean±std over 3 runs.
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE Avg.,GLUE average,true,80.18,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE Avg.,GLUE average,true,81.70,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE Avg.,GLUE average,true,83.78,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,84.62,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,84.42,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE Avg.,GLUE average,true,71.10,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE Avg.,GLUE average,true,73.38,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE Avg.,GLUE average,true,77.58,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,78.43,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 6,8,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,78.88,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact,,,,,,preparation cost,single NVIDIA L40S,scaling,false,808.85,GPU minutes,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact,,,,,,preparation cost,single NVIDIA L40S,quantization and reconstruction,false,10.20,GPU minutes,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact,,,,,,preparation cost,single NVIDIA L40S,total,false,819.05,GPU minutes,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact + SRR,,,,,,preparation cost,single NVIDIA L40S,quantization and reconstruction,false,10.82,GPU minutes,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact + SRR,,,,,,preparation cost,single NVIDIA L40S,total,false,819.67,GPU minutes,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact + SRR,,,,,,preparation cost,single NVIDIA L40S,stage time ratio,false,×1.06,multiplier,,
+2602.02001,v2,Table 11,14,LLaMA-2 7B,QERA-exact + SRR,,,,,,preparation cost,single NVIDIA L40S,total time ratio,false,×1.00,multiplier,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Query,mean absolute k* difference,false,0.1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Key,mean absolute k* difference,false,0.1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Value,mean absolute k* difference,false,0.8,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Output,mean absolute k* difference,false,0.7,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Gate,mean absolute k* difference,false,0.4,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Up,mean absolute k* difference,false,0.6,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Down,mean absolute k* difference,false,0.9,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Query,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Key,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Value,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Output,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Gate,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Up,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Down,max absolute k* difference,false,3,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Query,mean absolute k* difference,false,0.4,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Key,mean absolute k* difference,false,0.3,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Value,mean absolute k* difference,false,0.2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Output,mean absolute k* difference,false,0.5,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Gate,mean absolute k* difference,false,0.2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Up,mean absolute k* difference,false,0.2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Down,mean absolute k* difference,false,0.3,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Query,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Key,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Value,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Output,max absolute k* difference,false,2,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Gate,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Up,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 12,15,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64, two seeds",rank stability,Down,max absolute k* difference,false,1,ranks,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,46.38,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,59.26,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,58.90,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,63.32,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,67.34,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,74.83,%,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,42.01,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,45.12,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,52.50,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,56.98,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,51.17,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,66.02,%,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,45.54,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,51.28,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,55.05,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,60.46,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,58.17,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,70.54,%,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,46.05,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,52.19,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,55.65,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,61.55,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,59.82,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,70.84,%,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,45.15,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,52.15,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,55.28,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,60.48,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,59.05,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,71.08,%,,
+2602.02001,v2,Table 13,16,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,46.79,%,,
+2602.02001,v2,Table 13,16,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,54.38,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,56.56,%,,
+2602.02001,v2,Table 13,16,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,61.58,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,60.79,%,,
+2602.02001,v2,Table 13,16,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,"HellaSwag, Winogrande, BoolQ, MMLU, BBH",average accuracy,true,71.39,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,61.53,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,59.27,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,55.93,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,25.25,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,29.92,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,43.41,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,50.91,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,60.80,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,25.70,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,29.23,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,55.71,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,56.37,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,57.38,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,55.96,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,60.37,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,59.05,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,24.39,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,24.58,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,29.86,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,29.79,%,,
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,55.88±0.33,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,57.18±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,58.01±0.41,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,59.33±0.64,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,60.53±0.73,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,61.48±0.84,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,25.59±0.29,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,25.76±0.67,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,30.22±0.10,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,TinyLlama 1.1B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,30.19±0.64,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,72.92,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,68.59,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,72.48,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,49.23,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,33.10,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,53.53,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,60.62,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,52.14,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,28.35,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,30.97,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,64.31,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,65.21,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,63.30,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,62.75,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,62.51,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,64.50,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,35.49,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,37.14,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,30.79,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,31.17,%,,
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,65.34±0.43,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,66.24±0.48,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,64.06±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,63.90±0.55,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,62.24±0.13,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,73.19±0.32,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,37.62±0.79,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,36.53±0.30,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,31.67±0.72,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,Gemma-2 2B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,32.02±0.59,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,75.89,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,68.51,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,77.92,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,40.97,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,31.20,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,70.24,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,65.67,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,68.44,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,28.91,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,29.23,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,72.50,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,72.63,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,66.43,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,67.32,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,73.61,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,73.39,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,33.36,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,34.12,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,29.35,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,28.94,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,72.88±0.42,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,72.95±0.71,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,67.09±0.35,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,68.88±0.58,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,73.72±0.19,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,74.07±0.21,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,33.57±0.13,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,35.92±0.46,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,30.98±0.08,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 7B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,30.97±0.53,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,79.37,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,71.90,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,80.64,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,52.12,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,32.57,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,73.33,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,68.35,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,71.44,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,40.88,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,30.88,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,75.90,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,76.01,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,70.56,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,70.09,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,77.77,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,77.77,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,47.46,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,47.50,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,30.59,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,31.03,%,,
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,76.81±0.60,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,77.27±0.27,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,71.03±0.57,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,70.59±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,79.13±0.83,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,78.93±0.78,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,48.32±0.51,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,48.09±0.28,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,32.48±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-2 13B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,33.00±0.93,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,78.99,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,73.09,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,81.80,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,63.37,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,39.44,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,62.93,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,63.14,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,65.87,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,34.13,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,29.76,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,71.91,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,72.61,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,70.56,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,70.24,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,68.26,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,69.72,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,49.85,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,51.02,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,30.26,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,31.67,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,72.82±0.35,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,73.02±0.49,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,71.06±0.32,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,70.40±0.69,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,71.79±0.94,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,76.77±0.74,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,49.51±0.36,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,51.19±0.16,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,33.93±0.26,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 8B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,32.59±0.65,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,HellaSwag,Acc_norm,true,85.02,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,Winogrande,Acc,true,80.03,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,BoolQ,Acc,true,85.20,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,MMLU,Acc,true,75.25,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,BF16,16,,,,,PTQ zero-shot,BBH,Acc_norm,true,48.66,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,HellaSwag,Acc_norm,true,79.88,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,Winogrande,Acc,true,71.90,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BoolQ,Acc,true,78.75,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,MMLU,Acc,true,65.09,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,w-only,3,,,32,"MXINT, effective 3.25 bits before LR",PTQ zero-shot,BBH,Acc_norm,true,34.46,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,81.57,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,81.61,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,77.90,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,79.16,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,81.80,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,82.84,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,69.67,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,69.90,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,41.78,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,41.87,%,,
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,HellaSwag,Acc_norm,true,82.47±0.39,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,HellaSwag,Acc_norm,true,82.56±0.24,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,Winogrande,Acc,true,78.11±0.09,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,Winogrande,Acc,true,79.32±0.14,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BoolQ,Acc,true,81.98±0.14,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BoolQ,Acc,true,83.06±0.05,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,MMLU,Acc,true,69.80±0.05,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,MMLU,Acc,true,70.08±0.03,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32",PTQ zero-shot,BBH,Acc_norm,true,41.83±0.02,%,,mean±std over 3 runs.
+2602.02001,v2,Table 14,17,LLaMA-3.1 70B,QERA-exact + SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=64",PTQ zero-shot,BBH,Acc_norm,true,41.94±0.03,%,,mean±std over 3 runs.
+2602.02001,v2,Table 15,18,LLaMA-2 7B,,,,,,,spectrum,Key,eRank(SW)/d,,0.431,ratio,,
+2602.02001,v2,Table 15,18,LLaMA-3.1 70B,,,,,,,spectrum,Key,eRank(SW)/d,,0.451,ratio,,
+2602.02001,v2,Table 15,18,LLaMA-2 7B,,,,,,,spectrum,Output,eRank(SW)/d,,0.634,ratio,,
+2602.02001,v2,Table 15,18,LLaMA-3.1 70B,,,,,,,spectrum,Output,eRank(SW)/d,,0.639,ratio,,
+2602.02001,v2,Table 15,18,LLaMA-2 7B,,,,,,,spectrum,Down,eRank(SW)/d,,0.870,ratio,,
+2602.02001,v2,Table 15,18,LLaMA-3.1 70B,,,,,,,spectrum,Down,eRank(SW)/d,,0.874,ratio,,
+2602.02001,v2,Table 16,18,LLaMA-2 7B,ODLRI,3,,,32,"MXINT, effective 3.25 bits before LR, r=32, QERA-exact",PTQ perplexity,,perplexity,false,10.86,PPL,,Benchmark unspecified in C.4.
+2602.02001,v2,Table 16,18,LLaMA-3.1 8B,ODLRI,3,,,32,"MXINT, effective 3.25 bits before LR, r=32, QERA-exact",PTQ perplexity,,perplexity,false,11.72,PPL,,Benchmark unspecified in C.4.
+2602.02001,v2,Table 16,18,LLaMA-2 7B,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32, QERA-exact",PTQ perplexity,,perplexity,false,10.76,PPL,,Benchmark unspecified in C.4.
+2602.02001,v2,Table 16,18,LLaMA-3.1 8B,SRR,3,,,32,"MXINT, effective 3.25 bits before LR, r=32, QERA-exact",PTQ perplexity,,perplexity,false,11.24,PPL,,Benchmark unspecified in C.4.
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE MNLI,accuracy,true,86.81,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE QNLI,accuracy,true,92.40,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE RTE,accuracy,true,59.12,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE SST-2,accuracy,true,93.35,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE MRPC,accuracy,true,87.58,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE CoLA,Matthews correlation,true,45.41,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE QQP,accuracy,true,89.91,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE STSB,Pearson correlation,true,86.74,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE STSB,Spearman correlation,true,87.01,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0",fine-tuning,GLUE Avg.,GLUE average,true,80.18,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE MNLI,accuracy,true,86.26,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE QNLI,accuracy,true,92.65,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE RTE,accuracy,true,63.31,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE SST-2,accuracy,true,93.00,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE MRPC,accuracy,true,87.78,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE CoLA,Matthews correlation,true,53.21,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE QQP,accuracy,true,88.88,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE STSB,Pearson correlation,true,88.61,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE STSB,Spearman correlation,true,88.46,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=1",fine-tuning,GLUE Avg.,GLUE average,true,81.70,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE MNLI,accuracy,true,87.12,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE QNLI,accuracy,true,92.52,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE RTE,accuracy,true,67.54,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE SST-2,accuracy,true,94.22,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE MRPC,accuracy,true,88.85,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE CoLA,Matthews correlation,true,59.65,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE QQP,accuracy,true,90.48,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE STSB,Pearson correlation,true,89.87,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE STSB,Spearman correlation,true,89.88,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.5",fine-tuning,GLUE Avg.,GLUE average,true,83.78,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MNLI,accuracy,true,87.15,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QNLI,accuracy,true,92.67,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE RTE,accuracy,true,72.68,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE SST-2,accuracy,true,94.27,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE MRPC,accuracy,true,89.71,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE CoLA,Matthews correlation,true,60.07,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE QQP,accuracy,true,90.49,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Pearson correlation,true,90.00,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Spearman correlation,true,89.82,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,84.62,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE MNLI,accuracy,true,87.18,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE QNLI,accuracy,true,92.66,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE RTE,accuracy,true,70.95,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE SST-2,accuracy,true,94.38,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE MRPC,accuracy,true,89.66,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE CoLA,Matthews correlation,true,60.05,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE QQP,accuracy,true,90.52,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Pearson correlation,true,89.96,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Spearman correlation,true,89.97,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,84.42,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE MNLI,accuracy,true,82.93,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE QNLI,accuracy,true,86.26,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE RTE,accuracy,true,53.59,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE SST-2,accuracy,true,89.72,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE MRPC,accuracy,true,70.26,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE CoLA,Matthews correlation,true,17.90,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE QQP,accuracy,true,87.26,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE STSB,Pearson correlation,true,81.56,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE STSB,Spearman correlation,true,80.22,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0",fine-tuning,GLUE Avg.,GLUE average,true,71.10,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE MNLI,accuracy,true,82.51,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE QNLI,accuracy,true,87.74,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE RTE,accuracy,true,55.13,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE SST-2,accuracy,true,90.46,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE MRPC,accuracy,true,72.55,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE CoLA,Matthews correlation,true,25.59,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE QQP,accuracy,true,87.93,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE STSB,Pearson correlation,true,84.68,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE STSB,Spearman correlation,true,85.60,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=1",fine-tuning,GLUE Avg.,GLUE average,true,73.38,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE MNLI,accuracy,true,83.45,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE QNLI,accuracy,true,89.68,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE RTE,accuracy,true,57.22,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE SST-2,accuracy,true,91.63,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE MRPC,accuracy,true,86.03,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE CoLA,Matthews correlation,true,36.16,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE QQP,accuracy,true,89.90,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE STSB,Pearson correlation,true,86.70,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE STSB,Spearman correlation,true,86.36,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.5",fine-tuning,GLUE Avg.,GLUE average,true,77.58,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE MNLI,accuracy,true,84.63,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE QNLI,accuracy,true,89.82,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE RTE,accuracy,true,58.84,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE SST-2,accuracy,true,92.09,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE MRPC,accuracy,true,86.27,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE CoLA,Matthews correlation,true,39.48,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE QQP,accuracy,true,90.02,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Pearson correlation,true,86.46,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE STSB,Spearman correlation,true,86.06,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, gamma=0.1",fine-tuning,GLUE Avg.,GLUE average,true,78.43,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE MNLI,accuracy,true,85.24,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE QNLI,accuracy,true,90.43,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE RTE,accuracy,true,58.04,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE SST-2,accuracy,true,92.43,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE MRPC,accuracy,true,87.01,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE CoLA,Matthews correlation,true,40.71,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE QQP,accuracy,true,90.07,%,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Pearson correlation,true,87.23,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Spearman correlation,true,86.97,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 17,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,78.88,points,,"Caption says zero-shot, see Sec. 5.2 and App. D."
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE MNLI,accuracy,true,87.09,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE QNLI,accuracy,true,92.41,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE RTE,accuracy,true,68.87,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE SST-2,accuracy,true,94.15,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE MRPC,accuracy,true,88.76,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE CoLA,Matthews correlation,true,60.03,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE QQP,accuracy,true,90.45,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE STSB,Pearson correlation,true,89.39,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE STSB,Spearman correlation,true,89.17,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=0",fine-tuning,GLUE Avg.,GLUE average,true,83.88,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE MNLI,accuracy,true,87.18,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE QNLI,accuracy,true,92.66,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE RTE,accuracy,true,70.95,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE SST-2,accuracy,true,94.38,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE MRPC,accuracy,true,89.66,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE CoLA,Matthews correlation,true,60.05,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE QQP,accuracy,true,90.52,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Pearson correlation,true,89.96,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Spearman correlation,true,89.97,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,84.42,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE MNLI,accuracy,true,87.13,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE QNLI,accuracy,true,92.37,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE RTE,accuracy,true,69.31,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE SST-2,accuracy,true,93.92,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE MRPC,accuracy,true,89.22,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE CoLA,Matthews correlation,true,61.15,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE QQP,accuracy,true,90.48,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE STSB,Pearson correlation,true,89.50,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE STSB,Spearman correlation,true,89.39,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs, SGP alpha=10",fine-tuning,GLUE Avg.,GLUE average,true,84.13,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE MNLI,accuracy,true,84.80,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE QNLI,accuracy,true,90.55,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE RTE,accuracy,true,57.76,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE SST-2,accuracy,true,92.20,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE MRPC,accuracy,true,85.54,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE CoLA,Matthews correlation,true,39.77,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE QQP,accuracy,true,90.01,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE STSB,Pearson correlation,true,87.31,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE STSB,Spearman correlation,true,87.12,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=0",fine-tuning,GLUE Avg.,GLUE average,true,78.48,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE MNLI,accuracy,true,85.24,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE QNLI,accuracy,true,90.43,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE RTE,accuracy,true,58.04,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE SST-2,accuracy,true,92.43,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE MRPC,accuracy,true,87.01,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE CoLA,Matthews correlation,true,40.71,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE QQP,accuracy,true,90.07,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Pearson correlation,true,87.23,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE STSB,Spearman correlation,true,86.97,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=5",fine-tuning,GLUE Avg.,GLUE average,true,78.88,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE MNLI,accuracy,true,84.30,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE QNLI,accuracy,true,90.12,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE RTE,accuracy,true,57.40,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE SST-2,accuracy,true,92.32,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE MRPC,accuracy,true,86.03,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE CoLA,Matthews correlation,true,40.13,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE QQP,accuracy,true,90.22,%,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE STSB,Pearson correlation,true,87.26,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE STSB,Spearman correlation,true,87.16,points,,
+2602.02001,v2,Table 18,19,RoBERTa-base,SRR,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs, SGP alpha=10",fine-tuning,GLUE Avg.,GLUE average,true,78.46,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,87.07,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,92.20,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,64.98,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,94.15,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,87.99,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,58.55,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.45,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,89.86,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,89.68,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,83.15,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,86.82,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,92.17,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,62.09,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,93.92,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,87.25,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,55.75,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,90.34,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,88.90,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,88.89,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,4,,,32,"MXINT, effective 4.25 bits before LR, r=8, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,82.15,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,82.41,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,86.08,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.39,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,90.94,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,74.75,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,18.72,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.46,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,84.12,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,82.50,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,72.51,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MNLI,accuracy,true,82.55,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QNLI,accuracy,true,85.36,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE RTE,accuracy,true,54.51,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE SST-2,accuracy,true,88.82,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE MRPC,accuracy,true,74.26,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE CoLA,Matthews correlation,true,12.45,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE QQP,accuracy,true,89.35,%,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Pearson correlation,true,83.37,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE STSB,Spearman correlation,true,83.58,points,,
+2602.02001,v2,Table 19,19,RoBERTa-base,QERA + SGP,2,,,32,"MXINT, effective 2.25 bits before LR, r=64, 5 epochs",fine-tuning,GLUE Avg.,GLUE average,true,71.35,points,,
+2602.02001,v2,Table 20,20,LLaMA-2 7B,MXINT,3,,,32,,assumption check,,CV of eta_Q,false,0.2112,ratio,,
+2602.02001,v2,Table 20,20,LLaMA-2 7B,MXINT,3,,,32,,assumption check,,MRE of tail ratio,false,0.0446,ratio,,
+2602.02001,v2,Table 20,20,LLaMA-2 7B,MXINT,4,,,32,,assumption check,,CV of eta_Q,false,0.1249,ratio,,
+2602.02001,v2,Table 20,20,LLaMA-2 7B,MXINT,4,,,32,,assumption check,,MRE of tail ratio,false,0.0231,ratio,,
+2602.02001,v2,Table 21,20,LLaMA-2 7B,MXINT,,,,32,,assumption check,,CV of eta_Q,false,0.2112,ratio,,
+2602.02001,v2,Table 21,20,LLaMA-2 7B,MXINT,,,,32,,assumption check,,MRE of tail ratio,false,0.0446,ratio,,
+2602.02001,v2,Table 21,20,LLaMA-2 7B,GPTQ,,,,,,assumption check,,CV of eta_Q,false,0.1765,ratio,,
+2602.02001,v2,Table 21,20,LLaMA-2 7B,GPTQ,,,,,,assumption check,,MRE of tail ratio,false,0.1053,ratio,,

@@ -1,0 +1,221 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2504.02658,v2,Table 1,2,Mixtral-8×7B,RTN,4,,,64,INT4 per §1,quantization time,,Quant-time,false,321,s,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,FP16,16,,,,RTN row,perplexity,Wikitext2,PPL,false,3.42,,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,RTN,4,,,64,RTN row,perplexity,Wikitext2,PPL,false,3.63,,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,RTN,3,,,64,RTN row,perplexity,Wikitext2,PPL,false,4.81,,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,GPTQ,4,,,64,INT4 per §1,quantization time,,Quant-time,false,5315,s,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,FP16,16,,,,GPTQ row,perplexity,Wikitext2,PPL,false,3.42,,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,GPTQ,4,,,64,GPTQ row,perplexity,Wikitext2,PPL,false,3.63,,,
+2504.02658,v2,Table 1,2,Mixtral-8×7B,GPTQ,3,,,64,GPTQ row,perplexity,Wikitext2,PPL,false,4.61,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,RTN,4,,,64,INT4 per §1,quantization time,,Quant-time,false,91,s,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,FP16,16,,,,RTN row,perplexity,Wikitext2,PPL,false,5.83,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,RTN,4,,,64,RTN row,perplexity,Wikitext2,PPL,false,6.04,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,RTN,3,,,64,RTN row,perplexity,Wikitext2,PPL,false,7.32,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,GPTQ,4,,,64,INT4 per §1,quantization time,,Quant-time,false,3355,s,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,FP16,16,,,,GPTQ row,perplexity,Wikitext2,PPL,false,5.83,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,GPTQ,4,,,64,GPTQ row,perplexity,Wikitext2,PPL,false,6.02,,,
+2504.02658,v2,Table 1,2,DeepSeek-MoE,GPTQ,3,,,64,GPTQ row,perplexity,Wikitext2,PPL,false,7.08,,,
+2504.02658,v2,Table 2,4,Mixtral-8×7B,,,,,,A(D),weight statistics,,Kurtosis,,1.57,,,Definition conflicts with negative values
+2504.02658,v2,Table 2,4,Mixtral-8×7B,,,,,,A(D); tau=0.5,weight statistics,,average residual rank,,514,,,Caption counts singular values smaller than threshold
+2504.02658,v2,Table 2,4,Mixtral-8×7B,,,,,,E(S),weight statistics,,Kurtosis,,-0.53,,,Definition conflicts with negative values
+2504.02658,v2,Table 2,4,Mixtral-8×7B,,,,,,E(S); tau=0.5,weight statistics,,average residual rank,,1730,,,Caption counts singular values smaller than threshold
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,A(D),weight statistics,,Kurtosis,,0.016,,,Definition conflicts with negative values
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,A(D); tau=0.5,weight statistics,,average residual rank,,438,,,Caption counts singular values smaller than threshold
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,SE(D),weight statistics,,Kurtosis,,0.32,,,Definition conflicts with negative values
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,SE(D); tau=0.5,weight statistics,,average residual rank,,286,,,Caption counts singular values smaller than threshold
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,E(S),weight statistics,,Kurtosis,,-0.89,,,Definition conflicts with negative values
+2504.02658,v2,Table 2,4,DeepSeek-MoE,,,,,,E(S); tau=0.5,weight statistics,,average residual rank,,602,,,Caption counts singular values smaller than threshold
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,memory,,model memory,false,20.5,GB,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,perplexity,Wikitext2,PPL,false,4.8133,,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,78.40,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,zero-shot,Lambada,accuracy,true,71.18,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,zero-shot,PIQA,accuracy,true,79.10,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,zero-shot,Avg,mean accuracy,true,76.23,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,5-shot,MMLU,accuracy,true,59.36,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,RTN,3,16,,64,,5-shot,TriQA,exact match,true,69.41,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,memory,,model memory,false,18.4,GB,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,perplexity,Wikitext2,PPL,false,4.7304,,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,77.70,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,zero-shot,Lambada,accuracy,true,74.36,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,zero-shot,PIQA,accuracy,true,79.54,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,zero-shot,Avg,mean accuracy,true,77.20,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,5-shot,MMLU,accuracy,true,63.61,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,GPTQ,3,16,,64,,5-shot,TriQA,exact match,true,68.53,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,memory,,model memory,false,20.5,GB,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,perplexity,Wikitext2,PPL,false,4.6119,,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,77.88,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,zero-shot,Lambada,accuracy,true,69.74,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,zero-shot,PIQA,accuracy,true,79.16,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,zero-shot,Avg,mean accuracy,true,75.59,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,5-shot,MMLU,accuracy,true,60.93,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,HQQ,3,16,,64,,5-shot,TriQA,exact match,true,70.66,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,memory,,model memory,false,20.8,GB,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,perplexity,Wikitext2,PPL,false,4.0335,,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,zero-shot,HellaSwag,normalized accuracy,true,82.23,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,zero-shot,Lambada,accuracy,true,75.12,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,zero-shot,PIQA,accuracy,true,81.33,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,zero-shot,Avg,mean accuracy,true,79.56,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,5-shot,MMLU,accuracy,true,67.07,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s1,3,16,,64,Dense-512 + Kurtosis-16,5-shot,TriQA,exact match,true,75.82,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,memory,,model memory,false,21.0,GB,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,perplexity,Wikitext2,PPL,false,3.9076,,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,zero-shot,HellaSwag,normalized accuracy,true,81.60,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,zero-shot,Lambada,accuracy,true,75.72,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,zero-shot,PIQA,accuracy,true,81.12,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,zero-shot,Avg,mean accuracy,true,79.48,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,5-shot,MMLU,accuracy,true,67.69,%,,
+2504.02658,v2,Table 3,9,Mixtral-8×7B,MiLo-s2,3,16,,64,Dense-1024 + Kurtosis-32,5-shot,TriQA,exact match,true,76.42,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,memory,,model memory,false,7.67,GB,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,perplexity,Wikitext2,PPL,false,7.3295,,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,69.81,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,zero-shot,Lambada,accuracy,true,65.09,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,zero-shot,PIQA,accuracy,true,78.29,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,zero-shot,Avg,mean accuracy,true,71.06,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,5-shot,MMLU,accuracy,true,35.03,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,RTN,3,16,,64,,5-shot,TriQA,exact match,true,50.00,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,memory,,model memory,false,6.97,GB,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,perplexity,Wikitext2,PPL,false,6.8234,,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,73.80,%,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,zero-shot,Lambada,accuracy,true,68.62,%,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,zero-shot,PIQA,accuracy,true,77.91,%,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,zero-shot,Avg,mean accuracy,true,73.44,%,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,GPTQ,3,16,,64,,5-shot,TriQA,exact match,true,54.61,%,,MMLU missing (>24 hrs)
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,memory,,model memory,false,7.67,GB,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,perplexity,Wikitext2,PPL,false,7.0821,,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,zero-shot,HellaSwag,normalized accuracy,true,71.38,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,zero-shot,Lambada,accuracy,true,66.67,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,zero-shot,PIQA,accuracy,true,77.25,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,zero-shot,Avg,mean accuracy,true,71.77,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,5-shot,MMLU,accuracy,true,35.63,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,HQQ,3,16,,64,,5-shot,TriQA,exact match,true,54.24,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,memory,,model memory,false,7.98,GB,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,perplexity,Wikitext2,PPL,false,6.4226,,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,zero-shot,HellaSwag,normalized accuracy,true,74.60,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,zero-shot,Lambada,accuracy,true,71.47,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,zero-shot,PIQA,accuracy,true,78.94,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,zero-shot,Avg,mean accuracy,true,75.00,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,5-shot,MMLU,accuracy,true,41.92,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s1,3,16,,64,Dense-800,5-shot,TriQA,exact match,true,59.35,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,memory,,model memory,false,8.33,GB,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,perplexity,Wikitext2,PPL,false,6.2605,,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,zero-shot,HellaSwag,normalized accuracy,true,75.15,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,zero-shot,Lambada,accuracy,true,72.17,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,zero-shot,PIQA,accuracy,true,79.00,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,zero-shot,Avg,mean accuracy,true,75.44,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,5-shot,MMLU,accuracy,true,41.97,%,,
+2504.02658,v2,Table 3,9,DeepSeek-MoE,MiLo-s2,3,16,,64,Dense-1024+Frequency-32,5-shot,TriQA,exact match,true,59.98,%,,
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.5262,,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,61.58,%,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1683,,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,65.75,%,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.5986,,,HQQ baseline PPL 4.6119 (footnote). Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,59.87,%,,HQQ baseline PPL 4.6119 (footnote). Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.9243,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,37.76,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4743,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,40.22,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.9770,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,35.93,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1645,,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,66.67,%,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1044,,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,67.98,%,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1698,,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,66.47,%,,HQQ baseline PPL 4.6119 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4633,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,40.45,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.3030,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,41.07,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4570,,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 4,9,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,38.22,%,,HQQ baseline PPL 7.0821 (footnote). 
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 16; INT8 compensator,memory,,compensator memory,false,296,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 16; INT8 compensator,perplexity,Wikitext2,PPL,false,4.5014,,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 16; INT3 compensator,memory,,compensator memory,false,106,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 16; INT3 compensator,perplexity,Wikitext2,PPL,false,4.5084,,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 32; INT8 compensator,memory,,compensator memory,false,525,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 32; INT8 compensator,perplexity,Wikitext2,PPL,false,4.4682,,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 32; INT3 compensator,memory,,compensator memory,false,212,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 32; INT3 compensator,perplexity,Wikitext2,PPL,false,4.4786,,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 64; INT8 compensator,memory,,compensator memory,false,983,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 64; INT8 compensator,perplexity,Wikitext2,PPL,false,4.4054,,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 64; INT3 compensator,memory,,compensator memory,false,424,MB,,
+2504.02658,v2,Table 6,10,Mixtral-8×7B,MiLo,3,16,,64,rank 64; INT3 compensator,perplexity,Wikitext2,PPL,false,4.4174,,,
+2504.02658,v2,Table 7,11,Mixtral-8×7B,GPTQ3bit Backend,3,16,,,batch 1; A100 40GB; asymmetric per-channel,latency,end-to-end,first token latency,false,0.102,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MARLIN Backend,4,16,,,batch 1; A100 40GB; symmetric per-channel,latency,end-to-end,first token latency,false,0.123,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MARLIN Backend,4,16,,,batch 16; A100 40GB; symmetric per-channel,latency,end-to-end,first token latency,false,0.141,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MARLIN Backend,4,16,,,batch 32; A100 40GB; symmetric per-channel,latency,end-to-end,first token latency,false,0.145,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MiLo Backend,3,16,,64,batch 1; A100 40GB; asymmetric,latency,end-to-end,first token latency,false,0.102,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MiLo Backend,3,16,,64,batch 16; A100 40GB; asymmetric,latency,end-to-end,first token latency,false,0.112,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 7,11,Mixtral-8×7B,MiLo Backend,3,16,,64,batch 32; A100 40GB; asymmetric,latency,end-to-end,first token latency,false,0.113,,,Unit absent from Table 7. Artifact scripts print seconds. PyTorch OOM all batches; GPTQ3bit unsupported above 1.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.5262,,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,79.63,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,74.01,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,80.63,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,61.58,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Uniform-28; 1 iteration (§4.2),5-shot,TriQA,exact match,true,72.15,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1683,,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,81.00,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,72.34,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,80.84,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,65.75,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,TriQA,exact match,true,74.71,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.5968,,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,78.45,%,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,71.66,%,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,80.03,%,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,59.87,%,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,model strategy; 200MB; Sparse-32; 1 iteration (§4.2),5-shot,TriQA,exact match,true,70.89,%,,Sparse-32 PPL differs in Tables 4 and 8.
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.9243,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,72.19,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,70.77,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.56,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,37.76,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Uniform-22; 1 iteration (§4.2),5-shot,TriQA,exact match,true,55.83,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4743,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,74.08,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,73.60,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.40,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,40.22,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Dense-512; 1 iteration (§4.2),5-shot,TriQA,exact match,true,58.35,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.9770,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,71.51,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,66.56,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.12,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,35.93,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,model strategy; 200MB; Sparse-24; 1 iteration (§4.2),5-shot,TriQA,exact match,true,54.55,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1645,,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,81.13,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,72.07,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,81.17,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,66.67,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-32; 1 iteration (§4.2),5-shot,TriQA,exact match,true,73.95,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1044,,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,81.71,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,74.50,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,81.22,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,67.98,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-32; 1 iteration (§4.2),5-shot,TriQA,exact match,true,76.21,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,4.1698,,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,80.95,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,77.21,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,80.84,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,66.47,%,,
+2504.02658,v2,Table 8,15,Mixtral-8×7B,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-32; 1 iteration (§4.2),5-shot,TriQA,exact match,true,75.28,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4633,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,73.90,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,72.92,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.56,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,40.45,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Uniform-16; 1 iteration (§4.2),5-shot,TriQA,exact match,true,58.41,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.3030,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,74.36,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,72.09,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.29,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,41.07,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Kurtosis-16; 1 iteration (§4.2),5-shot,TriQA,exact match,true,60.14,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),perplexity,Wikitext2,PPL,false,6.4570,,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),zero-shot,HellaSwag,normalized accuracy,true,73.61,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),zero-shot,Lambada,accuracy,true,69.55,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),zero-shot,PIQA,accuracy,true,78.89,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),5-shot,MMLU,accuracy,true,38.22,%,,
+2504.02658,v2,Table 8,15,DeepSeek-MoE,MiLo,3,16,,64,sparse strategy; dense rank 512; Frequency-16; 1 iteration (§4.2),5-shot,TriQA,exact match,true,58.84,%,,

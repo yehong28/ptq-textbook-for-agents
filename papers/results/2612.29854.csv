@@ -1,0 +1,875 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Hit@K,true,99.99,%,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Minimum per expert,,213,tokens,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Median per expert,,474,tokens,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 24,routing,Router verification after RMSNorm,Hit@K,true,99.98,%,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 24,routing,Router verification after RMSNorm,Minimum per expert,,166,tokens,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 24,routing,Router verification after RMSNorm,Median per expert,,946,tokens,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 47,routing,Router verification after RMSNorm,Hit@K,true,99.69,%,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 47,routing,Router verification after RMSNorm,Minimum per expert,,171,tokens,,
+2612.29854,v1,Table 1,5,Qwen3-30B-A3B,FEED,,,,,layer 47,routing,Router verification after RMSNorm,Median per expert,,942,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Hit@K,true,100,%,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Minimum per expert,,142,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 0,routing,Router verification after RMSNorm,Median per expert,,474,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 12,routing,Router verification after RMSNorm,Hit@K,true,81.49,%,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 12,routing,Router verification after RMSNorm,Minimum per expert,,76,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 12,routing,Router verification after RMSNorm,Median per expert,,252,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 27,routing,Router verification after RMSNorm,Hit@K,true,100,%,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 27,routing,Router verification after RMSNorm,Minimum per expert,,161,tokens,,
+2612.29854,v1,Table 1,5,Qwen2-57B-A14B,FEED,,,,,layer 27,routing,Router verification after RMSNorm,Median per expert,,502,tokens,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,8.70,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,FP,,,,,,perplexity,C4 validation,perplexity,false,12.31,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.21,%,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,6.08,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,FP,,,,,,perplexity,C4 validation,perplexity,false,8.83,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,69.70,%,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,3.84,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,C4 validation,perplexity,false,6.97,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,74.77,%,,
+2612.29854,v1,Table 2,6,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,57.08,%,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,7 × 10⁴,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,RTN,3,,,,,perplexity,C4 validation,perplexity,false,1 × 10⁵,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,30.61,%,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,34.36,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,RTN,3,,,,,perplexity,C4 validation,perplexity,false,42.11,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,45.93,%,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,4 × 10⁴,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,RTN,3,,,,,perplexity,C4 validation,perplexity,false,5 × 10⁴,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,30.78,%,,
+2612.29854,v1,Table 2,6,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,44.81,%,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,21.96,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,27.17,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.03,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.66,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.82,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,63.86,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.63,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,10.89,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,61.02,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,25.37,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,49.12,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,15.69,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,22.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.98,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,8.30,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.81,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,58.91,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.88,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",perplexity,WikiText-2 test,perplexity,false,20.21,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",perplexity,C4 validation,perplexity,false,25.08,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",zero-shot reasoning,8-task average,average accuracy,true,52.94,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",perplexity,WikiText-2 test,perplexity,false,10.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",perplexity,C4 validation,perplexity,false,14.82,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",zero-shot reasoning,8-task average,average accuracy,true,61.84,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",perplexity,WikiText-2 test,perplexity,false,10.08,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",perplexity,C4 validation,perplexity,false,13.35,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",zero-shot reasoning,8-task average,average accuracy,true,68.07,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",zero-shot reasoning,8-task average,average accuracy,true,52.81,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.70,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,30.79,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,47.94,%,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.55,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.06,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.05,%,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.28,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,10.69,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,62.60,%,,
+2612.29854,v1,Table 2,6,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.51,%,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",perplexity,WikiText-2 test,perplexity,false,17.72,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",perplexity,C4 validation,perplexity,false,27.04,PPL,,
+2612.29854,v1,Table 2,6,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=64",zero-shot reasoning,8-task average,average accuracy,true,53.98,%,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",perplexity,WikiText-2 test,perplexity,false,7.58,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",perplexity,C4 validation,perplexity,false,12.29,PPL,,
+2612.29854,v1,Table 2,6,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=1024",zero-shot reasoning,8-task average,average accuracy,true,66.01,%,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",perplexity,WikiText-2 test,perplexity,false,4.95,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",perplexity,C4 validation,perplexity,false,8.63,PPL,,
+2612.29854,v1,Table 2,6,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",zero-shot reasoning,8-task average,average accuracy,true,68.93,%,,
+2612.29854,v1,Table 2,6,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup, τ=∞",zero-shot reasoning,8-task average,average accuracy,true,53.17,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,FP,,,,,,5-shot reasoning,MMLU,accuracy,true,77.92,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,FP,,,,,,5-shot reasoning,GSM8K,accuracy,true,27.98,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,FP,,,,,,5-shot reasoning,MMLU,accuracy,true,73.86,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,FP,,,,,,5-shot reasoning,GSM8K,accuracy,true,26.08,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,FP,,,,,,5-shot reasoning,MMLU,accuracy,true,68.06,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,FP,,,,,,5-shot reasoning,GSM8K,accuracy,true,30.40,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,FP,,,,,,5-shot reasoning,MMLU,accuracy,true,56.36,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,FP,,,,,,5-shot reasoning,GSM8K,accuracy,true,23.73,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,RTN,3,,,,,5-shot reasoning,MMLU,accuracy,true,25.13,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,RTN,3,,,,,5-shot reasoning,GSM8K,accuracy,true,0.08,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,RTN,3,,,,,5-shot reasoning,MMLU,accuracy,true,31.48,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,RTN,3,,,,,5-shot reasoning,GSM8K,accuracy,true,1.82,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,RTN,3,,,,,5-shot reasoning,MMLU,accuracy,true,25.99,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,RTN,3,,,,,5-shot reasoning,GSM8K,accuracy,true,1.74,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,RTN,3,,,,,5-shot reasoning,MMLU,accuracy,true,34.32,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,RTN,3,,,,,5-shot reasoning,GSM8K,accuracy,true,3.34,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,43.24,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,2.64,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,63.29,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,21.68,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,49.39,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,2.12,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,48.09,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,16.60,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,44.08,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,1.14,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,61.02,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,16.00,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,47.02,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,3.49,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,42.26,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,9.63,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,41.28,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,10.84,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,39.77,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,1.67,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,49.38,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,3.49,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,48.19,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,17.82,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,46.73,%,,
+2612.29854,v1,Table 3,6,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,3.94,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,64.01,%,,
+2612.29854,v1,Table 3,6,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,22.29,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,56.20,%,,
+2612.29854,v1,Table 3,6,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,13.04,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,MMLU,accuracy,true,48.79,%,,
+2612.29854,v1,Table 3,6,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",5-shot reasoning,GSM8K,accuracy,true,10.16,%,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,8.70,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,FP,,,,,,perplexity,C4 validation,perplexity,false,12.31,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.21,%,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,6.08,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,FP,,,,,,perplexity,C4 validation,perplexity,false,8.83,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,69.70,%,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,3.84,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,C4 validation,perplexity,false,6.97,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,74.77,%,,
+2612.29854,v1,Table 4,7,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,57.08,%,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,10.44,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,RTN,4,,,,,perplexity,C4 validation,perplexity,false,14.22,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,64.47,%,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,7.94,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,RTN,4,,,,,perplexity,C4 validation,perplexity,false,11.37,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,65.79,%,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,5.00,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,RTN,4,,,,,perplexity,C4 validation,perplexity,false,8.15,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.62,%,,
+2612.29854,v1,Table 4,7,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,52.97,%,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.07,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.87,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.82,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.99,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.08,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.88,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.10,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,70.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.85,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.05,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.68,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.57,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.85,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.28,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.35,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,5.26,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.66,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.99,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.05,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.99,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.60,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.83,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.77,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.41,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,5.30,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.75,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.07,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,54.85,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.26,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.17,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,67.59,%,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.51,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.83,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.81,%,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.63,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,7.86,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,70.84,%,,
+2612.29854,v1,Table 4,7,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.41,%,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.27,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.13,PPL,,
+2612.29854,v1,Table 4,7,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.01,%,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.45,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.73,PPL,,
+2612.29854,v1,Table 4,7,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.33,%,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.17,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,7.31,PPL,,
+2612.29854,v1,Table 4,7,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,73.50,%,,
+2612.29854,v1,Table 4,7,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.73,%,,
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.70,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,30.79,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,47.94,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.55,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.06,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ,3,,,,"τ=0, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.05,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,17.32,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,27.69,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.63,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.52,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.31,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=16, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.99,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,23.27,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,35.57,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,50.19,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.50,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.33,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=32, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.24,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,17.72,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,27.04,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.98,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.48,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.41,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=64, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.21,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,17.91,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,28.04,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.45,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.43,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.26,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=128, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.53,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,18.92,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,30.85,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.15,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.42,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.18,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=256, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.01,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,16.42,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,25.32,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.56,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.38,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.08,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=512, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.68,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,18.15,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,28.10,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.58,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.58,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.29,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=1024, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.01,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,18.14,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,26.45,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.07,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.56,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.29,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=2048, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.75,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,19.42,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,28.90,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.29,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.47,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.25,PPL,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 5,7,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"τ=∞, WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.94,%,,W3 per main setup and matching Table 2 controls. Caption omits bit width.
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,GPTQ,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,27.02,PPL,,
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,GPTQ,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,30.72,PPL,,
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,GPTQ,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,50.17,%,,
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,FEED,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,21.24,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,FEED,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,26.05,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Qwen3-30B-A3B,FEED,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,52.23,%,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,GPTQ,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,8.58,PPL,,
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,GPTQ,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,11.96,PPL,,
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,GPTQ,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,66.24,%,,
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,FEED,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,8.42,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,FEED,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,11.37,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Qwen2-57B-A14B,FEED,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,66.47,%,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,GPTQ,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,7.78,PPL,,
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,GPTQ,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,10.30,PPL,,
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,GPTQ,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,62.46,%,,
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,FEED,3,,,,C4 calibration,perplexity,WikiText-2 test,perplexity,false,5.57,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,FEED,3,,,,C4 calibration,perplexity,C4 validation,perplexity,false,8.34,PPL,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,Mixtral-8×7B-v0.1,FEED,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,68.68,%,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 6,7,GPT-OSS-20B,GPTQ,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,52.97,%,,
+2612.29854,v1,Table 6,7,GPT-OSS-20B,FEED,3,,,,C4 calibration,zero-shot reasoning,8-task average,average accuracy,true,54.20,%,,Printed as FEED in the GPTQ comparison.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,8.70,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,perplexity,C4 validation,perplexity,false,12.31,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.21,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,80.25,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,77.70,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,79.00,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,56.31,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,70.32,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,45.20,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,88.65,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,64.28,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,7.01 × 10⁴,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,perplexity,C4 validation,perplexity,false,1.14 × 10⁵,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,30.61,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,PIQA,accuracy,true,52.88,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,HellaSwag,accuracy,true,27.35,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,ARC-easy,accuracy,true,25.97,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,25.34,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,WinoGrande,accuracy,true,48.30,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,25.80,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,BoolQ,accuracy,true,39.17,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,RTN,3,,,,,zero-shot reasoning,Lambada,accuracy,true,0.00,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,21.96,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,27.17,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,69.35,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,56.24,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,60.01,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,40.96,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,54.54,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,34.20,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,76.77,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,32.24,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,25.37,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,49.12,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,68.61,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,53.82,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,55.22,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,34.04,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,52.88,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,31.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,64.86,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,31.89,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.21,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,25.08,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.94,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,69.53,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.69,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,56.78,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,35.67,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,57.38,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,33.40,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,79.91,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,33.13,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,20.70,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,30.79,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,47.94,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,59.63,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,53.56,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,43.01,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,29.27,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,55.96,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,34.40,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,75.17,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,32.55,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,17.72,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,27.04,PPL,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.98,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,69.04,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,56.61,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,61.70,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,39.68,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,58.25,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,34.80,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,77.52,%,,
+2612.29854,v1,Table 7,11,Qwen3-30B-A3B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,34.26,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,6.08,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,perplexity,C4 validation,perplexity,false,8.83,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,69.70,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,80.74,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,81.20,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,70.37,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,49.91,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,74.27,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,44.20,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,85.60,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,71.28,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,34.36,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,perplexity,C4 validation,perplexity,false,42.11,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,45.93,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,PIQA,accuracy,true,70.62,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,HellaSwag,accuracy,true,56.87,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,ARC-easy,accuracy,true,55.81,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,36.18,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,WinoGrande,accuracy,true,56.35,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,33.80,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,BoolQ,accuracy,true,44.46,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,RTN,3,,,,,zero-shot reasoning,Lambada,accuracy,true,13.32,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.66,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.82,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,63.86,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,78.51,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,70.69,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,71.25,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,47.18,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,70.24,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,41.60,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,81.25,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,50.19,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,15.69,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,22.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.98,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,71.82,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,59.84,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,59.18,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,36.52,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,60.62,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,35.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,64.68,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,27.61,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,14.82,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,61.84,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.04,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,69.21,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,65.36,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,43.69,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,71.35,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,39.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,80.28,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,48.22,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.55,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.06,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,65.05,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,78.78,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,72.22,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,68.90,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,46.50,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,70.72,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,41.00,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,81.87,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,60.41,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.58,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,12.29,PPL,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.01,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,78.45,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,72.55,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,67.21,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,44.03,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,71.90,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,41.60,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,84.65,%,,
+2612.29854,v1,Table 7,11,Qwen2-57B-A14B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,67.68,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,3.84,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,C4 validation,perplexity,false,6.97,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,74.77,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,83.08,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,84.26,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,82.70,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,59.73,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,77.11,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,49.60,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,85.96,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,75.71,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,perplexity,WikiText-2 test,perplexity,false,4.49 × 10⁴,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,perplexity,C4 validation,perplexity,false,4.49 × 10⁴,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,30.78,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,PIQA,accuracy,true,49.78,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,HellaSwag,accuracy,true,25.91,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,ARC-easy,accuracy,true,26.35,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,27.65,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,WinoGrande,accuracy,true,48.22,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,26.40,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,BoolQ,accuracy,true,41.90,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,RTN,3,,,,,zero-shot reasoning,Lambada,accuracy,true,0.00,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.63,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,10.89,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,61.02,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.20,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,70.18,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,71.13,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,44.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,60.06,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,37.00,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,74.68,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,53.12,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,8.30,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.81,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,58.91,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,74.59,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,67.26,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,70.29,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,44.54,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,57.14,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,34.40,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,75.29,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,47.78,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.08,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.35,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.07,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,78.73,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,72.27,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,76.85,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,49.83,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,72.45,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.80,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,83.39,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,67.22,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.28,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,10.69,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,62.60,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.26,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,71.91,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,70.20,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,44.88,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,64.64,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,40.80,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,76.06,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,55.03,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.95,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.63,PPL,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.93,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,79.87,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,73.17,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,75.67,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,51.28,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,74.03,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,44.60,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,82.60,%,,
+2612.29854,v1,Table 7,11,Mixtral-8×7B-v0.1,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,70.24,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,57.08,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,77.37,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,57.87,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,75.67,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,48.55,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,66.46,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,40.20,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,75.57,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,14.96,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,8-task average,average accuracy,true,44.81,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,PIQA,accuracy,true,70.29,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,HellaSwag,accuracy,true,48.32,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,ARC-easy,accuracy,true,62.63,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,35.07,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,WinoGrande,accuracy,true,56.75,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,32.60,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,BoolQ,accuracy,true,49.63,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,RTN,3,,,,,zero-shot reasoning,Lambada,accuracy,true,3.15,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,73.56,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,55.15,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,72.69,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,44.20,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,61.64,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,36.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,69.27,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,LLM-QAT,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,9.09,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,51.88,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,73.88,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,51.17,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,71.46,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,43.69,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,62.04,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,36.40,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,68.47,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,7.91,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.81,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,73.83,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,52.68,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,72.43,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,43.69,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,62.75,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,37.80,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,70.83,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,MoEQuant + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,8.50,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,52.51,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,73.39,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,54.30,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,69.36,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,42.83,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,62.04,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,36.80,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,68.72,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,12.64,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,53.17,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,74.59,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,54.75,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,70.24,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,42.92,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,62.04,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,37.00,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,71.47,%,,
+2612.29854,v1,Table 7,11,GPT-OSS-20B,GPTQ + FEED,3,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,12.34,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,8.70,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,perplexity,C4 validation,perplexity,false,12.31,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.21,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,80.25,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,77.70,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,79.00,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,56.31,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,70.32,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,45.20,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,88.65,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,64.28,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,10.44,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,perplexity,C4 validation,perplexity,false,14.22,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,64.47,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,PIQA,accuracy,true,77.48,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,HellaSwag,accuracy,true,73.54,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,ARC-easy,accuracy,true,70.29,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,44.54,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,WinoGrande,accuracy,true,67.17,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,40.80,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,BoolQ,accuracy,true,85.81,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,RTN,4,,,,,zero-shot reasoning,Lambada,accuracy,true,56.10,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.07,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.87,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.42,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,74.29,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,73.48,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,50.26,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,64.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,41.60,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,87.58,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,58.91,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,10.05,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.68,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.57,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.75,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,74.55,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,73.53,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,49.23,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,67.72,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,42.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,87.86,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,59.29,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.99,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.60,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.83,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.64,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,74.81,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,72.94,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,49.91,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,68.75,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.20,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,87.34,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,60.02,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.27,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.17,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,67.59,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,78.56,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,75.45,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,74.92,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,51.28,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,68.27,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.00,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,88.01,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,61.20,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,9.27,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,13.13,PPL,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.01,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,77.80,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,75.29,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,77.10,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,53.41,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,69.06,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.60,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,87.61,%,,
+2612.29854,v1,Table 8,12,Qwen3-30B-A3B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,60.18,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,6.08,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,perplexity,C4 validation,perplexity,false,8.83,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,69.70,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,80.74,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,81.20,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,70.37,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,49.91,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,74.27,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,44.20,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,85.60,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,71.28,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,7.94,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,perplexity,C4 validation,perplexity,false,11.37,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,65.79,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,PIQA,accuracy,true,78.51,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,HellaSwag,accuracy,true,74.21,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,ARC-easy,accuracy,true,70.37,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,47.10,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,WinoGrande,accuracy,true,71.19,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,41.80,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,BoolQ,accuracy,true,82.51,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,RTN,4,,,,,zero-shot reasoning,Lambada,accuracy,true,60.62,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.82,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.99,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.08,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,80.52,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,78.32,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,70.20,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,48.21,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,72.93,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,42.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,85.29,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,66.37,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.85,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.28,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.35,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,79.54,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,74.23,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,71.09,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,47.95,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,73.09,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,41.80,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,81.56,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,61.53,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,7.77,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,11.24,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,66.41,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,79.98,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,74.94,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,70.37,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,48.98,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,72.85,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,42.00,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,81.41,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,60.76,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.51,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.83,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.81,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,80.69,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,78.94,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,75.42,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,51.02,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,73.88,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.60,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,85.66,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,69.25,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,6.45,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,9.73,PPL,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.33,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,81.34,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,78.40,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,71.09,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,48.55,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,74.03,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.00,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,85.26,%,,
+2612.29854,v1,Table 8,12,Qwen2-57B-A14B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,72.94,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,WikiText-2 test,perplexity,false,3.84,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,perplexity,C4 validation,perplexity,false,6.97,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,74.77,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,83.08,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,84.26,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,82.70,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,59.73,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,77.11,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,49.60,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,85.96,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,75.71,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,perplexity,WikiText-2 test,perplexity,false,5.00,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,perplexity,C4 validation,perplexity,false,8.15,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,70.62,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,PIQA,accuracy,true,82.54,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,HellaSwag,accuracy,true,79.81,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,ARC-easy,accuracy,true,79.55,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,54.86,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,WinoGrande,accuracy,true,72.61,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,46.80,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,BoolQ,accuracy,true,78.69,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,RTN,4,,,,,zero-shot reasoning,Lambada,accuracy,true,70.07,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.88,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.10,PPL,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,70.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,81.56,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,77.05,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,79.04,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,55.12,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,71.98,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,43.40,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,80.34,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,71.81,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,5.26,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.66,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,68.99,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,81.50,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,76.86,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,77.19,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,54.27,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,68.19,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,44.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,79.39,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,69.90,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,5.30,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,8.75,PPL,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,69.07,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,81.94,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,76.34,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,77.19,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,54.61,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,70.24,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,42.80,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,79.60,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,69.87,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.63,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,7.86,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,70.84,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,81.39,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,77.24,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,80.18,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,55.80,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,72.45,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,45.20,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,83.76,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,70.72,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,WikiText-2 test,perplexity,false,4.17,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",perplexity,C4 validation,perplexity,false,7.31,PPL,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,73.50,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,82.86,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,81.47,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,81.19,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,57.34,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,76.09,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,47.40,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,85.69,%,,
+2612.29854,v1,Table 8,12,Mixtral-8×7B-v0.1,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,75.94,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,8-task average,average accuracy,true,57.08,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,PIQA,accuracy,true,77.37,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,HellaSwag,accuracy,true,57.87,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,ARC-easy,accuracy,true,75.67,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,48.55,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,WinoGrande,accuracy,true,66.46,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,40.20,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,BoolQ,accuracy,true,75.57,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,FP,,,,,,zero-shot reasoning,Lambada,accuracy,true,14.96,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,8-task average,average accuracy,true,52.97,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,PIQA,accuracy,true,75.14,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,HellaSwag,accuracy,true,55.03,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,ARC-easy,accuracy,true,72.05,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,ARC-challenge,accuracy,true,46.59,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,WinoGrande,accuracy,true,61.33,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,OpenBookQA,accuracy,true,36.60,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,BoolQ,accuracy,true,69.51,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,RTN,4,,,,,zero-shot reasoning,Lambada,accuracy,true,7.50,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.85,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,76.17,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,75.08,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,47.61,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,66.54,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,38.80,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,74.34,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,LLM-QAT,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,10.46,%,,Specific generation or training protocol unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.05,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,76.82,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.05,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,73.99,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,46.42,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,65.27,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,38.80,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,70.61,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,11.47,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,54.85,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,76.88,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.10,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,73.48,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,47.18,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,65.35,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,39.40,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,70.67,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,MoEQuant + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,8.77,%,,Beam-search corpus discussed on pp. 6–7. Exact calibration mix unspecified.
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.41,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,76.22,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.35,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,72.94,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,45.99,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,66.93,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,38.80,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,72.69,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,12.36,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,8-task average,average accuracy,true,55.73,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,PIQA,accuracy,true,76.06,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,HellaSwag,accuracy,true,57.81,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-easy,accuracy,true,73.65,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,ARC-challenge,accuracy,true,47.44,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,WinoGrande,accuracy,true,64.33,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,OpenBookQA,accuracy,true,38.60,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,BoolQ,accuracy,true,74.98,%,,
+2612.29854,v1,Table 8,12,GPT-OSS-20B,GPTQ + FEED,4,,,,"WikiText-2 train (128 × 2048), general setup",zero-shot reasoning,Lambada,accuracy,true,13.00,%,,

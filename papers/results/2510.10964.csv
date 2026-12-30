@@ -1,0 +1,67 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2510.10964,v1,Table 1,4,Qwen3-0.6B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,0.50,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-0.6B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,0.71,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-0.6B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,1.40,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-0.6B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.21,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-0.6B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,1.92,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-0.6B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,3.20,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-0.6B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,51.27,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-1.7B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,1.26,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-1.7B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,1.93,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-1.7B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,3.78,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-1.7B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.21,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-1.7B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,1.92,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-1.7B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,3.20,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-1.7B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,51.27,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-4B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,2.49,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-4B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,4.19,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-4B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,7.49,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-4B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.27,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-4B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,2.47,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-4B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,4.12,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-4B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,65.91,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-8B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,5.68,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-8B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,8.94,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-8B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,15.26,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-8B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.27,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-8B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,2.47,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-8B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,4.12,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-8B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,65.91,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-14B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,9.30,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-14B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,15.50,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-14B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,27.51,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-14B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.31,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-14B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,2.75,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-14B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,4.58,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-14B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,73.24,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-32B,GPTQ,4,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,18.01,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-32B,GPTQ,8,,,128,"Symmetric, FP16 scales, native BF16 exceptions (Appendix A)",memory,,Model Weight,false,32.66,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-32B,Unquantized,16,,,,Native precision,memory,,Model Weight,false,61.02,GB,,Weight footprint only. No KV included.
+2510.10964,v1,Table 1,4,Qwen3-32B,Full KV cache,,,16,,2k tokens,memory,,KV Cache,false,0.49,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-32B,Full KV cache,,,16,,18k tokens,memory,,KV Cache,false,4.39,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-32B,Full KV cache,,,16,,30k tokens,memory,,KV Cache,false,7.32,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 1,4,Qwen3-32B,Full KV cache,,,16,,30k tokens × 16 samples,memory,,KV Cache,false,117.19,GB,,"Cache only, independent of weight precision. Native width per Appendix A."
+2510.10964,v1,Table 2,17,Qwen3-0.6B,Model architecture,,,,,,architecture,,n_layers,,28,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-0.6B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-0.6B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-0.6B,Full KV cache,,,16,,,memory,,KV Cache,false,112,KB/token,,"Native cache across layers, K and V combined."
+2510.10964,v1,Table 2,17,Qwen3-1.7B,Model architecture,,,,,,architecture,,n_layers,,28,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-1.7B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-1.7B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-1.7B,Full KV cache,,,16,,,memory,,KV Cache,false,112,KB/token,,"Native cache across layers, K and V combined."
+2510.10964,v1,Table 2,17,Qwen3-4B,Model architecture,,,,,,architecture,,n_layers,,36,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-4B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-4B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-4B,Full KV cache,,,16,,,memory,,KV Cache,false,144,KB/token,,"Native cache across layers, K and V combined."
+2510.10964,v1,Table 2,17,Qwen3-8B,Model architecture,,,,,,architecture,,n_layers,,36,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-8B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-8B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-8B,Full KV cache,,,16,,,memory,,KV Cache,false,144,KB/token,,"Native cache across layers, K and V combined."
+2510.10964,v1,Table 2,17,Qwen3-14B,Model architecture,,,,,,architecture,,n_layers,,40,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-14B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-14B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-14B,Full KV cache,,,16,,,memory,,KV Cache,false,160,KB/token,,"Native cache across layers, K and V combined."
+2510.10964,v1,Table 2,17,Qwen3-32B,Model architecture,,,,,,architecture,,n_layers,,64,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-32B,Model architecture,,,,,,architecture,,n_kv_heads,,8,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-32B,Model architecture,,,,,,architecture,,d_head,,128,,,"Specification, no optimization direction."
+2510.10964,v1,Table 2,17,Qwen3-32B,Full KV cache,,,16,,,memory,,KV Cache,false,256,KB/token,,"Native cache across layers, K and V combined."

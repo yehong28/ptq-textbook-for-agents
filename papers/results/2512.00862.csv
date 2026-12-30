@@ -1,0 +1,581 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2512.00862,v3,Table 1,7,LLaMA1-7B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,6.71,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,5.68,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,35.80,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,65.62,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,10.89,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,9.96,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,104.7,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,56.19,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,90.19,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,113.4,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,830.0,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,35.71,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,43.74,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,44.85,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,369.3,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,40.01,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,22.80,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,24.70,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,240.5,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,45.65,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,15.13,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,13.45,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,155.8,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,52.23,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,9.49,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,8.82,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,88.86,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,57.48,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,10.38,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,9.67,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,117.7,,,
+2512.00862,v3,Table 1,7,LLaMA1-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,54.03,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,6.24,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,5.09,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,25.36,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,68.09,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,8.79,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,7.84,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,50.69,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,60.69,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,38.41,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,46.02,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,190.2,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,40.39,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,13.93,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,14.99,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,69.75,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,50.89,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,10.68,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,10.19,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,43.85,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,59.58,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,7.62,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,6.68,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,34.94,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,62.57,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,7.77,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,6.98,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,37.62,,,
+2512.00862,v3,Table 1,7,LLaMA1-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,61.25,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,5.62,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,4.10,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,21.35,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,71.06,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,7.35,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,6.32,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,28.69,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,65.13,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,21.73,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,25.87,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,127.1,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,47.22,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.11,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,10.27,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,10.55,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,41.76,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,58.07,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.11,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.11,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,8.49,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,7.79,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,30.98,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,64.49,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,6.88,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,5.82,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,25.95,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,66.76,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,7.03,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,6.03,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,26.65,,,
+2512.00862,v3,Table 1,7,LLaMA1-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,64.86,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,5.31,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,3.53,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,21.11,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,72.27,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,6.69,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,5.55,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,27.48,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,68.58,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,12.66,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,12.76,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,99.67,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,62.48,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,9.26,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,8.58,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,41.93,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,62.05,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,7.48,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,6.47,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,29.14,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,68.53,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,6.28,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,5.07,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,24.11,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,69.18,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,6.44,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,5.26,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,30.38,,,
+2512.00862,v3,Table 1,7,LLaMA1-65B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,67.83,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,8.66,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,6.94,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,37.86,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,65.54,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,14.66,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,13.34,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,177.1,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,52.75,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,63.95,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,55.40,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,486.2,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,36.54,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,33.97,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,31.38,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,373.0,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,42.11,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,26.55,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,21.74,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,314.2,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,45.41,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,17.87,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,15.85,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,462.2,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,46.71,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.07,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,11.75,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,10.52,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,89.23,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,57.74,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,12.51,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,11.33,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,150.6,,,
+2512.00862,v3,Table 1,7,LLaMA2-7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,54.09,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,6.18,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,4.88,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,43.02,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,69.18,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,9.40,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,7.80,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,109.3,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,61.35,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,313.4,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,289.4,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,934.4,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,32.91,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,22.17,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,19.57,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,303.4,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,BiLLM,1.08,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,46.76,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_X,1.08,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.08,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,11.90,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,10.98,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,151.8,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,ARB-LLM_RC,1.08,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,57.35,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.07,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,7.82,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,6.71,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,61.75,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,63.61,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,8.28,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,7.00,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,69.74,,,
+2512.00862,v3,Table 1,7,LLaMA2-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,62.04,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-70B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,5.24,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,3.32,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,21.49,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,72.96,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA2-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight. PPL cells N/A.
+2512.00862,v3,Table 1,7,LLaMA2-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,54.26,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,15.57,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,15.86,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,71.03,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,55.81,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,7.26,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,6.00,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,28.43,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,68.77,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,6.18,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,4.82,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,24.69,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,70.01,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,6.63,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,5.04,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,26.31,,,
+2512.00862,v3,Table 1,7,LLaMA2-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,68.61,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,11.90,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,8.29,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,13.07,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,68.94,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,28.44,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,23.36,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,40.33,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,52.27,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,111.7,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,141.5,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,171.1,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,36.83,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,53.67,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,56.24,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,81.27,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,41.84,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,48.45,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,37.90,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,52.59,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,43.40,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,34.44,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,30.24,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,45.23,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,49.08,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,20.09,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,16.18,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,22.83,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,54.80,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,22.18,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,17.80,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,26.38,,,
+2512.00862,v3,Table 1,7,LLaMA3-8B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,51.43,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,6.61,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,2.85,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,7.74,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,74.62,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA3-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,33.56,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,28.93,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,44.38,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,47.45,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,385.8,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,137.6,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,129.5,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,34.18,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,12.80,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,10.24,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,12.76,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,63.90,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.08,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,10.87,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,8.08,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,11.44,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-row,1.08,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,56.45,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,13.69,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,9.09,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,14.26,,,
+2512.00862,v3,Table 1,7,LLaMA3-70B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,55.89,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,13.45,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,14.62,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,16.41,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,52.54,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,24.29,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,27.15,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,30.45,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,44.48,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,186.9,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,309.0,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,286.3,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,33.44,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,56.24,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,68.43,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,119.2,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,BiLLM,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,38.39,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,43.23,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,53.55,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,67.96,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_X,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,41.42,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,24.23,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,28.77,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,33.32,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,ARB-LLM_RC,1.09,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,45.28,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.07,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,19.30,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,21.68,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,25.34,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-row,1.07,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,46.35,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,21.92,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,24.08,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,27.28,,,
+2512.00862,v3,Table 1,7,OPT-1.3B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,44.70,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,12.06,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,12.47,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,14.61,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,54.95,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,17.86,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,18.24,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,22.60,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,49.58,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,165.1,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,216.8,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,160.4,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,37.62,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,42.92,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,55.75,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,103.2,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,BiLLM,1.10,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,40.02,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,30.02,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,34.15,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,41.35,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_X,1.10,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,44.60,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,18.02,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,19.53,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,24.46,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,ARB-LLM_RC,1.10,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,49.53,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.09,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,15.70,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,16.85,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,19.54,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-row,1.09,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,48.80,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,17.28,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,18.80,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,22.63,,,
+2512.00862,v3,Table 1,7,OPT-2.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,48.56,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,10.68,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,10.86,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,12.73,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,58.95,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,14.53,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,14.59,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,18.71,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,53.77,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,122.9,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,206.7,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,222.3,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,34.87,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.11,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,39.96,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,54.91,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,90.10,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,BiLLM,1.11,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,37.40,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.11,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,19.39,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,19.50,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,24.78,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_X,1.11,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,49.79,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.11,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,14.29,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,15.16,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,17.92,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,ARB-LLM_RC,1.11,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,53.76,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.10,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,12.56,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,13.04,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,15.26,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-row,1.10,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,56.17,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,13.29,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,13.67,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,15.70,,,
+2512.00862,v3,Table 1,7,OPT-6.7B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,54.44,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,10.16,,,
+2512.00862,v3,Table 1,7,OPT-13B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,10.13,,,
+2512.00862,v3,Table 1,7,OPT-13B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,11.89,,,
+2512.00862,v3,Table 1,7,OPT-13B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,58.41,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,12.26,,,
+2512.00862,v3,Table 1,7,OPT-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,12.51,,,
+2512.00862,v3,Table 1,7,OPT-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,14.59,,,
+2512.00862,v3,Table 1,7,OPT-13B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,55.42,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,42.89,,,
+2512.00862,v3,Table 1,7,OPT-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,81.02,,,
+2512.00862,v3,Table 1,7,OPT-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,94.98,,,
+2512.00862,v3,Table 1,7,OPT-13B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,39.50,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,BiLLM,1.13,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.13,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,BiLLM,1.13,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,17.01,,,
+2512.00862,v3,Table 1,7,OPT-13B,BiLLM,1.13,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,18.34,,,
+2512.00862,v3,Table 1,7,OPT-13B,BiLLM,1.13,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,21.56,,,
+2512.00862,v3,Table 1,7,OPT-13B,BiLLM,1.13,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,49.82,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_X,1.13,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.13,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_RC,1.13,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.13,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_RC,1.13,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,12.60,,,
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_RC,1.13,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,13.14,,,
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_RC,1.13,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,15.14,,,
+2512.00862,v3,Table 1,7,OPT-13B,ARB-LLM_RC,1.13,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,55.35,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-row,1.12,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.12,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-row,1.12,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,11.47,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-row,1.12,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,11.72,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-row,1.12,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,13.78,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-row,1.12,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,55.91,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,11.71,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,12.34,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,14.13,,,
+2512.00862,v3,Table 1,7,OPT-13B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,55.66,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,FullPrecision,16.00,,,,,storage,,W-bits,false,16.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,FullPrecision,16.00,,,,,language modeling,C4,perplexity,false,9.60,,,
+2512.00862,v3,Table 1,7,OPT-30B,FullPrecision,16.00,,,,,language modeling,WikiText2,perplexity,false,9.56,,,
+2512.00862,v3,Table 1,7,OPT-30B,FullPrecision,16.00,,,,,language modeling,PTB,perplexity,false,11.50,,,
+2512.00862,v3,Table 1,7,OPT-30B,FullPrecision,16.00,,,,,zero-shot QA,AvgQA,average accuracy,true,62.09,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",storage,,W-bits,false,2.20,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,C4,perplexity,false,10.92,,,
+2512.00862,v3,Table 1,7,OPT-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,WikiText2,perplexity,false,11.15,,,
+2512.00862,v3,Table 1,7,OPT-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",language modeling,PTB,perplexity,false,13.25,,,
+2512.00862,v3,Table 1,7,OPT-30B,FrameQuant,2.20,,,128,"C4 calibration 128 × 2048, r unspecified in table",zero-shot QA,AvgQA,average accuracy,true,59.62,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",storage,,W-bits,false,1.70,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,C4,perplexity,false,21.60,,,
+2512.00862,v3,Table 1,7,OPT-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,WikiText2,perplexity,false,28.62,,,
+2512.00862,v3,Table 1,7,OPT-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",language modeling,PTB,perplexity,false,45.63,,,
+2512.00862,v3,Table 1,7,OPT-30B,PB-LLM,1.70,,,128,"C4 calibration 128 × 2048, 10% salient",zero-shot QA,AvgQA,average accuracy,true,46.14,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,13.43,,,
+2512.00862,v3,Table 1,7,OPT-30B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,13.44,,,
+2512.00862,v3,Table 1,7,OPT-30B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,16.66,,,
+2512.00862,v3,Table 1,7,OPT-30B,BiLLM,1.06,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,54.22,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_X,1.06,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.06,bits/weight,,Reported average per weight. Quality cells all N/A.
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,C4,perplexity,false,11.18,,,
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,WikiText2,perplexity,false,10.94,,,
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",language modeling,PTB,perplexity,false,13.27,,,
+2512.00862,v3,Table 1,7,OPT-30B,ARB-LLM_RC,1.06,,,128,"C4 calibration 128 × 2048, CGB",zero-shot QA,AvgQA,average accuracy,true,58.59,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.06,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,10.41,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,10.13,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,12.58,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-row,1.06,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,60.04,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,storage,,W-bits,false,1.00,bits/weight,,Reported average per weight.
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,C4,perplexity,false,10.53,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,WikiText2,perplexity,false,10.29,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,language modeling,PTB,perplexity,false,12.75,,,
+2512.00862,v3,Table 1,7,OPT-30B,HBLLM-col,1.00,,,128,C4 calibration 128 × 2048,zero-shot QA,AvgQA,average accuracy,true,58.91,,,Nine tasks. Table prints scores without a percent sign.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ1",language modeling,WikiText2,perplexity,false,10.78,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ1",language modeling,PTB,perplexity,false,143.7,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ2",language modeling,WikiText2,perplexity,false,10.52,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ2",language modeling,PTB,perplexity,false,89.23,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ1",language modeling,WikiText2,perplexity,false,11.45,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ1",language modeling,PTB,perplexity,false,308.2,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ2",language modeling,WikiText2,perplexity,false,11.33,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2a,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, selection criterion=ℓ2",language modeling,PTB,perplexity,false,150.6,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, group partition=global",language modeling,WikiText2,perplexity,false,16.32,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, group partition=global",language modeling,PTB,perplexity,false,1990,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, group partition=row-wise",language modeling,WikiText2,perplexity,false,11.08,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, group partition=row-wise",language modeling,PTB,perplexity,false,95.58,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, group partition=global",language modeling,WikiText2,perplexity,false,13.99,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, group partition=global",language modeling,PTB,perplexity,false,1546,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, group partition=row-wise",language modeling,WikiText2,perplexity,false,12.02,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2b,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, group partition=row-wise",language modeling,PTB,perplexity,false,146.1,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, shared mean=✗",language modeling,WikiText2,perplexity,false,11.08,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, shared mean=✗",language modeling,PTB,perplexity,false,95.58,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, shared mean=✓",language modeling,WikiText2,perplexity,false,10.52,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, shared mean=✓",language modeling,PTB,perplexity,false,89.23,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, shared mean=✗",language modeling,WikiText2,perplexity,false,12.02,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, shared mean=✗",language modeling,PTB,perplexity,false,146.1,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, shared mean=✓",language modeling,WikiText2,perplexity,false,11.33,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2c,9,LLaMA2-7B,HBLLM-col,,,,128,"C4 calibration 128 × 2048, shared mean=✓",language modeling,PTB,perplexity,false,150.6,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=10",language modeling,WikiText2,perplexity,false,11.16,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=10",language modeling,PTB,perplexity,false,108.8,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=20",language modeling,WikiText2,perplexity,false,11.32,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=20",language modeling,PTB,perplexity,false,165.8,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=40",language modeling,WikiText2,perplexity,false,11.08,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=40",language modeling,PTB,perplexity,false,95.58,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=80",language modeling,WikiText2,perplexity,false,11.13,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 2d,9,LLaMA2-7B,HBLLM-row,,,,128,"C4 calibration 128 × 2048, partition candidates=80",language modeling,PTB,perplexity,false,113.8,,,Ablation. No per-setting average bits reported.
+2512.00862,v3,Table 3,9,LLaMA1-7B,BiLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,36,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 36min.
+2512.00862,v3,Table 3,9,LLaMA1-13B,BiLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,71,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 71min.
+2512.00862,v3,Table 3,9,LLaMA1-30B,BiLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,142,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 142min.
+2512.00862,v3,Table 3,9,LLaMA1-7B,ARB-LLM_x,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,88,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 88min.
+2512.00862,v3,Table 3,9,LLaMA1-7B,ARB-LLM_RC,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,76,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 76min.
+2512.00862,v3,Table 3,9,LLaMA1-13B,ARB-LLM_RC,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,119,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 119min.
+2512.00862,v3,Table 3,9,LLaMA1-30B,ARB-LLM_RC,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,239,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 239min.
+2512.00862,v3,Table 3,9,LLaMA1-7B,PB-LLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,18,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 18min.
+2512.00862,v3,Table 3,9,LLaMA1-13B,PB-LLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,29,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 29min.
+2512.00862,v3,Table 3,9,LLaMA1-30B,PB-LLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,57,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 57min.
+2512.00862,v3,Table 3,9,LLaMA1-7B,FrameQuant,,,,,C4 calibration 128 × 2048,quantization cost,,quantization time,false,14,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 14min.
+2512.00862,v3,Table 3,9,LLaMA1-13B,FrameQuant,,,,,C4 calibration 128 × 2048,quantization cost,,quantization time,false,22,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 22min.
+2512.00862,v3,Table 3,9,LLaMA1-7B,HBLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,44,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 44min.
+2512.00862,v3,Table 3,9,LLaMA1-13B,HBLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,98,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 98min.
+2512.00862,v3,Table 3,9,LLaMA1-30B,HBLLM,,,,128,C4 calibration 128 × 2048,quantization cost,,quantization time,false,173,min,,Single 24 GB GPU discussed in §4.4. Hardware accounts differ. Printed as 173min.
+2512.00862,v3,Table 4,10,LLaMA1-7B,FP16,,,,,,storage,,memory,false,13.48,GB,,Storage comparison. Measurement procedure unspecified. Printed as 13.48GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,FP16,,,,,,storage,,memory,false,26.03,GB,,Storage comparison. Measurement procedure unspecified. Printed as 26.03GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,BiLLM,,,,128,C4 calibration 128 × 2048,storage,,memory,false,2.93,GB,,Storage comparison. Measurement procedure unspecified. Printed as 2.93GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,BiLLM,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.36,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.36GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,ARB-LLM_x,,,,128,C4 calibration 128 × 2048,storage,,memory,false,3.23,GB,,Storage comparison. Measurement procedure unspecified. Printed as 3.23GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,ARB-LLM_x,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.95,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.95GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,ARB-LLM_RC,,,,128,C4 calibration 128 × 2048,storage,,memory,false,2.83,GB,,Storage comparison. Measurement procedure unspecified. Printed as 2.83GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,ARB-LLM_RC,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.17,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.17GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,PB-LLM,,,,128,C4 calibration 128 × 2048,storage,,memory,false,2.91,GB,,Storage comparison. Measurement procedure unspecified. Printed as 2.91GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,PB-LLM,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.33,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.33GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,FrameQuant,,,,,C4 calibration 128 × 2048,storage,,memory,false,11.36,GB,,Storage comparison. Measurement procedure unspecified. Printed as 11.36GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,FrameQuant,,,,,C4 calibration 128 × 2048,storage,,memory,false,16.08,GB,,Storage comparison. Measurement procedure unspecified. Printed as 16.08GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,HBLLM-row,,,,128,C4 calibration 128 × 2048,storage,,memory,false,3.09,GB,,Storage comparison. Measurement procedure unspecified. Printed as 3.09GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,HBLLM-row,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.89,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.89GB.
+2512.00862,v3,Table 4,10,LLaMA1-7B,HBLLM-col,,,,128,C4 calibration 128 × 2048,storage,,memory,false,2.67,GB,,Storage comparison. Measurement procedure unspecified. Printed as 2.67GB.
+2512.00862,v3,Table 4,10,LLaMA1-13B,HBLLM-col,,,,128,C4 calibration 128 × 2048,storage,,memory,false,5.06,GB,,Storage comparison. Measurement procedure unspecified. Printed as 5.06GB.
