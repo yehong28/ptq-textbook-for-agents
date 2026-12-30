@@ -1,0 +1,16 @@
+{
+  "downgrade": {
+    "Q388": {"groups": [1, 3, 5], "reason": "Table 4 does not label its Baseline; the only FP16 statement is in the caption of a different experiment (Figure 3)."},
+    "Q451": {"groups": [0], "reason": "The full-precision label is from the appendix ablation, whose Subject Consistency value differs from this row."},
+    "l09sNgBLr9": {"groups": [0], "reason": "fp16 is stated for training the probe, not for the dense encoder's inference."}
+  },
+  "label": {
+    "Q396": "FP16 KV cache",
+    "literature:2407.01527": "full-precision KV cache",
+    "FMWoUsitKJ": "FP32 keys and BF16 values (native KV cache)",
+    "M3CeHnZKNC": "16-bit KV cache",
+    "LWMS4pk2vK": "16-bit KV cache",
+    "chapter:2510.06175": "16-bit KV cache",
+    "xL7T2h9rE4": "FP16 dense KV cache"
+  }
+}

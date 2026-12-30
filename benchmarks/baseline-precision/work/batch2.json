@@ -1,0 +1,1919 @@
+[
+ {
+  "paper_id": "Q248",
+  "title": "RaBiT: Residual Aware Binarization Training for Accurate and Efficient LLMs",
+  "text_path": "data/quant_conferences/248.txt",
+  "text_sha256": "a13b22033b6cbc60ac2adcff6dacb8353f33932355060b27ac73044848d4a6d4",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/you26b/you26b.pdf",
+  "size": 103982,
+  "groups": [
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/3/9/1",
+     "Q248/3/9/2",
+     "Q248/3/9/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Qwen3-4B\",2430]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/3/5/1",
+     "Q248/3/5/2",
+     "Q248/3/5/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama2-7B\",1106]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/1/1/1",
+     "Q248/1/1/2",
+     "Q248/1/1/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama2-13B\",788]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/1/16/1",
+     "Q248/1/16/2",
+     "Q248/1/16/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 5",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"Llama2-13B\",788]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/4/1/1",
+     "Q248/4/2/1",
+     "Q248/4/3/1",
+     "Q248/4/4/1",
+     "Q248/4/5/1"
+    ],
+    "benchmarks": [
+     "BBH",
+     "GPQA",
+     "MMLU-Pro",
+     "IFEval",
+     "Four challenging benchmarks"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama3-8B\",1289]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/1/31/1",
+     "Q248/1/31/2",
+     "Q248/1/31/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 5",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"Llama3-8B\",1289]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/4/1/4",
+     "Q248/4/2/4",
+     "Q248/4/3/4",
+     "Q248/4/4/4",
+     "Q248/4/5/4"
+    ],
+    "benchmarks": [
+     "BBH",
+     "GPQA",
+     "MMLU-Pro",
+     "IFEval",
+     "Four challenging benchmarks"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Qwen3-1.7B\",998]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/3/1/1",
+     "Q248/3/1/2",
+     "Q248/3/1/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Gemma3-12B\",37]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/2/9/1",
+     "Q248/2/9/2",
+     "Q248/2/9/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Gemma3-1B\",37]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/2/1/1",
+     "Q248/2/1/2",
+     "Q248/2/1/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 9
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Gemma3-4B\",12]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q248/2/5/1",
+     "Q248/2/5/2",
+     "Q248/2/5/3"
+    ],
+    "benchmarks": [
+     "Wiki2",
+     "C4",
+     "QA"
+    ],
+    "notes": [],
+    "group": 10
+   }
+  ]
+ },
+ {
+  "paper_id": "Ydv8uEEheu",
+  "title": "Layer-wise Sensitivity-aware Sparsity Allocation for Efficient LLM Inference",
+  "text_path": "tmp/ptq_papers/Ydv8uEEheu.txt",
+  "text_sha256": "eb7ad97052d948e21bb3f8150763677e1653c1a7026076f11875589368590e13",
+  "source_url": "https://openreview.net/pdf?id=Ydv8uEEheu",
+  "size": 159925,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-2-7B\",1793]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Ydv8uEEheu/1/1/1"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [
+     "2048 tokens."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-2-13B\",855]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Ydv8uEEheu/1/1/2"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [
+     "2048 tokens."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-2-70B\",710]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Ydv8uEEheu/1/1/3"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [
+     "2048 tokens."
+    ],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "Q129",
+  "title": "Layer-wise Quantization for Quantized Optimistic Dual Averaging",
+  "text_path": "data/quant_conferences/129.txt",
+  "text_sha256": "a9222a74c1d0806e09d62aac3773309f6d0a4f3e768ac9aba9fbe6f168db1205",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nguyen25d/nguyen25d.pdf",
+  "size": 149278,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "baseline",
+    "model": "[\"Transformer-XL\",21]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q129/3/1/1",
+     "Q129/3/1/2",
+     "Q129/3/1/3"
+    ],
+    "benchmarks": [
+     "WikiText-103"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"WGAN\",21]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q129/1/1/1",
+     "Q129/1/1/2",
+     "Q129/1/1/3"
+    ],
+    "benchmarks": [
+     "WGAN training step"
+    ],
+    "notes": [
+     "§7.1 trains on CIFAR10 and CIFAR100. Timing is not disaggregated by dataset."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "baseline",
+    "model": "[\"WGAN\",21]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q129/2/1/1",
+     "Q129/2/1/2",
+     "Q129/2/1/3",
+     "Q129/2/1/4"
+    ],
+    "benchmarks": [
+     "WGAN training step"
+    ],
+    "notes": [
+     "§7.1 trains on CIFAR10 and CIFAR100. Timing is not disaggregated by dataset."
+    ],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "Q359",
+  "title": "SDP4Bit: Toward 4-bit Communication Quantization in Sharded Data Parallelism for LLM Training",
+  "text_path": "tmp/quant_conferences/359.txt",
+  "text_sha256": "4000786a2d1b22e58b609149c67717fe74ffe0dce99384d7660f0e2ea9cd610a",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/10826a1a80f816ea98d559d7c7a97973-Paper-Conference.pdf",
+  "size": 79300,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"GPT-125M\",75]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/3/1/1"
+    ],
+    "benchmarks": [
+     "Pile"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"GPT-1.3B\",30]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/4/1/1",
+     "Q359/4/1/2"
+    ],
+    "benchmarks": [
+     "GPT training"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"GPT 1.3B\",10]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/1/3/1"
+    ],
+    "benchmarks": [
+     "Pile"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT 1.3B\",10]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/2/1/1",
+     "Q359/2/1/3"
+    ],
+    "benchmarks": [
+     "End-to-end throughput"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"GPT 125M\",6]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/1/1/1"
+    ],
+    "benchmarks": [
+     "Pile"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"GPT 350M\",6]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/1/2/1"
+    ],
+    "benchmarks": [
+     "Pile"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT 13B\",4]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/2/4/1",
+     "Q359/2/4/3"
+    ],
+    "benchmarks": [
+     "End-to-end throughput"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT 18B\",4]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/2/5/1",
+     "Q359/2/5/3"
+    ],
+    "benchmarks": [
+     "End-to-end throughput"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT 2.7B\",4]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/2/2/1",
+     "Q359/2/2/3"
+    ],
+    "benchmarks": [
+     "End-to-end throughput"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT 6.7B\",4]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q359/2/3/1",
+     "Q359/2/3/3"
+    ],
+    "benchmarks": [
+     "End-to-end throughput"
+    ],
+    "notes": [],
+    "group": 9
+   }
+  ]
+ },
+ {
+  "paper_id": "literature:2407.01527",
+  "title": "KV Cache Compression, But What Must We Give in Return? A Comprehensive Benchmark of Long Context Capable Approaches",
+  "text_path": "tmp/bench-input/2407.01527.txt",
+  "text_sha256": "bea93b1e00574376932f6a9d5174f7200cda0a135db3555db30a219d5f21b3db",
+  "source_url": "https://arxiv.org/pdf/2407.01527v2",
+  "size": 105168,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Mistral-7B-Instruct-v0.2\",1196]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2407.01527/1/21/1",
+     "2407.01527/1/21/2",
+     "2407.01527/1/21/3",
+     "2407.01527/1/21/4",
+     "2407.01527/1/21/5",
+     "2407.01527/1/21/6",
+     "2407.01527/1/21/7",
+     "2407.01527/1/21/8"
+    ],
+    "benchmarks": [
+     "LongBench",
+     "Needle"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Meta-Llama-3-8B-Instruct\",160]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2407.01527/1/1/1",
+     "2407.01527/1/1/2",
+     "2407.01527/1/1/3",
+     "2407.01527/1/1/4",
+     "2407.01527/1/1/5",
+     "2407.01527/1/1/6",
+     "2407.01527/1/1/7",
+     "2407.01527/1/1/8"
+    ],
+    "benchmarks": [
+     "LongBench",
+     "Needle"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q083",
+  "title": "Ditto: Quantization-aware Secure Inference of Transformers upon MPC",
+  "text_path": "data/quant_conferences/083.txt",
+  "text_sha256": "3a6a2a52c361b94e7ba9ef0dfef6198d701c0112f69c6308889d826c95016247",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/wu24d/wu24d.pdf",
+  "size": 80345,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Bert-base\",60]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/1/1/1",
+     "Q083/1/1/2",
+     "Q083/1/1/3",
+     "Q083/1/1/4"
+    ],
+    "benchmarks": [
+     "RTE",
+     "CoLA",
+     "QQP",
+     "QNLI"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Bert-base\",60]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/2/1/1",
+     "Q083/2/1/2",
+     "Q083/2/1/3",
+     "Q083/2/1/4",
+     "Q083/2/1/5",
+     "Q083/2/1/6",
+     "Q083/2/1/7",
+     "Q083/2/1/8"
+    ],
+    "benchmarks": [
+     "Secure inference"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"GPT2-base\",39]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/1/1/9"
+    ],
+    "benchmarks": [
+     "Wikitext-103"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"GPT2-base\",39]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/2/5/1",
+     "Q083/2/5/2",
+     "Q083/2/5/3",
+     "Q083/2/5/4",
+     "Q083/2/5/5",
+     "Q083/2/5/6",
+     "Q083/2/5/7",
+     "Q083/2/5/8"
+    ],
+    "benchmarks": [
+     "Secure inference"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Bert-large\",28]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/1/1/5",
+     "Q083/1/1/6",
+     "Q083/1/1/7",
+     "Q083/1/1/8"
+    ],
+    "benchmarks": [
+     "RTE",
+     "CoLA",
+     "QQP",
+     "QNLI"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"GPT2-medium\",7]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q083/1/1/10"
+    ],
+    "benchmarks": [
+     "Wikitext-103"
+    ],
+    "notes": [],
+    "group": 5
+   }
+  ]
+ },
+ {
+  "paper_id": "Q333",
+  "title": "Memory Efficient Optimizers with 4-bit States",
+  "text_path": "tmp/quant_conferences/333.txt",
+  "text_sha256": "8b46da752accd470c6ccd0e2db745c3f60bf13a78c727abfca110694dd7793eb",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/3122aaa22b2fe83f9cead1a696f65ceb-Paper-Conference.pdf",
+  "size": 87841,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q333/2/1/1",
+     "Q333/2/1/2",
+     "Q333/2/1/3",
+     "Q333/2/1/4",
+     "Q333/2/1/5"
+    ],
+    "benchmarks": [
+     "MMLU",
+     "HellaSwag",
+     "ARC-e",
+     "ARC-c",
+     "OBQA"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"LLaMA-13B\",1828]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q333/2/4/1",
+     "Q333/2/4/2",
+     "Q333/2/4/3",
+     "Q333/2/4/4",
+     "Q333/2/4/5"
+    ],
+    "benchmarks": [
+     "MMLU",
+     "HellaSwag",
+     "ARC-e",
+     "ARC-c",
+     "OBQA"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"LLaMA-33B\",353]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q333/2/7/1",
+     "Q333/2/7/2",
+     "Q333/2/7/3",
+     "Q333/2/7/4",
+     "Q333/2/7/5"
+    ],
+    "benchmarks": [
+     "MMLU",
+     "HellaSwag",
+     "ARC-e",
+     "ARC-c",
+     "OBQA"
+    ],
+    "notes": [],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2510.10962",
+  "title": "MC#: Mixture Compressor for Mixture-of-Experts Large Models",
+  "text_path": "tmp/bench-input/2510.10962.txt",
+  "text_sha256": "b96343244a07356c8e8b9ddb937b93823e4aab7cef40fd5ff8dd3883f6ab1973",
+  "source_url": "https://arxiv.org/pdf/2510.10962v1",
+  "size": 78641,
+  "groups": [
+   {
+    "locator": "TABLE 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Mixtral 8 × 7b\",288]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": "16.00",
+    "row_ids": [
+     "2510.10962/1/1/1",
+     "2510.10962/1/1/2",
+     "2510.10962/1/1/3",
+     "2510.10962/1/1/4",
+     "2510.10962/1/1/5",
+     "2510.10962/1/1/6",
+     "2510.10962/1/1/7",
+     "2510.10962/1/1/8",
+     "2510.10962/1/1/9"
+    ],
+    "benchmarks": [
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "BoolQ",
+     "HellaS.",
+     "Wino."
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "TABLE 4",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"DeepSeek-VL2-L\",135]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": "16.00",
+    "row_ids": [
+     "2510.10962/2/1/1",
+     "2510.10962/2/1/2",
+     "2510.10962/2/1/3",
+     "2510.10962/2/1/4",
+     "2510.10962/2/1/5",
+     "2510.10962/2/1/6",
+     "2510.10962/2/1/7"
+    ],
+    "benchmarks": [
+     "MMBench",
+     "MMStar",
+     "MME",
+     "MMMU",
+     "AI2D",
+     "OCRBench"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "TABLE 4",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"DeepSeek-VL2-S\",135]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": "16.00",
+    "row_ids": [
+     "2510.10962/2/10/1",
+     "2510.10962/2/10/2",
+     "2510.10962/2/10/3",
+     "2510.10962/2/10/4",
+     "2510.10962/2/10/5",
+     "2510.10962/2/10/6",
+     "2510.10962/2/10/7"
+    ],
+    "benchmarks": [
+     "MMBench",
+     "MMStar",
+     "MME",
+     "MMMU",
+     "AI2D",
+     "OCRBench"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "TABLE 4",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"DeepSeek-VL2-T\",135]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": "16.00",
+    "row_ids": [
+     "2510.10962/2/19/1",
+     "2510.10962/2/19/2",
+     "2510.10962/2/19/3",
+     "2510.10962/2/19/4",
+     "2510.10962/2/19/5",
+     "2510.10962/2/19/6",
+     "2510.10962/2/19/7"
+    ],
+    "benchmarks": [
+     "MMBench",
+     "MMStar",
+     "MME",
+     "MMMU",
+     "AI2D",
+     "OCRBench"
+    ],
+    "notes": [],
+    "group": 3
+   }
+  ]
+ },
+ {
+  "paper_id": "GpBZtJO3oD",
+  "title": "NanoKV: High-Ratio KV Cache Compression for Autoregressive Video Generation",
+  "text_path": "tmp/ptq_papers/GpBZtJO3oD.txt",
+  "text_sha256": "88b840defd37ea5abf2cb0df1378e98a29ca63f468291938a68c8e7471c6ac38",
+  "source_url": "https://openreview.net/pdf?id=GpBZtJO3oD",
+  "size": 81534,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"HY-WorldPlay\",46]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "GpBZtJO3oD/1/1/1",
+     "GpBZtJO3oD/1/1/2",
+     "GpBZtJO3oD/1/1/3",
+     "GpBZtJO3oD/1/1/4",
+     "GpBZtJO3oD/1/1/5"
+    ],
+    "benchmarks": [
+     "Video generation rollout comparison"
+    ],
+    "notes": [
+     "E2E time 437.63 s"
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"LingBot-World\",30]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "GpBZtJO3oD/3/1/1",
+     "GpBZtJO3oD/3/1/2",
+     "GpBZtJO3oD/3/1/3",
+     "GpBZtJO3oD/3/1/4",
+     "GpBZtJO3oD/3/1/5"
+    ],
+    "benchmarks": [
+     "Video generation rollout comparison"
+    ],
+    "notes": [
+     "E2E time 132.40 s"
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Matrix-Game 3.5\",30]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "GpBZtJO3oD/2/1/1",
+     "GpBZtJO3oD/2/1/2",
+     "GpBZtJO3oD/2/1/3",
+     "GpBZtJO3oD/2/1/4",
+     "GpBZtJO3oD/2/1/5"
+    ],
+    "benchmarks": [
+     "Video generation rollout comparison"
+    ],
+    "notes": [
+     "E2E time 306.70 s"
+    ],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2510.06175",
+  "title": "VecInfer: Efficient LLM Inference with Low-Bit KV Cache via Outlier-Suppressed Vector Quantization",
+  "text_path": "tmp/bench-input/2510.06175.txt",
+  "text_sha256": "1f9b050f3af9ca6ecdcd961b284b5d3a5a43014286a9e0d3777d2785224850ef",
+  "source_url": "https://arxiv.org/pdf/2510.06175v1",
+  "size": 66925,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/2/1/9",
+     "2510.06175/2/1/10",
+     "2510.06175/2/1/11",
+     "2510.06175/2/1/12"
+    ],
+    "benchmarks": [
+     "MATH500",
+     "GSM8K",
+     "AIME24",
+     "AMC2023"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/1/1/1",
+     "2510.06175/1/1/2",
+     "2510.06175/1/1/3",
+     "2510.06175/1/1/4",
+     "2510.06175/1/1/5",
+     "2510.06175/1/1/6",
+     "2510.06175/1/1/7",
+     "2510.06175/1/1/8",
+     "2510.06175/1/1/9",
+     "2510.06175/1/1/10",
+     "2510.06175/1/1/11",
+     "2510.06175/1/1/12",
+     "2510.06175/1/1/13",
+     "2510.06175/1/1/14"
+    ],
+    "benchmarks": [
+     "LongBench"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Mistral-7B\",1521]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/1/12/1",
+     "2510.06175/1/12/2",
+     "2510.06175/1/12/3",
+     "2510.06175/1/12/4",
+     "2510.06175/1/12/5",
+     "2510.06175/1/12/6",
+     "2510.06175/1/12/7",
+     "2510.06175/1/12/8",
+     "2510.06175/1/12/9",
+     "2510.06175/1/12/10",
+     "2510.06175/1/12/11",
+     "2510.06175/1/12/12",
+     "2510.06175/1/12/13",
+     "2510.06175/1/12/14"
+    ],
+    "benchmarks": [
+     "LongBench"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Qwen2.5-14B\",374]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/1/23/1",
+     "2510.06175/1/23/2",
+     "2510.06175/1/23/3",
+     "2510.06175/1/23/4",
+     "2510.06175/1/23/5",
+     "2510.06175/1/23/6",
+     "2510.06175/1/23/7",
+     "2510.06175/1/23/8",
+     "2510.06175/1/23/9",
+     "2510.06175/1/23/10",
+     "2510.06175/1/23/11",
+     "2510.06175/1/23/12",
+     "2510.06175/1/23/13",
+     "2510.06175/1/23/14"
+    ],
+    "benchmarks": [
+     "LongBench"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"DS-R1-Distill-Llama-8B\",40]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/2/1/1",
+     "2510.06175/2/1/2",
+     "2510.06175/2/1/3",
+     "2510.06175/2/1/4"
+    ],
+    "benchmarks": [
+     "MATH500",
+     "GSM8K",
+     "AIME24",
+     "AMC2023"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"DS-R1-Distill-Qwen-14B\",40]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2510.06175/2/1/5",
+     "2510.06175/2/1/6",
+     "2510.06175/2/1/7",
+     "2510.06175/2/1/8"
+    ],
+    "benchmarks": [
+     "MATH500",
+     "GSM8K",
+     "AIME24",
+     "AMC2023"
+    ],
+    "notes": [],
+    "group": 5
+   }
+  ]
+ },
+ {
+  "paper_id": "source:2203.06390",
+  "title": "BiBERT (2022)",
+  "text_path": "tmp/bench-input/2203.06390.txt",
+  "text_sha256": "a85e2e069a84e60f285213ee1b0c7878b5fcd6a82b528c637476932e91eb783c",
+  "source_url": "https://arxiv.org/pdf/2203.06390v1",
+  "size": 77663,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"BERT-base\",1513]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2203.06390/1/9/1",
+     "2203.06390/1/9/2",
+     "2203.06390/1/9/3",
+     "2203.06390/1/9/4",
+     "2203.06390/1/9/5",
+     "2203.06390/1/9/6",
+     "2203.06390/1/9/7",
+     "2203.06390/1/9/8",
+     "2203.06390/1/9/9",
+     "2203.06390/1/9/10"
+    ],
+    "benchmarks": [
+     "MNLI-m",
+     "MNLI-mm",
+     "QQP",
+     "QNLI",
+     "SST-2",
+     "CoLA"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"BERT-base\",1513]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2203.06390/2/7/1",
+     "2203.06390/2/7/2",
+     "2203.06390/2/7/3",
+     "2203.06390/2/7/4",
+     "2203.06390/2/7/5",
+     "2203.06390/2/7/6",
+     "2203.06390/2/7/7"
+    ],
+    "benchmarks": [
+     "QNLI",
+     "SST-2",
+     "CoLA",
+     "STS-B",
+     "MRPC",
+     "RTE"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q141",
+  "title": "Predicting High-precision Depth on Low-Precision Devices Using 2D Hilbert Curves",
+  "text_path": "data/quant_conferences/141.txt",
+  "text_sha256": "91313da4e8d3abbfb7706533bed5f3d289a65708f40998387aa6133521dee06b",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/uss25a/uss25a.pdf",
+  "size": 74412,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"DPT\",45]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q141/2/8/1",
+     "Q141/2/8/2",
+     "Q141/2/8/3",
+     "Q141/2/8/4",
+     "Q141/2/8/5",
+     "Q141/2/8/6",
+     "Q141/2/9/1",
+     "Q141/2/9/2",
+     "Q141/2/9/3",
+     "Q141/2/9/4",
+     "Q141/2/9/5",
+     "Q141/2/9/6"
+    ],
+    "benchmarks": [
+     "ScanNet v2 rendered stereo"
+    ],
+    "notes": [
+     "Ours includes transfer and CPU postprocessing."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"DispNet\",45]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q141/2/3/1",
+     "Q141/2/3/2",
+     "Q141/2/3/3",
+     "Q141/2/3/4",
+     "Q141/2/3/5",
+     "Q141/2/3/6",
+     "Q141/2/4/1",
+     "Q141/2/4/2",
+     "Q141/2/4/3",
+     "Q141/2/4/4",
+     "Q141/2/4/5",
+     "Q141/2/4/6"
+    ],
+    "benchmarks": [
+     "ScanNet v2 rendered stereo"
+    ],
+    "notes": [
+     "Ours includes transfer and CPU postprocessing."
+    ],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "4Feb9juVnH",
+  "title": "FlashLoop: Fast and Memory-Efficient Looped Transformers via Lazy Updates",
+  "text_path": "tmp/ptq_papers/4Feb9juVnH.txt",
+  "text_sha256": "6c9622264fce53a1de02d3d7af1434bf08c6a179d7b65062733af51b6569fc86",
+  "source_url": "https://openreview.net/pdf?id=4Feb9juVnH",
+  "size": 57814,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Ouro-1.4B\",188]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/1/1/1",
+     "4Feb9juVnH/1/1/2",
+     "4Feb9juVnH/1/1/3",
+     "4Feb9juVnH/1/1/4",
+     "4Feb9juVnH/1/1/5",
+     "4Feb9juVnH/1/1/6"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGrande",
+     "Five benchmarks"
+    ],
+    "notes": [
+     "Speedup 1.00×, KV memory reduction 1.00×"
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Ouro-1.4B\",188]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/2/1/1",
+     "4Feb9juVnH/2/1/2",
+     "4Feb9juVnH/2/1/3",
+     "4Feb9juVnH/2/1/4"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "Three benchmarks"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Ouro-2.6B-Thinking\",37]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/1/7/1",
+     "4Feb9juVnH/1/7/2",
+     "4Feb9juVnH/1/7/3",
+     "4Feb9juVnH/1/7/4",
+     "4Feb9juVnH/1/7/5",
+     "4Feb9juVnH/1/7/6"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGrande",
+     "Five benchmarks"
+    ],
+    "notes": [
+     "Speedup 1.00×, KV memory reduction 1.00×"
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Huginn-3.5B\",27]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/1/9/1",
+     "4Feb9juVnH/1/9/2",
+     "4Feb9juVnH/1/9/3",
+     "4Feb9juVnH/1/9/4",
+     "4Feb9juVnH/1/9/5",
+     "4Feb9juVnH/1/9/6"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGrande",
+     "Five benchmarks"
+    ],
+    "notes": [
+     "Speedup 1.00×, KV memory reduction 1.00×"
+    ],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Ouro-1.4B-Thinking\",12]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/1/3/1",
+     "4Feb9juVnH/1/3/2",
+     "4Feb9juVnH/1/3/3",
+     "4Feb9juVnH/1/3/4",
+     "4Feb9juVnH/1/3/5",
+     "4Feb9juVnH/1/3/6"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGrande",
+     "Five benchmarks"
+    ],
+    "notes": [
+     "Speedup 1.00×, KV memory reduction 1.00×"
+    ],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Ouro-2.6B\",12]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Feb9juVnH/1/5/1",
+     "4Feb9juVnH/1/5/2",
+     "4Feb9juVnH/1/5/3",
+     "4Feb9juVnH/1/5/4",
+     "4Feb9juVnH/1/5/5",
+     "4Feb9juVnH/1/5/6"
+    ],
+    "benchmarks": [
+     "MATH-500",
+     "ARC-C",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGrande",
+     "Five benchmarks"
+    ],
+    "notes": [
+     "Speedup 1.00×, KV memory reduction 1.00×"
+    ],
+    "group": 5
+   }
+  ]
+ },
+ {
+  "paper_id": "Q477",
+  "title": "LiftQuant: Continuous Bit-Width LLM via Dimensional Lifting and Projection",
+  "text_path": "tmp/combined/477.txt",
+  "text_sha256": "cb9887c8acbab7cfa0d5630943774ed116a47467a3c16ba9ffcfd9ceacabd2f1",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/he26z/he26z.pdf",
+  "size": 53585,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Llama 2 7B\",834]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q477/2/1/1",
+     "Q477/2/1/2",
+     "Q477/2/1/3",
+     "Q477/2/1/4",
+     "Q477/2/1/5",
+     "Q477/2/1/6"
+    ],
+    "benchmarks": [
+     "ArcC",
+     "ArcE",
+     "Hella",
+     "PiQA",
+     "Wino",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Llama 2 13B\",534]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q477/2/7/1",
+     "Q477/2/7/2",
+     "Q477/2/7/3",
+     "Q477/2/7/4",
+     "Q477/2/7/5",
+     "Q477/2/7/6"
+    ],
+    "benchmarks": [
+     "ArcC",
+     "ArcE",
+     "Hella",
+     "PiQA",
+     "Wino",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Llama 3 8B\",229]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q477/2/19/1",
+     "Q477/2/19/2",
+     "Q477/2/19/3",
+     "Q477/2/19/4",
+     "Q477/2/19/5",
+     "Q477/2/19/6"
+    ],
+    "benchmarks": [
+     "ArcC",
+     "ArcE",
+     "Hella",
+     "PiQA",
+     "Wino",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Llama 2 70B\",546]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q477/2/13/1",
+     "Q477/2/13/2",
+     "Q477/2/13/3",
+     "Q477/2/13/4",
+     "Q477/2/13/5",
+     "Q477/2/13/6"
+    ],
+    "benchmarks": [
+     "ArcC",
+     "ArcE",
+     "Hella",
+     "PiQA",
+     "Wino",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Llama 3 70B\",256]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q477/2/23/1",
+     "Q477/2/23/2",
+     "Q477/2/23/3",
+     "Q477/2/23/4",
+     "Q477/2/23/5",
+     "Q477/2/23/6"
+    ],
+    "benchmarks": [
+     "ArcC",
+     "ArcE",
+     "Hella",
+     "PiQA",
+     "Wino",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 4
+   }
+  ]
+ },
+ {
+  "paper_id": "literature:2411.02355",
+  "title": "\"Give Me BF16 or Give Me Death\"? Accuracy-Performance Trade-Offs in LLM Quantization",
+  "text_path": "tmp/bench-input/2411.02355.txt",
+  "text_sha256": "c4c2dceea807901b7a1f7f4b6b2fc712874d1218cc71c55ce1cce3e4cd97eb4f",
+  "source_url": "https://arxiv.org/pdf/2411.02355v4",
+  "size": 58721,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 4,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2411.02355/1/1/1",
+     "2411.02355/1/1/2",
+     "2411.02355/1/1/3",
+     "2411.02355/1/1/4",
+     "2411.02355/1/1/5",
+     "2411.02355/1/1/6",
+     "2411.02355/1/1/7"
+    ],
+    "benchmarks": [
+     "Academic average",
+     "Leaderboard V1",
+     "Leaderboard V2",
+     "Real-world average",
+     "Arena-Hard",
+     "HumanEval"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama-3.1-70B-Instruct\",444]",
+    "page": 4,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2411.02355/1/4/1",
+     "2411.02355/1/4/2",
+     "2411.02355/1/4/3",
+     "2411.02355/1/4/4",
+     "2411.02355/1/4/5",
+     "2411.02355/1/4/6",
+     "2411.02355/1/4/7"
+    ],
+    "benchmarks": [
+     "Academic average",
+     "Leaderboard V1",
+     "Leaderboard V2",
+     "Real-world average",
+     "Arena-Hard",
+     "HumanEval"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "1RrOtCmuKr",
+  "title": "Network Memory Footprint Compression Through Jointly Learnable Codebooks and Mappings",
+  "text_path": "tmp/ptq_papers/1RrOtCmuKr.txt",
+  "text_sha256": "16b140b37b87c27fe7c62bb23fb45917e0c6381ad4dc163a6c620feaba7e47aa",
+  "source_url": "https://openreview.net/pdf?id=1RrOtCmuKr",
+  "size": 46891,
+  "groups": [
+   {
+    "locator": "Table 6",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Llama 7B\",29]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "1RrOtCmuKr/4/1/1"
+    ],
+    "benchmarks": [
+     "Common sense reasoning"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 6",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Stable Diffusion 2.0\",6]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "1RrOtCmuKr/3/1/1"
+    ],
+    "benchmarks": [
+     "DiffusionDB"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q354",
+  "title": "Q-DM: An Efficient Low-bit Quantized Diffusion Model",
+  "text_path": "data/quant_conferences/354.txt",
+  "text_sha256": "61b0315f28b9d99b0e845d6585d7a376f063900a059a9916a0821711e4c18693",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/f1ee1cca0721de55bb35cf28ab95e1b4-Paper-Conference.pdf",
+  "size": 39484,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"DDIM\",433]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q354/1/3/1",
+     "Q354/1/3/2",
+     "Q354/1/3/3",
+     "Q354/1/3/4",
+     "Q354/1/5/1",
+     "Q354/1/5/2",
+     "Q354/1/5/3",
+     "Q354/1/5/4",
+     "Q354/1/7/1",
+     "Q354/1/7/2",
+     "Q354/1/7/3",
+     "Q354/1/7/4",
+     "Q354/1/11/1",
+     "Q354/1/11/2",
+     "Q354/1/11/3",
+     "Q354/1/11/4",
+     "Q354/1/13/1",
+     "Q354/1/13/2",
+     "Q354/1/13/3",
+     "Q354/1/13/4",
+     "Q354/1/15/1",
+     "Q354/1/15/2",
+     "Q354/1/15/3",
+     "Q354/1/15/4",
+     "Q354/1/27/1",
+     "Q354/1/27/2",
+     "Q354/1/27/3",
+     "Q354/1/27/4",
+     "Q354/1/29/1",
+     "Q354/1/29/2",
+     "Q354/1/29/3",
+     "Q354/1/29/4",
+     "Q354/1/31/1",
+     "Q354/1/31/2",
+     "Q354/1/31/3",
+     "Q354/1/31/4",
+     "Q354/1/35/1",
+     "Q354/1/35/2",
+     "Q354/1/35/3",
+     "Q354/1/35/4",
+     "Q354/1/37/1",
+     "Q354/1/37/2",
+     "Q354/1/37/3",
+     "Q354/1/37/4",
+     "Q354/1/39/1",
+     "Q354/1/39/2",
+     "Q354/1/39/3",
+     "Q354/1/39/4"
+    ],
+    "benchmarks": [
+     "CIFAR-10",
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"DDPM\",66]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q354/1/19/1",
+     "Q354/1/19/2",
+     "Q354/1/19/3",
+     "Q354/1/19/4",
+     "Q354/1/21/1",
+     "Q354/1/21/2",
+     "Q354/1/21/3",
+     "Q354/1/21/4",
+     "Q354/1/23/1",
+     "Q354/1/23/2",
+     "Q354/1/23/3",
+     "Q354/1/23/4",
+     "Q354/1/43/1",
+     "Q354/1/43/2",
+     "Q354/1/43/3",
+     "Q354/1/43/4",
+     "Q354/1/45/1",
+     "Q354/1/45/2",
+     "Q354/1/45/3",
+     "Q354/1/45/4",
+     "Q354/1/47/1",
+     "Q354/1/47/2",
+     "Q354/1/47/3",
+     "Q354/1/47/4"
+    ],
+    "benchmarks": [
+     "CIFAR-10",
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ }
+]

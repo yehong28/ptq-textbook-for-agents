@@ -1,0 +1,2785 @@
+[
+ {
+  "paper_id": "chapter:2603.16105",
+  "title": "Frequency Matters: Fast Model-Agnostic Data Curation for Pruning and Quantization",
+  "text_path": "tmp/bench-input/2603.16105.txt",
+  "text_sha256": "748fdfc3f2baaad7f0e802c3643bb1df2799f2b8fb75b2b81e7bc8c52c1f8730",
+  "source_url": "https://arxiv.org/pdf/2603.16105v4",
+  "size": 104041,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/1/1/1",
+     "2603.16105/1/2/1",
+     "2603.16105/1/3/1",
+     "2603.16105/1/4/1",
+     "2603.16105/1/5/1",
+     "2603.16105/1/6/1",
+     "2603.16105/1/7/1",
+     "2603.16105/1/8/1",
+     "2603.16105/1/9/1",
+     "2603.16105/1/10/1",
+     "2603.16105/1/11/1",
+     "2603.16105/1/12/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [
+     "Mean row uncertainties in printed order (COLA, ZipCal): ±0.19, ±0.17"
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/2/1/1",
+     "2603.16105/2/2/1",
+     "2603.16105/2/3/1",
+     "2603.16105/2/4/1",
+     "2603.16105/2/5/1",
+     "2603.16105/2/6/1",
+     "2603.16105/2/7/1",
+     "2603.16105/2/8/1",
+     "2603.16105/2/9/1",
+     "2603.16105/2/10/1",
+     "2603.16105/2/11/1",
+     "2603.16105/2/12/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [
+     "Mean row uncertainties in printed order (COLA, ZipCal): ±0.67, ±0.63"
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/3/1/1",
+     "2603.16105/3/2/1",
+     "2603.16105/3/3/1",
+     "2603.16105/3/4/1",
+     "2603.16105/3/5/1",
+     "2603.16105/3/6/1",
+     "2603.16105/3/7/1",
+     "2603.16105/3/8/1",
+     "2603.16105/3/9/1",
+     "2603.16105/3/10/1",
+     "2603.16105/3/11/1",
+     "2603.16105/3/12/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8K",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/4/1/1",
+     "2603.16105/4/2/1",
+     "2603.16105/4/3/1",
+     "2603.16105/4/4/1",
+     "2603.16105/4/5/1",
+     "2603.16105/4/6/1",
+     "2603.16105/4/7/1",
+     "2603.16105/4/8/1",
+     "2603.16105/4/9/1",
+     "2603.16105/4/10/1",
+     "2603.16105/4/11/1",
+     "2603.16105/4/12/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 5",
+    "panel": 5,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/5/1/1",
+     "2603.16105/5/1/2"
+    ],
+    "benchmarks": [
+     "AlpacaEval"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 7",
+    "panel": 6,
+    "method": "Dense",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/6/1/1",
+     "2603.16105/6/1/2",
+     "2603.16105/6/1/3"
+    ],
+    "benchmarks": [
+     "C4, WikiText and Pile average"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"gemma-2-9b-it\",420]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/1/13/1",
+     "2603.16105/1/14/1",
+     "2603.16105/1/15/1",
+     "2603.16105/1/16/1",
+     "2603.16105/1/17/1",
+     "2603.16105/1/18/1",
+     "2603.16105/1/19/1",
+     "2603.16105/1/20/1",
+     "2603.16105/1/21/1",
+     "2603.16105/1/22/1",
+     "2603.16105/1/23/1",
+     "2603.16105/1/24/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [
+     "Mean row uncertainties in printed order (COLA, ZipCal): ±0.81, ±0.82"
+    ],
+    "group": 6
+   },
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"gemma-2-9b-it\",420]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/2/13/1",
+     "2603.16105/2/14/1",
+     "2603.16105/2/15/1",
+     "2603.16105/2/16/1",
+     "2603.16105/2/17/1",
+     "2603.16105/2/18/1",
+     "2603.16105/2/19/1",
+     "2603.16105/2/20/1",
+     "2603.16105/2/21/1",
+     "2603.16105/2/22/1",
+     "2603.16105/2/23/1",
+     "2603.16105/2/24/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [
+     "Mean row uncertainties in printed order (COLA, ZipCal): ±0.86, ±0.85"
+    ],
+    "group": 7
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Dense",
+    "model": "[\"gemma-2-9b-it\",420]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/4/13/1",
+     "2603.16105/4/14/1",
+     "2603.16105/4/15/1",
+     "2603.16105/4/16/1",
+     "2603.16105/4/17/1",
+     "2603.16105/4/18/1",
+     "2603.16105/4/19/1",
+     "2603.16105/4/20/1",
+     "2603.16105/4/21/1",
+     "2603.16105/4/22/1",
+     "2603.16105/4/23/1",
+     "2603.16105/4/24/1"
+    ],
+    "benchmarks": [
+     "MMLU-M",
+     "GSM8k",
+     "HellaSwag",
+     "WinoGr.",
+     "OBQA",
+     "BoolQ"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 7",
+    "panel": 6,
+    "method": "Dense",
+    "model": "[\"gemma-2-9B\",15]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2603.16105/6/6/1",
+     "2603.16105/6/6/2",
+     "2603.16105/6/6/3"
+    ],
+    "benchmarks": [
+     "C4, WikiText and Pile average"
+    ],
+    "notes": [],
+    "group": 9
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2508.20893",
+  "title": "The Uneven Impact of Post-Training Quantization in Machine Translation",
+  "text_path": "tmp/bench-input/2508.20893.txt",
+  "text_sha256": "21384ca2e29689c1af20d3b45246bf414d7c220158669b96424698838f3fafea",
+  "source_url": "https://arxiv.org/pdf/2508.20893v1",
+  "size": 43216,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/1/6/1",
+     "2508.20893/1/6/2",
+     "2508.20893/1/6/3",
+     "2508.20893/1/6/4",
+     "2508.20893/1/6/5",
+     "2508.20893/1/6/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/2/6/1",
+     "2508.20893/2/6/2",
+     "2508.20893/2/6/3",
+     "2508.20893/2/6/4",
+     "2508.20893/2/6/5",
+     "2508.20893/2/6/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/3/4/1",
+     "2508.20893/3/4/2",
+     "2508.20893/3/4/3",
+     "2508.20893/3/4/4",
+     "2508.20893/3/4/5",
+     "2508.20893/3/4/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/4/4/1",
+     "2508.20893/4/4/2",
+     "2508.20893/4/4/3",
+     "2508.20893/4/4/4",
+     "2508.20893/4/4/5",
+     "2508.20893/4/4/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 5",
+    "panel": 5,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/5/1/1",
+     "2508.20893/5/1/2",
+     "2508.20893/5/1/3",
+     "2508.20893/5/2/1",
+     "2508.20893/5/2/2",
+     "2508.20893/5/2/3",
+     "2508.20893/5/3/1",
+     "2508.20893/5/3/2",
+     "2508.20893/5/3/3",
+     "2508.20893/5/4/1",
+     "2508.20893/5/4/2",
+     "2508.20893/5/4/3",
+     "2508.20893/5/5/1",
+     "2508.20893/5/5/2",
+     "2508.20893/5/5/3",
+     "2508.20893/5/6/1",
+     "2508.20893/5/6/2",
+     "2508.20893/5/6/3",
+     "2508.20893/5/7/1",
+     "2508.20893/5/7/2",
+     "2508.20893/5/7/3",
+     "2508.20893/5/8/1",
+     "2508.20893/5/8/2",
+     "2508.20893/5/8/3",
+     "2508.20893/5/9/1",
+     "2508.20893/5/9/2",
+     "2508.20893/5/9/3"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [
+     "Temperature/top-p = 0.0/1.0",
+     "Temperature/top-p = 0.2/1.0",
+     "Temperature/top-p = 0.4/1.0",
+     "Temperature/top-p = 0.6/1.0",
+     "Temperature/top-p = 0.8/1.0",
+     "Temperature/top-p = 0.2/0.95"
+    ],
+    "group": 4
+   },
+   {
+    "locator": "Table 6",
+    "panel": 6,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/6/1/1",
+     "2508.20893/6/1/2",
+     "2508.20893/6/1/3",
+     "2508.20893/6/2/1",
+     "2508.20893/6/2/2",
+     "2508.20893/6/2/3",
+     "2508.20893/6/3/1",
+     "2508.20893/6/3/2",
+     "2508.20893/6/3/3",
+     "2508.20893/6/4/1",
+     "2508.20893/6/4/2",
+     "2508.20893/6/4/3",
+     "2508.20893/6/5/1",
+     "2508.20893/6/5/2",
+     "2508.20893/6/5/3",
+     "2508.20893/6/6/1",
+     "2508.20893/6/6/2",
+     "2508.20893/6/6/3",
+     "2508.20893/6/7/1",
+     "2508.20893/6/7/2",
+     "2508.20893/6/7/3",
+     "2508.20893/6/8/1",
+     "2508.20893/6/8/2",
+     "2508.20893/6/8/3",
+     "2508.20893/6/9/1",
+     "2508.20893/6/9/2",
+     "2508.20893/6/9/3"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [
+     "Temperature/top-p = 0.0/1.0",
+     "Temperature/top-p = 0.2/1.0",
+     "Temperature/top-p = 0.4/1.0",
+     "Temperature/top-p = 0.6/1.0",
+     "Temperature/top-p = 0.8/1.0",
+     "Temperature/top-p = 0.2/0.95"
+    ],
+    "group": 5
+   },
+   {
+    "locator": "Table 7",
+    "panel": 7,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/7/1/1",
+     "2508.20893/7/1/2"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 8",
+    "panel": 8,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B-Instruct\",4867]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/8/1/1",
+     "2508.20893/8/1/2"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/1/11/1",
+     "2508.20893/1/11/2",
+     "2508.20893/1/11/3",
+     "2508.20893/1/11/4",
+     "2508.20893/1/11/5",
+     "2508.20893/1/11/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/2/11/1",
+     "2508.20893/2/11/2",
+     "2508.20893/2/11/3",
+     "2508.20893/2/11/4",
+     "2508.20893/2/11/5",
+     "2508.20893/2/11/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 9
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/3/7/1",
+     "2508.20893/3/7/2",
+     "2508.20893/3/7/3",
+     "2508.20893/3/7/4",
+     "2508.20893/3/7/5",
+     "2508.20893/3/7/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 10
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Llama-3.1-8B\",2346]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/4/7/1",
+     "2508.20893/4/7/2",
+     "2508.20893/4/7/3",
+     "2508.20893/4/7/4",
+     "2508.20893/4/7/5",
+     "2508.20893/4/7/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 11
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen3-32B\",1275]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/1/16/1",
+     "2508.20893/1/16/2",
+     "2508.20893/1/16/3",
+     "2508.20893/1/16/4",
+     "2508.20893/1/16/5",
+     "2508.20893/1/16/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 12
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Qwen3-32B\",1275]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/2/16/1",
+     "2508.20893/2/16/2",
+     "2508.20893/2/16/3",
+     "2508.20893/2/16/4",
+     "2508.20893/2/16/5",
+     "2508.20893/2/16/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 13
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Qwen3-32B\",1275]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/3/10/1",
+     "2508.20893/3/10/2",
+     "2508.20893/3/10/3",
+     "2508.20893/3/10/4",
+     "2508.20893/3/10/5",
+     "2508.20893/3/10/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 14
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Qwen3-32B\",1275]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/4/10/1",
+     "2508.20893/4/10/2",
+     "2508.20893/4/10/3",
+     "2508.20893/4/10/4",
+     "2508.20893/4/10/5",
+     "2508.20893/4/10/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 15
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen3-1.7B\",998]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/1/1/1",
+     "2508.20893/1/1/2",
+     "2508.20893/1/1/3",
+     "2508.20893/1/1/4",
+     "2508.20893/1/1/5",
+     "2508.20893/1/1/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 16
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Qwen3-1.7B\",998]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/2/1/1",
+     "2508.20893/2/1/2",
+     "2508.20893/2/1/3",
+     "2508.20893/2/1/4",
+     "2508.20893/2/1/5",
+     "2508.20893/2/1/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 17
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Qwen3-1.7B\",998]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/3/1/1",
+     "2508.20893/3/1/2",
+     "2508.20893/3/1/3",
+     "2508.20893/3/1/4",
+     "2508.20893/3/1/5",
+     "2508.20893/3/1/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 18
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Qwen3-1.7B\",998]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/4/1/1",
+     "2508.20893/4/1/2",
+     "2508.20893/4/1/3",
+     "2508.20893/4/1/4",
+     "2508.20893/4/1/5",
+     "2508.20893/4/1/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 19
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Llama-3.3-70B\",96]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/1/21/1",
+     "2508.20893/1/21/2",
+     "2508.20893/1/21/3",
+     "2508.20893/1/21/4",
+     "2508.20893/1/21/5",
+     "2508.20893/1/21/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 20
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Llama-3.3-70B\",96]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/2/21/1",
+     "2508.20893/2/21/2",
+     "2508.20893/2/21/3",
+     "2508.20893/2/21/4",
+     "2508.20893/2/21/5",
+     "2508.20893/2/21/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 21
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"Llama-3.3-70B\",96]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/3/13/1",
+     "2508.20893/3/13/2",
+     "2508.20893/3/13/3",
+     "2508.20893/3/13/4",
+     "2508.20893/3/13/5",
+     "2508.20893/3/13/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 22
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Llama-3.3-70B\",96]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2508.20893/4/13/1",
+     "2508.20893/4/13/2",
+     "2508.20893/4/13/3",
+     "2508.20893/4/13/4",
+     "2508.20893/4/13/5",
+     "2508.20893/4/13/6"
+    ],
+    "benchmarks": [
+     "WMT24++"
+    ],
+    "notes": [],
+    "group": 23
+   }
+  ]
+ },
+ {
+  "paper_id": "wJv4AIt4sK",
+  "title": "Effective Interplay between Sparsity and Quantization: From Theory to Practice",
+  "text_path": "tmp/ptq_papers/wJv4AIt4sK.txt",
+  "text_sha256": "40deef0c4ecbf5ba1a8425deaaa43a9d2bdbe2ff731cae477b3c7efcff61560d",
+  "source_url": "https://openreview.net/pdf?id=wJv4AIt4sK",
+  "size": 130127,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "wJv4AIt4sK/1/1/8",
+     "wJv4AIt4sK/1/1/9",
+     "wJv4AIt4sK/1/1/10",
+     "wJv4AIt4sK/1/1/11",
+     "wJv4AIt4sK/1/1/12"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-125M\",393]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "wJv4AIt4sK/1/1/2",
+     "wJv4AIt4sK/1/1/3",
+     "wJv4AIt4sK/1/1/4",
+     "wJv4AIt4sK/1/1/5",
+     "wJv4AIt4sK/1/1/6"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q127",
+  "title": "Matryoshka Quantization",
+  "text_path": "data/quant_conferences/127.txt",
+  "text_sha256": "5474b4de8137477d709a6635ebb0c065f202430382d07bdbcfd408ada092697f",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/nair25a/nair25a.pdf",
+  "size": 92417,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Mistral 7B\",375]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/1/2/5",
+     "Q127/1/2/6",
+     "Q127/1/5/5",
+     "Q127/1/5/6",
+     "Q127/1/8/5",
+     "Q127/1/8/6",
+     "Q127/1/11/5",
+     "Q127/1/11/6",
+     "Q127/1/14/5",
+     "Q127/1/14/6"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Mistral 7B\",375]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/2/2/5",
+     "Q127/2/2/6",
+     "Q127/2/5/5",
+     "Q127/2/5/6",
+     "Q127/2/8/5",
+     "Q127/2/8/6",
+     "Q127/2/11/5",
+     "Q127/2/11/6",
+     "Q127/2/14/5",
+     "Q127/2/14/6"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 6",
+    "panel": 6,
+    "method": "Baseline",
+    "model": "[\"Mistral 7B\",375]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/6/2/3",
+     "Q127/6/2/4",
+     "Q127/6/5/3",
+     "Q127/6/5/4",
+     "Q127/6/8/3",
+     "Q127/6/8/4",
+     "Q127/6/12/3",
+     "Q127/6/12/4",
+     "Q127/6/15/3",
+     "Q127/6/15/4"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Gemma-2 9B\",211]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/1/2/3",
+     "Q127/1/2/4",
+     "Q127/1/5/3",
+     "Q127/1/5/4",
+     "Q127/1/8/3",
+     "Q127/1/8/4",
+     "Q127/1/11/3",
+     "Q127/1/11/4",
+     "Q127/1/14/3",
+     "Q127/1/14/4"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Gemma-2 9B\",211]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/2/2/3",
+     "Q127/2/2/4",
+     "Q127/2/5/3",
+     "Q127/2/5/4",
+     "Q127/2/8/3",
+     "Q127/2/8/4",
+     "Q127/2/11/3",
+     "Q127/2/11/4",
+     "Q127/2/14/3",
+     "Q127/2/14/4"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 4
+   },
+   {
+    "locator": "Table 6",
+    "panel": 6,
+    "method": "Baseline",
+    "model": "[\"Gemma-2 9B\",211]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/6/2/1",
+     "Q127/6/2/2",
+     "Q127/6/5/1",
+     "Q127/6/5/2",
+     "Q127/6/8/1",
+     "Q127/6/8/2",
+     "Q127/6/12/1",
+     "Q127/6/12/2",
+     "Q127/6/15/1",
+     "Q127/6/15/2"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Gemma-2 2B\",139]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/1/2/1",
+     "Q127/1/2/2",
+     "Q127/1/5/1",
+     "Q127/1/5/2",
+     "Q127/1/8/1",
+     "Q127/1/8/2",
+     "Q127/1/11/1",
+     "Q127/1/11/2",
+     "Q127/1/14/1",
+     "Q127/1/14/2"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 6
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"Gemma-2 2B\",139]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q127/2/2/1",
+     "Q127/2/2/2",
+     "Q127/2/5/1",
+     "Q127/2/5/2",
+     "Q127/2/8/1",
+     "Q127/2/8/2",
+     "Q127/2/11/1",
+     "Q127/2/11/2",
+     "Q127/2/14/1",
+     "Q127/2/14/2"
+    ],
+    "benchmarks": [
+     "ARC-c, ARC-e, BoolQ, HellaSwag, PIQA, Winogrande",
+     "C4"
+    ],
+    "notes": [
+     "The table caption says validation, while the Evaluation Datasets paragraph says test."
+    ],
+    "group": 7
+   }
+  ]
+ },
+ {
+  "paper_id": "Q073",
+  "title": "SqueezeLLM: Dense-and-Sparse Quantization",
+  "text_path": "data/quant_conferences/073.txt",
+  "text_sha256": "ef96d8736d0158f41982345813fd7074d06017fc9f26a0a61aad1fc1774a9d41",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/kim24f/kim24f.pdf",
+  "size": 96223,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Vicuna-7B\",145]",
+    "page": 8,
+    "checkpoint": "v1.1",
+    "effective_bits": "16",
+    "row_ids": [
+     "Q073/3/1/1",
+     "Q073/3/1/2",
+     "Q073/3/1/5",
+     "Q073/3/1/6"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Vicuna-13B\",111]",
+    "page": 8,
+    "checkpoint": "v1.1",
+    "effective_bits": "16",
+    "row_ids": [
+     "Q073/3/1/3",
+     "Q073/3/1/4",
+     "Q073/3/1/7",
+     "Q073/3/1/8"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Vicuna-33B\",56]",
+    "page": 8,
+    "checkpoint": "v1.3",
+    "effective_bits": "16",
+    "row_ids": [
+     "Q073/3/1/9",
+     "Q073/3/1/10"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "Q517",
+  "title": "SparseGPT: Massive Language Models Can be Accurately Pruned in One-Shot",
+  "text_path": "tmp/combined/517.txt",
+  "text_sha256": "201eb1962f78f4d3f0b958dd744e380f158b25b1e48e8a2a3ed08fd1c0f75221",
+  "source_url": "https://proceedings.mlr.press/v202/frantar23a/frantar23a.pdf",
+  "size": 66438,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-1.3B\",813]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/1/1/3"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-6.7B\",796]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/2"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-2.7B\",595]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/1"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-30B\",580]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/4"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-13B\",465]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/3"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-66B\",405]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/5"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-125M\",393]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/1/1/1"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"OPT-175B\",226]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/2/1/6"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-175B\",226]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/3/1/1",
+     "Q517/3/1/2",
+     "Q517/3/1/3",
+     "Q517/3/1/4",
+     "Q517/3/1/5",
+     "Q517/3/1/6"
+    ],
+    "benchmarks": [
+     "Lamb.",
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "Story.",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-350M\",182]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q517/1/1/2"
+    ],
+    "benchmarks": [
+     "raw-WikiText2"
+    ],
+    "notes": [],
+    "group": 9
+   }
+  ]
+ },
+ {
+  "paper_id": "Q497",
+  "title": "Representation Drift Compensation: A Near-Zero Inference Cost Enhancement for LLM Decomposition",
+  "text_path": "tmp/combined/497.txt",
+  "text_sha256": "f7269285af615d7011fde92d219df09d783e81fb3029d7e89c4df768656455a9",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/huang26q/huang26q.pdf",
+  "size": 68376,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/1/26/1",
+     "Q497/1/26/2",
+     "Q497/1/26/3",
+     "Q497/1/26/4",
+     "Q497/1/26/5",
+     "Q497/1/26/6",
+     "Q497/1/26/7",
+     "Q497/1/26/8",
+     "Q497/1/26/9"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "Avg. Acc.",
+     "BoolQ",
+     "PIQA",
+     "WinoGrande",
+     "HellaSwag"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/1/1/1",
+     "Q497/1/1/2",
+     "Q497/1/1/3",
+     "Q497/1/1/4",
+     "Q497/1/1/5",
+     "Q497/1/1/6",
+     "Q497/1/1/7",
+     "Q497/1/1/8",
+     "Q497/1/1/9"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "Avg. Acc.",
+     "BoolQ",
+     "PIQA",
+     "WinoGrande",
+     "HellaSwag"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 5",
+    "panel": 4,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/4/1/1",
+     "Q497/4/2/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-13B\",1439]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/1/10/1",
+     "Q497/1/10/2",
+     "Q497/1/10/3",
+     "Q497/1/10/4",
+     "Q497/1/10/5",
+     "Q497/1/10/6",
+     "Q497/1/10/7",
+     "Q497/1/10/8",
+     "Q497/1/10/9"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "Avg. Acc.",
+     "BoolQ",
+     "PIQA",
+     "WinoGrande",
+     "HellaSwag"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-3-8B\",1196]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/1/19/1",
+     "Q497/1/19/2",
+     "Q497/1/19/3",
+     "Q497/1/19/4",
+     "Q497/1/19/5",
+     "Q497/1/19/6",
+     "Q497/1/19/7",
+     "Q497/1/19/8",
+     "Q497/1/19/9"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "Avg. Acc.",
+     "BoolQ",
+     "PIQA",
+     "WinoGrande",
+     "HellaSwag"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 5",
+    "panel": 4,
+    "method": "Dense",
+    "model": "[\"LLaMA-3-8B\",1196]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/4/3/1",
+     "Q497/4/4/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-30B\",580]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q497/1/32/1",
+     "Q497/1/32/2",
+     "Q497/1/32/3",
+     "Q497/1/32/4",
+     "Q497/1/32/5",
+     "Q497/1/32/6",
+     "Q497/1/32/7",
+     "Q497/1/32/8",
+     "Q497/1/32/9"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "Avg. Acc.",
+     "BoolQ",
+     "PIQA",
+     "WinoGrande",
+     "HellaSwag"
+    ],
+    "notes": [],
+    "group": 6
+   }
+  ]
+ },
+ {
+  "paper_id": "Q068",
+  "title": "Compressing Large Language Models by Joint Sparsification and Quantization",
+  "text_path": "data/quant_conferences/068.txt",
+  "text_sha256": "bc43e4cc427f7df8fada401e8f45a81e3640d518fbb6febba04dcd9e611ea73f",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/guo24g/guo24g.pdf",
+  "size": 60242,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/1/1",
+     "Q068/1/1/2",
+     "Q068/1/1/3",
+     "Q068/1/1/4",
+     "Q068/1/1/5",
+     "Q068/1/1/6",
+     "Q068/1/1/7",
+     "Q068/1/1/8",
+     "Q068/1/1/9",
+     "Q068/1/1/10",
+     "Q068/1/1/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/2/1/1",
+     "Q068/2/1/2",
+     "Q068/2/1/3"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 5",
+    "panel": 5,
+    "method": "Original",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/5/1/1",
+     "Q068/5/1/2",
+     "Q068/5/1/3"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA2-7B\",2184]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/28/1",
+     "Q068/1/28/2",
+     "Q068/1/28/3",
+     "Q068/1/28/4",
+     "Q068/1/28/5",
+     "Q068/1/28/6",
+     "Q068/1/28/7",
+     "Q068/1/28/8",
+     "Q068/1/28/9",
+     "Q068/1/28/10",
+     "Q068/1/28/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"LLaMA2-7B\",2184]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/2/5/1",
+     "Q068/2/5/2",
+     "Q068/2/5/3"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA-13B\",1828]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/10/1",
+     "Q068/1/10/2",
+     "Q068/1/10/3",
+     "Q068/1/10/4",
+     "Q068/1/10/5",
+     "Q068/1/10/6",
+     "Q068/1/10/7",
+     "Q068/1/10/8",
+     "Q068/1/10/9",
+     "Q068/1/10/10",
+     "Q068/1/10/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA2-13B\",1697]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/33/1",
+     "Q068/1/33/2",
+     "Q068/1/33/3",
+     "Q068/1/33/4",
+     "Q068/1/33/5",
+     "Q068/1/33/6",
+     "Q068/1/33/7",
+     "Q068/1/33/8",
+     "Q068/1/33/9",
+     "Q068/1/33/10",
+     "Q068/1/33/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA-33B\",353]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/19/1",
+     "Q068/1/19/2",
+     "Q068/1/19/3",
+     "Q068/1/19/4",
+     "Q068/1/19/5",
+     "Q068/1/19/6",
+     "Q068/1/19/7",
+     "Q068/1/19/8",
+     "Q068/1/19/9",
+     "Q068/1/19/10",
+     "Q068/1/19/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"ChatGLM3-6B\",63]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q068/1/38/1",
+     "Q068/1/38/2",
+     "Q068/1/38/3",
+     "Q068/1/38/4",
+     "Q068/1/38/5",
+     "Q068/1/38/6",
+     "Q068/1/38/7",
+     "Q068/1/38/8",
+     "Q068/1/38/9",
+     "Q068/1/38/10",
+     "Q068/1/38/11"
+    ],
+    "benchmarks": [
+     "Theoretical compute",
+     "Theoretical storage",
+     "WikiText2",
+     "PIQA",
+     "BoolQ",
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 8
+   }
+  ]
+ },
+ {
+  "paper_id": "Q035",
+  "title": "Finding the Task-Optimal Low-Bit Sub-Distribution in Deep Neural Networks",
+  "text_path": "data/quant_conferences/035.txt",
+  "text_sha256": "b8932f822f967eee540c643ba9ebc70d2129f817c9388fb9517bfa5ef737bd08",
+  "source_url": "https://proceedings.mlr.press/v162/dong22a/dong22a.pdf",
+  "size": 73621,
+  "groups": [
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"ResNet-18\",1237]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q035/4/1/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"ResNet-50\",1000]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q035/4/1/2"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"SSDLite-MBV2\",45]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q035/4/1/5"
+    ],
+    "benchmarks": [
+     "PASCAL VOC2007"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"MnasNet-A1\",11]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q035/4/1/3"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"ProxylessNAS\",3]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q035/4/1/4"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [],
+    "group": 4
+   }
+  ]
+ },
+ {
+  "paper_id": "Q247",
+  "title": "RobuQ: Pushing DiTs to W1.58A2 via Robust Activation Quantization",
+  "text_path": "data/quant_conferences/247.txt",
+  "text_sha256": "7dc50258c3c96dec21ca865a55c4e710715f3b778018198896f6bbcf587824c6",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/yang26dm/yang26dm.pdf",
+  "size": 75143,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"DiT-XL/2\",908]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q247/1/4/1",
+     "Q247/1/4/2",
+     "Q247/1/4/3",
+     "Q247/1/4/4",
+     "Q247/1/6/1",
+     "Q247/1/6/2",
+     "Q247/1/6/3",
+     "Q247/1/6/4",
+     "Q247/1/9/1",
+     "Q247/1/9/2",
+     "Q247/1/9/3",
+     "Q247/1/9/4"
+    ],
+    "benchmarks": [
+     "ImageNet-1K"
+    ],
+    "notes": [
+     "† marks BinaryDM with ternarization."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"DiT-XL/2\",908]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q247/2/4/1",
+     "Q247/2/4/2",
+     "Q247/2/4/3",
+     "Q247/2/4/4",
+     "Q247/2/6/1",
+     "Q247/2/6/2",
+     "Q247/2/6/3",
+     "Q247/2/6/4",
+     "Q247/2/9/1",
+     "Q247/2/9/2",
+     "Q247/2/9/3",
+     "Q247/2/9/4"
+    ],
+    "benchmarks": [
+     "ImageNet-1K"
+    ],
+    "notes": [
+     "† marks BinaryDM with ternarization."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"DiT-XL/2\",908]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q247/3/4/1",
+     "Q247/3/4/2",
+     "Q247/3/4/3",
+     "Q247/3/4/4",
+     "Q247/3/6/1",
+     "Q247/3/6/2",
+     "Q247/3/6/3",
+     "Q247/3/6/4",
+     "Q247/3/9/1",
+     "Q247/3/9/2",
+     "Q247/3/9/3",
+     "Q247/3/9/4"
+    ],
+    "benchmarks": [
+     "ImageNet-1K"
+    ],
+    "notes": [
+     "† marks BinaryDM with ternarization."
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"DiT-XL/2\",908]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q247/4/3/1",
+     "Q247/4/3/2",
+     "Q247/4/3/3",
+     "Q247/4/3/4",
+     "Q247/4/5/1",
+     "Q247/4/5/2",
+     "Q247/4/5/3",
+     "Q247/4/5/4",
+     "Q247/4/7/1",
+     "Q247/4/7/2",
+     "Q247/4/7/3",
+     "Q247/4/7/4"
+    ],
+    "benchmarks": [
+     "FFHQ"
+    ],
+    "notes": [
+     "† marks BinaryDM with ternarization."
+    ],
+    "group": 3
+   }
+  ]
+ },
+ {
+  "paper_id": "fQjddUg3tg",
+  "title": "Compute Less, Capture More: Improving Sparse Attention with Mixed Precision",
+  "text_path": "tmp/ptq_papers/fQjddUg3tg.txt",
+  "text_sha256": "74e6b725e6405bc71b63ba58c7be08a7f7563dcc68ccef7fe2e4e536ea7ae3c9",
+  "source_url": "https://openreview.net/pdf?id=fQjddUg3tg",
+  "size": 75100,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"Llama 3.1-8B\",76]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "fQjddUg3tg/1/1/1",
+     "fQjddUg3tg/1/1/2",
+     "fQjddUg3tg/1/1/3",
+     "fQjddUg3tg/1/1/4",
+     "fQjddUg3tg/1/1/5",
+     "fQjddUg3tg/1/1/6",
+     "fQjddUg3tg/1/1/7",
+     "fQjddUg3tg/1/1/8",
+     "fQjddUg3tg/1/1/9",
+     "fQjddUg3tg/1/1/10"
+    ],
+    "benchmarks": [
+     "LongBench Single QA",
+     "LongBench Multi QA",
+     "LongBench Summ.",
+     "LongBench Few-shot",
+     "LongBench Synth.",
+     "LongBench Code"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"Llama 3.3-70B\",50]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "fQjddUg3tg/1/8/1",
+     "fQjddUg3tg/1/8/2",
+     "fQjddUg3tg/1/8/3",
+     "fQjddUg3tg/1/8/4",
+     "fQjddUg3tg/1/8/5",
+     "fQjddUg3tg/1/8/6",
+     "fQjddUg3tg/1/8/7",
+     "fQjddUg3tg/1/8/8",
+     "fQjddUg3tg/1/8/9",
+     "fQjddUg3tg/1/8/10"
+    ],
+    "benchmarks": [
+     "LongBench Single QA",
+     "LongBench Multi QA",
+     "LongBench Summ.",
+     "LongBench Few-shot",
+     "LongBench Synth.",
+     "LongBench Code"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"Phi-4 14B\",56]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "fQjddUg3tg/1/13/1",
+     "fQjddUg3tg/1/13/2",
+     "fQjddUg3tg/1/13/3",
+     "fQjddUg3tg/1/13/4",
+     "fQjddUg3tg/1/13/5",
+     "fQjddUg3tg/1/13/6",
+     "fQjddUg3tg/1/13/7",
+     "fQjddUg3tg/1/13/8",
+     "fQjddUg3tg/1/13/9",
+     "fQjddUg3tg/1/13/10"
+    ],
+    "benchmarks": [
+     "LongBench Single QA",
+     "LongBench Multi QA",
+     "LongBench Summ.",
+     "LongBench Few-shot",
+     "LongBench Synth.",
+     "LongBench Code"
+    ],
+    "notes": [],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "uPstvqOoai",
+  "title": "ORQA: Fast and Memory-Efficient Hybrid Reasoning with a Quantized Reasoner",
+  "text_path": "tmp/ptq_papers/uPstvqOoai.txt",
+  "text_sha256": "30ab9b46e81c86e3953f903ae0c3a030869c51613dbd9742b38ff08758c9af12",
+  "source_url": "https://openreview.net/pdf?id=uPstvqOoai",
+  "size": 78392,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Qwen3-8B\",4989]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "uPstvqOoai/3/1/1",
+     "uPstvqOoai/3/1/2",
+     "uPstvqOoai/3/1/3",
+     "uPstvqOoai/3/1/4",
+     "uPstvqOoai/3/1/5"
+    ],
+    "benchmarks": [
+     "AIME 2024 and 2025",
+     "GPQA-Diamond",
+     "Ablation"
+    ],
+    "notes": [],
+    "group": 0
+   }
+  ]
+ },
+ {
+  "paper_id": "Q558",
+  "title": "GroupReduce: Block-Wise Low-Rank Approximation for Neural Language Model Shrinking",
+  "text_path": "tmp/combined/558.txt",
+  "text_sha256": "b93ba9b88085d9e3b8a3ebdc68c46717507bf846efd969bcf7a83e9101db010c",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2018/file/a2b8a85a29b2d64ad6f47275bf1360c6-Paper.pdf",
+  "size": 39721,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"NMT: DE-EN\",23]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/2/1/1",
+     "Q558/2/1/2",
+     "Q558/2/1/3"
+    ],
+    "benchmarks": [
+     "IWSLT 2014 German-to-English"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"NMT: DE-EN\",23]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/4/1/1",
+     "Q558/4/1/2",
+     "Q558/4/1/3"
+    ],
+    "benchmarks": [
+     "IWSLT 2014 German-to-English"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 5",
+    "panel": 5,
+    "method": "Original",
+    "model": "[\"NMT: DE-EN\",23]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/5/1/1"
+    ],
+    "benchmarks": [
+     "IWSLT 2014 German-to-English"
+    ],
+    "notes": [
+     "Compression of input layer, softmax layer, LSTM cell and overall model are respectively 24x (45.9%) 24x(31.8%) 4x(22.3%) 11.3x. Section 4.4 uses SVD and 16-bit quantization for LSTM cells."
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"OBW-bigLSTM\",23]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/1/9/1",
+     "Q558/1/9/2",
+     "Q558/1/9/3"
+    ],
+    "benchmarks": [
+     "OBW"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"OBW-bigLSTM\",23]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/3/7/1",
+     "Q558/3/7/2",
+     "Q558/3/7/3"
+    ],
+    "benchmarks": [
+     "OBW"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 5",
+    "panel": 5,
+    "method": "Original",
+    "model": "[\"OBW-bigLSTM\",23]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/5/2/1"
+    ],
+    "benchmarks": [
+     "OBW"
+    ],
+    "notes": [
+     "Compression of input layer, softmax layer, LSTM cell and overall model are respectively 26x (45.6%) 26x(45.6%) 2x(8.8%) 12.8x. Section 4.4 uses 16-bit quantization for LSTM cells."
+    ],
+    "group": 5
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"PTB-Large\",21]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/1/5/1",
+     "Q558/1/5/2",
+     "Q558/1/5/3"
+    ],
+    "benchmarks": [
+     "PTB"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"PTB-Large\",21]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/3/4/1",
+     "Q558/3/4/2",
+     "Q558/3/4/3"
+    ],
+    "benchmarks": [
+     "PTB"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"PTB-Small\",21]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/1/1/1",
+     "Q558/1/1/2",
+     "Q558/1/1/3"
+    ],
+    "benchmarks": [
+     "PTB"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 4",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"PTB-Small\",21]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q558/3/1/1",
+     "Q558/3/1/2",
+     "Q558/3/1/3"
+    ],
+    "benchmarks": [
+     "PTB"
+    ],
+    "notes": [],
+    "group": 9
+   }
+  ]
+ },
+ {
+  "paper_id": "Q495",
+  "title": "Zero Sum SVD: Balancing Loss Sensitivity for Low Rank LLM Compression",
+  "text_path": "tmp/combined/495.txt",
+  "text_sha256": "fc410775777ad46b316416afa0a28269715969973ac502f781a238ef3f07d2c0",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/abbasi26a/abbasi26a.pdf",
+  "size": 72385,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "BASELINE",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q495/1/1/1",
+     "Q495/1/1/2",
+     "Q495/1/1/3",
+     "Q495/1/1/4",
+     "Q495/1/1/5",
+     "Q495/1/1/6",
+     "Q495/1/1/7",
+     "Q495/1/1/8",
+     "Q495/1/1/9",
+     "Q495/1/1/10",
+     "Q495/1/1/11",
+     "Q495/1/1/12"
+    ],
+    "benchmarks": [
+     "WikiText-2",
+     "PTB",
+     "C4",
+     "OpenBookQA",
+     "ARC-Easy",
+     "ARC-Challenge"
+    ],
+    "notes": [],
+    "group": 0
+   }
+  ]
+ },
+ {
+  "paper_id": "Q002",
+  "title": "Same, Same But Different: Recovering Neural Network Quantization Error Through Weight Factorization",
+  "text_path": "data/quant_conferences/002.txt",
+  "text_sha256": "5d8715f8cf42a653512fb65b8bc71d246992d2b62587f31d88b3f65bedfe3421",
+  "source_url": "https://proceedings.mlr.press/v97/meller19a/meller19a.pdf",
+  "size": 44780,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Inception-V3\",136]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q002/1/3/1",
+     "Q002/1/7/1",
+     "Q002/1/9/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Quantized tensors use 8 bits and biases use 16 bits."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"DenseNet-121\",114]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q002/1/5/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Quantized tensors use 8 bits and biases use 16 bits."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"ResNet-V1-152\",12]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q002/1/2/1",
+     "Q002/1/6/1",
+     "Q002/1/8/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Quantized tensors use 8 bits and biases use 16 bits."
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Inception-V1\",4]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q002/1/4/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Quantized tensors use 8 bits and biases use 16 bits."
+    ],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"ResNet-V1-50\",4]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q002/1/1/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Quantized tensors use 8 bits and biases use 16 bits."
+    ],
+    "group": 4
+   }
+  ]
+ },
+ {
+  "paper_id": "Q277",
+  "title": "Post training 4-bit quantization of convolutional networks for rapid-deployment",
+  "text_path": "data/quant_conferences/277.txt",
+  "text_sha256": "8d414d81fe8c5fe169b01e110ef9381f953b0d64ef8ba10b86c79046116dd620",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/c0a62e133894cdce435bcb4a5df1db2d-Paper.pdf",
+  "size": 28855,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Res18\",61]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/4",
+     "Q277/1/6/4",
+     "Q277/1/10/4"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Res50\",37]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/5",
+     "Q277/1/6/5",
+     "Q277/1/10/5"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"IncepV3\",11]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/3",
+     "Q277/1/6/3",
+     "Q277/1/10/3"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Res101\",11]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/6",
+     "Q277/1/6/6",
+     "Q277/1/10/6"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"VGG\",11]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/1",
+     "Q277/1/6/1",
+     "Q277/1/10/1"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"VGG-BN\",11]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q277/1/1/2",
+     "Q277/1/6/2",
+     "Q277/1/10/2"
+    ],
+    "benchmarks": [
+     "ImageNet"
+    ],
+    "notes": [
+     "Bit allocation uses the average four-bit budget."
+    ],
+    "group": 5
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2608.01847",
+  "title": "FOCUS: FP4 Optimization via Coupled-Relaxation and Dual-Granularity Scaling",
+  "text_path": "tmp/bench-input/2608.01847.txt",
+  "text_sha256": "c9f51b6f6795b8e8f8d32ff24c8b6652912d7d2e1268ad2686f20ddf643af0be",
+  "source_url": "https://arxiv.org/pdf/2608.01847v1",
+  "size": 44311,
+  "groups": [
+   {
+    "locator": "Table 4",
+    "panel": 4,
+    "method": "Baseline",
+    "model": "[\"Qwen3-4B\",2430]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2608.01847/4/2/1",
+     "2608.01847/4/2/2",
+     "2608.01847/4/2/3",
+     "2608.01847/4/6/1",
+     "2608.01847/4/6/2",
+     "2608.01847/4/6/3"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "C4",
+     "Avg."
+    ],
+    "notes": [],
+    "group": 0
+   }
+  ]
+ }
+]

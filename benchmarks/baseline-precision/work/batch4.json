@@ -1,0 +1,1860 @@
+[
+ {
+  "paper_id": "Q126",
+  "title": "SLiM: One-shot Quantization and Sparsity with Low-rank Approximation for LLM Weight Compression",
+  "text_path": "data/quant_conferences/126.txt",
+  "text_sha256": "03e390740467ccb4501d1313a3fc9facfbe348439497c8b5e8818578d42795b7",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/mozaffari25a/mozaffari25a.pdf",
+  "size": 101526,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/7"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/2/1/1"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 3",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/3/1/1",
+     "Q126/3/1/2"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA",
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-13B\",1439]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/8"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"LLaMA-2-13B\",1439]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/2/1/2"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-1.3B\",813]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/3"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-6.7B\",796]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/5"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-2.7B\",595]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/4"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-13B\",465]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/6"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-125M\",393]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/1"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 9
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"OPT-350M\",182]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q126/1/1/2"
+    ],
+    "benchmarks": [
+     "MMLU, Piqa, Arc-Easy, Arc-Challenge, WinoGrande, OpenBookQA"
+    ],
+    "notes": [],
+    "group": 10
+   }
+  ]
+ },
+ {
+  "paper_id": "GdnlENuK0D",
+  "title": "BiMoE：Pushing the Limit of Post-Training Quantization for MoE-based LLMs",
+  "text_path": "tmp/ptq_papers/GdnlENuK0D.txt",
+  "text_sha256": "fd6fd12434ee6fd91996455553e47444ff7bd61799f089511905dcd1fa4dff81",
+  "source_url": "https://openreview.net/pdf?id=GdnlENuK0D",
+  "size": 119940,
+  "groups": [
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"DeepSeekV2-Lite\",262]",
+    "page": 8,
+    "checkpoint": "DeepSeek-V2-Lite",
+    "effective_bits": "16",
+    "row_ids": [
+     "GdnlENuK0D/1/15/1",
+     "GdnlENuK0D/1/15/2",
+     "GdnlENuK0D/1/15/3",
+     "GdnlENuK0D/1/15/4",
+     "GdnlENuK0D/1/15/5",
+     "GdnlENuK0D/1/15/6",
+     "GdnlENuK0D/1/15/7",
+     "GdnlENuK0D/1/15/8",
+     "GdnlENuK0D/1/15/9"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "LAMBADA-openai",
+     "LAMBADA-standard",
+     "PIQA"
+    ],
+    "notes": [
+     "Effective bits refer to activated weights during inference. The caption gives a separate approximate global rate for BiMoE. NaN is printed."
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Qwen1.5-MoE\",186]",
+    "page": 8,
+    "checkpoint": "Qwen1.5-MoE-A2.7B",
+    "effective_bits": "16",
+    "row_ids": [
+     "GdnlENuK0D/1/8/1",
+     "GdnlENuK0D/1/8/2",
+     "GdnlENuK0D/1/8/3",
+     "GdnlENuK0D/1/8/4",
+     "GdnlENuK0D/1/8/5",
+     "GdnlENuK0D/1/8/6",
+     "GdnlENuK0D/1/8/7",
+     "GdnlENuK0D/1/8/8",
+     "GdnlENuK0D/1/8/9"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "LAMBADA-openai",
+     "LAMBADA-standard",
+     "PIQA"
+    ],
+    "notes": [
+     "Effective bits refer to activated weights during inference. The caption gives a separate approximate global rate for BiMoE. NaN is printed."
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Qwen3-MoE\",98]",
+    "page": 8,
+    "checkpoint": "Qwen3-30B-A3B",
+    "effective_bits": "16",
+    "row_ids": [
+     "GdnlENuK0D/1/22/1",
+     "GdnlENuK0D/1/22/2",
+     "GdnlENuK0D/1/22/3",
+     "GdnlENuK0D/1/22/4",
+     "GdnlENuK0D/1/22/5",
+     "GdnlENuK0D/1/22/6",
+     "GdnlENuK0D/1/22/7",
+     "GdnlENuK0D/1/22/8",
+     "GdnlENuK0D/1/22/9"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "LAMBADA-openai",
+     "LAMBADA-standard",
+     "PIQA"
+    ],
+    "notes": [
+     "Effective bits refer to activated weights during inference. The caption gives a separate approximate global rate for BiMoE. NaN is printed."
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 3",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"OLMoE\",64]",
+    "page": 8,
+    "checkpoint": "OLMoE-1B-7B-0125",
+    "effective_bits": "16",
+    "row_ids": [
+     "GdnlENuK0D/1/1/1",
+     "GdnlENuK0D/1/1/2",
+     "GdnlENuK0D/1/1/3",
+     "GdnlENuK0D/1/1/4",
+     "GdnlENuK0D/1/1/5",
+     "GdnlENuK0D/1/1/6",
+     "GdnlENuK0D/1/1/7",
+     "GdnlENuK0D/1/1/8",
+     "GdnlENuK0D/1/1/9"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "LAMBADA-openai",
+     "LAMBADA-standard",
+     "PIQA"
+    ],
+    "notes": [
+     "Effective bits refer to activated weights during inference. The caption gives a separate approximate global rate for BiMoE. NaN is printed."
+    ],
+    "group": 3
+   }
+  ]
+ },
+ {
+  "paper_id": "Q483",
+  "title": "LLMCBench: Benchmarking Large Language Model Compression for Efficient Deployment",
+  "text_path": "tmp/combined/483.txt",
+  "text_sha256": "69655f07f8cb2f18bcced1b36695d1fab1cba656dcc6f9146636079c7b78bac0",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/9f4cc62d0632911c63163ea3d9ec19bd-Paper-Datasets_and_Benchmarks_Track.pdf",
+  "size": 46367,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA-7B\",2955]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/1/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA2-7B\",2184]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/1/1/1",
+     "Q483/1/1/2",
+     "Q483/1/1/3",
+     "Q483/1/1/4",
+     "Q483/1/1/5",
+     "Q483/1/1/6",
+     "Q483/1/1/7",
+     "Q483/1/1/8",
+     "Q483/1/1/9"
+    ],
+    "benchmarks": [
+     "MMLU",
+     "ARC-c",
+     "ARC-e",
+     "HellaSwag",
+     "PIQA",
+     "Wino"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA2-7B\",2184]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/5/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA-13B\",1828]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/2/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA2-13B\",1697]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/6/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"LLaMA3-8B\",1487]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/1/2/1",
+     "Q483/1/2/2",
+     "Q483/1/2/3",
+     "Q483/1/2/4",
+     "Q483/1/2/5",
+     "Q483/1/2/6",
+     "Q483/1/2/7",
+     "Q483/1/2/8",
+     "Q483/1/2/9"
+    ],
+    "benchmarks": [
+     "MMLU",
+     "ARC-c",
+     "ARC-e",
+     "HellaSwag",
+     "PIQA",
+     "Wino"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA3-8B\",1487]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/8/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-1.3B\",813]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/12/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 7
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-6.7B\",796]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/14/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 8
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA-30B\",784]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/3/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 9
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA2-70B\",378]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/7/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 10
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-2.7B\",595]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/13/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 11
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-30B\",580]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/16/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 12
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA-65B\",570]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/4/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 13
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"LLaMA3-70B\",304]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/9/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 14
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"OPT-13B\",465]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/15/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 15
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"Vicuna-7B\",145]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/10/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 16
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"Vicuna-13B\",111]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/11/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 17
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"ChatGLM3-6B\",63]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/18/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 18
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"LLaMA2-7B and LLaMA3-8B\",33]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/2/1/1",
+     "Q483/2/1/2",
+     "Q483/2/1/3"
+    ],
+    "benchmarks": [
+     "LLMCBench compression"
+    ],
+    "notes": [],
+    "group": 19
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Dense",
+    "model": "[\"ChatGLM2-6B\",8]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q483/3/17/1"
+    ],
+    "benchmarks": [
+     "WikiText2"
+    ],
+    "notes": [],
+    "group": 20
+   }
+  ]
+ },
+ {
+  "paper_id": "4Z2UegYSL2",
+  "title": "R$^2$-Omni: Reducing Structural and Precision Redundancy in Omni-LLMs for Long-Form Generation",
+  "text_path": "tmp/ptq_papers/4Z2UegYSL2.txt",
+  "text_sha256": "8f49f85a3846021bd236e981ae68d4a9ad7d220b212412b280d5e2a290adb606",
+  "source_url": "https://openreview.net/pdf?id=4Z2UegYSL2",
+  "size": 105521,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen2.5-Omni-3B\",207]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Z2UegYSL2/1/1/1",
+     "4Z2UegYSL2/1/1/2",
+     "4Z2UegYSL2/1/1/3",
+     "4Z2UegYSL2/1/1/4",
+     "4Z2UegYSL2/1/1/5"
+    ],
+    "benchmarks": [
+     "Video-SALMONN 2",
+     "LongVALE",
+     "OmniDCBench",
+     "Three-benchmark average"
+    ],
+    "notes": [
+     "Compression ratios in benchmark order 1.00×, 1.00×, 1.00×"
+    ],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 4,
+    "method": "Original",
+    "model": "[\"Qwen2.5-Omni-3B\",207]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Z2UegYSL2/4/1/1",
+     "4Z2UegYSL2/4/1/2",
+     "4Z2UegYSL2/4/1/3",
+     "4Z2UegYSL2/4/1/4",
+     "4Z2UegYSL2/4/1/5"
+    ],
+    "benchmarks": [
+     "Video-SALMONN 2",
+     "LongVALE",
+     "OmniDCBench",
+     "Three-benchmark average"
+    ],
+    "notes": [
+     "Compression ratios in benchmark order 1.00×, 1.00×, 1.00×"
+    ],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 2,
+    "method": "Original",
+    "model": "[\"Qwen2.5-Omni-7B\",181]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Z2UegYSL2/2/1/1",
+     "4Z2UegYSL2/2/1/2",
+     "4Z2UegYSL2/2/1/3",
+     "4Z2UegYSL2/2/1/4",
+     "4Z2UegYSL2/2/1/5"
+    ],
+    "benchmarks": [
+     "Video-SALMONN 2",
+     "LongVALE",
+     "OmniDCBench",
+     "Three-benchmark average"
+    ],
+    "notes": [
+     "Compression ratios in benchmark order 1.00×, 1.00×, 1.00×"
+    ],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 3,
+    "method": "Original",
+    "model": "[\"MiniCPM-o-4.5\",40]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "4Z2UegYSL2/3/1/1",
+     "4Z2UegYSL2/3/1/2",
+     "4Z2UegYSL2/3/1/3",
+     "4Z2UegYSL2/3/1/4",
+     "4Z2UegYSL2/3/1/5"
+    ],
+    "benchmarks": [
+     "Video-SALMONN 2",
+     "LongVALE",
+     "OmniDCBench",
+     "Three-benchmark average"
+    ],
+    "notes": [
+     "Compression ratios in benchmark order 1.00×, 1.00×, 1.00×"
+    ],
+    "group": 3
+   }
+  ]
+ },
+ {
+  "paper_id": "hT5MpfcmG8",
+  "title": "Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+  "text_path": "tmp/ptq_papers/hT5MpfcmG8.txt",
+  "text_sha256": "6bc231929780d992f50c7919ceb89b8ca635b3305566982a22cd12a113b07890",
+  "source_url": "https://openreview.net/pdf?id=hT5MpfcmG8",
+  "size": 100765,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Dense",
+    "model": "[\"InfinityStar\",162]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "hT5MpfcmG8/1/1/1",
+     "hT5MpfcmG8/1/1/2",
+     "hT5MpfcmG8/1/1/3",
+     "hT5MpfcmG8/1/1/4",
+     "hT5MpfcmG8/1/1/5",
+     "hT5MpfcmG8/1/1/6",
+     "hT5MpfcmG8/1/1/7",
+     "hT5MpfcmG8/1/8/1",
+     "hT5MpfcmG8/1/8/2",
+     "hT5MpfcmG8/1/8/3",
+     "hT5MpfcmG8/1/8/4",
+     "hT5MpfcmG8/1/8/5",
+     "hT5MpfcmG8/1/8/6",
+     "hT5MpfcmG8/1/8/7"
+    ],
+    "benchmarks": [
+     "VBench",
+     "VBench-I2V"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Dense",
+    "model": "[\"InfinityStar\",162]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "hT5MpfcmG8/2/1/1",
+     "hT5MpfcmG8/2/1/2",
+     "hT5MpfcmG8/2/1/3",
+     "hT5MpfcmG8/2/1/4",
+     "hT5MpfcmG8/2/1/5",
+     "hT5MpfcmG8/2/1/6",
+     "hT5MpfcmG8/2/1/7",
+     "hT5MpfcmG8/2/1/8",
+     "hT5MpfcmG8/2/5/1",
+     "hT5MpfcmG8/2/5/2",
+     "hT5MpfcmG8/2/5/3",
+     "hT5MpfcmG8/2/5/4",
+     "hT5MpfcmG8/2/5/5",
+     "hT5MpfcmG8/2/5/6",
+     "hT5MpfcmG8/2/5/7",
+     "hT5MpfcmG8/2/5/8"
+    ],
+    "benchmarks": [
+     "VBench",
+     "VBench-I2V"
+    ],
+    "notes": [
+     "KV ratio relative to BF16 OSR history, including shared routing statistics."
+    ],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2303.08302",
+  "title": "ZeroQuant-V2: Exploring Post-training Quantization in LLMs from Comprehensive Study to Low Rank Compensation",
+  "text_path": "tmp/bench-input/2303.08302.txt",
+  "text_sha256": "d8d4e75e02f45da090d0112363525e79e4c39ad9563312019b003cb648586464",
+  "source_url": "https://arxiv.org/pdf/2303.08302v3",
+  "size": 94620,
+  "groups": [
+   {
+    "locator": "Table 9",
+    "panel": 8,
+    "method": "baseline",
+    "model": "[\"OPT-30b\",246]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2303.08302/8/1/3"
+    ],
+    "benchmarks": [
+     "Wikitext-2, PTB, C4"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 9",
+    "panel": 8,
+    "method": "baseline",
+    "model": "[\"OPT-6.7b\",136]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2303.08302/8/1/2"
+    ],
+    "benchmarks": [
+     "Wikitext-2, PTB, C4"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 9",
+    "panel": 8,
+    "method": "baseline",
+    "model": "[\"OPT-1.3b\",91]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2303.08302/8/1/1"
+    ],
+    "benchmarks": [
+     "Wikitext-2, PTB, C4"
+    ],
+    "notes": [],
+    "group": 2
+   }
+  ]
+ },
+ {
+  "paper_id": "Q451",
+  "title": "FPSAttention: Training-Aware FP8 and Sparsity Co-Design for Fast Video Diffusion",
+  "text_path": "data/quant_conferences/451.txt",
+  "text_sha256": "dcf40a49c6830c1cb50eb5ef349ecdf12bf63b71a151c5301ba1d63983214cb6",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/ca5cfc233a6ae15e62589650ca26718c-Paper-Conference.pdf",
+  "size": 93494,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Wan2.1-1.3B\",240]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q451/1/1/1",
+     "Q451/1/1/2",
+     "Q451/1/1/3",
+     "Q451/1/1/4",
+     "Q451/1/1/5",
+     "Q451/1/1/6",
+     "Q451/1/1/7",
+     "Q451/1/1/8",
+     "Q451/1/1/9"
+    ],
+    "benchmarks": [
+     "VBench"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Wan2.1-14B\",54]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q451/1/8/1",
+     "Q451/1/8/2",
+     "Q451/1/8/3",
+     "Q451/1/8/4",
+     "Q451/1/8/5",
+     "Q451/1/8/6",
+     "Q451/1/8/7",
+     "Q451/1/8/8",
+     "Q451/1/8/9"
+    ],
+    "benchmarks": [
+     "VBench"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q338",
+  "title": "Memory-Efficient Fine-Tuning of Compressed Large Language Models via sub-4-bit Integer Quantization",
+  "text_path": "data/quant_conferences/338.txt",
+  "text_sha256": "1a6bafdf8e13fe86ebb0bb0be14de26c03074583871bccbd012b0c194a8f5692",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/7183f4fc87598f6c6e947b96714acbd6-Paper-Conference.pdf",
+  "size": 70383,
+  "groups": [
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA 7B\",334]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/1/1",
+     "Q338/5/1/2",
+     "Q338/5/1/3",
+     "Q338/5/1/4",
+     "Q338/5/1/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA2 7B\",178]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/10/1",
+     "Q338/5/10/2",
+     "Q338/5/10/3",
+     "Q338/5/10/4",
+     "Q338/5/10/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA 13B\",336]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/2/1",
+     "Q338/5/2/2",
+     "Q338/5/2/3",
+     "Q338/5/2/4",
+     "Q338/5/2/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA2 13B\",118]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/11/1",
+     "Q338/5/11/2",
+     "Q338/5/11/3",
+     "Q338/5/11/4",
+     "Q338/5/11/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA2 70B\",62]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/12/1",
+     "Q338/5/12/2",
+     "Q338/5/12/3",
+     "Q338/5/12/4",
+     "Q338/5/12/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 7",
+    "panel": 5,
+    "method": "Baseline",
+    "model": "[\"LLaMA 30B\",269]",
+    "page": 10,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q338/5/3/1",
+     "Q338/5/3/2",
+     "Q338/5/3/3",
+     "Q338/5/3/4",
+     "Q338/5/3/5"
+    ],
+    "benchmarks": [
+     "MMLU"
+    ],
+    "notes": [],
+    "group": 5
+   }
+  ]
+ },
+ {
+  "paper_id": "2za3iNkwXn",
+  "title": "When Reasoning Meets Compression: Understanding the Effects of LLMs Compression on Large Reasoning Models",
+  "text_path": "tmp/ptq_papers/2za3iNkwXn.txt",
+  "text_sha256": "996027f217c0b3ea2d04f31994bfcdf8a11e0bb4d4ec17bc43d66a5c977e7fb8",
+  "source_url": "https://openreview.net/pdf?id=2za3iNkwXn",
+  "size": 88564,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"DeepSeek-R1 † 671B\",24]",
+    "page": 6,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2za3iNkwXn/1/1/1",
+     "2za3iNkwXn/1/1/2",
+     "2za3iNkwXn/1/1/3",
+     "2za3iNkwXn/1/1/4",
+     "2za3iNkwXn/1/1/5",
+     "2za3iNkwXn/1/1/6"
+    ],
+    "benchmarks": [
+     "AIME 2024",
+     "FOLIO",
+     "Temporal",
+     "AIME 2024, FOLIO, Temporal",
+     "MuSiQue"
+    ],
+    "notes": [],
+    "group": 0
+   }
+  ]
+ },
+ {
+  "paper_id": "chapter:2606.04980",
+  "title": "AlphaQ: Calibration-Free Bit Allocation for Mixture-of-Experts Quantization",
+  "text_path": "tmp/bench-input/2606.04980.txt",
+  "text_sha256": "6f725d3dce85acc8deafa71ee84a1742a13d65ef6698161a0af68d5cb94e917a",
+  "source_url": "https://arxiv.org/pdf/2606.04980v1",
+  "size": 74240,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen3-30B-A3B\",1852]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2606.04980/1/27/1",
+     "2606.04980/1/27/2",
+     "2606.04980/1/27/3",
+     "2606.04980/1/27/4",
+     "2606.04980/1/27/5",
+     "2606.04980/1/27/6",
+     "2606.04980/1/27/7"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "HellaSwag",
+     "WinoG."
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Mixtral-8×7B\",669]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2606.04980/1/1/1",
+     "2606.04980/1/1/2",
+     "2606.04980/1/1/3",
+     "2606.04980/1/1/4",
+     "2606.04980/1/1/5",
+     "2606.04980/1/1/6",
+     "2606.04980/1/1/7"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "HellaSwag",
+     "WinoG."
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"DeepSeekV2-Lite\",262]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2606.04980/1/11/1",
+     "2606.04980/1/11/2",
+     "2606.04980/1/11/3",
+     "2606.04980/1/11/4",
+     "2606.04980/1/11/5",
+     "2606.04980/1/11/6",
+     "2606.04980/1/11/7"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "HellaSwag",
+     "WinoG."
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen1.5-MoE\",186]",
+    "page": 9,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "2606.04980/1/19/1",
+     "2606.04980/1/19/2",
+     "2606.04980/1/19/3",
+     "2606.04980/1/19/4",
+     "2606.04980/1/19/5",
+     "2606.04980/1/19/6",
+     "2606.04980/1/19/7"
+    ],
+    "benchmarks": [
+     "WikiText2",
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "HellaSwag",
+     "WinoG."
+    ],
+    "notes": [],
+    "group": 3
+   }
+  ]
+ },
+ {
+  "paper_id": "literature:2608.15602",
+  "title": "FluxBin: Flexible LUT-based Ultra-low-bit LLM Inference by Algorithm-Kernel Synergy",
+  "text_path": "tmp/bench-input/2608.15602.txt",
+  "text_sha256": "dc11040ec80c5c0f06dfff8d863e6e961a790fe8b30dc302c159988b768fe8d3",
+  "source_url": "https://arxiv.org/pdf/2608.15602v1",
+  "size": 81868,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": "FluxBin-2b-s16-g128",
+    "effective_bits": null,
+    "row_ids": [
+     "2608.15602/2/1/1",
+     "2608.15602/2/1/2"
+    ],
+    "benchmarks": [
+     "Wiki",
+     "PIQA"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"LLaMA-2-7B\",2349]",
+    "page": 8,
+    "checkpoint": "FluxBin-2b-s16-g128",
+    "effective_bits": null,
+    "row_ids": [
+     "2608.15602/3/1/1",
+     "2608.15602/3/1/2"
+    ],
+    "benchmarks": [
+     "End-to-end inference"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "Q234",
+  "title": "S-Quant: Rethinking Weight Quantization with Seed-Based Generation",
+  "text_path": "data/quant_conferences/234.txt",
+  "text_sha256": "e48e03613b915c2a7beb8d91bac231303e1fbb69015813975d5c98a2393ff1eb",
+  "source_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wang26lw/wang26lw.pdf",
+  "size": 50238,
+  "groups": [
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama 2 7B\",834]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/1/1/1",
+     "Q234/1/1/2",
+     "Q234/1/1/3",
+     "Q234/1/1/4",
+     "Q234/1/1/5",
+     "Q234/1/1/6"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "WinoGrande",
+     "BoolQ",
+     "Five tasks"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA 2 7B\",63]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/2/1/1"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA 2 13B\",63]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/2/1/2"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA 3 8B\",101]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/2/1/4"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Qwen2.5 7B\",78]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/1/23/1",
+     "Q234/1/23/2",
+     "Q234/1/23/3",
+     "Q234/1/23/4",
+     "Q234/1/23/5",
+     "Q234/1/23/6"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "WinoGrande",
+     "BoolQ",
+     "Five tasks"
+    ],
+    "notes": [],
+    "group": 4
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA 2 70B\",43]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/2/1/3"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [],
+    "group": 5
+   },
+   {
+    "locator": "Table 1",
+    "panel": 1,
+    "method": "Baseline",
+    "model": "[\"Llama 3 70B\",256]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/1/12/1",
+     "Q234/1/12/2",
+     "Q234/1/12/3",
+     "Q234/1/12/4",
+     "Q234/1/12/5",
+     "Q234/1/12/6"
+    ],
+    "benchmarks": [
+     "ARC-Easy",
+     "ARC-Challenge",
+     "HellaSwag",
+     "WinoGrande",
+     "BoolQ",
+     "Five tasks"
+    ],
+    "notes": [],
+    "group": 6
+   },
+   {
+    "locator": "Table 2",
+    "panel": 2,
+    "method": "Baseline",
+    "model": "[\"LLaMA 3 70B\",43]",
+    "page": 7,
+    "checkpoint": null,
+    "effective_bits": "16",
+    "row_ids": [
+     "Q234/2/1/5"
+    ],
+    "benchmarks": [
+     "WikiText-2"
+    ],
+    "notes": [],
+    "group": 7
+   }
+  ]
+ },
+ {
+  "paper_id": "hheFYjOsWO",
+  "title": "Mixture Compressor for Mixture-of-Experts LLMs Gains More",
+  "text_path": "tmp/ptq_papers/hheFYjOsWO.txt",
+  "text_sha256": "a4d5ee5bc3a7f29778f4e93630a6bc52d27f237cfe964f0a07754a0aa87134d9",
+  "source_url": "https://openreview.net/pdf?id=hheFYjOsWO",
+  "size": 74267,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Mixtral 8 × 7b\",288]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": "16.00",
+    "row_ids": [
+     "hheFYjOsWO/1/1/1",
+     "hheFYjOsWO/1/1/2",
+     "hheFYjOsWO/1/1/3",
+     "hheFYjOsWO/1/1/4",
+     "hheFYjOsWO/1/1/5",
+     "hheFYjOsWO/1/1/6",
+     "hheFYjOsWO/1/1/7",
+     "hheFYjOsWO/1/1/8",
+     "hheFYjOsWO/1/1/9"
+    ],
+    "benchmarks": [
+     "PIQA",
+     "ARC-e",
+     "ARC-c",
+     "BoolQ",
+     "HellaSwag",
+     "Winogrande"
+    ],
+    "notes": [],
+    "group": 0
+   }
+  ]
+ },
+ {
+  "paper_id": "FMWoUsitKJ",
+  "title": "HorizonKV: Three-State KV Cache Compression under a Shrinking Generation Horizon for Visual Autoregressive Models",
+  "text_path": "tmp/ptq_papers/FMWoUsitKJ.txt",
+  "text_sha256": "3e678c9dca0794fb286824b0cfd137792659b0b6e7fb849ebd6f84ae44b9c7e8",
+  "source_url": "https://openreview.net/pdf?id=FMWoUsitKJ",
+  "size": 64644,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Infinity-2B\",120]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "FMWoUsitKJ/1/1/1",
+     "FMWoUsitKJ/1/1/2",
+     "FMWoUsitKJ/1/1/3",
+     "FMWoUsitKJ/1/1/4",
+     "FMWoUsitKJ/1/1/5",
+     "FMWoUsitKJ/1/1/6",
+     "FMWoUsitKJ/1/1/7"
+    ],
+    "benchmarks": [
+     "GenEval Two Obj.",
+     "GenEval Position",
+     "GenEval Color Attr.",
+     "GenEval Overall",
+     "DPG-Bench Global",
+     "DPG-Bench Relation"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Infinity-8B\",113]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "FMWoUsitKJ/1/6/1",
+     "FMWoUsitKJ/1/6/2",
+     "FMWoUsitKJ/1/6/3",
+     "FMWoUsitKJ/1/6/4",
+     "FMWoUsitKJ/1/6/5",
+     "FMWoUsitKJ/1/6/6",
+     "FMWoUsitKJ/1/6/7"
+    ],
+    "benchmarks": [
+     "GenEval Two Obj.",
+     "GenEval Position",
+     "GenEval Color Attr.",
+     "GenEval Overall",
+     "DPG-Bench Global",
+     "DPG-Bench Relation"
+    ],
+    "notes": [],
+    "group": 1
+   }
+  ]
+ },
+ {
+  "paper_id": "literature:2505.21670",
+  "title": "Rethinking the Outlier Distribution in Large Language Models: An In-depth Study",
+  "text_path": "tmp/bench-input/2505.21670.txt",
+  "text_sha256": "e5705392efc0ac5f530bcd25166eec4cff601505fbddbcb1fc47e80248c570e1",
+  "source_url": "https://arxiv.org/pdf/2505.21670v1",
+  "size": 47053,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA3.1-8B\",424]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2505.21670/1/1/3",
+     "2505.21670/1/1/4"
+    ],
+    "benchmarks": [
+     "WikiText",
+     "C4"
+    ],
+    "notes": [],
+    "group": 0
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA2-13B\",1697]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2505.21670/1/1/5",
+     "2505.21670/1/1/6"
+    ],
+    "benchmarks": [
+     "WikiText",
+     "C4"
+    ],
+    "notes": [],
+    "group": 1
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"LLaMA3.2-3B\",446]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2505.21670/1/1/1",
+     "2505.21670/1/1/2"
+    ],
+    "benchmarks": [
+     "WikiText",
+     "C4"
+    ],
+    "notes": [],
+    "group": 2
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"Qwen2.5-7B\",1018]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2505.21670/1/1/9",
+     "2505.21670/1/1/10"
+    ],
+    "benchmarks": [
+     "WikiText",
+     "C4"
+    ],
+    "notes": [],
+    "group": 3
+   },
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "Original",
+    "model": "[\"GPT-2\",86]",
+    "page": 5,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "2505.21670/1/1/7",
+     "2505.21670/1/1/8"
+    ],
+    "benchmarks": [
+     "WikiText",
+     "C4"
+    ],
+    "notes": [],
+    "group": 4
+   }
+  ]
+ },
+ {
+  "paper_id": "RdG7LVGnQi",
+  "title": "One QuantLLM for ALL: Fine-tuning Quantized LLMs Once for Efficient Deployments",
+  "text_path": "tmp/ptq_papers/RdG7LVGnQi.txt",
+  "text_sha256": "747cc7812a783feadadb8999e4379391af84bae8ac298049b0db404adbab8c05",
+  "source_url": "https://openreview.net/pdf?id=RdG7LVGnQi",
+  "size": 50906,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 3,
+    "method": "Baseline",
+    "model": "[\"Mistral-7B\",1521]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "RdG7LVGnQi/3/21/1",
+     "RdG7LVGnQi/3/21/2",
+     "RdG7LVGnQi/3/21/3",
+     "RdG7LVGnQi/3/21/4",
+     "RdG7LVGnQi/3/21/5",
+     "RdG7LVGnQi/3/21/6",
+     "RdG7LVGnQi/3/21/7",
+     "RdG7LVGnQi/3/21/8"
+    ],
+    "benchmarks": [
+     "ARC-C",
+     "HellaSwag",
+     "PIQA",
+     "WinoGrande",
+     "ARC-e",
+     "BoolQ"
+    ],
+    "notes": [
+     "Mixed precision searched on ARC-C. Bits indicate the resource constraint. Mistral-7B baseline has a slash in the bit column."
+    ],
+    "group": 0
+   }
+  ]
+ },
+ {
+  "paper_id": "Q344",
+  "title": "REx: Data-Free Residual Quantization Error Expansion",
+  "text_path": "data/quant_conferences/344.txt",
+  "text_sha256": "8ff86d55fad9158ed3579499c2264e15d9fcd1e1c8de43dc03db35027c9cf872",
+  "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/file/8c96b559340daa7bb29f56ccfbbc9c2f-Paper-Conference.pdf",
+  "size": 43825,
+  "groups": [
+   {
+    "locator": "Table 2",
+    "panel": 1,
+    "method": "original",
+    "model": "[\"BERT\",1108]",
+    "page": 8,
+    "checkpoint": null,
+    "effective_bits": null,
+    "row_ids": [
+     "Q344/1/1/1",
+     "Q344/1/2/1",
+     "Q344/1/3/1",
+     "Q344/1/4/1",
+     "Q344/1/5/1",
+     "Q344/1/6/1",
+     "Q344/1/7/1",
+     "Q344/1/8/1",
+     "Q344/1/9/1",
+     "Q344/1/10/1",
+     "Q344/1/11/1",
+     "Q344/1/12/1",
+     "Q344/1/13/1"
+    ],
+    "benchmarks": [
+     "GLUE CoLA",
+     "GLUE SST-2",
+     "GLUE QNLI",
+     "GLUE RTE",
+     "GLUE WNLI",
+     "GLUE MRPC"
+    ],
+    "notes": [
+     "Paired metrics preserve their printed order. The REx weights use 3 bits plus 33% sparse expansion."
+    ],
+    "group": 0
+   }
+  ]
+ }
+]
