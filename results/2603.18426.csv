@@ -1,0 +1,62 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,9,9,9,,p=0.05; CQ=1.78; weight clipping (App. C),perplexity,,A(Q→P),true,0.002,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,9,9,9,,p=0.05; CQ=1.78; weight clipping (App. C),perplexity,,A(Q→P),true,0,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,8,8,8,,p=0.05; CQ=2.00; weight clipping (App. C),perplexity,,A(Q→P),true,0.001,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,8,8,8,,p=0.05; CQ=2.00; weight clipping (App. C),perplexity,,A(Q→P),true,0,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,7,7,7,,p=0.05; CQ=2.28; weight clipping (App. C),perplexity,,A(Q→P),true,-0.003,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,7,7,7,,p=0.05; CQ=2.28; weight clipping (App. C),perplexity,,A(Q→P),true,0,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,6,6,6,,p=0.05; CQ=2.68; weight clipping (App. C),perplexity,,A(Q→P),true,-0.013,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,6,6,6,,p=0.05; CQ=2.68; weight clipping (App. C),perplexity,,A(Q→P),true,0,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,5,5,5,,p=0.05; CQ=3.20; weight clipping (App. C),perplexity,,A(Q→P),true,-0.017,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,5,5,5,,p=0.05; CQ=3.20; weight clipping (App. C),perplexity,,A(Q→P),true,-0.057,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SparseGPT vs SparseGPT then QuaRot,4,4,4,,p=0.05; CQ=4.00; weight clipping (App. C),perplexity,,A(Q→P),true,-49.899,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 1,9,,QuaRot then SLEB vs SLEB then QuaRot,4,4,4,,p=0.05; CQ=4.00; weight clipping (App. C),perplexity,,A(Q→P),true,-9.379,,,"§5.2. No table-specific model, corpus or units stated. Main decoder metric is negative WikiText-2 PPL (§5.1). Equal W/A/KV per App. C."
+2603.18426,v1,Table 4,23,LLaMA 3 8B,Original,,,,,,perplexity,WikiText-2,Perplexity,false,6.137,PPL,,Original spans six columns.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.05; No rotation,perplexity,WikiText-2,Perplexity,false,6.857,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.05; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,6.871,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.05; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.014,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.05; No rotation,perplexity,WikiText-2,Perplexity,false,6.140,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.05; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,6.154,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.05; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.014,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.1; No rotation,perplexity,WikiText-2,Perplexity,false,8.792,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.1; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,8.828,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.1; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.036,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.1; No rotation,perplexity,WikiText-2,Perplexity,false,6.159,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.1; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,6.205,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.1; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.046,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.15; No rotation,perplexity,WikiText-2,Perplexity,false,12.603,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.15; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,12.615,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.15; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.012,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.15; No rotation,perplexity,WikiText-2,Perplexity,false,6.213,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.15; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,6.352,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.15; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.139,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.2; No rotation,perplexity,WikiText-2,Perplexity,false,25.289,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.2; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,25.295,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.2; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.006,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.2; No rotation,perplexity,WikiText-2,Perplexity,false,6.330,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.2; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,6.629,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.2; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.299,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.25; No rotation,perplexity,WikiText-2,Perplexity,false,51.212,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.25; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,51.560,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.25; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.348,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.25; No rotation,perplexity,WikiText-2,Perplexity,false,6.546,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.25; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,7.250,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.25; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.704,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.3; No rotation,perplexity,WikiText-2,Perplexity,false,61.502,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.3; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,61.901,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.3; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.399,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.3; No rotation,perplexity,WikiText-2,Perplexity,false,6.894,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.3; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,8.504,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.3; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,1.610,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.35; No rotation,perplexity,WikiText-2,Perplexity,false,65.997,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.35; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,66.234,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.35; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.237,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.35; No rotation,perplexity,WikiText-2,Perplexity,false,7.474,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.35; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,20.842,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.35; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,13.368,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.4; No rotation,perplexity,WikiText-2,Perplexity,false,92.848,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.4; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,93.260,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SLEB,,,,,p=0.4; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,0.412,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.4; No rotation,perplexity,WikiText-2,Perplexity,false,8.477,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.4; QuaRot rotation,perplexity,WikiText-2,Perplexity,false,98.213,PPL,,§D.4. Rotation without quantization.
+2603.18426,v1,Table 4,23,LLaMA 3 8B,SparseGPT,,,,,p=0.4; Difference,perplexity,WikiText-2,Rotation minus no rotation,false,89.736,PPL,,§D.4. Rotation without quantization.

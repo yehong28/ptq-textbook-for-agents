@@ -1,0 +1,413 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2405.03917,v1,Table 1,8,LLaMA-7b,FP16,,,16,,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.68,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,FP16,,,16,,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.09,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,FP16,,,16,,"test, context 4096",perplexity,WikiText-2,perplexity,false,5.12,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,FP16,,,16,,"test, context 4096",perplexity,WikiText-2,perplexity,false,4.57,,,
+2405.03917,v1,Table 1,8,Mistral-7b,FP16,,,16,,"test, context 8192",perplexity,WikiText-2,perplexity,false,4.76,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,INT4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,5.98,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,INT4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,5.32,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,INT4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,5.66,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,INT4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,5.01,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,INT4,,,4.00-4.01,,"test, context 8192, ungrouped",perplexity,WikiText-2,perplexity,false,4.97,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,INT4-gs128,,,4.16,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.77,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,INT4-gs128,,,4.16,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.16,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,INT4-gs128,,,4.16,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,5.32,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,INT4-gs128,,,4.16,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,4.71,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,INT4-gs128,,,4.16,128,"test, context 8192",perplexity,WikiText-2,perplexity,false,4.82,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,NF4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,5.87,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,NF4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,5.23,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,NF4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,5.47,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,NF4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,4.90,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,NF4,,,4.00-4.01,,"test, context 8192, ungrouped",perplexity,WikiText-2,perplexity,false,4.91,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,NF4-gs128,,,4.16,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.77,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,NF4-gs128,,,4.16,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.17,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,NF4-gs128,,,4.16,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,5.30,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,NF4-gs128,,,4.16,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,4.71,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,NF4-gs128,,,4.16,128,"test, context 8192",perplexity,WikiText-2,perplexity,false,4.83,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-4b,,,4.00-4.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.73,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-4b,,,4.00-4.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,5.15,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-4b,,,4.00-4.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,5.18,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-4b,,,4.00-4.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,4.63,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-4b,,,4.00-4.02,,"test, context 8192",perplexity,WikiText-2,perplexity,false,4.81,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.70,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.11,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.14,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,4.59,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 8192, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,4.78,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,CQ-2c8b,,,4.00,2,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.70,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,CQ-2c8b,,,4.00,2,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.11,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,CQ-2c8b,,,4.00,2,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.14,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,CQ-2c8b,,,4.00,2,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,4.59,,,
+2405.03917,v1,Table 1,8,Mistral-7b,CQ-2c8b,,,4.00,2,"test, context 8192, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,4.79,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,INT2,,,2.00-2.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,11779,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,INT2,,,2.00-2.01,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,69965,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,INT2,,,2.00-2.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,4708,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,INT2,,,2.00-2.01,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,3942,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,INT2,,,2.00-2.01,,"test, context 8192, ungrouped",perplexity,WikiText-2,perplexity,false,573,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,INT2-gs128,,,2.14,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,37.37,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,INT2-gs128,,,2.14,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,41.77,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,INT2-gs128,,,2.14,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,117.88,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,INT2-gs128,,,2.14,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,93.09,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,INT2-gs128,,,2.14,128,"test, context 8192",perplexity,WikiText-2,perplexity,false,51.96,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,NF2,,,2.00-2.02,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,3210.5,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,NF2,,,2.00-2.02,,"test, context 2048, ungrouped",perplexity,WikiText-2,perplexity,false,5785.6,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,NF2,,,2.00-2.02,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,13601,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,NF2,,,2.00-2.02,,"test, context 4096, ungrouped",perplexity,WikiText-2,perplexity,false,4035.6,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,NF2,,,2.00-2.02,,"test, context 8192, ungrouped",perplexity,WikiText-2,perplexity,false,902.51,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,NF2-gs128,,,2.14,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,351.23,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,NF2-gs128,,,2.14,128,"test, context 2048",perplexity,WikiText-2,perplexity,false,141.19,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,NF2-gs128,,,2.14,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,634.59,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,NF2-gs128,,,2.14,128,"test, context 4096",perplexity,WikiText-2,perplexity,false,642.44,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,NF2-gs128,,,2.14,128,"test, context 8192",perplexity,WikiText-2,perplexity,false,252.85,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-2b,,,2.00-2.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,8.17,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-2b,,,2.00-2.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,7.29,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-2b,,,2.00-2.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,9.75,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-2b,,,2.00-2.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,29.25,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-2b,,,2.00-2.02,,"test, context 8192",perplexity,WikiText-2,perplexity,false,7.33,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,6.06,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.40,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.50,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,4.92,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 8192, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,5.16,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 1,8,LLaMA-7b,CQ-4c8b,,,2.00,4,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.97,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,CQ-4c8b,,,2.00,4,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.32,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,CQ-4c8b,,,2.00,4,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.42,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,CQ-4c8b,,,2.00,4,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,4.81,,,
+2405.03917,v1,Table 1,8,Mistral-7b,CQ-4c8b,,,2.00,4,"test, context 8192, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.11,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-1b,,,1.00-1.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,321.58,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-1b,,,1.00-1.02,,"test, context 2048",perplexity,WikiText-2,perplexity,false,1617.40,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-1b,,,1.00-1.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,NaN,,,Numerical instability (Table 1 caption).
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-1b,,,1.00-1.02,,"test, context 4096",perplexity,WikiText-2,perplexity,false,4709.83,,,
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-1b,,,1.00-1.02,,"test, context 8192",perplexity,WikiText-2,perplexity,false,203.73,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,9.93,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 2048, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,7.97,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,9.50,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 4096, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,13.76,,,
+2405.03917,v1,Table 1,8,Mistral-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 8192, 1% sparse outliers",perplexity,WikiText-2,perplexity,false,10.07,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,CQ-8c8b,,,1.00,8,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,8.09,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,CQ-8c8b,,,1.00,8,"test, context 2048, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,7.02,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,CQ-8c8b,,,1.00,8,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,7.75,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,CQ-8c8b,,,1.00,8,"test, context 4096, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,6.55,,,
+2405.03917,v1,Table 1,8,Mistral-7b,CQ-8c8b,,,1.00,8,"test, context 8192, 8 bits per coupled group",perplexity,WikiText-2,perplexity,false,7.25,,,
+2405.03917,v1,Table 1,8,LLaMA-7b,CQ-8c10b,,,1.25,8,"test, context 2048, 10 bits per coupled group",perplexity,WikiText-2,perplexity,false,6.78,,,
+2405.03917,v1,Table 1,8,LLaMA-13b,CQ-8c10b,,,1.25,8,"test, context 2048, 10 bits per coupled group",perplexity,WikiText-2,perplexity,false,6.00,,,
+2405.03917,v1,Table 1,8,LLaMA-2-7b,CQ-8c10b,,,1.25,8,"test, context 4096, 10 bits per coupled group",perplexity,WikiText-2,perplexity,false,6.25,,,
+2405.03917,v1,Table 1,8,LLaMA-2-13b,CQ-8c10b,,,1.25,8,"test, context 4096, 10 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.47,,,
+2405.03917,v1,Table 1,8,Mistral-7b,CQ-8c10b,,,1.25,8,"test, context 8192, 10 bits per coupled group",perplexity,WikiText-2,perplexity,false,5.90,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,FP16,,,16,,"test, context 2048",perplexity,C4,perplexity,false,7.08,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,FP16,,,16,,"test, context 2048",perplexity,C4,perplexity,false,6.61,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,FP16,,,16,,"test, context 4096",perplexity,C4,perplexity,false,6.63,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,FP16,,,16,,"test, context 4096",perplexity,C4,perplexity,false,6.05,,,
+2405.03917,v1,Table 2,9,Mistral-7b,FP16,,,16,,"test, context 8192",perplexity,C4,perplexity,false,5.71,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,INT4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,7.40,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,INT4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,6.82,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,INT4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,7.31,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,INT4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,6.59,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,INT4,,,4.00-4.01,,"test, context 8192, ungrouped",perplexity,C4,perplexity,false,5.91,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,INT4-gs128,,,4.16,128,"test, context 2048",perplexity,C4,perplexity,false,7.16,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,INT4-gs128,,,4.16,128,"test, context 2048",perplexity,C4,perplexity,false,6.67,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,INT4-gs128,,,4.16,128,"test, context 4096",perplexity,C4,perplexity,false,6.87,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,INT4-gs128,,,4.16,128,"test, context 4096",perplexity,C4,perplexity,false,6.20,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,INT4-gs128,,,4.16,128,"test, context 8192",perplexity,C4,perplexity,false,5.76,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,NF4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,7.27,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,NF4,,,4.00-4.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,6.74,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,NF4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,7.09,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,NF4,,,4.00-4.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,6.45,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,NF4,,,4.00-4.01,,"test, context 8192, ungrouped",perplexity,C4,perplexity,false,5.85,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,NF4-gs128,,,4.16,128,"test, context 2048",perplexity,C4,perplexity,false,7.16,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,NF4-gs128,,,4.16,128,"test, context 2048",perplexity,C4,perplexity,false,6.66,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,NF4-gs128,,,4.16,128,"test, context 4096",perplexity,C4,perplexity,false,6.86,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,NF4-gs128,,,4.16,128,"test, context 4096",perplexity,C4,perplexity,false,6.20,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,NF4-gs128,,,4.16,128,"test, context 8192",perplexity,C4,perplexity,false,5.77,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-4b,,,4.00-4.02,,"test, context 2048",perplexity,C4,perplexity,false,7.13,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-4b,,,4.00-4.02,,"test, context 2048",perplexity,C4,perplexity,false,6.65,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-4b,,,4.00-4.02,,"test, context 4096",perplexity,C4,perplexity,false,6.70,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-4b,,,4.00-4.02,,"test, context 4096",perplexity,C4,perplexity,false,6.11,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-4b,,,4.00-4.02,,"test, context 8192",perplexity,C4,perplexity,false,5.75,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,7.09,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,6.62,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,6.65,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,6.06,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-4b-1%,,,4.32-4.35,,"test, context 8192, 1% sparse outliers",perplexity,C4,perplexity,false,5.72,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,CQ-2c8b,,,4.00,2,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,7.11,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,CQ-2c8b,,,4.00,2,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,6.64,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,CQ-2c8b,,,4.00,2,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,6.67,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,CQ-2c8b,,,4.00,2,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,6.09,,,
+2405.03917,v1,Table 2,9,Mistral-7b,CQ-2c8b,,,4.00,2,"test, context 8192, 8 bits per coupled group",perplexity,C4,perplexity,false,5.74,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,INT2,,,2.00-2.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,10892,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,INT2,,,2.00-2.01,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,100870,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,INT2,,,2.00-2.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,4708,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,INT2,,,2.00-2.01,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,4220,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,INT2,,,2.00-2.01,,"test, context 8192, ungrouped",perplexity,C4,perplexity,false,477,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,INT2-gs128,,,2.14,128,"test, context 2048",perplexity,C4,perplexity,false,43.49,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,INT2-gs128,,,2.14,128,"test, context 2048",perplexity,C4,perplexity,false,56.25,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,INT2-gs128,,,2.14,128,"test, context 4096",perplexity,C4,perplexity,false,113.49,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,INT2-gs128,,,2.14,128,"test, context 4096",perplexity,C4,perplexity,false,97.04,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,INT2-gs128,,,2.14,128,"test, context 8192",perplexity,C4,perplexity,false,50.73,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,NF2,,,2.00-2.02,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,2850.1,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,NF2,,,2.00-2.02,,"test, context 2048, ungrouped",perplexity,C4,perplexity,false,4680.3,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,NF2,,,2.00-2.02,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,13081.2,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,NF2,,,2.00-2.02,,"test, context 4096, ungrouped",perplexity,C4,perplexity,false,4175.6,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,NF2,,,2.00-2.02,,"test, context 8192, ungrouped",perplexity,C4,perplexity,false,1102.3,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,NF2-gs128,,,2.14,128,"test, context 2048",perplexity,C4,perplexity,false,248.32,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,NF2-gs128,,,2.14,128,"test, context 2048",perplexity,C4,perplexity,false,118.18,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,NF2-gs128,,,2.14,128,"test, context 4096",perplexity,C4,perplexity,false,420.05,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,NF2-gs128,,,2.14,128,"test, context 4096",perplexity,C4,perplexity,false,499.82,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,NF2-gs128,,,2.14,128,"test, context 8192",perplexity,C4,perplexity,false,191.73,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-2b,,,2.00-2.02,,"test, context 2048",perplexity,C4,perplexity,false,10.28,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-2b,,,2.00-2.02,,"test, context 2048",perplexity,C4,perplexity,false,9.05,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-2b,,,2.00-2.02,,"test, context 4096",perplexity,C4,perplexity,false,15.16,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-2b,,,2.00-2.02,,"test, context 4096",perplexity,C4,perplexity,false,43.77,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-2b,,,2.00-2.02,,"test, context 8192",perplexity,C4,perplexity,false,8.40,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,7.38,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,6.83,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,7.06,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,6.38,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-2b-1%,,,2.32-2.35,,"test, context 8192, 1% sparse outliers",perplexity,C4,perplexity,false,6.08,,"Hooper et al. [10], KVQuant, arXiv:2401.18079",
+2405.03917,v1,Table 2,9,LLaMA-7b,CQ-4c8b,,,2.00,4,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,7.52,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,CQ-4c8b,,,2.00,4,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,6.96,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,CQ-4c8b,,,2.00,4,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,7.23,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,CQ-4c8b,,,2.00,4,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,6.52,,,
+2405.03917,v1,Table 2,9,Mistral-7b,CQ-4c8b,,,2.00,4,"test, context 8192, 8 bits per coupled group",perplexity,C4,perplexity,false,6.17,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-1b,,,1.00-1.02,,"test, context 2048",perplexity,C4,perplexity,false,168.90,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-1b,,,1.00-1.02,,"test, context 2048",perplexity,C4,perplexity,false,1316.41,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-1b,,,1.00-1.02,,"test, context 4096",perplexity,C4,perplexity,false,362.94,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-1b,,,1.00-1.02,,"test, context 4096",perplexity,C4,perplexity,false,4223.37,,,
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-1b,,,1.00-1.02,,"test, context 8192",perplexity,C4,perplexity,false,127.07,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,11.18,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 2048, 1% sparse outliers",perplexity,C4,perplexity,false,9.56,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,16.04,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 4096, 1% sparse outliers",perplexity,C4,perplexity,false,22.87,,,
+2405.03917,v1,Table 2,9,Mistral-7b,KVQuant-1b-1%,,,1.32-1.35,,"test, context 8192, 1% sparse outliers",perplexity,C4,perplexity,false,10.53,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,CQ-8c8b,,,1.00,8,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,12.13,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,CQ-8c8b,,,1.00,8,"test, context 2048, 8 bits per coupled group",perplexity,C4,perplexity,false,10.53,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,CQ-8c8b,,,1.00,8,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,12.49,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,CQ-8c8b,,,1.00,8,"test, context 4096, 8 bits per coupled group",perplexity,C4,perplexity,false,10.53,,,
+2405.03917,v1,Table 2,9,Mistral-7b,CQ-8c8b,,,1.00,8,"test, context 8192, 8 bits per coupled group",perplexity,C4,perplexity,false,9.89,,,
+2405.03917,v1,Table 2,9,LLaMA-7b,CQ-8c10b,,,1.25,8,"test, context 2048, 10 bits per coupled group",perplexity,C4,perplexity,false,9.12,,,
+2405.03917,v1,Table 2,9,LLaMA-13b,CQ-8c10b,,,1.25,8,"test, context 2048, 10 bits per coupled group",perplexity,C4,perplexity,false,8.23,,,
+2405.03917,v1,Table 2,9,LLaMA-2-7b,CQ-8c10b,,,1.25,8,"test, context 4096, 10 bits per coupled group",perplexity,C4,perplexity,false,9.03,,,Header printed LLama-2-7b.
+2405.03917,v1,Table 2,9,LLaMA-2-13b,CQ-8c10b,,,1.25,8,"test, context 4096, 10 bits per coupled group",perplexity,C4,perplexity,false,8.01,,,
+2405.03917,v1,Table 2,9,Mistral-7b,CQ-8c10b,,,1.25,8,"test, context 8192, 10 bits per coupled group",perplexity,C4,perplexity,false,7.46,,,
+2405.03917,v1,Table 3,10,LLaMA-7b,FP16,,,16,,zero-shot,downstream,WinoGrande,accuracy,true,69.93,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,FP16,,,16,,zero-shot,downstream,WinoGrande,accuracy,true,72.69,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,FP16,,,16,,zero-shot,downstream,WinoGrande,accuracy,true,68.90,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,FP16,,,16,,zero-shot,downstream,WinoGrande,accuracy,true,71.98,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,FP16,,,16,,zero-shot,downstream,WinoGrande,accuracy,true,73.88,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,FP16,,,16,,zero-shot,downstream,PIQA,accuracy,true,78.67,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,FP16,,,16,,zero-shot,downstream,PIQA,accuracy,true,79.16,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,FP16,,,16,,zero-shot,downstream,PIQA,accuracy,true,78.07,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,FP16,,,16,,zero-shot,downstream,PIQA,accuracy,true,79.16,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,FP16,,,16,,zero-shot,downstream,PIQA,accuracy,true,80.58,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,FP16,,,16,,zero-shot,downstream,ARC Challenge,accuracy,true,41.72,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,FP16,,,16,,zero-shot,downstream,ARC Challenge,accuracy,true,46.42,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,FP16,,,16,,zero-shot,downstream,ARC Challenge,accuracy,true,43.43,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,FP16,,,16,,zero-shot,downstream,ARC Challenge,accuracy,true,48.29,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,FP16,,,16,,zero-shot,downstream,ARC Challenge,accuracy,true,50.34,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,WinoGrande,accuracy,true,69.53,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,WinoGrande,accuracy,true,72.61,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,WinoGrande,accuracy,true,67.96,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,WinoGrande,accuracy,true,71.59,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,WinoGrande,accuracy,true,73.88,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,PIQA,accuracy,true,78.62,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,PIQA,accuracy,true,79.22,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,PIQA,accuracy,true,77.86,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,PIQA,accuracy,true,78.94,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,PIQA,accuracy,true,80.58,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,ARC Challenge,accuracy,true,42.32,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,ARC Challenge,accuracy,true,45.99,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,ARC Challenge,accuracy,true,42.75,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,ARC Challenge,accuracy,true,46.67,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b,,,4.00-4.02,,zero-shot,downstream,ARC Challenge,accuracy,true,49.06,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,70.72,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,73.40,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,68.67,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,72.30,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,73.72,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,78.40,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,79.16,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,78.07,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,79.27,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,80.74,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,41.38,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,46.76,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,43.17,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,47.87,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-4b-1%,,,4.32-4.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,49.91,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,70.40,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,72.45,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,68.27,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,72.53,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,73.48,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,78.61,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,79.11,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,77.91,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,78.62,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,80.52,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,41.55,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,45.99,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,43.34,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,47.78,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-2c8b,,,4.00,2,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,49.15,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,WinoGrande,accuracy,true,53.59,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,WinoGrande,accuracy,true,59.35,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,WinoGrande,accuracy,true,51.70,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,WinoGrande,accuracy,true,51.30,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,WinoGrande,accuracy,true,63.46,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,PIQA,accuracy,true,72.47,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,PIQA,accuracy,true,74.81,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,PIQA,accuracy,true,63.38,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,PIQA,accuracy,true,65.40,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,PIQA,accuracy,true,75.46,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,ARC Challenge,accuracy,true,32.00,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,ARC Challenge,accuracy,true,34.47,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,ARC Challenge,accuracy,true,22.44,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,ARC Challenge,accuracy,true,24.66,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b,,,2.00-2.02,,zero-shot,downstream,ARC Challenge,accuracy,true,38.57,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,68.03,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,71.43,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,67.64,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,70.17,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,70.80,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,77.69,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,78.51,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,76.60,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,78.51,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,79.65,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,38.74,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,45.14,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,41.47,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,44.97,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-2b-1%,,,2.32-2.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,47.53,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,67.48,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,70.72,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,66.45,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,69.06,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,69.38,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,76.11,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,78.29,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,76.12,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,77.42,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,79.49,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,38.48,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,44.03,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,39.93,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,44.11,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-4c8b,,,2.00,4,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,45.65,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,WinoGrande,accuracy,true,50.51,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,WinoGrande,accuracy,true,48.46,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,WinoGrande,accuracy,true,50.91,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,WinoGrande,accuracy,true,49.41,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,WinoGrande,accuracy,true,49.80,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,PIQA,accuracy,true,53.26,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,PIQA,accuracy,true,53.54,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,PIQA,accuracy,true,53.37,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,PIQA,accuracy,true,50.92,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,PIQA,accuracy,true,54.73,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,ARC Challenge,accuracy,true,21.76,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,ARC Challenge,accuracy,true,21.33,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,ARC Challenge,accuracy,true,20.65,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,ARC Challenge,accuracy,true,21.67,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b,,,1.00-1.02,,zero-shot,downstream,ARC Challenge,accuracy,true,19.88,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,56.67,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,61.01,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,57.77,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,57.30,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,WinoGrande,accuracy,true,58.17,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,71.38,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,75.46,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,69.91,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,70.89,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,PIQA,accuracy,true,73.83,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,29.69,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,35.32,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,31.48,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,32.59,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,KVQuant-1b-1%,,,1.32-1.35,,"zero-shot, 1% sparse outliers",downstream,ARC Challenge,accuracy,true,33.19,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,56.51,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,61.56,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,55.01,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,57.14,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,WinoGrande,accuracy,true,58.25,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,71.16,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,73.99,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,71.22,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,73.01,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,PIQA,accuracy,true,75.24,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,30.20,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,33.79,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,30.20,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,34.30,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c8b,,,1.00,8,"zero-shot, 8 bits per coupled group",downstream,ARC Challenge,accuracy,true,33.79,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,WinoGrande,accuracy,true,60.46,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,WinoGrande,accuracy,true,65.27,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,WinoGrande,accuracy,true,59.19,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,WinoGrande,accuracy,true,62.98,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,WinoGrande,accuracy,true,63.93,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,PIQA,accuracy,true,73.45,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,PIQA,accuracy,true,75.90,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,PIQA,accuracy,true,73.07,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,PIQA,accuracy,true,74.37,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,PIQA,accuracy,true,77.31,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,ARC Challenge,accuracy,true,33.28,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,ARC Challenge,accuracy,true,37.12,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,ARC Challenge,accuracy,true,34.64,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,LLaMA-2-13b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,ARC Challenge,accuracy,true,38.74,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 3,10,Mistral-7b,CQ-8c10b,,,1.25,8,"zero-shot, 10 bits per coupled group",downstream,ARC Challenge,accuracy,true,39.59,,,Accuracy on printed 0-100 scale. No unit printed.
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,1,"uniform centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,97.76,,,
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,2,"uniform centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,16.29,,,
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,4,"uniform centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,5.42,,,
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,1,"Fisher-guided centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,5.34,,,
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,2,"Fisher-guided centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,5.20,,,
+2405.03917,v1,Table 4,11,Mistral-7b,CQ,,,2,4,"Fisher-guided centroids, test, context 8192",perplexity,WikiText-2,perplexity,false,5.11,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,1,"uniform centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,890.42,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,2,"uniform centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,171.96,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,4,"uniform centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,6.62,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,1,"Fisher-guided centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,6.06,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,2,"Fisher-guided centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,4.91,,,
+2405.03917,v1,Table 4,11,LLaMA-2-13b,CQ,,,2,4,"Fisher-guided centroids, test, context 4096",perplexity,WikiText-2,perplexity,false,4.81,,,
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,53,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,28,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,14,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,94,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,44,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,22,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,54,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,28,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,14,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,67.11,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.996,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,83,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,44,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,23,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,104.86,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,LLaMA-2-13b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.806,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,13,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,16.78,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-2c8b,,,,2,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.232,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,7,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,16.78,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-4c8b,,,,4,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.232,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid learning time,false,4,mins,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameter count,false,16.78,M,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.
+2405.03917,v1,Table 5,11,Mistral-7b,CQ-8c8b,,,,8,"8 bits per group, FP16 centroids, k-means++ and 100 iterations on one GPU",overhead,,centroid parameters relative to model weights,false,0.232,%,,Table 5 labels configurations only. Bits per FPN appear separately in Tables 1-3.

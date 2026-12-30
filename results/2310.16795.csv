@@ -1,0 +1,80 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2310.16795,v1,Table 1,5,SwitchTransformer-base128,QMoE,,,,,"10k samples, 1 expert(s) per batch",compression runtime,sparse encoder layer,compression time,false,174.1s,s,,Batched GPTQ. Expert batch size differs from weight group size.
+2310.16795,v1,Table 1,5,SwitchTransformer-base128,QMoE,,,,,"10k samples, 4 expert(s) per batch",compression runtime,sparse encoder layer,compression time,false,54.4s,s,,Batched GPTQ. Expert batch size differs from weight group size.
+2310.16795,v1,Table 1,5,SwitchTransformer-base128,QMoE,,,,,"10k samples, 16 expert(s) per batch",compression runtime,sparse encoder layer,compression time,false,28.8s,s,,Batched GPTQ. Expert batch size differs from weight group size.
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,BF16,16,,,,special token mask=no,masked language modeling,C4,validation loss,false,1.73,,,
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,QMoE,2,,,,"special token mask=no, 10k samples",masked language modeling,C4,validation loss,false,1.86,,,
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,QMoE,ternary,,,,"special token mask=no, 10k samples",masked language modeling,C4,validation loss,false,2.16,,,
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,BF16,16,,,,special token mask=yes,masked language modeling,C4,validation loss,false,1.73,,,
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,QMoE,2,,,,"special token mask=yes, 10k samples",masked language modeling,C4,validation loss,false,1.76,,,
+2310.16795,v1,Table 2,5,SwitchTransformer-base128,QMoE,ternary,,,,"special token mask=yes, 10k samples",masked language modeling,C4,validation loss,false,1.99,,,
+2310.16795,v1,Table 3,5,SwitchTransformer-base128,GPTQ,ternary,,,,GPTQ,masked language modeling,C4,validation loss,false,1.99,,,"QMoE ablation. act = activation reordering, seq = true sequential execution."
+2310.16795,v1,Table 3,5,SwitchTransformer-base128,GPTQ,ternary,,,,act,masked language modeling,C4,validation loss,false,2.23,,,"QMoE ablation. act = activation reordering, seq = true sequential execution."
+2310.16795,v1,Table 3,5,SwitchTransformer-base128,GPTQ,ternary,,,,seq,masked language modeling,C4,validation loss,false,1.99,,,"QMoE ablation. act = activation reordering, seq = true sequential execution."
+2310.16795,v1,Table 3,5,SwitchTransformer-base128,GPTQ,ternary,,,,act + seq,masked language modeling,C4,validation loss,false,2.28,,,"QMoE ablation. act = activation reordering, seq = true sequential execution."
+2310.16795,v1,Table 4,5,SwitchTransformer-base128,QMoE,2,,,,averaged over layers,weight statistics,,natural sparsity,,72.2%,%,,
+2310.16795,v1,Table 4,5,SwitchTransformer-base128,QMoE,ternary,,,,averaged over layers,weight statistics,,natural sparsity,,85.7%,%,,
+2310.16795,v1,Table 4,5,SwitchTransformer-large128,QMoE,2,,,,averaged over layers,weight statistics,,natural sparsity,,73.1%,%,,
+2310.16795,v1,Table 4,5,SwitchTransformer-large128,QMoE,ternary,,,,averaged over layers,weight statistics,,natural sparsity,,86.4%,%,,
+2310.16795,v1,Table 4,5,SwitchTransformer-c2048,QMoE,2,,,,averaged over layers,weight statistics,,natural sparsity,,76.5%,%,,
+2310.16795,v1,Table 4,5,SwitchTransformer-c2048,QMoE,ternary,,,,averaged over layers,weight statistics,,natural sparsity,,88.6%,%,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,BF16,16,,,,,masked language modeling,C4,validation loss,false,1.73,,,Merged cell spanning both precision columns.
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,BF16,16,,,,,masked language modeling,C4,validation loss,false,1.55,,,Merged cell spanning both precision columns.
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,BF16,16,,,,,masked language modeling,C4,validation loss,false,1.18,,,Merged cell spanning both precision columns.
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,RTN,2,,,,identity Hessian,masked language modeling,C4,validation loss,false,2.27,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,RTN,ternary,,,,identity Hessian,masked language modeling,C4,validation loss,false,4.54,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,RTN,2,,,,identity Hessian,masked language modeling,C4,validation loss,false,1.96,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,RTN,ternary,,,,identity Hessian,masked language modeling,C4,validation loss,false,2.79,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,RTN,2,,,,identity Hessian,masked language modeling,C4,validation loss,false,1.33,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,RTN,ternary,,,,identity Hessian,masked language modeling,C4,validation loss,false,2.15,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,2,,,,"0.5x calibration, 5K samples",masked language modeling,C4,validation loss,false,1.78,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,ternary,,,,"0.5x calibration, 5K samples",masked language modeling,C4,validation loss,false,2.11,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,2,,,,"0.5x calibration, 5K samples",masked language modeling,C4,validation loss,false,1.54,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,ternary,,,,"0.5x calibration, 5K samples",masked language modeling,C4,validation loss,false,1.70,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,2,,,,"0.5x calibration, 80K samples",masked language modeling,C4,validation loss,false,1.22,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,ternary,,,,"0.5x calibration, 80K samples",masked language modeling,C4,validation loss,false,1.27,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,2,,,,"1.0x calibration, 10K samples",masked language modeling,C4,validation loss,false,1.76,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,ternary,,,,"1.0x calibration, 10K samples",masked language modeling,C4,validation loss,false,1.99,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,2,,,,"1.0x calibration, 10K samples",masked language modeling,C4,validation loss,false,1.56,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,ternary,,,,"1.0x calibration, 10K samples",masked language modeling,C4,validation loss,false,1.69,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,2,,,,"1.0x calibration, 160K samples",masked language modeling,C4,validation loss,false,1.20,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,ternary,,,,"1.0x calibration, 160K samples",masked language modeling,C4,validation loss,false,1.26,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,2,,,,"2.0x calibration, 20K samples",masked language modeling,C4,validation loss,false,1.76,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-base128,QMoE,ternary,,,,"2.0x calibration, 20K samples",masked language modeling,C4,validation loss,false,1.93,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,2,,,,"2.0x calibration, 20K samples",masked language modeling,C4,validation loss,false,1.57,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-large128,QMoE,ternary,,,,"2.0x calibration, 20K samples",masked language modeling,C4,validation loss,false,1.64,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,2,,,,"2.0x calibration, 320K samples",masked language modeling,C4,validation loss,false,1.21,,,
+2310.16795,v1,Table 5,9,SwitchTransformer-c2048,QMoE,ternary,,,,"2.0x calibration, 320K samples",masked language modeling,C4,validation loss,false,1.26,,,
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,BF16,16,,,,,masked language modeling,RedPajama / arXiv,validation loss,false,1.31,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,BF16,16,,,,,masked language modeling,RedPajama / GitHub,validation loss,false,0.99,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,BF16,16,,,,,masked language modeling,RedPajama / Stack Exchange,validation loss,false,1.15,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,BF16,16,,,,,masked language modeling,RedPajama / Wikipedia,validation loss,false,1.20,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,2,,,,,masked language modeling,RedPajama / arXiv,validation loss,false,1.34,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,2,,,,,masked language modeling,RedPajama / GitHub,validation loss,false,1.05,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,2,,,,,masked language modeling,RedPajama / Stack Exchange,validation loss,false,1.17,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,2,,,,,masked language modeling,RedPajama / Wikipedia,validation loss,false,1.24,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,ternary,,,,,masked language modeling,RedPajama / arXiv,validation loss,false,1.42,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,ternary,,,,,masked language modeling,RedPajama / GitHub,validation loss,false,1.13,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,ternary,,,,,masked language modeling,RedPajama / Stack Exchange,validation loss,false,1.22,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 6,9,SwitchTransformer-c2048,QMoE,ternary,,,,,masked language modeling,RedPajama / Wikipedia,validation loss,false,1.32,,,Additional domain loss per section 5.2. Table gives no separate sample count.
+2310.16795,v1,Table 7,9,SwitchTransformer-base128,QMoE,ternary,,,,moe-only,storage,,compression ratio,true,17.06×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-base128,QMoE,ternary,,,,full,storage,,compression ratio,true,11.76×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-base128,BF16,16,,,,full,storage,,checkpoint size,false,14.9,GB,,
+2310.16795,v1,Table 7,9,SwitchTransformer-base128,QMoE,ternary,,,,full,storage,,checkpoint size,false,1.27,GB,,
+2310.16795,v1,Table 7,9,SwitchTransformer-large128,QMoE,ternary,,,,moe-only,storage,,compression ratio,true,18.34×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-large128,QMoE,ternary,,,,full,storage,,compression ratio,true,13.32×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-large128,BF16,16,,,,full,storage,,checkpoint size,false,52.7,GB,,
+2310.16795,v1,Table 7,9,SwitchTransformer-large128,QMoE,ternary,,,,full,storage,,checkpoint size,false,3.96,GB,,
+2310.16795,v1,Table 7,9,SwitchTransformer-c2048,QMoE,ternary,,,,moe-only,storage,,compression ratio,true,20.07×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-c2048,QMoE,ternary,,,,full,storage,,compression ratio,true,19.81×,×,,
+2310.16795,v1,Table 7,9,SwitchTransformer-c2048,BF16,16,,,,full,storage,,checkpoint size,false,3142,GB,,
+2310.16795,v1,Table 7,9,SwitchTransformer-c2048,QMoE,ternary,,,,full,storage,,checkpoint size,false,158.6,GB,,
+2310.16795,v1,Table 8,10,SwitchTransformer-base128,QMoE,,,,,"5K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,8.4min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-base128,QMoE,,,,,"10K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,14.0min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-base128,QMoE,,,,,"20K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,21.6min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-large128,QMoE,,,,,"5K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,22.0min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-large128,QMoE,,,,,"10K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,30.2min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-large128,QMoE,,,,,"20K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,45.2min,min,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-c2048,QMoE,,,,,"80K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,13.3h,h,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-c2048,QMoE,,,,,"160K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,16.0h,h,,Precision and inclusion of packing not specified for this table.
+2310.16795,v1,Table 8,10,SwitchTransformer-c2048,QMoE,,,,,"320K samples, 1 NVIDIA A6000",compression runtime,full model compression,compression time,false,20.8h,h,,Precision and inclusion of packing not specified for this table.

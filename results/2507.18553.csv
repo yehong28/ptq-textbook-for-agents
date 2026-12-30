@@ -1,0 +1,819 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2507.18553,v4,Table 2,28,Qwen3-8B,back-to-front,,,,,"block 18, full-precision calibration",quantization order,Q·K·V,tr(D),false,1.169e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,back-to-front,,,,,"block 18, full-precision calibration",quantization order,O,tr(D),false,1.824e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,back-to-front,,,,,"block 18, full-precision calibration",quantization order,Gate·Up,tr(D),false,1.181e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,back-to-front,,,,,"block 18, full-precision calibration",quantization order,Down,tr(D),false,1.323e+09,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,front-to-back,,,,,"block 18, full-precision calibration",quantization order,Q·K·V,tr(D),false,1.161e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,front-to-back,,,,,"block 18, full-precision calibration",quantization order,O,tr(D),false,1.841e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,front-to-back,,,,,"block 18, full-precision calibration",quantization order,Gate·Up,tr(D),false,1.202e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,front-to-back,,,,,"block 18, full-precision calibration",quantization order,Down,tr(D),false,1.320e+09,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,random (averaged),,,,,"block 18, full-precision calibration, 100 runs",quantization order,Q·K·V,tr(D),false,1.168e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,random (averaged),,,,,"block 18, full-precision calibration, 100 runs",quantization order,O,tr(D),false,1.856e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,random (averaged),,,,,"block 18, full-precision calibration, 100 runs",quantization order,Gate·Up,tr(D),false,1.194e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,random (averaged),,,,,"block 18, full-precision calibration, 100 runs",quantization order,Down,tr(D),false,1.322e+09,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,act-order,,,,,"block 18, full-precision calibration",quantization order,Q·K·V,tr(D),false,7.400e+07,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,act-order,,,,,"block 18, full-precision calibration",quantization order,O,tr(D),false,1.786e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,act-order,,,,,"block 18, full-precision calibration",quantization order,Gate·Up,tr(D),false,6.052e+07,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,act-order,,,,,"block 18, full-precision calibration",quantization order,Down,tr(D),false,1.222e+09,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,min-pivot,,,,,"block 18, full-precision calibration",quantization order,Q·K·V,tr(D),false,7.323e+07,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,min-pivot,,,,,"block 18, full-precision calibration",quantization order,O,tr(D),false,1.772e+08,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,min-pivot,,,,,"block 18, full-precision calibration",quantization order,Gate·Up,tr(D),false,5.990e+07,,,
+2507.18553,v4,Table 2,28,Qwen3-8B,min-pivot,,,,,"block 18, full-precision calibration",quantization order,Down,tr(D),false,1.221e+09,,,
+2507.18553,v4,Table 3,32,Qwen3-8B,BF16 Baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,9.73,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,BF16 Baseline,16.000,,,,,perplexity,C4,perplexity,false,13.55,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,9.81,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,13.64,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,10.34,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,14.23,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,13.97,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,16.89,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,10.10,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,13.92,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,12.77,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,15.61,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,57.51,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,36.14,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",perplexity,WikiText-2,perplexity,false,9.90,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",perplexity,C4,perplexity,false,13.80,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",perplexity,WikiText-2,perplexity,false,10.75,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",perplexity,C4,perplexity,false,14.63,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",perplexity,WikiText-2,perplexity,false,593.05,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",perplexity,C4,perplexity,false,503.00,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,10.30,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,15.20,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,16.30,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,21.08,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,2e10,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,2e10,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,10.00,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,13.83,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,10.64,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,14.71,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,22.30,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,27.07,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,9.96,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,13.76,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,10.57,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,14.56,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,16.55,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,20.80,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,9.92,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,13.76,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,10.42,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,14.32,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,14.05,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,18.57,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,9.84,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,13.71,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,10.34,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,14.29,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,13.12,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,17.60,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,9.80,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,13.67,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,10.32,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,14.22,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,12.88,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 3,32,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,16.85,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,16-bit baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,20.96,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,16-bit baseline,16.000,,,,,perplexity,C4,perplexity,false,26.37,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,22.72,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,28.35,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,31.43,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,37.92,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,156.45,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,171.38,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,16-bit baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,16.72,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,16-bit baseline,16.000,,,,,perplexity,C4,perplexity,false,19.92,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,18.18,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,20.99,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,19.72,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,23.15,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,46.94,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,51.96,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,16-bit baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,13.66,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-4B,16-bit baseline,16.000,,,,,perplexity,C4,perplexity,false,17.07,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,14.26,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,17.39,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,14.55,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,18.17,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,24.40,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,26.46,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,16-bit baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,9.73,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-8B,16-bit baseline,16.000,,,,,perplexity,C4,perplexity,false,13.55,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,9.81,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,13.64,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,10.34,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,14.23,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,13.97,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,16.89,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,16-bit baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,8.65,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-14B,16-bit baseline,16.000,,,,,perplexity,C4,perplexity,false,12.23,,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,8.76,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,12.12,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,9.06,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,13.97,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,11.36,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 4,33,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,15.50,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,68.11,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,73.02,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,77.80,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,SciQ,accuracy,true,95.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,36.35,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,BF16 Baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,54.50,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,67.17,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,72.28,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.42,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,95.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,35.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,53.36,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,66.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,70.96,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.53,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,95.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,36.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,54.73,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,59.19,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,52.99,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,72.52,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,86.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,31.09,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,49.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,68.82,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,71.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,77.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,95.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,36.35,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,54.55,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,68.35,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,65.80,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,75.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,75.46,%,,Avg. Bitwidth as printed. Duplicates PiQA in PDF.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,36.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,55.21,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,52.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,34.25,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,57.83,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,57.83,%,,Avg. Bitwidth as printed. Duplicates PiQA in PDF.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,28.40,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,46.91,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,WinoGrande,accuracy,true,67.56,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,MMLU,accuracy,true,72.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,PiQA,accuracy,true,76.99,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,SciQ,accuracy,true,94.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC1,true,36.47,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,4.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC2,true,56.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,WinoGrande,accuracy,true,66.22,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,MMLU,accuracy,true,67.85,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,PiQA,accuracy,true,76.12,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,SciQ,accuracy,true,93.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC1,true,35.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,3.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC2,true,53.68,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,WinoGrande,accuracy,true,51.22,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,MMLU,accuracy,true,33.91,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,PiQA,accuracy,true,65.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,SciQ,accuracy,true,76.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC1,true,30.48,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,HRTN,2.125,,,,"one scale per matrix, Huffman",zero-shot,TruthfulQA,MC2,true,51.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,67.17,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,69.71,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,75.90,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,94.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,36.84,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,4.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,55.77,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,57.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,47.90,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,70.89,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,87.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,34.03,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,3.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,52.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,49.08,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,22.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,51.63,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,21.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC1,true,24.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,RTN,2.125,,,128,"act-order, MSE",zero-shot,TruthfulQA,MC2,true,47.33,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,68.43,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,72.12,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,77.04,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,95.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC1,true,37.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC2,true,55.81,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,68.11,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,68.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,75.84,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC1,true,38.19,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC2,true,55.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,51.85,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,26.71,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,61.64,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,69.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC1,true,28.40,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,TruthfulQA,MC2,true,43.88,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,67.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,72.27,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,77.97,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC1,true,35.62,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC2,true,53.47,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,67.40,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,69.66,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,76.22,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,95.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC1,true,33.90,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC2,true,53.05,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,55.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,37.48,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,66.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,83.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC1,true,27.54,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,TruthfulQA,MC2,true,45.54,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,67.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,71.89,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,77.53,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,95.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC1,true,36.47,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC2,true,54.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,65.59,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,69.88,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,77.31,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,94.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC1,true,37.82,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC2,true,55.34,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,59.19,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,49.32,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,69.59,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,86.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC1,true,29.50,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,TruthfulQA,MC2,true,48.53,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,69.53,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,72.63,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,77.31,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,95.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC1,true,36.23,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC2,true,53.60,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,67.48,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,69.51,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,76.61,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,94.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC1,true,37.21,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC2,true,54.81,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,61.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,54.07,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,72.80,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,89.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC1,true,31.33,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,TruthfulQA,MC2,true,50.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,68.27,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,72.23,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,77.42,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,95.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC1,true,35.86,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC2,true,53.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,67.48,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,70.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,76.71,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC1,true,35.37,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC2,true,52.91,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,62.59,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,58.67,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,73.23,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,90.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC1,true,31.21,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 5,34,Qwen3-8B,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,TruthfulQA,MC2,true,50.25,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,27.17,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,42.80,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,29.50,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,45.88,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-4B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,37.33,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-4B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,54.83,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-8B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,36.35,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-8B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,54.50,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-14B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC1,true,40.76,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-14B,16-bit baseline,16.000,,,,,zero-shot,TruthfulQA,MC2,true,58.62,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,26.19,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,41.56,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,28.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,45.17,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,36.72,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,54.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,35.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,53.36,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,40.51,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,58.28,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,25.34,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,41.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,29.62,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,46.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,35.25,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,53.83,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,36.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,54.73,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,39.90,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,58.33,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,23.99,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,46.39,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,28.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,48.25,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,31.70,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,50.67,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,31.09,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,49.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC1,true,36.84,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 6,34,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,TruthfulQA,MC2,true,54.93,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-0.6B,16-bit baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,40.34,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 7,35,Qwen3-1.7B,16-bit baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,55.44,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 7,35,Qwen3-4B,16-bit baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,68.38,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 7,35,Qwen3-8B,16-bit baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,73.02,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 7,35,Qwen3-14B,16-bit baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,77.10,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 7,35,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,29.84,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,53.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,67.45,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,72.28,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,76.27,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,32.92,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,47.49,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,62.70,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,70.96,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,75.53,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,24.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,23.87,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,40.83,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,52.99,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 7,35,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,64.31,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-0.6B,16-bit baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,67.30,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 8,35,Qwen3-1.7B,16-bit baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,72.31,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 8,35,Qwen3-4B,16-bit baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,74.92,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 8,35,Qwen3-8B,16-bit baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,77.80,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 8,35,Qwen3-14B,16-bit baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,79.87,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 8,35,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,66.00,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,70.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,75.30,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.42,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,79.54,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,62.08,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,68.44,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,73.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.53,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,78.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,54.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,57.40,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,66.76,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,72.52,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 8,35,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,75.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 9,35,Qwen3-0.6B,16-bit baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,56.43,%,,Avg. Bitwidth as printed. Format unspecified in this table. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-1.7B,16-bit baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,61.48,%,,Avg. Bitwidth as printed. Format unspecified in this table. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-4B,16-bit baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,65.27,%,,Avg. Bitwidth as printed. Format unspecified in this table. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-8B,16-bit baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,68.11,%,,Avg. Bitwidth as printed. Format unspecified in this table. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-14B,16-bit baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,72.53,%,,Avg. Bitwidth as printed. Format unspecified in this table. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,54.38,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,59.67,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,64.09,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,67.17,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,73.01,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,52.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,58.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,64.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,66.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,71.19,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,49.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,49.96,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,53.04,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,59.19,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 9,35,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,66.06,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 10,35,Qwen3-0.6B,16-bit baseline,16.000,,,,internal reasoning disabled,zero-shot,SciQ,accuracy,true,83.5,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 10,35,Qwen3-1.7B,16-bit baseline,16.000,,,,internal reasoning disabled,zero-shot,SciQ,accuracy,true,91.2,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 10,35,Qwen3-4B,16-bit baseline,16.000,,,,internal reasoning disabled,zero-shot,SciQ,accuracy,true,93.5,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 10,35,Qwen3-8B,16-bit baseline,16.000,,,,internal reasoning disabled,zero-shot,SciQ,accuracy,true,95.7,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 10,35,Qwen3-14B,16-bit baseline,16.000,,,,internal reasoning disabled,zero-shot,SciQ,accuracy,true,96.8,%,,Avg. Bitwidth as printed. Format unspecified in this table.
+2507.18553,v4,Table 10,35,Qwen3-0.6B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,80.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-1.7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,88.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-4B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,93.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-8B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,95.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-14B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,97.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-0.6B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,76.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-1.7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,89.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-4B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,92,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-8B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,95.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-14B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,96.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-0.6B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,40.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-1.7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,62.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-4B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,81.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-8B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,86.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 10,35,Qwen3-14B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order, internal reasoning disabled",zero-shot,SciQ,accuracy,true,93.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,11.01,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,perplexity,C4,perplexity,false,13.49,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,11.27,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,14.64,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,12.51,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,15.81,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,22.58,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,29.82,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,11.96,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,15.37,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,15.20,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,18.99,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,357.69,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,172.89,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,11.38,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,14.95,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,13.48,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,18.38,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,83.41,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,67.19,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,11.50,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,14.77,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,13.20,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,16.65,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,45.93,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,41.69,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,11.39,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,14.64,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,12.50,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,16.10,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,37.41,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,30.74,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,11.53,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,14.69,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,12.33,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,15.96,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,23.74,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,27.59,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,11.47,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,14.69,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,12.29,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,15.81,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,22.94,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 11,36,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,25.44,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,7.20,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,perplexity,C4,perplexity,false,9.09,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,7.37,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,9.99,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,7.84,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,11.04,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,11.89,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,16.37,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,7.56,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,10.46,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,9.44,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,13.16,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,148.15,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,71.33,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,7.50,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,10.30,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,8.67,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,12.35,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,57.26,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,39.96,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,7.48,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,10.20,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,8.32,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,11.75,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,WikiText-2,perplexity,false,25.18,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",perplexity,C4,perplexity,false,25.21,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,7.41,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,10.11,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,8.16,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,11.54,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,WikiText-2,perplexity,false,17.27,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",perplexity,C4,perplexity,false,20.03,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,7.39,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,10.05,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,8.01,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,11.31,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,WikiText-2,perplexity,false,13.22,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",perplexity,C4,perplexity,false,17.77,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,7.38,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,10.03,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,7.98,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,11.13,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,WikiText-2,perplexity,false,12.12,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 12,37,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",perplexity,C4,perplexity,false,16.13,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,FP16 Baseline,16.000,,,,,perplexity,WikiText-2,perplexity,false,5.50,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,FP16 Baseline,16.000,,,,,perplexity,C4,perplexity,false,6.24,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,5.53,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,6.73,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,5.77,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,7.04,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,WikiText-2,perplexity,false,7.45,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",perplexity,C4,perplexity,false,9.43,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,4.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,5.70,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,4.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,6.90,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,3.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,6.75,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,3.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,8.08,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,2.125,,,128,"act-order, MSE",perplexity,WikiText-2,perplexity,false,28.07,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,GPTQ,2.125,,,128,"act-order, MSE",perplexity,C4,perplexity,false,26.13,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,5.60,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,6.81,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,6.09,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,7.52,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,WikiText-2,perplexity,false,14.58,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 13,37,Llama-2-7B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",perplexity,C4,perplexity,false,15.85,,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,68.75,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,62.18,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,76.17,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,SciQ,accuracy,true,95.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,HellaSwag,acc,true,53.27,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,HellaSwag,acc_norm,true,71.65,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,68.03,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,61.57,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,76.55,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,95.0,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,53.02,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,71.28,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,68.35,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,58.50,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,7497,%,,Avg. Bitwidth as printed. Invalid percentage in original. No decimal supplied.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,51.76,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,70.00,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,60.85,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,42.75,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,69.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,89.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,44.54,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,60.29,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,68.11,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,59.81,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,75.73,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,52.29,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,70.54,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,66.06,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,49.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,72.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,94.0,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,47.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,63.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,50.59,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,22.96,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,53.65,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,63.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,28.06,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,30.58,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,68.19,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,60.94,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,76.12,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,95.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,52.37,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,70.88,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,66.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,54.10,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,74.92,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,95.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,50.55,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,68.86,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,51.70,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,23.97,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,58.22,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,64.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,31.14,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,36.90,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,68.03,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,61.17,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,76.33,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,95.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,52.49,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,70.99,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,65.51,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,56.37,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,74.43,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,94.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,50.88,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,68.85,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,53.12,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,23.91,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,60.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,78.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,34.12,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,42.99,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,68.27,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,61.68,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,76.82,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,95.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,53.03,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,71.29,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,66.69,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,57.65,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,75.03,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,95.0,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,50.98,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,69.00,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,58.48,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,34.20,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,65.61,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,90.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,39.87,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,52.43,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,68.90,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,61.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,76.28,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,52.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,71.03,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,66.77,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,57.73,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,75.03,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,95.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,51.08,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,68.79,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,57.85,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,33.74,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,66.49,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,90.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,40.66,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,54.44,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,68.35,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,61.67,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,75.57,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,95.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,52.88,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,70.97,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,66.69,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,57.02,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,75.52,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,95.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,51.32,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,69.70,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,57.38,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,37.24,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,65.56,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,91.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,41.37,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 14,38,Llama-3.2-3B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,54.96,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,73.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,MMLU,accuracy,true,68.31,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,80.14,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,SciQ,accuracy,true,97.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,HellaSwag,acc,true,59.81,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,BF16 Baseline,16.000,,,,,zero-shot,HellaSwag,acc_norm,true,79.59,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,73.56,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,67.90,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,79.49,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,97.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,59.57,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,79.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,72.77,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,64.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,79.16,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,96.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,58.42,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,78.21,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,63.69,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,MMLU,accuracy,true,45.01,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,69.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,SciQ,accuracy,true,90.8,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc,true,49.84,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,HellaSwag,acc_norm,true,67.98,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,73.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,65.68,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,79.27,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,97.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,58.61,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,78.36,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,72.45,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,58.19,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,77.37,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,95.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,55.21,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,74.57,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,54.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,MMLU,accuracy,true,24.67,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,54.46,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,SciQ,accuracy,true,75.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc,true,31.77,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,HellaSwag,acc_norm,true,37.79,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,74.43,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,66.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,79.65,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,96.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,59.18,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,78.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,72.45,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,60.14,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,77.97,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,96.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,56.74,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,76.24,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,52.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,MMLU,accuracy,true,23.07,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,58.49,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,SciQ,accuracy,true,74.1,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc,true,33.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,HellaSwag,acc_norm,true,40.05,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,73.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,67.21,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,79.49,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,97.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,58.94,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,4.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,78.53,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,73.24,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,63.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,78.78,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,96.4,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,57.63,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,3.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,77.22,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,WinoGrande,accuracy,true,54.30,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,MMLU,accuracy,true,27.08,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,PiQA,accuracy,true,61.04,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,SciQ,accuracy,true,82.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc,true,38.41,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-2%,2.765,,,128,"act-order, MSE initialization, target outliers 2%",zero-shot,HellaSwag,acc_norm,true,50.41,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,72.93,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,67.38,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,79.54,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,96.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,59.64,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,5.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,79.07,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,73.09,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,63.77,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,79.11,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,96.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,57.62,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,4.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,77.40,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,WinoGrande,accuracy,true,54.54,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,MMLU,accuracy,true,26.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,PiQA,accuracy,true,58.81,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,SciQ,accuracy,true,83.6,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc,true,38.34,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-3%,3.085,,,128,"act-order, MSE initialization, target outliers 3%",zero-shot,HellaSwag,acc_norm,true,49.52,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,73.24,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,66.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,79.92,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,96.9,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,59.32,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,5.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,79.06,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,73.24,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,62.92,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,78.73,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,96.5,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,57.61,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,4.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,77.47,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,WinoGrande,accuracy,true,54.54,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,MMLU,accuracy,true,29.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,PiQA,accuracy,true,54.95,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,SciQ,accuracy,true,82.3,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc,true,39.80,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-4%,3.405,,,128,"act-order, MSE initialization, target outliers 4%",zero-shot,HellaSwag,acc_norm,true,51.87,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,74.03,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,67.91,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,80.52,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,97.2,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,59.49,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,5.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,79.39,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,73.40,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,64.14,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,79.05,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,97.0,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,58.16,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,4.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,77.63,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,WinoGrande,accuracy,true,64.25,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,MMLU,accuracy,true,42.59,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,PiQA,accuracy,true,72.58,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,SciQ,accuracy,true,88.7,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc,true,49.94,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 15,39,Llama-3.1-8B-Instruct,SSQR-5%,3.725,,,128,"act-order, MSE initialization, target outliers 5%",zero-shot,HellaSwag,acc_norm,true,68.20,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 10 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,FP16 Baseline,16.000,,,,,zero-shot,WinoGrande,accuracy,true,69.46,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,FP16 Baseline,16.000,,,,,zero-shot,PiQA,accuracy,true,78.13,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,5.020,,,,,zero-shot,WinoGrande,accuracy,true,67.40,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,5.020,,,,,zero-shot,PiQA,accuracy,true,78.29,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,68.82,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,4.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,78.35,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,69.61,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,4.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.75,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,68.82,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,4.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,77.97,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,4.040,,,,,zero-shot,WinoGrande,accuracy,true,67.32,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,4.040,,,,,zero-shot,PiQA,accuracy,true,78.24,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,4.000,,,,,zero-shot,WinoGrande,accuracy,true,67.60,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,4.000,,,,,zero-shot,PiQA,accuracy,true,78.40,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,4.000,,,,,zero-shot,WinoGrande,accuracy,true,67.10,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,4.000,,,,,zero-shot,PiQA,accuracy,true,78.40,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,65.43,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,3.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,77.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,67.72,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,3.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,77.80,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,64.96,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,3.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,73.88,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,3.040,,,,,zero-shot,WinoGrande,accuracy,true,66.93,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,3.040,,,,,zero-shot,PiQA,accuracy,true,76.88,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,3.000,,,,,zero-shot,WinoGrande,accuracy,true,66.50,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,3.000,,,,,zero-shot,PiQA,accuracy,true,77.30,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,3.000,,,,,zero-shot,WinoGrande,accuracy,true,66.90,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,3.000,,,,,zero-shot,PiQA,accuracy,true,78.10,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,WinoGrande,accuracy,true,50.04,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,SSQR-1%,2.445,,,128,"act-order, MSE initialization, target outliers 1%",zero-shot,PiQA,accuracy,true,56.15,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,2.290,,,,,zero-shot,WinoGrande,accuracy,true,65.67,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,2.290,,,,,zero-shot,PiQA,accuracy,true,74.92,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,WinoGrande,accuracy,true,65.82,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,HPTQ,2.125,,,,"one scale per matrix, Huffman, act-order",zero-shot,PiQA,accuracy,true,73.56,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,WinoGrande,accuracy,true,49.64,%,,Avg. Bitwidth as printed. Paper labels zero-shot. Public script uses 5 shots.
+2507.18553,v4,Table 16,40,Llama-2-7B,GPTQ,2.125,,,128,"act-order, MSE",zero-shot,PiQA,accuracy,true,56.20,%,,Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,2.020,,,,,zero-shot,WinoGrande,accuracy,true,65.67,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,AQLM,2.020,,,,,zero-shot,PiQA,accuracy,true,74.76,%,"Egiazarian et al. (2024), AQLM",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,2.000,,,,,zero-shot,WinoGrande,accuracy,true,64.90,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QuIP#,2.000,,,,,zero-shot,PiQA,accuracy,true,75.10,%,"Tseng et al. (2024a), QuIP#",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,2.000,,,,,zero-shot,WinoGrande,accuracy,true,64.70,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.
+2507.18553,v4,Table 16,40,Llama-2-7B,QTIP,2.000,,,,,zero-shot,PiQA,accuracy,true,75.90,%,"Tseng et al. (2024b), QTIP",Avg. Bitwidth as printed.

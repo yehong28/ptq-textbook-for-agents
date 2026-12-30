@@ -1,0 +1,230 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,storage,,Bits,false,16,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,storage,,Bits (no zstd),false,16,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,ARC-C,score,true,0.54,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,ARC-E,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,Hellaswag,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,PIQA,score,true,0.81,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,Winogrande,score,true,0.74,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16,zero-shot,Zero-shot Avg,average,true,0.73,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Baseline (FP16),16,16,16,,FP16; context 2048,perplexity,WikiText2,perplexity,false,6.1,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,ARC-C,score,true,0.51,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,ARC-E,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,Hellaswag,score,true,0.48,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,PIQA,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,Winogrande,score,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W,zero-shot,Zero-shot Avg,average,true,0.65,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,,,,W; context 2048,perplexity,WikiText2,perplexity,false,7.7,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,ARC-C,score,true,0.47,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,ARC-E,score,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,Hellaswag,score,true,0.74,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,PIQA,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,Winogrande,score,true,0.71,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W,zero-shot,Zero-shot Avg,average,true,0.68,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,GPTQ,4,,,,W; context 2048,perplexity,WikiText2,perplexity,false,7.2,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,ARC-C,score,true,0.54,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,ARC-E,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,Hellaswag,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,PIQA,score,true,0.80,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,Winogrande,score,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W,zero-shot,Zero-shot Avg,average,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,,,W; context 2048,perplexity,WikiText2,perplexity,false,6.5,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",storage,,Bits,false,3.99,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",storage,,Bits (no zstd),false,4.06,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,ARC-C,score,true,0.53,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,ARC-E,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,Hellaswag,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,PIQA,score,true,0.80,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,Winogrande,score,true,0.73,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4",zero-shot,Zero-shot Avg,average,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,,8,"W; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.3,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,ARC-C,score,true,0.51,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,ARC-E,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,Hellaswag,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,PIQA,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,Winogrande,score,true,0.69,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV,zero-shot,Zero-shot Avg,average,true,0.70,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,,4,,W + KV; context 2048,perplexity,WikiText2,perplexity,false,6.6,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",storage,,Bits,false,3.99,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",storage,,Bits (no zstd),false,4.06,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,ARC-C,score,true,0.53,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,ARC-E,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,Hellaswag,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,PIQA,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,Winogrande,score,true,0.74,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4",zero-shot,Zero-shot Avg,average,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,,4,8,"W + KV; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.4,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,ARC-C,score,true,0.27,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,ARC-E,score,true,0.41,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,Hellaswag,score,true,0.38,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,PIQA,score,true,0.60,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,Winogrande,score,true,0.53,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A,zero-shot,Zero-shot Avg,average,true,0.44,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,LLM-QAT,4,4,4,,W + KV + A; context 2048,perplexity,WikiText2,perplexity,false,52.5,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,ARC-C,score,true,0.44,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,ARC-E,score,true,0.67,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,Hellaswag,score,true,0.75,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,PIQA,score,true,0.75,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,Winogrande,score,true,0.66,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A,zero-shot,Zero-shot Avg,average,true,0.67,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,Quarot,4,4,4,,W + KV + A; context 2048,perplexity,WikiText2,perplexity,false,8.4,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,storage,,Bits,false,4.00,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,ARC-C,score,true,0.51,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,ARC-E,score,true,0.75,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,Hellaswag,score,true,0.75,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,PIQA,score,true,0.77,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,Winogrande,score,true,0.66,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A,zero-shot,Zero-shot Avg,average,true,0.68,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,SpinQuant,4,4,4,,W + KV + A; context 2048,perplexity,WikiText2,perplexity,false,7.3,PPL,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",storage,,Bits,false,3.99,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",storage,,Bits (no zstd),false,4.06,bits/entry,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,ARC-C,score,true,0.51,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,ARC-E,score,true,0.75,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,Hellaswag,score,true,0.78,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,PIQA,score,true,0.79,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,Winogrande,score,true,0.72,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4",zero-shot,Zero-shot Avg,average,true,0.71,fraction,,
+2502.09720,v3,Table 1,2,Llama-3-8B,NestQuant,4,4,4,8,"W + KV + A; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.6,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,Floating point,16,16,16,,W-A-KV 16-16-16; context 2048,perplexity,WikiText2,perplexity,false,5.47,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,Floating point,16,16,16,,W-A-KV 16-16-16; context 2048,perplexity,WikiText2,perplexity,false,4.88,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,Floating point,16,16,16,,W-A-KV 16-16-16; context 2048,perplexity,WikiText2,perplexity,false,3.32,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,Floating point,16,16,16,,W-A-KV 16-16-16; context 2048,perplexity,WikiText2,perplexity,false,6.14,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,Floating point,16,16,16,,W-A-KV 16-16-16; context 2048,perplexity,WikiText2,perplexity,false,2.86,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,QuaRot,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,5.60,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,QuaRot,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,5.00,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,QuaRot,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,3.41,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,QuIP#,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,5.56,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,QuIP#,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,4.95,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,QuIP#,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,3.38,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,OstQuant,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,5.64,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,OstQuant,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,4.94,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,OstQuant,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,3.41,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,OstQuant,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,6.53,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,OstQuant,4,16,16,,W-A-KV 4-16-16; context 2048,perplexity,WikiText2,perplexity,false,3.19,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuant,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.53,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuant,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,4.93,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,NestQuant,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.38,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuant,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.31,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,NestQuant,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.14,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuantM,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.55,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuantM,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,4.95,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuantM,4,16,16,8,"W-A-KV 4-16-16; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.35,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuant,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.57,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuant,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,4.96,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,NestQuant,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.39,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuant,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.37,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,NestQuant,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.19,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuantM,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.59,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuantM,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,4.99,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuantM,4,16,4,8,"W-A-KV 4-16-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.49,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,SpinQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,5.9,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,SpinQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,5.2,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,SpinQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,3.8,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,SpinQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,7.1,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,OstQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,5.60,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,OstQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,5.14,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,OstQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,3.57,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,OstQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,7.24,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,OstQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,3.97,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,DuQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,6.08,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,DuQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,5.33,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,DuQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,3.76,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,DuQuant,4,4,16,,W-A-KV 4-4-16; context 2048,perplexity,WikiText2,perplexity,false,8.06,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,QuaRot,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,6.10,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,QuaRot,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,5.40,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,QuaRot,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,3.79,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,QuaRot,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,8.16,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,QuaRot,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,6.66,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,SpinQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,5.9,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,SpinQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,5.3,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,SpinQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,3.8,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,SpinQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,7.3,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,OstQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,5.91,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,OstQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,5.25,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,OstQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,3.59,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,OstQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,7.29,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,OstQuant,4,4,4,,W-A-KV 4-4-4; context 2048,perplexity,WikiText2,perplexity,false,4.01,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuant,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.67,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuant,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.03,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-70B,NestQuant,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.49,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuant,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.63,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-70B,NestQuant,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,3.61,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-7B,NestQuantM,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.73,PPL,,
+2502.09720,v3,Table 2,10,Llama-2-13B,NestQuantM,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,5.07,PPL,,
+2502.09720,v3,Table 2,10,Llama-3-8B,NestQuantM,4,4,4,8,"W-A-KV 4-4-4; q=14, k=4; context 2048",perplexity,WikiText2,perplexity,false,6.82,PPL,,
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=14, k=4; shared across regimes",storage,,Bits,false,3.99,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=14, k=4; shared across regimes",storage,,Bits (no zstd),false,4.06,bits/entry,,
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.99,,,8,"q=14, k=4; W; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,6.308,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.99,,3.99,8,"q=14, k=4; W + KV; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,6.379,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.99,3.99,3.99,8,"q=14, k=4; W + KV + A; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,6.633,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=12, k=4; shared across regimes",storage,,Bits,false,3.76,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=12, k=4; shared across regimes",storage,,Bits (no zstd),false,3.83,bits/entry,,
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.76,,,8,"q=12, k=4; W; no zstd=3.83; context 2048",perplexity,WikiText2,perplexity,false,6.376,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.76,,3.76,8,"q=12, k=4; W + KV; no zstd=3.83; context 2048",perplexity,WikiText2,perplexity,false,6.475,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.76,3.76,3.76,8,"q=12, k=4; W + KV + A; no zstd=3.83; context 2048",perplexity,WikiText2,perplexity,false,6.841,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=10, k=4; shared across regimes",storage,,Bits,false,3.50,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=10, k=4; shared across regimes",storage,,Bits (no zstd),false,3.57,bits/entry,,
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.50,,,8,"q=10, k=4; W; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,6.486,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.50,,3.50,8,"q=10, k=4; W + KV; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,6.640,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.50,3.50,3.50,8,"q=10, k=4; W + KV + A; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,7.251,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=8, k=4; shared across regimes",storage,,Bits,false,3.18,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,,,,8,"q=8, k=4; shared across regimes",storage,,Bits (no zstd),false,3.25,bits/entry,,
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.18,,,8,"q=8, k=4; W; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,6.700,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.18,,3.18,8,"q=8, k=4; W + KV; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,6.968,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 3,10,Llama-3-8B,NestQuant,3.18,3.18,3.18,8,"q=8, k=4; W + KV + A; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,7.989,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 4,19,,Baseline,16,,,,"8192 × 8192 matrix, NVIDIA A100",runtime,GEMV,time,false,97,µs,,
+2502.09720,v3,Table 4,19,,NestQuantM,4.25,,,8,"8192 × 8192 matrix, NVIDIA A100",runtime,GEMV,time,false,60,µs,,
+2502.09720,v3,Table 4,19,,QuIP#,2,,,,"8192 × 8192 matrix, NVIDIA A100",runtime,GEMV,time,false,38,µs,,
+2502.09720,v3,Table 4,19,,QuIP#,4,,,,"8192 × 8192 matrix, NVIDIA A100",runtime,GEMV,time,false,∼75,µs,,Extrapolated from two 2-bit calls.
+2502.09720,v3,Table 4,19,,int4 uniform,4,,,,"8192 × 8192 matrix, NVIDIA A100",runtime,GEMV,time,false,31,µs,,
+2502.09720,v3,Table 5,20,,Opt-β,,,,8,"q=16, k=2, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0878,,,
+2502.09720,v3,Table 5,20,,Opt-β,,,,8,"q=16, k=4, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0795,,,
+2502.09720,v3,Table 5,20,,Opt-β,,,,8,"q=16, k=6, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0708,,,
+2502.09720,v3,Table 5,20,,Opt-β,,,,8,"q=16, k=8, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0669,,,
+2502.09720,v3,Table 5,20,,Opt-β,,,,8,"q=16, k=10, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0646,,,
+2502.09720,v3,Table 5,20,,First-β,,,,8,"q=16, k=2, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0878,,,
+2502.09720,v3,Table 5,20,,First-β,,,,8,"q=16, k=4, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0798,,,
+2502.09720,v3,Table 5,20,,First-β,,,,8,"q=16, k=6, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0712,,,
+2502.09720,v3,Table 5,20,,First-β,,,,8,"q=16, k=8, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0676,,,
+2502.09720,v3,Table 5,20,,First-β,,,,8,"q=16, k=10, uniform betas on [0, 10]",reconstruction,iid standard Gaussian 8-vectors,mean RMSE,false,0.0656,,,
+2502.09720,v3,Table 6,21,,NestQuant,4,,,8,"q=14, k=4; W",perplexity,WikiText2,perplexity,false,6.308,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 6,21,,NestQuant,4,,4,8,"q=14, k=4; W + KV",perplexity,WikiText2,perplexity,false,6.379,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 6,21,,NestQuant,4,4,4,8,"q=14, k=4; W + KV + A",perplexity,WikiText2,perplexity,false,6.633,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 6,21,,NestQuant (no LDLQ),4,,,8,"q=14, k=4; W",perplexity,WikiText2,perplexity,false,6.528,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 6,21,,NestQuant (no LDLQ),4,,4,8,"q=14, k=4; W + KV",perplexity,WikiText2,perplexity,false,6.605,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 6,21,,NestQuant (no LDLQ),4,4,4,8,"q=14, k=4; W + KV + A",perplexity,WikiText2,perplexity,false,6.849,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 7,22,,NestQuant,4,4,4,8,"q=14, k=4; W + KV + A; Fourier",perplexity,WikiText2,perplexity,false,6.773,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 7,22,,NestQuant,4,4,4,8,"q=14, k=4; W + KV + A; orthogonal S ⊗ Sylvester H",perplexity,WikiText2,perplexity,false,6.770,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 7,22,,NestQuant,4,4,4,8,"q=14, k=4; W + KV + A; hardcoded Hadamard H1 ⊗ Sylvester H",perplexity,WikiText2,perplexity,false,6.663,PPL,,Model not named in table. Nominal 4-bit setup per §5.3.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=14, k=4; shared across regimes",storage,,Bits,false,3.99,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=14, k=4; shared across regimes",storage,,Bits (no zstd),false,4.06,bits/entry,,
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.99,,,8,"q=14, k=4; W; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,10.061,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.99,,3.99,8,"q=14, k=4; W + KV; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,10.529,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.99,3.99,3.99,8,"q=14, k=4; W + KV + A; no zstd=4.06; context 2048",perplexity,WikiText2,perplexity,false,11.197,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=12, k=4; shared across regimes",storage,,Bits,false,3.76,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=12, k=4; shared across regimes",storage,,Bits (no zstd),false,3.837,bits/entry,,
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.76,,,8,"q=12, k=4; W; no zstd=3.837; context 2048",perplexity,WikiText2,perplexity,false,10.178,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.76,,3.76,8,"q=12, k=4; W + KV; no zstd=3.837; context 2048",perplexity,WikiText2,perplexity,false,10.862,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.76,3.76,3.76,8,"q=12, k=4; W + KV + A; no zstd=3.837; context 2048",perplexity,WikiText2,perplexity,false,11.910,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=10, k=4; shared across regimes",storage,,Bits,false,3.50,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=10, k=4; shared across regimes",storage,,Bits (no zstd),false,3.57,bits/entry,,
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.50,,,8,"q=10, k=4; W; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,10.377,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.50,,3.50,8,"q=10, k=4; W + KV; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,11.552,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.50,3.50,3.50,8,"q=10, k=4; W + KV + A; no zstd=3.57; context 2048",perplexity,WikiText2,perplexity,false,14.191,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=8, k=4; shared across regimes",storage,,Bits,false,3.18,bits/entry,,First rate uses zstd on scale indices.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,,,,8,"q=8, k=4; shared across regimes",storage,,Bits (no zstd),false,3.25,bits/entry,,
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.18,,,8,"q=8, k=4; W; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,10.850,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.18,,3.18,8,"q=8, k=4; W + KV; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,13.309,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Table 8,22,Llama-3.2-1B,NestQuant,3.18,3.18,3.18,8,"q=8, k=4; W + KV + A; no zstd=3.25; context 2048",perplexity,WikiText2,perplexity,false,18.710,PPL,,Bit fields give the shared reported Bits rate for quantized components.
+2502.09720,v3,Appendix J (unnumbered),23,Llama-2-7B,Floating point,16,16,16,,W-A-KV 16-16-16,,,,,5.47,,,"Appendix J does not name the metric, benchmark or context."
+2502.09720,v3,Appendix J (unnumbered),23,Llama-3-8B,Floating point,16,16,16,,W-A-KV 16-16-16,,,,,6.14,,,"Appendix J does not name the metric, benchmark or context."
+2502.09720,v3,Appendix J (unnumbered),23,Llama-2-7B,NestQuant,4,4,16,8,W-A-KV 4-4-16,,,,,5.64,,,"Appendix J does not name the metric, benchmark or context."
+2502.09720,v3,Appendix J (unnumbered),23,Llama-3-8B,NestQuant,4,4,16,8,W-A-KV 4-4-16,,,,,6.56,,,"Appendix J does not name the metric, benchmark or context."
+2502.09720,v3,Appendix J (unnumbered),23,Llama-2-7B,NestQuant,3,3,16,8,"W-A-KV 3-3-16; q=7, k=4, 2.98 bits/entry",,,,,8.25,,,"Appendix J does not name the metric, benchmark or context."
+2502.09720,v3,Appendix J (unnumbered),23,Llama-3-8B,NestQuant,3,3,16,8,"W-A-KV 3-3-16; q=7, k=4, 2.98 bits/entry",,,,,6.33,,,"Appendix J does not name the metric, benchmark or context."

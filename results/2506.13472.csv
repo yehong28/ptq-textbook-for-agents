@@ -1,0 +1,558 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2506.13472,v2,Table 1,4,Llama3-8B,FP16,16,,,,,perplexity,WikiText-2,PPL,false,6.14,,,
+2506.13472,v2,Table 1,4,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.31,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU Avg.,accuracy,true,62.10,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,GPTQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.50,,"AWQ (Lin et al., 2024)",Starred PPL in this table.
+2506.13472,v2,Table 1,4,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.03,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59.86,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,SpinQuant,4,,,128,,perplexity,WikiText-2,PPL,false,6.71,,,
+2506.13472,v2,Table 1,4,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,66.20,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59.00,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,AWQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.53,,,
+2506.13472,v2,Table 1,4,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.34,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 1,4,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,60.48,%,,
+2506.13472,v2,Table 1,4,Llama3-8B,Mixed,4,,,128,,perplexity,WikiText-2,PPL,false,6.63,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.28,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59.80,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Llama3-8B,ROSAQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.50,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.72,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,60.97,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,FP16,16,,,,,perplexity,WikiText-2,PPL,false,7.14,,,
+2506.13472,v2,Table 1,4,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.92,%,,
+2506.13472,v2,Table 1,4,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Avg.,accuracy,true,69.42,%,,
+2506.13472,v2,Table 1,4,Qwen2-7B,GPTQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.30,,,
+2506.13472,v2,Table 1,4,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.76,%,,
+2506.13472,v2,Table 1,4,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,67.26,%,,
+2506.13472,v2,Table 1,4,Qwen2-7B,AWQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.33,,,
+2506.13472,v2,Table 1,4,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.74,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 1,4,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,68.79,%,,
+2506.13472,v2,Table 1,4,Qwen2-7B,Mixed,4,,,128,,perplexity,WikiText-2,PPL,false,7.39,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.29,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,67.81,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,ROSAQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.29,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.87,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 1,4,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,68.82,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 2,7,Llama2-7B,ROSAQ,,,,,Top,perplexity,WikiText-2,PPL,false,5.57,,,Ablation precision unspecified.
+2506.13472,v2,Table 2,7,Llama2-7B,ROSAQ,,,,,Bottom,perplexity,WikiText-2,PPL,false,6.63,,,Ablation precision unspecified.
+2506.13472,v2,Table 2,7,Llama2-7B,ROSAQ,,,,,Random,perplexity,WikiText-2,PPL,false,6.59,,,Ablation precision unspecified.
+2506.13472,v2,Table 2,7,Llama2-7B,ROSAQ,,,,,Top & Bottom,perplexity,WikiText-2,PPL,false,5.58,,,Ablation precision unspecified.
+2506.13472,v2,Table 3,8,Llama2-7B,ROSAQ,,,,,w/ Head-wise,perplexity,WikiText-2,PPL,false,5.57,,,Ablation precision unspecified.
+2506.13472,v2,Table 3,8,Llama2-7B,ROSAQ,,,,,w/o Head-wise,perplexity,WikiText-2,PPL,false,5.94,,,Ablation precision unspecified. Global PCA.
+2506.13472,v2,Table 4,9,Llama2-7B,FP16,16,,,,"RTX A6000, batch=64, context=128, generated=128",inference speed,WikiText-2,Decode Speed,true,1106,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,2323,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=AWQ",inference speed,WikiText-2,vs FP16,true,110,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,1331,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=marlin",inference speed,WikiText-2,vs FP16,true,20,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,1667,,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=64, context=128, generated=128, kernel=QUICK",inference speed,WikiText-2,vs FP16,true,50,%,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,FP16,16,,,,"RTX A6000, batch=64, context=256, generated=256",inference speed,WikiText-2,Decode Speed,true,708,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,1909,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=AWQ",inference speed,WikiText-2,vs FP16,true,169,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,800,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=marlin",inference speed,WikiText-2,vs FP16,true,12,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,1638,,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=64, context=256, generated=256, kernel=QUICK",inference speed,WikiText-2,vs FP16,true,131,%,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=64, context=512, generated=512, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,1395,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=64, context=512, generated=512, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,433,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=64, context=512, generated=512, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,1235,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,FP16,16,,,,"RTX A6000, batch=128, context=64, generated=64",inference speed,WikiText-2,Decode Speed,true,2077,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,2635,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=AWQ",inference speed,WikiText-2,vs FP16,true,26,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,2274,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=marlin",inference speed,WikiText-2,vs FP16,true,9,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,2788,,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=128, context=64, generated=64, kernel=QUICK",inference speed,WikiText-2,vs FP16,true,34,%,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,FP16,16,,,,"RTX A6000, batch=128, context=128, generated=128",inference speed,WikiText-2,Decode Speed,true,1299,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,2479,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=AWQ",inference speed,WikiText-2,vs FP16,true,90,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,1453,,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=marlin",inference speed,WikiText-2,vs FP16,true,12,%,,Caption calls it throughput. Absolute unit and batch normalization unclear.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,2604,,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=128, context=128, generated=128, kernel=QUICK",inference speed,WikiText-2,vs FP16,true,100,%,,Caption calls it throughput. Absolute unit and batch normalization unclear. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 4,9,Llama2-7B,AWQ,4,,,128,"RTX A6000, batch=128, context=256, generated=256, kernel=AWQ",inference speed,WikiText-2,Decode Speed,true,2012,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers.
+2506.13472,v2,Table 4,9,Llama2-7B,GPTQ,4,,,128,"RTX A6000, batch=128, context=256, generated=256, kernel=marlin",inference speed,WikiText-2,Decode Speed,true,806,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers.
+2506.13472,v2,Table 4,9,Llama2-7B,ROSAQ,4,,,128,"RTX A6000, batch=128, context=256, generated=256, kernel=QUICK",inference speed,WikiText-2,Decode Speed,true,2082,,,Caption calls it throughput. Absolute unit and batch normalization unclear. FP16 OOM. No relative numbers. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,,perplexity,WikiText-2,PPL,false,5.47,,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.11,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,69.3,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,76,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,74.58,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,46.42,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,32.84,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44.2,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,60.35,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Humanities,accuracy,true,38.83,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Social Science,accuracy,true,46.12,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,MMLU,MMLU STEM,accuracy,true,34.48,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Other,accuracy,true,47.02,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Avg.,accuracy,true,41.26,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,,perplexity,WikiText-2,PPL,false,5.69,,"AWQ (Lin et al., 2024)",Starred PPL in this table.
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,78.62,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.82,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,75.33,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,72.56,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,44.20,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,28.83,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,58.91,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,36.96,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,42.57,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,31.72,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,44.67,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,38.72,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,,perplexity,WikiText-2,PPL,false,5.52,,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,77.15,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,67.96,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,74.39,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,70.75,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,42.75,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,24.73,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,42.2,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,57.13,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,31.20,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,34.97,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,28.10,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,37.46,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,32.72,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,,perplexity,WikiText-2,PPL,false,5.60,,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.05,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.67,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,75.31,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,73.70,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,44.28,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,27.76,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44.2,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,59,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,36.20,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,46.70,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,35.81,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,46.31,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,40.64,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,,perplexity,WikiText-2,PPL,false,5.68,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.22,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,69.53,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,75.36,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,74.16,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,44.71,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,31.78,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,42.6,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,59.62,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,37.79,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,43.74,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,33.62,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,45.67,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,39.90,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,,perplexity,WikiText-2,PPL,false,5.57,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,78.62,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,69.38,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,75.32,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,73.19,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,44.80,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,31.12,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,42.6,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,59.29,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,39.09,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,46.47,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,34.51,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,46.25,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,41.26,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,,perplexity,WikiText-2,PPL,false,6.43,,"AWQ (Lin et al., 2024)",Starred PPL in this table.
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,76.66,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,66.93,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,70.62,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,63.97,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,39.07,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,22.36,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,41.2,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,54.40,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,28.25,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,30.03,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,27.40,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,30.29,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,28.90,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,,perplexity,WikiText-2,PPL,false,6.25,,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,75.90,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,66.38,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,70.09,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,65.24,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,39.51,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,21.46,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,38.8,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,53.91,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,26.06,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,27.66,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,25.37,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,30.54,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,27.25,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,,perplexity,WikiText-2,PPL,false,6.24,,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,77.37,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.19,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,73.32,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,69.53,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,44.2,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,26.37,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,40,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,57,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,31.16,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,32.27,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,30.26,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,37.17,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,32.53,%,,
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,,perplexity,WikiText-2,PPL,false,6.30,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,77.48,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.11,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,73.20,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,71.63,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,42.49,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,26.78,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,41,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,57.24,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,34.43,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,39.42,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,33.42,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,40.52,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,36.65,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,,perplexity,WikiText-2,PPL,false,6.08,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,78.24,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,66.46,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,73.26,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,70.58,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,42.92,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,28.26,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,39.8,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,57.07,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,34.52,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,40.43,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,32.76,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,42.45,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 5,9,Llama2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,37.17,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,,perplexity,WikiText-2,PPL,false,6.14,,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.85,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,72.61,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,79.16,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,77.69,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,53.33,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,69.53,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,45,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.31,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU Humanities,accuracy,true,54.84,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU Social Science,accuracy,true,72.96,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU STEM,accuracy,true,53.50,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU Other,accuracy,true,71.07,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,FP16,16,,,,zero-shot,MMLU,MMLU Avg.,accuracy,true,62.10,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.5,,"AWQ (Lin et al., 2024)",Starred PPL in this table.
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.03,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,73.88,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,77.64,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,76.81,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,51.45,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,65.03,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44.4,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.03,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,53.73,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,70.39,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,50.17,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,68.55,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59.86,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,,perplexity,WikiText-2,PPL,false,6.71,,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.22,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,72.61,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.42,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,73.7,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,50.26,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,66.01,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.2,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,66.2,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,52.20,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,69,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,50.52,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,68.04,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.53,,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.52,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.88,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,77.73,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,78.11,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,49.32,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,80.99,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.6,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.74,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,53.20,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,71.47,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,52.24,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,68.73,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,60.48,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,,perplexity,WikiText-2,PPL,false,6.63,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.81,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,72.45,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.19,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,77.61,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,52.22,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,66.09,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44.6,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.28,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,53.43,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,70.30,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,50.59,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,68.39,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,59.80,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,,perplexity,WikiText-2,PPL,false,6.50,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,81.01,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.72,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.21,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,75.84,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,51.54,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,79.36,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,45.4,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.87,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,54.24,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,71.30,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,52.27,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,69.75,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,60.97,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,,perplexity,WikiText-2,PPL,false,8.2,,"AWQ (Lin et al., 2024)",Starred PPL in this table.
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,73.18,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,67.56,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,70.95,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,60.48,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,39,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,34.15,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,37.2,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,54.65,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,41.11,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,49.95,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,35.65,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,48.60,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,43.48,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,,perplexity,WikiText-2,PPL,false,7.98,,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,78.18,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.98,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,74.67,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,73.95,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,47.78,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,50.78,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,40.4,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,62.11,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,43.91,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,49.24,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,38.03,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,51.69,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,SpinQuant,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,45.48,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,,perplexity,WikiText-2,PPL,false,8.24,,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,78.13,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,72.14,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,73.97,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,73.4,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,46.16,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,59.87,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,42.8,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,63.78,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,46.48,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,59.70,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,39.52,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,57.32,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,AWQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,50.21,%,,
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,,perplexity,WikiText-2,PPL,false,10.67,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,74.32,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.75,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,71.52,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,64.27,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,41.21,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,47.50,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,38.8,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,58.05,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,42.64,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,55.83,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,40.34,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,58.42,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,Mixed,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,48.50,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,,perplexity,WikiText-2,PPL,false,8.11,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,77.64,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.59,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,74.1,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,69.82,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,45.65,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,58.64,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,42,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,62.35,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,47.55,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,60.42,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,45.83,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,58.55,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 6,9,Llama3-8B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,52.41,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,,perplexity,WikiText-2,PPL,false,7.14,,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,PIQA,accuracy,true,81.12,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,72.30,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.80,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,74.62,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,49.74,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,81.65,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,44.2,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.92,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Humanities,accuracy,true,60.72,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Social Science,accuracy,true,80.92,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU STEM,accuracy,true,64.95,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Other,accuracy,true,75.73,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,FP16,16,,,,zero-shot,MMLU,MMLU Avg.,accuracy,true,69.42,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.3,,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.41,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.64,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,77.84,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,75.76,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,51.62,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,79.28,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,45.8,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.76,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,58.55,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,79.46,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,61.16,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,74.12,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,67.26,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.33,,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.52,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.88,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,77.73,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,78.11,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,49.32,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,80.99,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.6,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.74,%,,Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1.
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,60.77,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,80.08,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,63.53,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,75.09,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,68.79,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,,perplexity,WikiText-2,PPL,false,7.39,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,80.47,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.48,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.12,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,74.07,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,50.60,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,80.92,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.4,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.29,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,58.55,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,80.18,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,62.54,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,74.93,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,67.81,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,,perplexity,WikiText-2,PPL,false,7.29,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,81.01,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,70.72,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,78.21,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,75.84,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,51.54,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,79.36,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,45.4,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,68.87,%,,Printed as Ours. Tables 6 and 7 repeat these CSR results. Llama3 averages differ in Table 1. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,60.85,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,79.95,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,63.5,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,75.28,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,4,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,68.82,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,,perplexity,WikiText-2,PPL,false,8.04,,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,77.69,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,67.48,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,74.44,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,71.55,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,46.5,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,70.93,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.2,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,64.54,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,54.35,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,72.77,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,54.17,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,67.36,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,GPTQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,61.22,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,,perplexity,WikiText-2,PPL,false,8.16,,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.71,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,68.82,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,74.69,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,74.96,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,50.34,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,77.97,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.2,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,67.1,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,55.49,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,75.92,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,56.11,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,71.13,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,AWQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,63.57,%,,
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,,perplexity,WikiText-2,PPL,false,22.25,,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,70.40,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,58.96,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,54.77,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,61.36,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,42.24,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,74.94,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,41.8,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,57.78,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,55.47,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,75.37,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,57.98,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,70.10,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,Mixed,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,63.63,%,,Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,,perplexity,WikiText-2,PPL,false,7.97,,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,PIQA,accuracy,true,79.71,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,WinoGrande,accuracy,true,69.85,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,HellaSwag,accuracy,true,76.58,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-easy,accuracy,true,69.15,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,ARC-challenge,accuracy,true,46.42,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CommonsenseQA,accuracy,true,78.13,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,OpenBookQA,accuracy,true,43.6,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,commonsense reasoning,CSR Avg.,accuracy,true,66.21,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Humanities,accuracy,true,56.37,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Social Science,accuracy,true,77.87,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU STEM,accuracy,true,61.08,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Other,accuracy,true,72.22,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 7,9,Qwen2-7B,ROSAQ,3,,,128,zero-shot,MMLU,MMLU Avg.,accuracy,true,65.65,%,,Printed as Ours. Nominal low bits with FP16 salient weights.
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=1",activation statistics,WikiText-2,Magnitude,,42.13,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=2",activation statistics,WikiText-2,Magnitude,,9.38,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=3",activation statistics,WikiText-2,Magnitude,,6.25,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=4",activation statistics,WikiText-2,Magnitude,,5.44,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=5",activation statistics,WikiText-2,Magnitude,,5.06,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=6",activation statistics,WikiText-2,Magnitude,,4.38,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=7",activation statistics,WikiText-2,Magnitude,,4.04,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=8",activation statistics,WikiText-2,Magnitude,,4.03,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=9",activation statistics,WikiText-2,Magnitude,,3.96,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=10",activation statistics,WikiText-2,Magnitude,,3.27,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=1",activation statistics,WikiText-2,Channel Index,,0,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=2",activation statistics,WikiText-2,Channel Index,,1,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=3",activation statistics,WikiText-2,Channel Index,,2,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=4",activation statistics,WikiText-2,Channel Index,,4,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=5",activation statistics,WikiText-2,Channel Index,,3,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=6",activation statistics,WikiText-2,Channel Index,,5,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=7",activation statistics,WikiText-2,Channel Index,,6,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=8",activation statistics,WikiText-2,Channel Index,,8,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=9",activation statistics,WikiText-2,Channel Index,,7,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=10",activation statistics,WikiText-2,Channel Index,,10,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=1",activation statistics,WikiText-2,Eigenvalue,,20449.56,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=2",activation statistics,WikiText-2,Eigenvalue,,7449.92,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=3",activation statistics,WikiText-2,Eigenvalue,,4075.54,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=4",activation statistics,WikiText-2,Eigenvalue,,2847.99,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=5",activation statistics,WikiText-2,Eigenvalue,,3839.25,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=6",activation statistics,WikiText-2,Eigenvalue,,2720.07,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=7",activation statistics,WikiText-2,Eigenvalue,,2446.66,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=8",activation statistics,WikiText-2,Eigenvalue,,2038.99,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=9",activation statistics,WikiText-2,Eigenvalue,,2229.96,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Rotated,,,,,"random 2048-token sequence, rank by average magnitude=10",activation statistics,WikiText-2,Eigenvalue,,1551.73,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=1",activation statistics,WikiText-2,Magnitude,,7.44,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=2",activation statistics,WikiText-2,Magnitude,,2.12,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=3",activation statistics,WikiText-2,Magnitude,,1.23,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=4",activation statistics,WikiText-2,Magnitude,,1.21,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=5",activation statistics,WikiText-2,Magnitude,,0.88,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=6",activation statistics,WikiText-2,Magnitude,,0.70,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=7",activation statistics,WikiText-2,Magnitude,,0.65,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=8",activation statistics,WikiText-2,Magnitude,,0.62,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=9",activation statistics,WikiText-2,Magnitude,,0.51,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=10",activation statistics,WikiText-2,Magnitude,,0.50,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=1",activation statistics,WikiText-2,Channel Index,,1512,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=2",activation statistics,WikiText-2,Channel Index,,2944,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=3",activation statistics,WikiText-2,Channel Index,,2298,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=4",activation statistics,WikiText-2,Channel Index,,2393,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=5",activation statistics,WikiText-2,Channel Index,,3135,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=6",activation statistics,WikiText-2,Channel Index,,3431,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=7",activation statistics,WikiText-2,Channel Index,,310,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=8",activation statistics,WikiText-2,Channel Index,,3893,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=9",activation statistics,WikiText-2,Channel Index,,2077,,,
+2506.13472,v2,Table 8,10,Llama2-7B,Original,,,,,"random 2048-token sequence, rank by average magnitude=10",activation statistics,WikiText-2,Channel Index,,1415,,,

@@ -1,0 +1,453 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,33,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,66.6,,,66.6 ± 0.61
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.61,,,66.6 ± 0.61
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,66.9,,,66.9 ± 0.52
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.52,,,66.9 ± 0.52
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,66,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,65.7,,,65.7 ± N/A
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE+SR | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,33,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE+SR | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,65.4,,,65.4 ± 0.02
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE+SR | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.02,,,65.4 ± 0.02
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.2,,,67.2 ± 1.13
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,1.13,,,67.2 ± 1.13
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.5,,,67.5 ± 0.97
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.97,,,67.5 ± 0.97
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.1,,,67.1 ± 1.02
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B2048/DE-0 | Stable Embedding ✓ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,1.02,,,67.1 ± 1.02
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.4,,,67.4 ± 0.59
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v B128/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.59,,,67.4 ± 0.59
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.5,,,67.5 ± 0.58
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/DE-0 | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.58,,,67.5 ± 0.58
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.8,,,67.8 ± 0.51
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✗ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.51,,,67.8 ± 0.51
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✓ | D.2 mean, 3 runs, failed-run handling unspecified",training stability,E2E-NLG,Unstable,false,0,%,,
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✓ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU,true,67.6,,,67.6 ± 0.33
+2309.01507,v3,Table 1,6,GPT-2 Medium,4-bit optimizer (Table 1),,,,2048,"m B2048/DE per caption | v Rank-1/Linear | Stable Embedding ✗ (exempt if used) | factorized ✓ | D.2 mean, 3 runs, failed-run handling unspecified",generation,E2E-NLG,BLEU (standard deviation),,0.33,,,67.6 ± 0.33
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,88.9,,,88.9 ± 0.01
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.01,,,88.9 ± 0.01
+2309.01507,v3,Table 2,7,Swin-T,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,81.2,,,81.2 ± 0.05
+2309.01507,v3,Table 2,7,Swin-T,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.05,,,81.2 ± 0.05
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.7,,,67.7 ± 0.67
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.67,,,67.7 ± 0.67
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.13
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.13,,,94.6 ± 0.13
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.61,,,26.61 ± 0.08
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.08,,,26.61 ± 0.08
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,89.1,,,89.1 ± 0.00
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.00,,,89.1 ± 0.00
+2309.01507,v3,Table 2,7,Swin-T,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.0,,,80.0 ± 0.03
+2309.01507,v3,Table 2,7,Swin-T,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.03,,,80.0 ± 0.03
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.2,,,67.2 ± 0.81
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.81,,,67.2 ± 0.81
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.14
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.14,,,94.6 ± 0.14
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.52,,,26.52 ± 0.02
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.02,,,26.52 ± 0.02
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,89.3,,,89.3 ± 0.00
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.00,,,89.3 ± 0.00
+2309.01507,v3,Table 2,7,Swin-T,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,79.5,,,79.5 ± 0.05
+2309.01507,v3,Table 2,7,Swin-T,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.05,,,79.5 ± 0.05
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.2,,,67.2 ± 0.63
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.63,,,67.2 ± 0.63
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.7,,,94.7 ± 0.10
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.10,,,94.7 ± 0.10
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.45,,,26.45 ± 0.16
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.16,,,26.45 ± 0.16
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,87.5,,,87.5 ± 0.00
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.00,,,87.5 ± 0.00
+2309.01507,v3,Table 2,7,Swin-T,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,79.0,,,79.0 ± 0.03
+2309.01507,v3,Table 2,7,Swin-T,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.03,,,79.0 ± 0.03
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,66.9,,,66.9 ± 0.58
+2309.01507,v3,Table 2,7,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.58,,,66.9 ± 0.58
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,91.7,,,91.7 ± 0.29
+2309.01507,v3,Table 2,7,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.29,,,91.7 ± 0.29
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,22.72,,,22.72 ± 0.09
+2309.01507,v3,Table 2,7,Transformer-Base,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.09,,,22.72 ± 0.09
+2309.01507,v3,Table 2,7,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,89.1,,,89.1 ± 0.00
+2309.01507,v3,Table 2,7,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.00,,,89.1 ± 0.00
+2309.01507,v3,Table 2,7,Swin-T,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,81.0,,,81.0 ± 0.01
+2309.01507,v3,Table 2,7,Swin-T,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.01,,,81.0 ± 0.01
+2309.01507,v3,Table 2,7,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.5,,,67.5 ± 0.87
+2309.01507,v3,Table 2,7,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.87,,,67.5 ± 0.87
+2309.01507,v3,Table 2,7,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.5,,,94.5 ± 0.04
+2309.01507,v3,Table 2,7,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.04,,,94.5 ± 0.04
+2309.01507,v3,Table 2,7,Transformer-Base,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.66,,,26.66 ± 0.10
+2309.01507,v3,Table 2,7,Transformer-Base,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.10,,,26.66 ± 0.10
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,89.1,,,89.1 ± 0.01
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.01,,,89.1 ± 0.01
+2309.01507,v3,Table 2,7,Swin-T,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.8,,,80.8 ± 0.02
+2309.01507,v3,Table 2,7,Swin-T,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.02,,,80.8 ± 0.02
+2309.01507,v3,Table 2,7,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.8,,,67.8 ± 0.51
+2309.01507,v3,Table 2,7,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.51,,,67.8 ± 0.51
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.5,,,94.5 ± 0.10
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.10,,,94.5 ± 0.10
+2309.01507,v3,Table 2,7,Transformer-Base,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.28,,,26.28 ± 0.05
+2309.01507,v3,Table 2,7,Transformer-Base,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.05,,,26.28 ± 0.05
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation,true,88.9,,,88.9 ± 0.00
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run | aggregate formula for spread unspecified",NLU,GLUE,Mean Accuracy/Correlation (standard deviation),,0.00,,,88.9 ± 0.00
+2309.01507,v3,Table 2,7,Swin-T,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.9,,,80.9 ± 0.06
+2309.01507,v3,Table 2,7,Swin-T,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.06,,,80.9 ± 0.06
+2309.01507,v3,Table 2,7,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.6,,,67.6 ± 0.33
+2309.01507,v3,Table 2,7,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.33,,,67.6 ± 0.33
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.20
+2309.01507,v3,Table 2,7,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.20,,,94.6 ± 0.20
+2309.01507,v3,Table 2,7,Transformer-Base,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu,true,26.45,,,26.45 ± 0.05
+2309.01507,v3,Table 2,7,Transformer-Base,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",translation,WMT14 en-de,SacreBleu (standard deviation),,0.05,,,26.45 ± 0.05
+2309.01507,v3,Table 3,8,LLaMA-7B,Original,,,,,,knowledge,MMLU (5-shot),Score,true,33.1,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,Original,,,,,,commonsense reasoning,HellaSwag,Score,true,73.0,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,Original,,,,,,commonsense reasoning,ARC-e,Score,true,52.4,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,Original,,,,,,commonsense reasoning,ARC-c,Score,true,40.9,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,Original,,,,,,commonsense reasoning,OBQA,Score,true,42.4,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,32-bit AdamW,,,,,Alpaca | FSDP flattened,knowledge,MMLU (5-shot),Score,true,38.7,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,32-bit AdamW,,,,,Alpaca | FSDP flattened,commonsense reasoning,HellaSwag,Score,true,74.6,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,32-bit AdamW,,,,,Alpaca | FSDP flattened,commonsense reasoning,ARC-e,Score,true,61.5,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,32-bit AdamW,,,,,Alpaca | FSDP flattened,commonsense reasoning,ARC-c,Score,true,45.1,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,32-bit AdamW,,,,,Alpaca | FSDP flattened,commonsense reasoning,OBQA,Score,true,43.4,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca | FSDP flattened",knowledge,MMLU (5-shot),Score,true,38.9,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca | FSDP flattened",commonsense reasoning,HellaSwag,Score,true,74.7,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca | FSDP flattened",commonsense reasoning,ARC-e,Score,true,61.2,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca | FSDP flattened",commonsense reasoning,ARC-c,Score,true,44.4,,,
+2309.01507,v3,Table 3,8,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca | FSDP flattened",commonsense reasoning,OBQA,Score,true,43.0,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,Original,,,,,,knowledge,MMLU (5-shot),Score,true,47.4,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,Original,,,,,,commonsense reasoning,HellaSwag,Score,true,76.2,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,Original,,,,,,commonsense reasoning,ARC-e,Score,true,59.8,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,Original,,,,,,commonsense reasoning,ARC-c,Score,true,44.5,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,Original,,,,,,commonsense reasoning,OBQA,Score,true,42.0,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,32-bit AdamW,,,,,Alpaca,knowledge,MMLU (5-shot),Score,true,46.5,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,HellaSwag,Score,true,78.8,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,ARC-e,Score,true,63.6,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,ARC-c,Score,true,48.3,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,OBQA,Score,true,45.2,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",knowledge,MMLU (5-shot),Score,true,47.4,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,HellaSwag,Score,true,79.0,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,ARC-e,Score,true,64.1,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,ARC-c,Score,true,48.0,,,
+2309.01507,v3,Table 3,8,LLaMA-13B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,OBQA,Score,true,45.2,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,Original,,,,,,knowledge,MMLU (5-shot),Score,true,54.9,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,Original,,,,,,commonsense reasoning,HellaSwag,Score,true,79.3,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,Original,,,,,,commonsense reasoning,ARC-e,Score,true,58.9,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,Original,,,,,,commonsense reasoning,ARC-c,Score,true,45.1,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,Original,,,,,,commonsense reasoning,OBQA,Score,true,42.2,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,32-bit AdamW,,,,,Alpaca,knowledge,MMLU (5-shot),Score,true,56.4,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,HellaSwag,Score,true,79.2,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,ARC-e,Score,true,62.6,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,ARC-c,Score,true,47.1,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,32-bit AdamW,,,,,Alpaca,commonsense reasoning,OBQA,Score,true,43.8,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",knowledge,MMLU (5-shot),Score,true,54.9,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,HellaSwag,Score,true,79.2,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,ARC-e,Score,true,61.6,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,ARC-c,Score,true,46.6,,,
+2309.01507,v3,Table 3,8,LLaMA-33B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | Alpaca",commonsense reasoning,OBQA,Score,true,45.4,,,
+2309.01507,v3,Table 4,9,LLaMA-7B,32-bit AdamW,,,,,2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Time,false,3.35,h,,
+2309.01507,v3,Table 4,9,LLaMA-7B,32-bit AdamW,,,,,2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Total Mem.,false,75.40,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,32-bit AdamW,,,,,2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Saved Mem.,true,0.00,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,32-bit AdamW,,,,,2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Saved Mem. (%),true,0,%,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 2 A100 80GB | FSDP flattened",training efficiency,Alpaca,Time,false,3.07,h,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 2 A100 80GB | FSDP flattened",training efficiency,Alpaca,Total Mem.,false,31.87,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 2 A100 80GB | FSDP flattened",training efficiency,Alpaca,Saved Mem.,true,43.54,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 2 A100 80GB | FSDP flattened",training efficiency,Alpaca,Saved Mem. (%),true,57.7,%,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW (fused),,,,,fused settings unspecified in Table 4 | 2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Time,false,3.11,h,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW (fused),,,,,fused settings unspecified in Table 4 | 2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Total Mem.,false,31.88,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW (fused),,,,,fused settings unspecified in Table 4 | 2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Saved Mem.,true,43.53,GB,,
+2309.01507,v3,Table 4,9,LLaMA-7B,4-bit AdamW (fused),,,,,fused settings unspecified in Table 4 | 2 A100 80GB | FSDP flattened,training efficiency,Alpaca,Saved Mem. (%),true,57.7,%,,
+2309.01507,v3,Table 4,9,RoBERTa-L,32-bit AdamW,,,,,"1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,RTE,Time,false,3.93,min,,
+2309.01507,v3,Table 4,9,RoBERTa-L,32-bit AdamW,,,,,"1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Total Mem.,false,5.31,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,32-bit AdamW,,,,,"1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem.,true,0.00,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,32-bit AdamW,,,,,"1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem. (%),true,0,%,,
+2309.01507,v3,Table 4,9,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,RTE,Time,false,3.38,min,,
+2309.01507,v3,Table 4,9,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Total Mem.,false,3.34,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem.,true,1.97,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem. (%),true,37.1,%,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,RTE,Time,false,5.59,min,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Total Mem.,false,3.02,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem.,true,2.29,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem. (%),true,43.1,%,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,RTE,Time,false,3.17,min,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Total Mem.,false,3.00,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem.,true,2.31,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem. (%),true,43.5,%,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,RTE,Time,false,4.97,min,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Total Mem.,false,2.83,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem.,true,2.48,GB,,
+2309.01507,v3,Table 4,9,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 1 RTX 4090 | RTE timing: batch 16, max 512",training efficiency,NLU,Saved Mem. (%),true,46.7,%,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,32-bit AdamW,,,,,"4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Time,false,2.13,h,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,32-bit AdamW,,,,,"4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Total Mem.,false,6.89,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,32-bit AdamW,,,,,"4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem.,true,0.00,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,32-bit AdamW,,,,,"4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem. (%),true,0,%,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Time,false,2.04,h,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Total Mem.,false,4.92,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem.,true,1.97,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem. (%),true,28.6,%,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Time,false,2.43,h,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Total Mem.,false,4.62,GB,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem.,true,2.37,GB,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem. (%),true,34.4,%,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Time,false,2.11,h,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Total Mem.,false,4.62,GB,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem.,true,2.37,GB,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit AdamW (fused),,,,,"fused settings unspecified in Table 4 | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem. (%),true,34.4,%,,Saved figures as printed. GPT-2 Medium 4-bit AdamW savings conflict with totals.
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Time,false,2.30,h,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Total Mem.,false,4.44,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem.,true,2.45,GB,,
+2309.01507,v3,Table 4,9,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | 4 RTX 4090 | batch 8, max 512",training efficiency,E2E-NLG,Saved Mem. (%),true,35.6,%,,
+2309.01507,v3,Table 5,9,OPT-350M,32-bit AdamW,,,,,"24 GB GPU | batch 1, max 512",capacity,,Largest fine-tunable model,true,350,M parameters,,
+2309.01507,v3,Table 5,9,OPT-1.3B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 24 GB GPU | batch 1, max 512",capacity,,Largest fine-tunable model,true,1.3,B parameters,,
+2309.01507,v3,Table 5,9,OPT-1.3B,32-bit AdamW,,,,,"80 GB GPU | batch 1, max 512 | FSDP",capacity,,Largest fine-tunable model,true,1.3,B parameters,,
+2309.01507,v3,Table 5,9,OPT-6.7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 80 GB GPU | batch 1, max 512 | FSDP",capacity,,Largest fine-tunable model,true,6.7,B parameters,,
+2309.01507,v3,Table 5,9,LLaMA-7B,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | 80 GB GPU | batch 1, max 512 | FSDP",capacity,,Largest fine-tunable model,true,7,B parameters,,
+2309.01507,v3,Table 6,9,Swin-T,32-bit AdamW,,,,,"m - | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,81.2,,,81.2 ± 0.05
+2309.01507,v3,Table 6,9,Swin-T,32-bit AdamW,,,,,"m - | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.05,,,81.2 ± 0.05
+2309.01507,v3,Table 6,9,Swin-T,AdamW (4-bit first moment),,,,2048,"m B2048/DE | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.9,,,80.9 ± 0.04
+2309.01507,v3,Table 6,9,Swin-T,AdamW (4-bit first moment),,,,2048,"m B2048/DE | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.04,,,80.9 ± 0.04
+2309.01507,v3,Table 6,9,Swin-T,AdamW (4-bit first moment),,,,128,"m B128/DE | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,81.0,,,81.0 ± 0.06
+2309.01507,v3,Table 6,9,Swin-T,AdamW (4-bit first moment),,,,128,"m B128/DE | v - | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.06,,,81.0 ± 0.06
+2309.01507,v3,Table 6,9,Swin-T,4-bit AdamW,,,,128,"m B128/DE | v Rank-1/Linear | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.8,,,80.8 ± 0.02
+2309.01507,v3,Table 6,9,Swin-T,4-bit AdamW,,,,128,"m B128/DE | v Rank-1/Linear | factorized ✗ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.02,,,80.8 ± 0.02
+2309.01507,v3,Table 6,9,Swin-T,4-bit Factor,,,,128,"m B128/DE | v Rank-1/Linear | factorized ✓ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy,true,80.9,,,80.9 ± 0.06
+2309.01507,v3,Table 6,9,Swin-T,4-bit Factor,,,,128,"m B128/DE | v Rank-1/Linear | factorized ✓ | mean of 3 runs, best epoch per run",classification,ImageNet-1k,Accuracy (standard deviation),,0.06,,,80.9 ± 0.06
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.2,,,90.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.9,,,94.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,85.2,,,85.2 ± 0.14
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.14,,,85.2 ± 0.14
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.3,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,93.2,,,93.2 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.01,,,93.2 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,66.9,,,66.9 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.01,,,66.9 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.3,,,92.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.4,,,90.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.7,,,94.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,85.9,,,85.9 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.02,,,85.9 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.3,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,92.8,,,92.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.00,,,92.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,67.3,,,67.3 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.01,,,67.3 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.3,,,92.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.5,,,90.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.8,,,94.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,87.0,,,87.0 ± 0.03
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.03,,,87.0 ± 0.03
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.3,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,92.9,,,92.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.00,,,92.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,68.2,,,68.2 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.01,,,68.2 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.6,,,90.6 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.6 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.2,,,94.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,89.5,,,89.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,89.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,85.2,,,85.2 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.02,,,85.2 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.0,,,96.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,90.5,,,90.5 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.01,,,90.5 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,62.3,,,62.3 ± 0.04
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.04,,,62.3 ± 0.04
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,91.4,,,91.4 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.01,,,91.4 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.4,,,90.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.8,,,94.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,84.8,,,84.8 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.02,,,84.8 ± 0.02
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.2,,,96.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,93.2,,,93.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.00,,,93.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,68.0,,,68.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.00,,,68.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.2,,,90.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.5,,,94.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.0,,,92.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.0 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,85.2,,,85.2 ± 0.12
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.12,,,85.2 ± 0.12
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.3,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,92.8,,,92.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.00,,,92.8 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,67.3,,,67.3 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.01,,,67.3 ± 0.01
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.5,,,92.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.5 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score,true,90.1,,,90.1 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE MNLI,Task score (standard deviation),,0.00,,,90.1 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score,true,94.7,,,94.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE QNLI,Task score (standard deviation),,0.00,,,94.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score,true,92.2,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE QQP,Task score (standard deviation),,0.00,,,92.2 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score,true,85.9,,,85.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE RTE,Task score (standard deviation),,0.00,,,85.9 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score,true,96.4,,,96.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE SST-2,Task score (standard deviation),,0.00,,,96.4 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score,true,92.7,,,92.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE MRPC,Task score (standard deviation),,0.00,,,92.7 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score,true,68.1,,,68.1 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE CoLA,Task score (standard deviation),,0.00,,,68.1 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score,true,92.3,,,92.3 ± 0.00
+2309.01507,v3,Table 7,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",NLU,GLUE STS-B,Task score (standard deviation),,0.00,,,92.3 ± 0.00
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.7,,,67.7 ± 0.67
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.67,,,67.7 ± 0.67
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.60,,,8.60 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.08,,,8.60 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.7,,,45.7 ± 0.28
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.28,,,45.7 ± 0.28
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.7,,,68.7 ± 0.61
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.61,,,68.7 ± 0.61
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.35,,,2.35 ± 0.04
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit AdamW,,,,,"mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.04,,,2.35 ± 0.04
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.2,,,67.2 ± 0.81
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.81,,,67.2 ± 0.81
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.61,,,8.61 ± 0.60
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.60,,,8.61 ± 0.60
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.3,,,45.3 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.08,,,45.3 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.3,,,68.3 ± 0.22
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.22,,,68.3 ± 0.22
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.35,,,2.35 ± 0.01
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.01,,,2.35 ± 0.01
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.2,,,67.2 ± 0.63
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.63,,,67.2 ± 0.63
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.54,,,8.54 ± 0.09
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.09,,,8.54 ± 0.09
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.6,,,45.6 ± 0.32
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.32,,,45.6 ± 0.32
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.5,,,68.5 ± 0.30
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.30,,,68.5 ± 0.30
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.32,,,2.32 ± 0.02
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit Adafactor (β1 = 0),,,,,"no first moment | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.02,,,2.32 ± 0.02
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,66.9,,,66.9 ± 0.58
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.58,,,66.9 ± 0.58
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.59,,,8.59 ± 0.04
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.04,,,8.59 ± 0.04
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.4,,,45.4 ± 0.32
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.32,,,45.4 ± 0.32
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.2,,,68.2 ± 0.49
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.49,,,68.2 ± 0.49
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.33,,,2.33 ± 0.03
+2309.01507,v3,Table 8,15,GPT-2 Medium,32-bit SM3,,,,,"β1 > 0 | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.03,,,2.33 ± 0.03
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.5,,,67.5 ± 0.87
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.87,,,67.5 ± 0.87
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.59,,,8.59 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.08,,,8.59 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.7,,,45.7 ± 0.52
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.52,,,45.7 ± 0.52
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.7,,,68.7 ± 0.97
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.97,,,68.7 ± 0.97
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.34,,,2.34 ± 0.06
+2309.01507,v3,Table 8,15,GPT-2 Medium,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.06,,,2.34 ± 0.06
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.8,,,67.8 ± 0.51
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.51,,,67.8 ± 0.51
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.61,,,8.61 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.08,,,8.61 ± 0.08
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.8,,,45.8 ± 0.23
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.23,,,45.8 ± 0.23
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.9,,,68.9 ± 0.33
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.33,,,68.9 ± 0.33
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.35,,,2.35 ± 0.07
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.07,,,2.35 ± 0.07
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU,true,67.6,,,67.6 ± 0.33
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,BLEU (standard deviation),,0.33,,,67.6 ± 0.33
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST,true,8.59,,,8.59 ± 0.03
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,NIST (standard deviation),,0.03,,,8.59 ± 0.03
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR,true,45.6,,,45.6 ± 0.43
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,METEOR (standard deviation),,0.43,,,45.6 ± 0.43
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L,true,68.6,,,68.6 ± 0.60
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,ROUGE-L (standard deviation),,0.60,,,68.6 ± 0.60
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr,true,2.34,,,2.34 ± 0.06
+2309.01507,v3,Table 8,15,GPT-2 Medium,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | mean of 3 runs, best epoch per run",generation,E2E-NLG,CIDEr (standard deviation),,0.06,,,2.34 ± 0.06
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,EM,true,89.0,,,89.0 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.10,,,89.0 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.13
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.13,,,94.6 ± 0.13
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,85.8,,,85.8 ± 0.18
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.18,,,85.8 ± 0.18
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,88.8,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit AdamW,,,,,"median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.15,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,88.8,,,88.8 ± 0.12
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.12,,,88.8 ± 0.12
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.14
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.14,,,94.6 ± 0.14
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,85.8,,,85.8 ± 0.44
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.44,,,85.8 ± 0.44
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,88.7,,,88.7 ± 0.21
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.21,,,88.7 ± 0.21
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,89.0,,,89.0 ± 0.18
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.18,,,89.0 ± 0.18
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.7,,,94.7 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.10,,,94.7 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,85.9,,,85.9 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.15,,,85.9 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,88.8,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit Adafactor (β1 = 0),,,,,"no first moment | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.15,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,84.2,,,84.2 ± 0.49
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.49,,,84.2 ± 0.49
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,91.7,,,91.7 ± 0.29
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.29,,,91.7 ± 0.29
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,77.2,,,77.2 ± 0.71
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.71,,,77.2 ± 0.71
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,81.1,,,81.1 ± 0.66
+2309.01507,v3,Table 9,15,RoBERTa-L,32-bit SM3,,,,,"β1 > 0 | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.66,,,81.1 ± 0.66
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,88.8,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.15,,,88.8 ± 0.15
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.5,,,94.5 ± 0.04
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.04,,,94.5 ± 0.04
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,86.1,,,86.1 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.26,,,86.1 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,89.0,,,89.0 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,8-bit AdamW,,,,2048,"B2048/DE reference, embedding states exempt | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.26,,,89.0 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,88.8,,,88.8 ± 0.08
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.08,,,88.8 ± 0.08
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.5,,,94.5 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.10,,,94.5 ± 0.10
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,85.4,,,85.4 ± 0.28
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.28,,,85.4 ± 0.28
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,88.4,,,88.4 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit AdamW,,,,128,"m B128/DE, v Rank-1/Linear (B128 for vectors) | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.26,,,88.4 ± 0.26
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,EM,true,88.8,,,88.8 ± 0.38
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,EM (standard deviation),,0.38,,,88.8 ± 0.38
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,F1,true,94.6,,,94.6 ± 0.20
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD,F1 (standard deviation),,0.20,,,94.6 ± 0.20
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM,true,85.9,,,85.9 ± 0.36
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD 2.0,EM (standard deviation),,0.36,,,85.9 ± 0.36
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1,true,88.9,,,88.9 ± 0.18
+2309.01507,v3,Table 9,15,RoBERTa-L,4-bit Factor,,,,128,"m B128/DE, v factored for rank ≥2, B128/Linear for eligible vectors | median of 5 runs, best epoch per run",QA,SQuAD 2.0,F1 (standard deviation),,0.18,,,88.9 ± 0.18

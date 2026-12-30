@@ -1,0 +1,107 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2",weight reconstruction,up_proj L30 (12288×1536),energy preserved,true,96.18,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5",weight reconstruction,up_proj L30 (12288×1536),energy preserved,true,98.32,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5 + 10 sweeps",weight reconstruction,up_proj L30 (12288×1536),energy preserved,true,98.75,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2",weight reconstruction,down_proj L23 (1536×12288),energy preserved,true,95.81,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5",weight reconstruction,down_proj L23 (1536×12288),energy preserved,true,98.10,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5 + 10 sweeps",weight reconstruction,down_proj L23 (1536×12288),energy preserved,true,98.59,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2",weight reconstruction,down_proj L10 (1536×6144),energy preserved,true,97.52,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5",weight reconstruction,down_proj L10 (1536×6144),energy preserved,true,99.00,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5 + 10 sweeps",weight reconstruction,down_proj L10 (1536×6144),energy preserved,true,99.19,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2",weight reconstruction,q_proj L7 (2048×1536),energy preserved,true,99.49,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5",weight reconstruction,q_proj L7 (2048×1536),energy preserved,true,99.85,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5 + 10 sweeps",weight reconstruction,q_proj L7 (2048×1536),energy preserved,true,99.87,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2",weight reconstruction,k_proj L6 (256×1536),energy preserved,true,97.02,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5",weight reconstruction,k_proj L6 (256×1536),energy preserved,true,98.73,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 1,4,Gemma-4-E2B,ExTernD,,,,,"τ=0.7, μ=2.5 + 10 sweeps",weight reconstruction,k_proj L6 (256×1536),energy preserved,true,99.00,%,,The table does not identify the solver for individual cells.
+2607.13511,v1,Table 2,4,Gemma-4-E2B,ExTernD,5.26–5.51,,,,"τ=1.0, no sweeps, Q4_K-matched energy",weight reconstruction,Gemma-4-E2B (5 matrices),inner-rank multiplier μ,false,1.97–3.43,×,,Range across matrices.
+2607.13511,v1,Table 2,4,Gemma-4-E2B,ExTernD,5.26–5.51,,,,"τ=1.0, no sweeps, Q4_K-matched energy",weight reconstruction,Gemma-4-E2B (5 matrices),effective bits per original weight,false,5.26–5.51,bpw,,Range across matrices. Eq. 5.
+2607.13511,v1,Table 2,4,Gemma-4-E2B,Q4_K,4.5,,,,torch port of quantize_row_q4_K_ref,weight reconstruction,Gemma-4-E2B (5 matrices),bits per weight,false,4.5,bpw,,
+2607.13511,v1,Table 2,4,Qwen3.5-4B,ExTernD,5.22–5.53,,,,"τ=1.0, no sweeps, Q4_K-matched energy",weight reconstruction,Qwen3.5-4B (6 matrices),inner-rank multiplier μ,false,2.25–3.03,×,,Range across matrices.
+2607.13511,v1,Table 2,4,Qwen3.5-4B,ExTernD,5.22–5.53,,,,"τ=1.0, no sweeps, Q4_K-matched energy",weight reconstruction,Qwen3.5-4B (6 matrices),effective bits per original weight,false,5.22–5.53,bpw,,Range across matrices. Eq. 5.
+2607.13511,v1,Table 2,4,Qwen3.5-4B,Q4_K,4.5,,,,torch port of quantize_row_q4_K_ref,weight reconstruction,Qwen3.5-4B (6 matrices),bits per weight,false,4.5,bpw,,
+2607.13511,v1,Table 3,5,Qwen3.5-4B,bf16,16,,,,"bf16, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,16,bpw,,bf16
+2607.13511,v1,Table 3,5,Qwen3.5-4B,bf16,16,,,,"bf16, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,9.782,PPL,,bf16
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K_M,∼5.7,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,∼5.7,bpw,,Q5_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K_M,∼5.7,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,9.882,PPL,,Q5_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K_M,∼5.7,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,Δ PPL vs bf16,false,+1.0%,%,,Q5_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K_M,∼4.9,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,∼4.9,bpw,,Q4_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K_M,∼4.9,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,9.930,PPL,,Q4_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K_M,∼4.9,,,,"tuned mix, llama-perplexity, 580 chunks",perplexity,wikitext-2,Δ PPL vs bf16,false,+1.5%,%,,Q4_K_M (tuned mix)
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K,5.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,5.51,bpw,,Q5_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K,5.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,9.948,PPL,,Q5_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q5_K,5.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,Δ PPL vs bf16,false,+1.7%,%,,Q5_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K,4.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,4.51,bpw,,Q4_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K,4.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,10.015,PPL,,Q4_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,Q4_K,4.51,,,,"pure + imatrix, llama-perplexity, 580 chunks",perplexity,wikitext-2,Δ PPL vs bf16,false,+2.4%,%,,Q4_K pure + imatrix
+2607.13511,v1,Table 3,5,Qwen3.5-4B,ExTernD,∼5.7,,,,"weighted, μ=3, τ=1.0, λ=0, no sweeps, llama-perplexity, 580 chunks",perplexity,wikitext-2,bits per weight,false,∼5.7 eff.,bpw,,"ternary decomposition, μ=3. Effective estimate."
+2607.13511,v1,Table 3,5,Qwen3.5-4B,ExTernD,∼5.7,,,,"weighted, μ=3, τ=1.0, λ=0, no sweeps, llama-perplexity, 580 chunks",perplexity,wikitext-2,perplexity,false,10.099,PPL,,"ternary decomposition, μ=3. Effective estimate."
+2607.13511,v1,Table 3,5,Qwen3.5-4B,ExTernD,∼5.7,,,,"weighted, μ=3, τ=1.0, λ=0, no sweeps, llama-perplexity, 580 chunks",perplexity,wikitext-2,Δ PPL vs bf16,false,+3.2%,%,,"ternary decomposition, μ=3. Effective estimate."
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L30.up_proj,energy preserved,true,81.63%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L30.up_proj,energy preserved,true,97.45%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L30.up_proj,weighted energy preserved,true,99.85%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L30.up_proj,weighted energy preserved,true,99.56%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L30.up_proj,weighted energy preserved,true,99.70%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L4.up_proj,energy preserved,true,81.74%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L4.up_proj,energy preserved,true,97.51%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L4.up_proj,weighted energy preserved,true,99.85%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L4.up_proj,weighted energy preserved,true,99.56%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L4.up_proj,weighted energy preserved,true,99.73%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L10.down_proj,energy preserved,true,81.38%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L10.down_proj,energy preserved,true,97.22%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L10.down_proj,weighted energy preserved,true,99.85%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L10.down_proj,weighted energy preserved,true,99.60%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L10.down_proj,weighted energy preserved,true,99.73%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L23.down_proj,energy preserved,true,81.57%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L23.down_proj,energy preserved,true,97.41%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L23.down_proj,weighted energy preserved,true,99.85%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L23.down_proj,weighted energy preserved,true,99.58%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L23.down_proj,weighted energy preserved,true,99.71%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L7.v_proj,energy preserved,true,81.14%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L7.v_proj,energy preserved,true,96.88%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L7.v_proj,weighted energy preserved,true,99.85%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L7.v_proj,weighted energy preserved,true,99.60%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L7.v_proj,weighted energy preserved,true,99.73%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,L31.o_proj,energy preserved,true,78.16%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,L31.o_proj,energy preserved,true,97.23%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,L31.o_proj,weighted energy preserved,true,99.83%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,L31.o_proj,weighted energy preserved,true,99.56%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,L31.o_proj,weighted energy preserved,true,99.66%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PT2-LLM,∼1.58,,,,"single plane, ITF",weight reconstruction,six matrices,mean sparsity,,∼46%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼3.4,,,128,K=2,weight reconstruction,six matrices,mean sparsity,,∼33%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,PTQTP,∼6.8,,,128,K=4 (Weighted),weight reconstruction,six matrices,mean sparsity,,∼35%,%,,§3.6 approximate format bpw. Only the last three columns say Weighted.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=1.0 (Weighted)",weight reconstruction,six matrices,mean sparsity,,∼57%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 4,7,Qwen3.5-4B,ExTernD,,,,,"K=4 equivalent, τ=0.7 (Weighted)",weight reconstruction,six matrices,mean sparsity,,∼40%,%,,Matched ternary element count with PTQTP K=4.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L30.up_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=3.6",weight reconstruction,L30.up_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L30.up_proj,inner-rank multiplier μ,,3.6,×,,Parenthesized μ in the same cell as 99.85%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=3.3",weight reconstruction,L30.up_proj,weighted energy preserved,true,99.81%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L30.up_proj,inner-rank multiplier μ,,3.3,×,,Parenthesized μ in the same cell as 99.81%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L4.up_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=3.6",weight reconstruction,L4.up_proj,weighted energy preserved,true,99.84%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L4.up_proj,inner-rank multiplier μ,,3.6,×,,Parenthesized μ in the same cell as 99.84%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=3.3",weight reconstruction,L4.up_proj,weighted energy preserved,true,99.80%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L4.up_proj,inner-rank multiplier μ,,3.3,×,,Parenthesized μ in the same cell as 99.80%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L10.down_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=3.6",weight reconstruction,L10.down_proj,weighted energy preserved,true,99.86%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L10.down_proj,inner-rank multiplier μ,,3.6,×,,Parenthesized μ in the same cell as 99.86%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=3.3",weight reconstruction,L10.down_proj,weighted energy preserved,true,99.82%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L10.down_proj,inner-rank multiplier μ,,3.3,×,,Parenthesized μ in the same cell as 99.82%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L23.down_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=3.6",weight reconstruction,L23.down_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L23.down_proj,inner-rank multiplier μ,,3.6,×,,Parenthesized μ in the same cell as 99.85%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=3.3",weight reconstruction,L23.down_proj,weighted energy preserved,true,99.81%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L23.down_proj,inner-rank multiplier μ,,3.3,×,,Parenthesized μ in the same cell as 99.81%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L7.v_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=3.3",weight reconstruction,L7.v_proj,weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L7.v_proj,inner-rank multiplier μ,,3.3,×,,Parenthesized μ in the same cell as 99.85%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=3.0",weight reconstruction,L7.v_proj,weighted energy preserved,true,99.81%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L7.v_proj,inner-rank multiplier μ,,3.0,×,,Parenthesized μ in the same cell as 99.81%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,L31.o_proj,weighted energy preserved,true,99.83%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted, μ=2.8",weight reconstruction,L31.o_proj,weighted energy preserved,true,99.83%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L31.o_proj,inner-rank multiplier μ,,2.8,×,,Parenthesized μ in the same cell as 99.83%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted, μ=2.6",weight reconstruction,L31.o_proj,weighted energy preserved,true,99.78%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,L31.o_proj,inner-rank multiplier μ,,2.6,×,,Parenthesized μ in the same cell as 99.78%.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,PTQTP,6.68,,,128,"K=4, iso-BPW, imatrix-weighted",weight reconstruction,six matrices,mean weighted energy preserved,true,99.85%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=1.0 (56% sparse), iso-BPW, imatrix-weighted",weight reconstruction,six matrices,mean weighted energy preserved,true,99.84%,%,,6.68 is the target budget in Table 5.
+2607.13511,v1,Table 5,7,Qwen3.5-4B,ExTernD,6.68,,,,"τ=0.7 (40% sparse), iso-BPW, imatrix-weighted",weight reconstruction,six matrices,mean weighted energy preserved,true,99.80%,%,,6.68 is the target budget in Table 5.

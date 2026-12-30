@@ -1,0 +1,990 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,5.68,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,7.08,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.38,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,77.37,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,52.48,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,41.38,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,72.99,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,66.93,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,62.23,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,6.15,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,perplexity,C4,PPL,false,7.61,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.88,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,76.65,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,53.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,40.10,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.52,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,61.88,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,60.65,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,perplexity,WikiText2,PPL,false,5.90,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,76.82,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,51.35,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,41.13,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.42,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,65.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.34,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,5.96,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,7.43,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.70,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,77.09,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,51.89,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,40.87,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.61,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,65.03,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.30,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,5.89,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,perplexity,C4,PPL,false,7.34,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.62,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,77.26,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,52.02,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,41.04,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.40,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,65.19,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.38,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,5.96,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,perplexity,C4,PPL,false,7.49,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.73,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,76.17,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,50.84,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,40.02,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,70.75,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,66.22,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,60.80,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,52.85,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,perplexity,C4,PPL,false,104.35,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,78.60,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,49.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,30.40,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,25.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,27.40,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,48.00,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,36.28,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,PIQA,accuracy,true,51.50,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,ARC-e,accuracy,true,27.90,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,ARC-c,accuracy,true,23.90,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,HellaSwag,accuracy,true,31.10,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,Winogrande,accuracy,true,51.90,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,37.26,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,PIQA,accuracy,true,55.90,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,35.50,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,26.40,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,47.80,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,50.60,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,LLM-QAT+SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,43.24,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,perplexity,WikiText2,PPL,false,40.32,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,62.73,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,39.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,30.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,44.39,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,52.96,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,46.07,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,11.26,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,14.51,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,12.89,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,66.15,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,45.20,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,31.14,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,56.44,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,53.43,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,50.47,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,10.97,,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,68.77,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,45.20,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,31.14,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,57.43,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,56.67,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-7B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,51.84,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,5.09,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,6.61,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.85,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,79.05,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,59.84,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,44.62,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,76.22,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,70.09,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,65.96,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,5.50,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,perplexity,C4,PPL,false,7.03,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.27,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,77.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,56.36,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,42.58,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,68.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,63.99,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,perplexity,WikiText2,PPL,false,5.37,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,78.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,56.90,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,43.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,69.22,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.52,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,5.28,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,6.84,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.06,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,78.40,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,57.28,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,42.91,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.82,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,68.27,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.54,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,5.28,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,perplexity,C4,PPL,false,6.82,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.05,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,77.91,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,57.70,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,42.92,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.02,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,69.14,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.54,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,5.33,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,perplexity,C4,PPL,false,6.91,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.12,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,78.29,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,57.03,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,42.75,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,74.46,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,68.35,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.18,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,79.35,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,perplexity,C4,PPL,false,120.24,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,99.80,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,55.55,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,34.51,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,26.71,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,41.56,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,48.70,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,41.41,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,perplexity,WikiText2,PPL,false,53.64,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,63.00,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,40.32,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,30.38,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,53.61,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,51.54,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,47.77,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,10.87,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,13.78,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,12.33,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,69.69,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,47.39,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,33.10,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,58.96,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,55.80,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,52.99,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,8.41,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,perplexity,C4,PPL,false,10.58,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,9.50,,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,71.38,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,47.60,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,34.30,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,63.70,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,59.43,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-13B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,55.28,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,4.10,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,5.98,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.04,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,80.09,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,58.92,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,45.39,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,79.21,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,72.77,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,67.28,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,5.37,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,77.14,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,57.61,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,42.91,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,78.07,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,69.92,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,65.13,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,perplexity,WikiText2,PPL,false,4.48,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,80.14,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,58.92,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,45.05,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,77.96,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,71.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,66.81,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,4.38,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,6.22,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.30,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,79.81,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,58.79,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,45.22,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,78.95,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,72.21,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,67.00,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,4.30,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,perplexity,C4,PPL,false,6.17,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.24,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,79.65,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,58.08,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,44.11,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,78.38,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,73.24,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,66.69,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,4.40,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,perplexity,C4,PPL,false,6.22,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.31,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,79.11,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,57.87,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,44.62,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,78.03,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,72.22,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,66.37,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,399.65,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,perplexity,C4,PPL,false,245.87,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,322.76,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,50.16,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,28.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,26.71,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,31.97,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,51.14,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,37.62,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,perplexity,WikiText2,PPL,false,112.33,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,67.63,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,46.17,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,34.30,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,54.32,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,52.64,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,51.01,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,10.33,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,12.49,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,11.41,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,71.21,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,49.45,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,34.47,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,64.65,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,59.19,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,55.79,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,8.37,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,perplexity,C4,PPL,false,11.51,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,9.94,,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,73.83,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,50.67,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,38.40,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,67.91,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,58.56,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-30B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,57.87,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,3.56,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,5.62,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.59,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,80.85,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,58.75,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,46.25,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,80.73,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,77.11,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.74,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,4.00,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,perplexity,C4,PPL,false,6.08,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.04,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,77.97,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,54.67,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,44.62,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,77.51,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,72.61,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,65.48,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,79.67,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,55.68,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,45.22,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,78.03,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,73.95,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,66.51,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,3.75,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,5.82,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.79,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,81.01,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,58.12,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,46.33,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,79.91,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,75.69,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.21,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,3.73,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,perplexity,C4,PPL,false,5.80,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.77,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,80.14,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,57.79,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,45.05,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,79.74,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,74.59,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,67.46,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,3.78,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,perplexity,C4,PPL,false,8.82,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.30,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,80.14,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,58.59,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,46.42,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,79.71,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,74.66,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,67.90,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,112.02,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,perplexity,C4,PPL,false,118.96,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,115.49,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,61.81,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,40.15,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,32.08,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,46.19,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,50.83,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,46.21,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,perplexity,WikiText2,PPL,false,32.60,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,68.06,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,43.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,35.32,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,50.73,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,54.30,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,50.48,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,9.17,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,11.28,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,10.23,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,71.81,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,48.02,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,35.92,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,66.81,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,59.51,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,56.41,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,6.87,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,perplexity,C4,PPL,false,8.98,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,7.93,,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,73.56,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,52.06,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,39.68,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,70.94,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,62.9,%,,
+2310.08041,v3,Table 1,7,LLaMA-1-65B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,59.83,%,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.00,perplexity,WikiText2,PPL,false,189.35,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.00,perplexity,PTB,PPL,false,539.59,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.00,perplexity,C4,PPL,false,303.45,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.00,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,344.13,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,WikiText2,PPL,false,8.31,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,PTB,PPL,false,14.44,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,C4,PPL,false,10.74,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.16,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,WikiText2,PPL,false,8.01,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,PTB,PPL,false,13.52,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,C4,PPL,false,10.27,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.60,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,WikiText2,PPL,false,7.85,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,PTB,PPL,false,13.38,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,C4,PPL,false,10.13,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.45,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,WikiText2,PPL,false,7.81,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,PTB,PPL,false,13.35,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,C4,PPL,false,10.11,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.42,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.01,perplexity,WikiText2,PPL,false,8.68,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.01,perplexity,PTB,PPL,false,15.16,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.01,perplexity,C4,PPL,false,11.12,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.01,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.65,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.03,perplexity,WikiText2,PPL,false,8.72,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.03,perplexity,PTB,PPL,false,14.99,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.03,perplexity,C4,PPL,false,11.03,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.03,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.58,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.05,perplexity,WikiText2,PPL,false,8.95,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.05,perplexity,PTB,PPL,false,15.34,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.05,perplexity,C4,PPL,false,11.29,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.05,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.86,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.07,perplexity,WikiText2,PPL,false,9.39,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.07,perplexity,PTB,PPL,false,15.98,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.07,perplexity,C4,PPL,false,11.84,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA+EEC,4,4,,,gamma=0.07,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.40,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.01,perplexity,WikiText2,PPL,false,8.98,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.01,perplexity,PTB,PPL,false,16.34,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.01,perplexity,C4,PPL,false,11.37,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.01,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.23,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.03,perplexity,WikiText2,PPL,false,9.51,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.03,perplexity,PTB,PPL,false,18.29,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.03,perplexity,C4,PPL,false,12.7,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.03,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,13.50,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.05,perplexity,WikiText2,PPL,false,9.60,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.05,perplexity,PTB,PPL,false,18.11,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.05,perplexity,C4,PPL,false,13.4,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.05,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,13.70,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.07,perplexity,WikiText2,PPL,false,11.23,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.07,perplexity,PTB,PPL,false,21.61,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.07,perplexity,C4,PPL,false,19.79,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CP+EEC,4,4,,,gamma=0.07,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,17.54,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA adaptive+EEC,4,4,,,adaptive,perplexity,WikiText2,PPL,false,8.41,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA adaptive+EEC,4,4,,,adaptive,perplexity,PTB,PPL,false,14.38,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA adaptive+EEC,4,4,,,adaptive,perplexity,C4,PPL,false,10.58,,,
+2310.08041,v3,Table 2,8,LLaMA-1-13B,CD+CA adaptive+EEC,4,4,,,adaptive,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.12,,,
+2310.08041,v3,Table 3,8,LLaMA-1-7B,FP16,16,16,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,3252,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-7B,W8A8,8,8,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,5676,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-7B,W4A16,4,16,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,5708,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,6667,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-7B,QLLM,4,4,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,6385,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-13B,FP16,16,16,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,1910,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-13B,W8A8,8,8,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,3179,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-13B,W4A16,4,16,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,2026,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,3873,tokens/s,,
+2310.08041,v3,Table 3,8,LLaMA-1-13B,QLLM,4,4,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,3730,tokens/s,,
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,WikiText2,PPL,false,6.34,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,PTB,PPL,false,17.61,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,C4,PPL,false,9.56,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.17,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",training,,time,false,12.16,GPU hours,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=1",training,,GPU memory,false,30.84,GB,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,WikiText2,PPL,false,8.31,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,PTB,PPL,false,13.77,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,C4,PPL,false,10.76,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.95,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",training,,time,false,7.79,GPU hours,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=1",training,,GPU memory,false,19.00,GB,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,WikiText2,PPL,false,6.25,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,PTB,PPL,false,11.18,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,C4,PPL,false,8.56,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,8.66,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",training,,time,false,12.13,GPU hours,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,TQW,4,4,,,"CR, Attention-FFN blocks=2",training,,GPU memory,false,52.45,GB,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,WikiText2,PPL,false,7.62,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,PTB,PPL,false,11.47,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,C4,PPL,false,9.39,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,9.49,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",training,,time,false,7.79,GPU hours,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=2",training,,GPU memory,false,28.60,GB,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,WikiText2,PPL,false,6.87,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,PTB,PPL,false,11.36,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,C4,PPL,false,8.98,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,9.07,,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",training,,time,false,7.77,GPU hours,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table 4,9,LLaMA-1-65B,EEC,4,4,,,"CR, Attention-FFN blocks=4",training,,GPU memory,false,47.71,GB,,Caption and §5.2 memory discussion identify 65B. Opening sentence says 7B.
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,5.47,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,6.97,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.22,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,76.82,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,53.62,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,40.53,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,72.87,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,67.25,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,62.22,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,6.37,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,perplexity,C4,PPL,false,7.84,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,7.11,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,75.57,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,53.62,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,39.93,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.76,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,66.14,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.40,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,76.22,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,52.74,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,40.70,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.89,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,65.19,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.35,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,5.87,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,7.48,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.68,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,76.77,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,52.90,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,40.61,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.86,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,64.09,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.25,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,5.72,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,perplexity,C4,PPL,false,7.31,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.52,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,77.48,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,52.99,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,39.33,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,71.38,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,65.98,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,61.43,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,5.91,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,perplexity,C4,PPL,false,7.50,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,6.71,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,76.11,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,51.73,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,39.33,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,71.27,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,65.59,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,60.81,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,101.77,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,perplexity,C4,PPL,false,93.21,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,97.49,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,60.17,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,35.23,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,27.13,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,37.08,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,49.57,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,41.84,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,63.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,39.10,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,28.84,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,47.31,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,51.3,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,45.93,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,14.61,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,18.39,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,16.50,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,65.94,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,43.94,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,30.80,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,53.53,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,55.09,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,49.86,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,11.75,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,perplexity,C4,PPL,false,13.26,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,12.51,,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,67.68,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,44.40,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,30.89,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,58.45,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,56.59,%,,
+2310.08041,v3,Table A,15,LLaMA-2-7B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,51.60,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,4.88,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,6.47,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.68,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,78.84,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,57.91,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,44.28,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,76.63,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,69.85,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,65.50,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,5.19,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,perplexity,C4,PPL,false,6.77,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.98,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,78.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,57.41,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,43.86,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.02,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,66.93,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.30,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,78.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,59.13,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,43.34,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.37,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,67.56,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.74,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,5.14,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,6.74,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.94,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,78.56,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,57.11,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,43.60,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.36,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,68.35,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.60,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,5.08,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,perplexity,C4,PPL,false,6.71,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.90,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,78.78,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,58.29,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,43.77,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,75.10,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,68.43,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.87,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,5.17,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,perplexity,C4,PPL,false,6.78,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,5.98,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,78.67,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,57.11,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,41.89,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,75.33,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,68.75,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,64.35,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,29.82,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,perplexity,C4,PPL,false,44.08,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,36.95,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,62.30,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,40.28,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,30.72,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,42.24,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,49.96,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,45.10,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,64.47,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,41.46,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,32.17,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,59.30,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,51.38,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,49.76,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,12.28,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,14.64,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,13.46,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,69.80,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,47.22,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,33.79,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,59.34,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,55.49,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,53.13,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,9.09,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,perplexity,C4,PPL,false,11.13,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,10.11,,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,70.46,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,48.48,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,34.39,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,62.80,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,55.41,%,,
+2310.08041,v3,Table A,15,LLaMA-2-13B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,54.31,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,perplexity,WikiText2,PPL,false,3.32,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,perplexity,C4,PPL,false,5.52,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.42,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,PIQA,accuracy,true,81.01,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,ARC-e,accuracy,true,59.68,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,ARC-c,accuracy,true,47.95,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,HellaSwag,accuracy,true,80.87,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,Winogrande,accuracy,true,76.95,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,Uncompressed,16,16,,,,zero-shot,Avg. (5 tasks),accuracy,true,69.29,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,perplexity,WikiText2,PPL,false,3.69,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,perplexity,C4,PPL,false,5.88,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.79,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,PIQA,accuracy,true,79.87,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,ARC-e,accuracy,true,57.32,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,ARC-c,accuracy,true,45.65,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,HellaSwag,accuracy,true,79.01,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,Winogrande,accuracy,true,74.03,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,67.18,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,PIQA,accuracy,true,79.33,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,ARC-e,accuracy,true,59.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,ARC-c,accuracy,true,47.18,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,HellaSwag,accuracy,true,79.46,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,Winogrande,accuracy,true,75.06,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.02,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,perplexity,WikiText2,PPL,false,3.71,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,perplexity,C4,PPL,false,5.91,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.81,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,PIQA,accuracy,true,80.20,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,ARC-e,accuracy,true,60.27,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,ARC-c,accuracy,true,46.84,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,HellaSwag,accuracy,true,80.55,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,Winogrande,accuracy,true,76.01,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.77,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,perplexity,WikiText2,PPL,false,3.55,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,perplexity,C4,PPL,false,5.76,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.66,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,PIQA,accuracy,true,80.63,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,ARC-e,accuracy,true,59.01,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,ARC-c,accuracy,true,45.99,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,HellaSwag,accuracy,true,79.64,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,Winogrande,accuracy,true,75.37,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,6,6,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.13,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,perplexity,WikiText2,PPL,false,3.60,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,perplexity,C4,PPL,false,5.76,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,4.68,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,PIQA,accuracy,true,80.79,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,ARC-e,accuracy,true,58.59,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,ARC-c,accuracy,true,47.44,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,HellaSwag,accuracy,true,79.42,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,Winogrande,accuracy,true,75.77,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,8,,,,zero-shot,Avg. (5 tasks),accuracy,true,68.40,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,perplexity,WikiText2,PPL,false,26.01,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,perplexity,C4,PPL,false,34.61,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,30.31,,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,PIQA,accuracy,true,64.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,ARC-e,accuracy,true,41.84,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,ARC-c,accuracy,true,32.00,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,HellaSwag,accuracy,true,54.21,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,Winogrande,accuracy,true,51.07,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,SQ,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,48.64,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,PIQA,accuracy,true,66.16,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,ARC-e,accuracy,true,42.72,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,ARC-c,accuracy,true,34.90,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,HellaSwag,accuracy,true,56.93,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,Winogrande,accuracy,true,52.96,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OS+,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,50.73,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,perplexity,WikiText2,PPL,false,41.10,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,perplexity,C4,PPL,false,54.33,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,47.72,,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,PIQA,accuracy,true,52.99,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,ARC-e,accuracy,true,31.14,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,ARC-c,accuracy,true,23.89,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,HellaSwag,accuracy,true,33.88,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,Winogrande,accuracy,true,52.01,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,OmniQuant,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,38.78,%,,Table A star. No learnable equivalent transformation on Q/K/V or attention output (GQA).
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,perplexity,WikiText2,PPL,false,7.00,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,perplexity,C4,PPL,false,8.89,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,perplexity,Avg. (WikiText2 and C4),PPL,false,7.95,,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,PIQA,accuracy,true,74.27,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,ARC-e,accuracy,true,50.59,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,ARC-c,accuracy,true,37.2,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,HellaSwag,accuracy,true,71.62,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,Winogrande,accuracy,true,59.43,%,,
+2310.08041,v3,Table A,15,LLaMA-2-70B,QLLM,4,4,,,,zero-shot,Avg. (5 tasks),accuracy,true,58.62,%,,
+2310.08041,v3,Table B,17,LLaMA-2-7B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Former Win,true,137,trials,,
+2310.08041,v3,Table B,17,LLaMA-2-7B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Tie,,19,trials,,
+2310.08041,v3,Table B,17,LLaMA-2-7B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Former Lost,false,4,trials,,
+2310.08041,v3,Table B,17,LLaMA-2-13B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Former Win,true,116,trials,,
+2310.08041,v3,Table B,17,LLaMA-2-13B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Tie,,24,trials,,
+2310.08041,v3,Table B,17,LLaMA-2-13B-Chat,QLLM vs. OmniQuant,4,4,,,"GPT-4 judge, 80 questions, both orders",chat,Vicuna,Former Lost,false,20,trials,,
+2310.08041,v3,Table C,17,LLaMA-1-7B,w/o CR,,,,,"WikiText2 calibration, 128 x 2048",reconstruction,WikiText2,average block-wise reconstruction error,false,4.71,,,
+2310.08041,v3,Table C,17,LLaMA-1-7B,w/ CR,,,,,"WikiText2 calibration, 128 x 2048",reconstruction,WikiText2,average block-wise reconstruction error,false,2.74,,,
+2310.08041,v3,Table C,17,LLaMA-1-13B,w/o CR,,,,,"WikiText2 calibration, 128 x 2048",reconstruction,WikiText2,average block-wise reconstruction error,false,7.67,,,
+2310.08041,v3,Table C,17,LLaMA-1-13B,w/ CR,,,,,"WikiText2 calibration, 128 x 2048",reconstruction,WikiText2,average block-wise reconstruction error,false,1.71,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,No CD or EEC,4,4,,,,perplexity,WikiText2,PPL,false,1702.34,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,No CD or EEC,4,4,,,,perplexity,PTB,PPL,false,1853.58,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,No CD or EEC,4,4,,,,perplexity,C4,PPL,false,1159.41,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,No CD or EEC,4,4,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,1571.78,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.01,perplexity,WikiText2,PPL,false,19.34,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.01,perplexity,PTB,PPL,false,45.36,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.01,perplexity,C4,PPL,false,23.25,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.01,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,29.32,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,WikiText2,PPL,false,8.31,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,PTB,PPL,false,14.44,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,C4,PPL,false,10.74,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.01,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.16,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.03,perplexity,WikiText2,PPL,false,12.11,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.03,perplexity,PTB,PPL,false,24.73,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.03,perplexity,C4,PPL,false,14.38,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.03,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,17.07,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,WikiText2,PPL,false,8.01,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,PTB,PPL,false,13.52,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,C4,PPL,false,10.27,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.03,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.60,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.05,perplexity,WikiText2,PPL,false,11.4,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.05,perplexity,PTB,PPL,false,23.53,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.05,perplexity,C4,PPL,false,13.62,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.05,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,16.18,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,WikiText2,PPL,false,7.85,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,PTB,PPL,false,13.38,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,C4,PPL,false,10.13,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.05,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.45,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.07,perplexity,WikiText2,PPL,false,11.13,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.07,perplexity,PTB,PPL,false,23.47,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.07,perplexity,C4,PPL,false,13.45,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD,4,4,,,gamma=0.07,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,16.02,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,WikiText2,PPL,false,7.81,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,PTB,PPL,false,13.35,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,C4,PPL,false,10.11,,,
+2310.08041,v3,Table D,17,LLaMA-1-13B,CD+EEC,4,4,,,gamma=0.07,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.42,,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,76.65,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,53.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,40.10,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,71.52,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,61.88,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,60.65,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,76.82,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,51.35,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,41.13,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,71.42,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,65.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,61.34,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,76.88,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,52.31,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,40.87,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,71.37,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,64.33,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,61.15,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,49.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,30.40,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,25.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,27.40,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,48.00,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,SQ,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,36.28,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,62.73,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,39.98,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,30.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,44.39,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,52.96,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,OS+,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,46.07,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,66.92,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,42.55,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,32.34,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,54.31,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,50.04,%,,
+2310.08041,v3,Table E,18,LLaMA-1-7B,CR,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,49.23,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,77.80,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,56.36,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,42.58,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,75.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,68.11,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,63.99,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,78.29,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,56.90,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,43.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,75.09,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,69.22,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,64.52,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,PIQA,accuracy,true,78.02,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,ARC-e,accuracy,true,56.69,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,ARC-c,accuracy,true,42.41,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,HellaSwag,accuracy,true,74.70,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,Winogrande,accuracy,true,70.01,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,6,6,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,64.37,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,55.55,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,34.51,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,26.71,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,41.56,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,48.70,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,SQ,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,41.41,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,63.00,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,40.32,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,30.38,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,53.61,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,51.54,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,OS+,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,47.77,%,,Authors report reproducing this baseline (§5).
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,PIQA,accuracy,true,67.57,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,ARC-e,accuracy,true,43.77,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,ARC-c,accuracy,true,31.48,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,HellaSwag,accuracy,true,60.78,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,Winogrande,accuracy,true,56.04,%,,
+2310.08041,v3,Table E,18,LLaMA-1-13B,CR,4,4,,,without EEC,zero-shot,Avg. (5 tasks),accuracy,true,51.93,%,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=128,perplexity,WikiText2,PPL,false,16.64,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=128,perplexity,PTB,PPL,false,38.58,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=128,perplexity,C4,PPL,false,28.33,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=128,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,27.85,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=256,perplexity,WikiText2,PPL,false,14.94,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=256,perplexity,PTB,PPL,false,37.70,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=256,perplexity,C4,PPL,false,33.62,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=256,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,28.75,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=512,perplexity,WikiText2,PPL,false,12.35,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=512,perplexity,PTB,PPL,false,29.39,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=512,perplexity,C4,PPL,false,31.59,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,EEC,4,4,,,samples=512,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,24.44,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,QLLM,4,4,,,samples=128,perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,QLLM,4,4,,,samples=128,perplexity,PTB,PPL,false,16.56,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,QLLM,4,4,,,samples=128,perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table F,18,LLaMA-1-7B,QLLM,4,4,,,samples=128,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.83,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/o CR,4,4,,,,perplexity,WikiText2,PPL,false,13.13,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/o CR,4,4,,,,perplexity,PTB,PPL,false,42.81,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/o CR,4,4,,,,perplexity,C4,PPL,false,32.07,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/o CR,4,4,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,29.34,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/ CR,4,4,,,,perplexity,WikiText2,PPL,false,8.90,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/ CR,4,4,,,,perplexity,PTB,PPL,false,14.75,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/ CR,4,4,,,,perplexity,C4,PPL,false,11.63,,,
+2310.08041,v3,Table G,19,LLaMA-1-7B,TQW w/ CR,4,4,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.76,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,CR,4,4,,,,perplexity,WikiText2,PPL,false,14.12,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,CR,4,4,,,,perplexity,PTB,PPL,false,25.30,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,CR,4,4,,,,perplexity,C4,PPL,false,16.58,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,CR,4,4,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,18.67,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,WikiText2,PPL,false,10.10,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,PTB,PPL,false,16.19,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,C4,PPL,false,12.95,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,13.08,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",training,,time,false,1.49,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=1",training,,GPU memory,false,10.9,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,WikiText2,PPL,false,11.21,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,PTB,PPL,false,19.29,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,C4,PPL,false,14.06,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,14.85,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",training,,time,false,1.06,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=1",training,,GPU memory,false,7.95,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,WikiText2,PPL,false,9.74,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,PTB,PPL,false,14.79,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,C4,PPL,false,11.68,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.07,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",training,,time,false,1.49,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=2",training,,GPU memory,false,17.62,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,WikiText2,PPL,false,10.61,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,PTB,PPL,false,18.56,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,C4,PPL,false,13.64,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,14.27,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",training,,time,false,1.05,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=2",training,,GPU memory,false,11.62,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",perplexity,WikiText2,PPL,false,8.90,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",perplexity,PTB,PPL,false,14.75,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",perplexity,C4,PPL,false,11.63,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.76,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",training,,time,false,1.48,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,TQW,4,4,,,"CR, Attention-FFN blocks=4",training,,GPU memory,false,30.95,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,PTB,PPL,false,16.56,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.83,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",training,,time,false,1.05,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=4",training,,GPU memory,false,18.91,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",perplexity,WikiText2,PPL,false,9.18,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",perplexity,PTB,PPL,false,14.98,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",perplexity,C4,PPL,false,11.63,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.93,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",training,,time,false,1.05,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=8",training,,GPU memory,false,33.50,GB,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",perplexity,WikiText2,PPL,false,9.13,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",perplexity,PTB,PPL,false,14.95,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",perplexity,C4,PPL,false,11.60,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.89,,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",training,,time,false,1.05,GPU hours,,
+2310.08041,v3,Table H,19,LLaMA-1-7B,EEC,4,4,,,"CR, Attention-FFN blocks=16",training,,GPU memory,false,62.70,GB,,
+2310.08041,v3,Table I,19,LLaMA-1-7B,QLLM,4,4,,,before vs after weight merging,weight statistics,,maximum layer MSE of channel-wise P99,false,5.42 ×10⁻⁶,,,
+2310.08041,v3,Table I,19,LLaMA-1-7B,QLLM,4,4,,,before vs after weight merging,weight statistics,,maximum layer MSE of channel-wise P999,false,3.48 ×10⁻⁶,,,
+2310.08041,v3,Table I,19,LLaMA-1-7B,QLLM,4,4,,,before vs after weight merging,weight statistics,,maximum layer MSE of channel-wise max,false,7.11×10⁻⁶,,,
+2310.08041,v3,Table I,19,LLaMA-1-7B,QLLM,4,4,,,before vs after weight merging,weight statistics,,maximum layer MSE of channel-wise min,false,8.71 ×10⁻⁶,,,
+2310.08041,v3,Table J,19,LLaMA-1-7B,QLLM,,,,,weight merging,weight error,,MSE of Weight Merging,false,4.04 ×10⁻⁷,,,Body and §M used. Caption repeats Table I and names only 7B.
+2310.08041,v3,Table J,19,LLaMA-1-13B,QLLM,,,,,weight merging,weight error,,MSE of Weight Merging,false,3.64 ×10⁻⁷,,,Body and §M used. Caption repeats Table I and names only 7B.
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/o WM,,,,,,perplexity,WikiText2,PPL,false,9.35,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/o WM,,,,,,perplexity,PTB,PPL,false,15.93,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/o WM,,,,,,perplexity,C4,PPL,false,11.93,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/o WM,,,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.40,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/ WM,,,,,,perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/ WM,,,,,,perplexity,PTB,PPL,false,16.56,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/ WM,,,,,,perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table K,20,LLaMA-1-7B,QLLM w/ WM,,,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.83,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/o WM,,,,,,perplexity,WikiText2,PPL,false,8.29,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/o WM,,,,,,perplexity,PTB,PPL,false,13.69,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/o WM,,,,,,perplexity,C4,PPL,false,10.40,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/o WM,,,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,10.79,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/ WM,,,,,,perplexity,WikiText2,PPL,false,8.41,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/ WM,,,,,,perplexity,PTB,PPL,false,14.38,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/ WM,,,,,,perplexity,C4,PPL,false,10.58,,,
+2310.08041,v3,Table K,20,LLaMA-1-13B,QLLM w/ WM,,,,,,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,11.12,,,
+2310.08041,v3,Table L,20,LLaMA-1-7B,FP16,16,16,,,"batch=1, L=256",theoretical complexity,,BOP count,false,875.52T,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,FP16,16,16,,,"batch=1, L=512",theoretical complexity,,BOP count,false,"1,766.40T",BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,FP16,16,16,,,"batch=1, L=1024",theoretical complexity,,BOP count,false,"3,604.48T",BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,FP16,16,16,,,"batch=1, L=2048",theoretical complexity,,BOP count,false,"7,493.12T",BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,INT8,8,8,,,"batch=1, L=256",theoretical complexity,,BOP count,false,231.58T,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,INT8,8,8,,,"batch=1, L=512",theoretical complexity,,BOP count,false,467.64T,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,INT8,8,8,,,"batch=1, L=1024",theoretical complexity,,BOP count,false,952.56T,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,INT8,8,8,,,"batch=1, L=2048",theoretical complexity,,BOP count,false,1976.16T,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,QLLM,8,8,,,"batch=1, L=256",theoretical complexity,,BOP count,false,231.58T+1.07M,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,QLLM,8,8,,,"batch=1, L=512",theoretical complexity,,BOP count,false,467.64T+2.14M,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,QLLM,8,8,,,"batch=1, L=1024",theoretical complexity,,BOP count,false,952.56T+4.28M,BOPs,,T and M included in value.
+2310.08041,v3,Table L,20,LLaMA-1-7B,QLLM,8,8,,,"batch=1, L=2048",theoretical complexity,,BOP count,false,1976.16T+8.56M,BOPs,,T and M included in value.
+2310.08041,v3,Table M,20,LLaMA-1-7B,FP16,16,16,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,3252,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W8A8,8,8,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,5676,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A16,4,16,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,5708,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090",inference,,throughput,true,6667,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD, gamma=0.01",inference,,throughput,true,6322,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD, gamma=0.05",inference,,throughput,true,6315,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD, gamma=0.1",inference,,throughput,true,6310,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD+CA, gamma=0.01",inference,,throughput,true,6365,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD+CA, gamma=0.05",inference,,throughput,true,6334,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD+CA, gamma=0.1",inference,,throughput,true,6318,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-7B,W4A4,4,4,,,"2048 tokens, 1 x RTX 3090, CD+CA adaptive",inference,,throughput,true,6385,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,FP16,16,16,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,1910,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W8A8,8,8,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,3179,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A16,4,16,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,2026,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090",inference,,throughput,true,3873,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD, gamma=0.01",inference,,throughput,true,3728,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD, gamma=0.05",inference,,throughput,true,3725,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD, gamma=0.1",inference,,throughput,true,3678,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD+CA, gamma=0.01",inference,,throughput,true,3731,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD+CA, gamma=0.05",inference,,throughput,true,3728,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD+CA, gamma=0.1",inference,,throughput,true,3681,tokens/s,,
+2310.08041,v3,Table M,20,LLaMA-1-13B,W4A4,4,4,,,"2048 tokens, 2 x RTX 3090, CD+CA adaptive",inference,,throughput,true,3730,tokens/s,,
+2310.08041,v3,Table N,21,LLaMA-2-7B,OmniQuant,,,,,1 x NVIDIA A100 80G,training,,time,false,1.98,GPU hours,,
+2310.08041,v3,Table N,21,LLaMA-2-7B,QLLM,,,,,1 x NVIDIA A100 80G,training,,time,false,1.05,GPU hours,,
+2310.08041,v3,Table N,21,LLaMA-2-13B,OmniQuant,,,,,1 x NVIDIA A100 80G,training,,time,false,3.46,GPU hours,,
+2310.08041,v3,Table N,21,LLaMA-2-13B,QLLM,,,,,1 x NVIDIA A100 80G,training,,time,false,1.79,GPU hours,,
+2310.08041,v3,Table N,21,LLaMA-2-70B,OmniQuant,,,,,1 x NVIDIA A100 80G,training,,time,false,14.52,GPU hours,,
+2310.08041,v3,Table N,21,LLaMA-2-70B,QLLM,,,,,1 x NVIDIA A100 80G,training,,time,false,9.05,GPU hours,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=WikiText2,perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=WikiText2,perplexity,PTB,PPL,false,16.56,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=WikiText2,perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=WikiText2,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.83,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=PTB,perplexity,WikiText2,PPL,false,10.73,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=PTB,perplexity,PTB,PPL,false,13.89,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=PTB,perplexity,C4,PPL,false,12.44,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=PTB,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.35,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=C4,perplexity,WikiText2,PPL,false,10.56,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=C4,perplexity,PTB,PPL,false,17.44,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=C4,perplexity,C4,PPL,false,12.08,,,
+2310.08041,v3,Table O,21,LLaMA-7B,QLLM,4,4,,,calibration=C4,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,13.36,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=16,perplexity,WikiText2,PPL,false,10.72,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=16,perplexity,PTB,PPL,false,18.43,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=16,perplexity,C4,PPL,false,13.66,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=16,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,14.27,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=32,perplexity,WikiText2,PPL,false,10.12,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=32,perplexity,PTB,PPL,false,17.35,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=32,perplexity,C4,PPL,false,12.84,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=32,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,13.44,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=64,perplexity,WikiText2,PPL,false,10.15,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=64,perplexity,PTB,PPL,false,16.23,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=64,perplexity,C4,PPL,false,12.26,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=64,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.88,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=128,perplexity,WikiText2,PPL,false,9.65,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=128,perplexity,PTB,PPL,false,16.56,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=128,perplexity,C4,PPL,false,12.29,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=128,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.83,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=256,perplexity,WikiText2,PPL,false,9.60,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=256,perplexity,PTB,PPL,false,15.75,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=256,perplexity,C4,PPL,false,11.79,,,
+2310.08041,v3,Table P,21,LLaMA-7B,QLLM,4,4,,,WikiText2 samples=256,perplexity,"Avg. (WikiText2, PTB, C4)",PPL,false,12.38,,,

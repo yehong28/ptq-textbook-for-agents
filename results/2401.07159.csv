@@ -1,0 +1,323 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,4.41%,%,,
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,31.3,GB,,
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,81.3,%,,Printed 81.3±1.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.6,%,,Printed 81.3±1.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.3,%,,Printed 83.3±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.1,%,,Printed 83.3±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,89.9,points,,Printed 89.9±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.5,points,,Printed 89.9±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,62.1,points,,Printed 62.1±2.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.3,points,,Printed 62.1±2.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,94.9,%,,Printed 94.9±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.1,%,,Printed 94.9±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,86.3,%,,Printed 86.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.2,%,,Printed 86.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,87.1,%,,Printed 87.1±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.1,%,,Printed 87.1±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,76.0,%,,Printed 76.0±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.3,%,,Printed 76.0±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,82.6,points,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,2.39%,%,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,20.9,GB,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,82.0,%,,Printed 82.0±2.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,2.2,%,,Printed 82.0±2.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.1,%,,Printed 83.1±1.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.3,%,,Printed 83.1±1.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,88.6,points,,Printed 88.6±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.4,points,,Printed 88.6±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,59.5,points,,Printed 59.5±3.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,3.1,points,,Printed 59.5±3.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,94.4,%,,Printed 94.4±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.3,%,,Printed 94.4±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,86.1,%,,Printed 86.1±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.3,%,,Printed 86.1±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,86.4,%,,Printed 86.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.6,%,,Printed 86.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,77.8,%,,Printed 77.8±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.5,%,,Printed 77.8±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,82.2,points,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,2.36%,%,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,32.9,GB,,
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,82.7,%,,Printed 82.7±1.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.9,%,,Printed 82.7±1.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.4,%,,Printed 83.4±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,0.9,%,,Printed 83.4±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,89.3,points,,Printed 89.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.2,points,,Printed 89.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,62.5,points,,Printed 62.5±1.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,1.7,points,,Printed 62.5±1.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,93.7,%,,Printed 93.7±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.7,%,,Printed 93.7±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,81.4,%,,Printed 81.4±9.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,9.3,%,,Printed 81.4±9.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,86.9,%,,Printed 86.9±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.3,%,,Printed 86.9±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,81.2,%,,Printed 81.2±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.1,%,,Printed 81.2±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,82.6,points,,
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,0.48%,%,,
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,32.5,GB,,
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,82.2,%,,Printed 82.2±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,0.8,%,,Printed 82.2±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,82.7,%,,Printed 82.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.4,%,,Printed 82.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,89.7,points,,Printed 89.7±1.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,1.6,points,,Printed 89.7±1.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,60.6,points,,Printed 60.6±3.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,3.0,points,,Printed 60.6±3.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,93.8,%,,Printed 93.8±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.2,%,,Printed 93.8±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,83.6,%,,Printed 83.6±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.1,%,,Printed 83.6±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,86.3,%,,Printed 86.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.4,%,,Printed 86.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,80.5,%,,Printed 80.5±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.1,%,,Printed 80.5±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,82.4,points,,
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,trainable parameters,false,0.45%,%,,
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,memory,false,17.7,GB,,
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy,true,79.5,%,,Printed 79.5±2.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy (±),,2.5,%,,Printed 79.5±2.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy,true,81.7,%,,Printed 81.7±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.1,%,,Printed 81.7±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,88.4,points,,Printed 88.4±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,1.1,points,,Printed 88.4±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,59.7,points,,Printed 59.7±2.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.9,points,,Printed 59.7±2.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy,true,94.3,%,,Printed 94.3±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.3,%,,Printed 94.3±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy,true,85.7,%,,Printed 85.7±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.5,%,,Printed 85.7±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy,true,84.3,%,,Printed 84.3±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.7,%,,Printed 84.3±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy,true,77.1,%,,Printed 77.1±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.6,%,,Printed 77.1±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-1.3B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE Avg.,average score,true,81.3,points,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,3.57%,%,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,47.0,GB,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,83.6,%,,Printed 83.6±1.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.5,%,,Printed 83.6±1.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,84.8,%,,Printed 84.8±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.2,%,,Printed 84.8±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,91.2,points,,Printed 91.2±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.6,points,,Printed 91.2±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,63.7,points,,Printed 63.7±2.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.6,points,,Printed 63.7±2.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,95.6,%,,Printed 95.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.2,%,,Printed 95.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,88.7,%,,Printed 88.7±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.1,%,,Printed 88.7±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,89.5,%,,Printed 89.5±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.2,%,,Printed 89.5±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,78.3,%,,Printed 78.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.4,%,,Printed 78.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,84.4,points,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,2.39%,%,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,30.7,GB,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,82.5,%,,Printed 82.5±2.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,2.9,%,,Printed 82.5±2.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.9,%,,Printed 83.9±1.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.5,%,,Printed 83.9±1.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,89.1,points,,Printed 89.1±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.9,points,,Printed 89.1±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,60.7,points,,Printed 60.7±3.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,3.5,points,,Printed 60.7±3.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,95.3,%,,Printed 95.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.4,%,,Printed 95.3±0.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,87.3,%,,Printed 87.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.2,%,,Printed 87.3±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,88.8,%,,Printed 88.8±1.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,1.0,%,,Printed 88.8±1.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,80.4,%,,Printed 80.4±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.7,%,,Printed 80.4±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LST,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,83.5,points,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,1.90%,%,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,50.4,GB,,
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,84.7,%,,Printed 84.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.4,%,,Printed 84.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,84.6,%,,Printed 84.6±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,0.8,%,,Printed 84.6±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,90.9,points,,Printed 90.9±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.1,points,,Printed 90.9±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,64.5,points,,Printed 64.5±2.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.4,points,,Printed 64.5±2.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,95.3,%,,Printed 95.3±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.6,%,,Printed 95.3±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,83.0,%,,Printed 83.0±7.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,7.4,%,,Printed 83.0±7.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,90.7,%,,Printed 90.7±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.1,%,,Printed 90.7±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,82.6,%,,Printed 82.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.2,%,,Printed 82.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,LoRA,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,84.5,points,,
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,0.37%,%,,
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,49.9,GB,,
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,84.4,%,,Printed 84.4±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,0.7,%,,Printed 84.4±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.7,%,,Printed 83.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.4,%,,Printed 83.7±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,91.5,points,,Printed 91.5±1.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,1.9,points,,Printed 91.5±1.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,63.4,points,,Printed 63.4±3.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,3.8,points,,Printed 63.4±3.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,95.4,%,,Printed 95.4±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.3,%,,Printed 95.4±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,83.6,%,,Printed 83.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.2,%,,Printed 83.6±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,90.2,%,,Printed 90.2±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.3,%,,Printed 90.2±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,81.1,%,,Printed 81.1±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.1,%,,Printed 81.1±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,Adapter,,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,84.2,points,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,trainable parameters,false,0.43%,%,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,memory,false,24.4,GB,,
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy,true,80.1,%,,Printed 80.1±2.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy (±),,2.1,%,,Printed 80.1±2.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy,true,83.7,%,,Printed 83.7±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.2,%,,Printed 83.7±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,88.9,points,,Printed 88.9±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,1.4,points,,Printed 88.9±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,62.0,points,,Printed 62.0±3.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,3.4,points,,Printed 62.0±3.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy,true,95.2,%,,Printed 95.2±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.8,%,,Printed 95.2±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy,true,86.6,%,,Printed 86.6±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.9,%,,Printed 86.6±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy,true,86.5,%,,Printed 86.5±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.9,%,,Printed 86.5±0.9. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy,true,80.4,%,,Printed 80.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.6,%,,Printed 80.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-2.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE Avg.,average score,true,83.0,points,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,trainable parameters,false,2.33%,%,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",efficiency,GLUE,memory,false,63.6,GB,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy,true,84.5,%,,Printed 84.5±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.2,%,,Printed 84.5±1.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy,true,85.9,%,,Printed 85.9±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MRPC,accuracy (±),,0.7,%,,Printed 85.9±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,92.0,points,,Printed 92.0±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.8,points,,Printed 92.0±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,64.3,points,,Printed 64.3±2.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.8,points,,Printed 64.3±2.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy,true,96.2,%,,Printed 96.2±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.1,%,,Printed 96.2±0.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy,true,90.2,%,,Printed 90.2±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QNLI,accuracy (±),,0.2,%,,Printed 90.2±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy,true,90.7,%,,Printed 90.7±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.2,%,,Printed 90.7±0.2. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy,true,79.8,%,,Printed 79.8±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.3,%,,Printed 79.8±0.3. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QLoRA,4,,,,"Table 1 batch 16, length 512, BF16 compute",NLU,GLUE Avg.,average score,true,85.5,points,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,trainable parameters,false,0.42%,%,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,GLUE,memory,false,27.5,GB,,
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy,true,80.8,%,,Printed 80.8±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE RTE,accuracy (±),,1.4,%,,Printed 80.8±1.4. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy,true,85.2,%,,Printed 85.2±1.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MRPC,accuracy (±),,1.0,%,,Printed 85.2±1.0. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation,true,89.6,points,,Printed 89.6±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE STS-B,Pearson correlation (±),,0.7,points,,Printed 89.6±0.7. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation,true,62.8,points,,Printed 62.8±2.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE CoLA,Matthews correlation (±),,2.6,points,,Printed 62.8±2.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy,true,96.4,%,,Printed 96.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE SST-2,accuracy (±),,0.6,%,,Printed 96.4±0.6. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy,true,87.3,%,,Printed 87.3±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QNLI,accuracy (±),,1.1,%,,Printed 87.3±1.1. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy,true,89.4,%,,Printed 89.4±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE QQP,accuracy (±),,0.8,%,,Printed 89.4±0.8. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy,true,81.6,%,,Printed 81.6±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE MNLI,accuracy (±),,0.5,%,,Printed 81.6±0.5. Three seeds. Type of ± statistic unspecified.
+2401.07159,v1,Table 1,6,OPT-6.7B,QST,4,16,,,"Table 1 batch 16, length 512, see Table 8 for task batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,GLUE Avg.,average score,true,84.2,points,,
+2401.07159,v1,Table 2,7,OPT-1.3B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,25.0,%,,Printed 25.0/6.3
+2401.07159,v1,Table 2,7,OPT-1.3B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,6.3,,,Printed 25.0/6.3. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-2.7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,25.2,%,,Printed 25.2/10.1
+2401.07159,v1,Table 2,7,OPT-2.7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,10.1,,,Printed 25.2/10.1. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-6.7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,25.6,%,,Printed 25.6/15.5
+2401.07159,v1,Table 2,7,OPT-6.7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,15.5,,,Printed 25.6/15.5. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-13B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,26.5,%,,Printed 26.5/25.4
+2401.07159,v1,Table 2,7,OPT-13B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,25.4,,,Printed 26.5/25.4. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-30B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,27.7,%,,Printed 27.7/46.8
+2401.07159,v1,Table 2,7,OPT-30B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,46.8,,,Printed 27.7/46.8. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-66B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,36.4,%,,Printed 36.4/87.5
+2401.07159,v1,Table 2,7,OPT-66B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,87.5,,,Printed 36.4/87.5. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,45.9,%,,Printed 45.9/15.6
+2401.07159,v1,Table 2,7,LLaMA-2-7B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,15.6,,,Printed 45.9/15.6. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-13B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,54.7,%,,Printed 54.7/25.4
+2401.07159,v1,Table 2,7,LLaMA-2-13B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,25.4,,,Printed 54.7/25.4. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-70B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,64.1,%,,Printed 64.1/95.5
+2401.07159,v1,Table 2,7,LLaMA-2-70B,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,95.5,,,Printed 64.1/95.5. No memory unit in table.
+2401.07159,v1,Table 2,7,Avg.,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",NLU,MMLU,accuracy,true,36.8,%,,Printed 36.8/36.5
+2401.07159,v1,Table 2,7,Avg.,QLoRA,4,,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384",efficiency,MMLU,memory,false,36.5,,,Printed 36.8/36.5. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-1.3B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,24.3,%,,Printed 24.3/3.2
+2401.07159,v1,Table 2,7,OPT-1.3B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,3.2,,,Printed 24.3/3.2. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-2.7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,25.5,%,,Printed 25.5/4.8
+2401.07159,v1,Table 2,7,OPT-2.7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,4.8,,,Printed 25.5/4.8. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-6.7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,26.2,%,,Printed 26.2/7.2
+2401.07159,v1,Table 2,7,OPT-6.7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,7.2,,,Printed 26.2/7.2. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-13B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,26.8,%,,Printed 26.8/12.6
+2401.07159,v1,Table 2,7,OPT-13B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,12.6,,,Printed 26.8/12.6. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-30B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,27.3,%,,Printed 27.3/25.7
+2401.07159,v1,Table 2,7,OPT-30B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,25.7,,,Printed 27.3/25.7. No memory unit in table.
+2401.07159,v1,Table 2,7,OPT-66B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,36.0,%,,Printed 36.0/52.3
+2401.07159,v1,Table 2,7,OPT-66B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,52.3,,,Printed 36.0/52.3. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,45.1,%,,Printed 45.1/7.3
+2401.07159,v1,Table 2,7,LLaMA-2-7B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,7.3,,,Printed 45.1/7.3. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-13B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,56.8,%,,Printed 56.8/12.6
+2401.07159,v1,Table 2,7,LLaMA-2-13B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,12.6,,,Printed 56.8/12.6. No memory unit in table.
+2401.07159,v1,Table 2,7,LLaMA-2-70B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,63.9,%,,Printed 63.9/56.0
+2401.07159,v1,Table 2,7,LLaMA-2-70B,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,56.0,,,Printed 63.9/56.0. No memory unit in table.
+2401.07159,v1,Table 2,7,Avg.,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,36.9,%,,Printed 36.9/20.2
+2401.07159,v1,Table 2,7,Avg.,QST,4,16,,,"Alpaca, 5-shot test, §4.3 batch 4, length 384, see Table 9 for training batches, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MMLU,memory,false,20.2,,,Printed 36.9/20.2. No memory unit in table.
+2401.07159,v1,Table 3,7,LLaMA-2-7B,QLoRA,4,,,,,efficiency,,FLOPS per token,false,11.7,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-13B,QLoRA,4,,,,,efficiency,,FLOPS per token,false,16.0,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-70B,QLoRA,4,,,,,efficiency,,FLOPS per token,false,38.1,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-7B,LST,,,,,,efficiency,,FLOPS per token,false,11.0,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-13B,LST,,,,,,efficiency,,FLOPS per token,false,19.0,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-70B,LST,,,,,,efficiency,,FLOPS per token,false,80.7,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-7B,LoRA,,,,,,efficiency,,FLOPS per token,false,11.3,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-13B,LoRA,,,,,,efficiency,,FLOPS per token,false,15.6,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-70B,LoRA,,,,,,efficiency,,FLOPS per token,false,37.2,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-7B,Adapter,,,,,,efficiency,,FLOPS per token,false,11.2,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-13B,Adapter,,,,,,efficiency,,FLOPS per token,false,15.6,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-70B,Adapter,,,,,,efficiency,,FLOPS per token,false,27.2,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-7B,QST,4,16,,,"NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,,FLOPS per token,false,4.4,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-13B,QST,4,16,,,"NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,,FLOPS per token,false,6.1,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 3,7,LLaMA-2-70B,QST,4,16,,,"NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,,FLOPS per token,false,15.3,10^-5,,Lower per §4.5. No timing conversion given.
+2401.07159,v1,Table 4,8,LLaMA-2-7B,QST (FP4),4,16,,,"4-bit data type ablation, FP4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,44.5,%,,
+2401.07159,v1,Table 4,8,LLaMA-2-13B,QST (FP4),4,16,,,"4-bit data type ablation, FP4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,55.4,%,,
+2401.07159,v1,Table 4,8,LLaMA-2-70B,QST (FP4),4,16,,,"4-bit data type ablation, FP4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,63.5,%,,
+2401.07159,v1,Table 4,8,Avg.,QST (FP4),4,16,,,"4-bit data type ablation, FP4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,54.5,%,,
+2401.07159,v1,Table 4,8,LLaMA-2-7B,QST (NF4),4,16,,,"4-bit data type ablation, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,45.1,%,,
+2401.07159,v1,Table 4,8,LLaMA-2-13B,QST (NF4),4,16,,,"4-bit data type ablation, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,56.8,%,,
+2401.07159,v1,Table 4,8,LLaMA-2-70B,QST (NF4),4,16,,,"4-bit data type ablation, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,63.9,%,,
+2401.07159,v1,Table 4,8,Avg.,QST (NF4),4,16,,,"4-bit data type ablation, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",NLU,MMLU,accuracy,true,55.3,%,,
+2401.07159,v1,Table 5,8,OPT-6.7B,QLoRA,4,,,,"compute type ablation, FP16 compute",NLU,GLUE MRPC,accuracy,true,68.0,%,,§4.6 reports QLoRA failures on two seeds.
+2401.07159,v1,Table 5,8,OPT-6.7B,QLoRA,4,,,,"compute type ablation, FP16 compute",NLU,GLUE QNLI,accuracy,true,60.3,%,,§4.6 reports QLoRA failures on two seeds.
+2401.07159,v1,Table 5,8,OPT-6.7B,QST,4,16,,,"compute type ablation, NF4, double quantization, r=16, Adapter rank 16, FP16 compute",NLU,GLUE MRPC,accuracy,true,85.6,%,,§4.6 reports QLoRA failures on two seeds.
+2401.07159,v1,Table 5,8,OPT-6.7B,QST,4,16,,,"compute type ablation, NF4, double quantization, r=16, Adapter rank 16, FP16 compute",NLU,GLUE QNLI,accuracy,true,87.2,%,,§4.6 reports QLoRA failures on two seeds.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Linear),4,16,,,"downsample=Linear, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,trainable parameters,false,0.85%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Linear),4,16,,,"downsample=Linear, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,downsample share of trainable parameters,false,56.0%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Linear),4,16,,,"downsample=Linear, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,memory,false,7.8,,,No memory unit in table.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Linear),4,16,,,"downsample=Linear, NF4, double quantization, r=16, BF16 compute",NLU,MMLU,accuracy,true,44.9,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (LoRA),4,16,,,"downsample=LoRA, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,trainable parameters,false,0.41%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (LoRA),4,16,,,"downsample=LoRA, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,downsample share of trainable parameters,false,7.8%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (LoRA),4,16,,,"downsample=LoRA, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,memory,false,7.3,,,No memory unit in table.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (LoRA),4,16,,,"downsample=LoRA, NF4, double quantization, r=16, BF16 compute",NLU,MMLU,accuracy,true,44.7,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Adapter),4,16,,,"downsample=Adapter, NF4, double quantization, r=16, rank 16, BF16 compute",efficiency,MMLU,trainable parameters,false,0.41%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Adapter),4,16,,,"downsample=Adapter, NF4, double quantization, r=16, rank 16, BF16 compute",efficiency,MMLU,downsample share of trainable parameters,false,7.8%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Adapter),4,16,,,"downsample=Adapter, NF4, double quantization, r=16, rank 16, BF16 compute",efficiency,MMLU,memory,false,7.3,,,No memory unit in table.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (Adapter),4,16,,,"downsample=Adapter, NF4, double quantization, r=16, rank 16, BF16 compute",NLU,MMLU,accuracy,true,45.1,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (MaxPooling),4,16,,,"downsample=MaxPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,trainable parameters,false,0.38%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (MaxPooling),4,16,,,"downsample=MaxPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,downsample share of trainable parameters,false,0%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (MaxPooling),4,16,,,"downsample=MaxPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,memory,false,7.3,,,No memory unit in table.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (MaxPooling),4,16,,,"downsample=MaxPooling, NF4, double quantization, r=16, BF16 compute",NLU,MMLU,accuracy,true,43.7,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (AvgPooling),4,16,,,"downsample=AvgPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,trainable parameters,false,0.38%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (AvgPooling),4,16,,,"downsample=AvgPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,downsample share of trainable parameters,false,0%,%,,
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (AvgPooling),4,16,,,"downsample=AvgPooling, NF4, double quantization, r=16, BF16 compute",efficiency,MMLU,memory,false,7.3,,,No memory unit in table.
+2401.07159,v1,Table 6,8,LLaMA-2-7B,QST (AvgPooling),4,16,,,"downsample=AvgPooling, NF4, double quantization, r=16, BF16 compute",NLU,MMLU,accuracy,true,42.5,%,,
+2401.07159,v1,Table 7,8,LLaMA-2-70B,LLaMA-2-70B,,,,,"GPT-4 judge, 8 categories, original model",chat generation,MT-Bench,average score,true,6.86,points,,
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QLoRA-70B,4,,,,"GPT-4 judge, 8 categories, OASST1 variant",efficiency,MT-Bench,training time,false,~80h,h,,
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QLoRA-70B,4,,,,"GPT-4 judge, 8 categories, OASST1 variant",efficiency,MT-Bench,memory,false,96.3,,,No memory unit in table.
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QLoRA-70B,4,,,,"GPT-4 judge, 8 categories, OASST1 variant",chat generation,MT-Bench,average score,true,6.61,points,,
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QST-70B,4,16,,,"GPT-4 judge, 8 categories, OASST1 variant, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MT-Bench,training time,false,~25h,h,,
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QST-70B,4,16,,,"GPT-4 judge, 8 categories, OASST1 variant, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",efficiency,MT-Bench,memory,false,56.1,,,No memory unit in table.
+2401.07159,v1,Table 7,8,LLaMA-2-70B,QST-70B,4,16,,,"GPT-4 judge, 8 categories, OASST1 variant, NF4, double quantization, r=16, Adapter rank 16, BF16 compute",chat generation,MT-Bench,average score,true,7.07,points,,

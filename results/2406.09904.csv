@@ -1,0 +1,178 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2406.09904,v3,Table 1,6,LLaMA-1-7B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,5.68,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,5.09,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,4.10,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,5.47,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,4.88,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,3.32,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,FP16,16,16,,,Sequence length 2048,language modeling,WikiText2,perplexity,false,6.14,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.78,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.17,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.28,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.58,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.93,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,3.39,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,SmoothQuant,8,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,6.25,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.83,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.20,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,4.22,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.63,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,4.99,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,3.43,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,GPTQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,6.56,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.78,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.19,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,4.21,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,5.60,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,4.97,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,3.41,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,AWQ-g128,4,16,,128,"Sequence length 2048, per-group asymmetric weights",language modeling,WikiText2,perplexity,false,6.54,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,6.25,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,5.52,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,4.61,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,6.12,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,5.31,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,3.73,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",language modeling,WikiText2,perplexity,false,7.76,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.93,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.28,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.34,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.75,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.12,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,3.52,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,6.89,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.89,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.25,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.28,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.70,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.08,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,3.47,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,6.76,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,6.19,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.43,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.61,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.95,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.21,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,3.68,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,7.41,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.87,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.24,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-1-30B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,4.30,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.71,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,5.01,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-2-70B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,3.50,PPL,,
+2406.09904,v3,Table 1,6,LLaMA-3-8B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",language modeling,WikiText2,perplexity,false,6.64,PPL,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,PIQA,accuracy,true,79.05,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,ARC-e,accuracy,true,74.58,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,ARC-c,accuracy,true,46.25,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,HellaSwag,accuracy,true,76.05,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,WinoGrande,accuracy,true,68.98,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,Avg.,accuracy,true,68.98,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,PIQA,accuracy,true,75.14,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,52.99,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,38.40,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,69.37,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,62.75,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,Avg.,accuracy,true,59.73,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,77.64,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,72.81,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,43.60,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,74.00,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,68.03,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,67.22,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,78.07,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,73.32,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,44.80,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,74.98,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,68.59,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,67.95,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,77.42,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,69.15,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,42.15,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,73.54,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,65.98,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,65.65,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,78.51,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,72.94,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,44.37,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,74.53,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,67.01,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-7B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,67.47,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,PIQA,accuracy,true,80.52,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,ARC-e,accuracy,true,77.44,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,ARC-c,accuracy,true,49.06,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,HellaSwag,accuracy,true,79.38,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,WinoGrande,accuracy,true,72.22,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,FP16,16,16,,,Sequence length 2048,zero-shot commonsense,Avg.,accuracy,true,71.72,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,PIQA,accuracy,true,76.50,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,57.49,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,42.32,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,73.84,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,67.40,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,Atom-g128,4,4,,128,"Sequence length 2048, per-group symmetric weights, per-group symmetric activations",zero-shot commonsense,Avg.,accuracy,true,63.51,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,79.71,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,75.97,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,48.38,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,77.80,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,70.96,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ,4,8,,,"Sequence length 2048, per-channel asymmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,70.56,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,79.43,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,77.06,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,48.81,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,78.35,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,70.48,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QoQ-g128,4,8,,128,"Sequence length 2048, per-group asymmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,70.83,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,79.43,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,74.75,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,48.12,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,77.27,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,70.32,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ,4,8,,,"Sequence length 2048, per-channel symmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,69.98,%,,Printed average across the five tasks.
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,PIQA,accuracy,true,79.98,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-e,accuracy,true,76.64,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,ARC-c,accuracy,true,48.55,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,HellaSwag,accuracy,true,78.63,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,WinoGrande,accuracy,true,71.82,%,,
+2406.09904,v3,Table 2,6,LLaMA-2-13B,QQQ-g128,4,8,,128,"Sequence length 2048, per-group symmetric weights, per-token symmetric activations",zero-shot commonsense,Avg.,accuracy,true,71.13,%,,Printed average across the five tasks.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,6.93,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,6.77,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,6.19,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.84,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.84,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.43,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.04,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,4.89,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,4.61,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,7.36,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,7.29,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.95,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.47,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.43,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,5.21,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,4.07,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,3.88,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,3.68,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,10.88,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B+AS,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,9.46,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B+AS+GPTQ,4,8,,,Per-channel weights,language modeling,WikiText2,perplexity,false,7.41,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,6.16,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.96,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-7B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.87,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.43,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.32,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-13B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.24,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,4.51,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,4.34,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-1-30B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,4.30,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.86,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.77,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-7B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.71,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.10,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.06,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-13B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,5.01,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,3.67,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,3.52,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-2-70B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,3.50,PPL,,Full QQQ.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,7.11,PPL,,Vanilla W4A8.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B+AS,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,6.96,PPL,,Vanilla W4A8 with adaptive smoothing.
+2406.09904,v3,Table 3,7,LLaMA-3-8B,B+AS+GPTQ,4,8,,,Per-group weights,language modeling,WikiText2,perplexity,false,6.64,PPL,,Full QQQ.

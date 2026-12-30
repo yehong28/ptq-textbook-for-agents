@@ -1,0 +1,946 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2405.20935,v2,Table 1,8,OPT-125M,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,27.65,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,28.06,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.45,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.01,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,27.81,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,29.91,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,5.15,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.17,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.16,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.24,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,29.94,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.22,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.13,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.20,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.46,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.51,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,6.31,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.94,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.40,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.38,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.32,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.51,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,34.71,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,36.39,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,35.60,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,37.48,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,40.86,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,8.13,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,8.47,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,9.32,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,9.86,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,10.20,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,31.89,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.76,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.99,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.41,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.25,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,34.58,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,9.30,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.37,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.35,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.32,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.39,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.68,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,45.06,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,44.16,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,42.25,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,46.57,PPL,,
+2405.20935,v2,Table 1,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,55.64,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,14.65,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.35,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.50,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.98,PPL,,
+2405.20935,v2,Table 1,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,18.64,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,27.65,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,10.86,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,5.53,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense FP32,32,32,,,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.703,,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,28.06,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,10.95,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,5.19,PPL,,"Dense INT8 differs across Tables 1, 2 and 7."
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,5.63,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense INT8,8,8,,,"sparsity=0%, per channel",image classification,ImageNet-1k,CE loss,false,0.706,,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.45,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,11.25,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.17,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.62,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense MXFP8,8,8,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.722,,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.01,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,11.02,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.16,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.62,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense MXFP6,6,6,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.715,,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,27.81,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,10.88,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.56,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense HBFP8,8,8,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.704,,,
+2405.20935,v2,Table 2,8,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,29.91,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,11.20,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.24,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.87,PPL,,
+2405.20935,v2,Table 2,8,ViT-B/16,Dense HBFP6,6,6,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.718,,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,29.94,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+2.29,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,11.30,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+0.44,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,6.31,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+1.19,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,10.09,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.56,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,0.723,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,ΔCE loss,false,+0.020,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.22,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,30.35,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,11.37,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+0.42,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,11.39,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.94,PPL,,"Dense INT8 differs across Tables 1, 2 and 7."
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.75,PPL,,"Dense INT8 differs across Tables 1, 2 and 7. Sparse minus dense at this format as printed."
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,6.38,PPL,,"Dense INT8 differs across Tables 1, 2 and 7. Eq. 12 estimate as printed."
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.85,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,10.19,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.728,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.022,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.725,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.13,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.68,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,30.74,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,11.74,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+0.49,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,11.69,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.40,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.23,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,6.36,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.34,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.72,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,10.18,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.745,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.023,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.742,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.20,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+3.19,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,30.30,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,11.53,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+0.51,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,11.44,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.38,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,6.35,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.15,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.53,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,10.18,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.734,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.019,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.735,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.46,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.65,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,30.18,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,11.31,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+0.43,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,11.32,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.32,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.20,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,6.31,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.12,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.56,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,10.12,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.724,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.020,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.723,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.51,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.60,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,32.2,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,11.94,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+0.74,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,11.65,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.51,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.27,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,6.43,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.55,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.68,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,10.43,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.736,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.018,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.737,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,31.89,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,15.48,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.62,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,9.30,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.18,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,13.07,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+7.54,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,0.759,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,ΔCE loss,false,+0.056,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.76,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.70,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,32.30,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,15.61,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.66,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,15.57,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.37,PPL,,"Dense INT8 differs across Tables 1, 2 and 7."
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.18,PPL,,"Dense INT8 differs across Tables 1, 2 and 7. Sparse minus dense at this format as printed."
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,9.37,PPL,,"Dense INT8 differs across Tables 1, 2 and 7. Eq. 12 estimate as printed."
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,13.23,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+7.60,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,13.17,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.762,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.056,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.761,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.99,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.54,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,32.69,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,15.70,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.45,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,15.87,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.35,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.18,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,9.35,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,13.35,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+7.73,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,13.16,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.781,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.059,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.777,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.41,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.40,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,32.25,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,15.95,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.93,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,15.64,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.32,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,9.34,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,13.20,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+7.58,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,13.16,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.770,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.055,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.771,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.25,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.44,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,32.05,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,15.57,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.69,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,15.50,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.39,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.27,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,9.31,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,13.11,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+7.55,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,13.1,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.760,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.056,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.759,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,34.58,PPL,,
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.67,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,34.15,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,16.98,PPL,,
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.78,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,OPT-6.7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,15.82,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.68,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.44,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,9.42,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,13.64,PPL,,
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+7.77,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL threshold,false,13.41,PPL,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.774,,,
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,ΔCE loss,false,+0.056,,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 2,8,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.773,,,Eq. 12 estimate as printed.
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, quantization during fine-tuning=no, validation",language modeling,WikiText2,PPL,false,30.46,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, quantization during fine-tuning=yes, validation",language modeling,WikiText2,PPL,false,33.51,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, quantization during fine-tuning=no, validation",language modeling,WikiText2,PPL,false,39.04,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, quantization during fine-tuning=yes, validation",language modeling,WikiText2,PPL,false,37.48,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, quantization during fine-tuning=no, validation",language modeling,WikiText2,PPL,false,32.51,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, quantization during fine-tuning=yes, validation",language modeling,WikiText2,PPL,false,36.20,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, quantization during fine-tuning=no, validation",language modeling,WikiText2,PPL,false,41.97,PPL,,
+2405.20935,v2,Table 5,21,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, quantization during fine-tuning=yes, validation",language modeling,WikiText2,PPL,false,40.86,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,27.65,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,28.06,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.45,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,28.01,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,27.81,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,29.91,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense FP32,32,32,,,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense INT8,8,8,,,"sparsity=0%, per channel",language modeling,WikiText2,PPL,false,5.15,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense MXFP8,8,8,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.17,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense MXFP6,6,6,,32,sparsity=0%,language modeling,WikiText2,PPL,false,5.16,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense HBFP8,8,8,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.12,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Dense HBFP6,6,6,,64,sparsity=0%,language modeling,WikiText2,PPL,false,5.24,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,29.94,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+2.29,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.22,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.13,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.68,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,31.20,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+3.19,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,30.46,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.65,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.51,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+2.60,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,6.31,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+1.19,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.94,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.79,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.40,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.23,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.38,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.32,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.2,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,6.51,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+1.27,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,34.71,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+6.65,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,36.39,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+7.94,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,35.60,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+7.59,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,37.48,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+9.67,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,40.86,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+10.95,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,8.13,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+2.98,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,8.47,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+3.30,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,9.32,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,9.86,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.74,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,10.20,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.96,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,38.97,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+11.32,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,39.29,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+11.23,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,39.72,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+11.27,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,40.02,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+12.01,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,39.21,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+11.40,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,42.33,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+12.42,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.46,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.34,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,6.47,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+1.32,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.53,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.36,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.53,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.37,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.48,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.36,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.73,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.49,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,40.01,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+11.95,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,40.58,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+12.13,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,40.43,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+12.42,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,40.52,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+12.71,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,42.57,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+12.66,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,6.46,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+1.31,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.55,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.38,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.52,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.36,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.48,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.36,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.79,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.55,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,33.24,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.59,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,33.22,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+5.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,35.27,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+6.82,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,34.22,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+6.21,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,33.41,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.60,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,35.86,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.95,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.51,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT FP32,32,32,,,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.39,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,6.51,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+1.36,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.58,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.41,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.58,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.42,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.52,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.40,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,6.77,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+1.53,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,33.54,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+5.48,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,35.32,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.87,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,34.29,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.28,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,33.64,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+5.83,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,36.80,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.89,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,6.53,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+1.38,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.60,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.43,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.58,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.42,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.55,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.43,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,6.93,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=50%, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+1.69,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,31.89,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.76,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.7,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.99,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.54,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,33.41,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.40,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,32.25,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.44,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,34.58,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.67,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,PPL,false,9.30,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",language modeling,WikiText2,ΔPPL,false,+4.18,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.37,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.35,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.18,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.32,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.16,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,9.39,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+4.27,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,PPL,false,10.68,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",language modeling,WikiText2,ΔPPL,false,+5.44,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,45.06,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+17.00,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,44.16,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+15.71,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,42.25,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+14.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,46.57,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+18.76,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,55.64,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+25.73,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,PPL,false,14.65,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+9.50,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.35,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+9.18,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.50,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+9.34,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,14.98,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+9.86,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,PPL,false,18.64,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, joint fine-tuning",language modeling,WikiText2,ΔPPL,false,+13.40,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,79.91,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+52.26,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,79.81,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+51.75,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,85.25,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+56.80,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,84.10,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+56.09,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,80.62,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+52.81,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,90.66,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+60.75,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,11.36,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+6.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,11.37,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+6.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,11.15,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.98,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,11.35,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+6.19,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,11.45,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+6.33,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,12.74,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+7.50,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,80.28,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+52.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,86.69,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+58.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,84.38,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+56.37,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,80.69,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+52.88,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,91.04,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+61.13,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,11.28,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+6.13,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,11.24,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.07,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,11.46,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.30,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,11.36,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+6.24,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,13.61,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,Wanda HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+8.37,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,45.14,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+17.49,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,45.34,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+17.28,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,48.44,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+19.99,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,46.49,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+18.48,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,45.52,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+17.71,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,50.74,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+20.83,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,10.22,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT FP32,32,32,,,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.10,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,PPL,false,10.21,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+5.06,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,10.15,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+4.98,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,10.26,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.10,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,10.26,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.14,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,PPL,false,10.86,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, one-shot",language modeling,WikiText2,ΔPPL,false,+5.62,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,44.96,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+16.9,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,48.67,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+20.22,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,46.50,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+18.49,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,45.82,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+18.01,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,57.39,PPL,,
+2405.20935,v2,Table 7,22,OPT-125M,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+27.48,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,PPL,false,10.21,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, one-shot",language modeling,WikiText2,ΔPPL,false,+5.06,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,10.24,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+5.07,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,10.26,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+5.10,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,10.21,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+5.09,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,PPL,false,11.16,PPL,,
+2405.20935,v2,Table 7,22,LLaMA-2-7B,SparseGPT HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, one-shot",language modeling,WikiText2,ΔPPL,false,+5.92,PPL,,Sparse minus dense at this format as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Dense FP32,32,32,,,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,81.70%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense FP32,32,32,,,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.703,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense INT8,8,8,,,"sparsity=0%, per channel",image classification,ImageNet-1k,Accuracy,true,81.64%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense INT8,8,8,,,"sparsity=0%, per channel",image classification,ImageNet-1k,CE loss,false,0.706,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense MXFP8,8,8,,32,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,81.12%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense MXFP8,8,8,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.722,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense MXFP6,6,6,,32,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,81.26%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense MXFP6,6,6,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.715,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP8,8,8,,64,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,81.67%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP8,8,8,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.704,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP6,6,6,,64,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,81.35%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP6,6,6,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,0.718,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP4,4,4,,64,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,72.73%,%,,
+2405.20935,v2,Table 8,23,ViT-B/16,Dense HBFP4,4,4,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.094,,,
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,81.04%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,0.723,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,81.03%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.728,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.98%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.725,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,80.50%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.745,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.46%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.742,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,80.80%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.734,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.60%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.735,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,81.00%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.724,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,81.01%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.723,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,80.64%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.736,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.69%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.737,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,73.38%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.058,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,72.07%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.113,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,80.06%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,0.759,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,79.95%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.762,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.00%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.761,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,79.48%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.781,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,79.48%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.777,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,79.73%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.770,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,79.62%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.771,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,80.06%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.760,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,80.03%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.759,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,79.69%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.774,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,79.71%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.773,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,71.06%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.163,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,71.09%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.149,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=75%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,77.26%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=75%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,0.881,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,77.03%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.897,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,77.20%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.884,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.57%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.913,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.68%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.900,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.99%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.895,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.82%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.894,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,77.14%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.882,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,77.23%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.882,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.89%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,0.899,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.91%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,0.896,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,66.84%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.365,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,68.29%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.272,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=1:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,73.24%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude FP32,32,32,,,"sparsity=1:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,1.055,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,72.90%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.070,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,73.18%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.058,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,72.36%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.095,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,72.66%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.074,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,72.92%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.070,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,72.80%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.068,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,73.16%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.057,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,73.21%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.056,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,72.77%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.078,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,72.89%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.070,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,59.58%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.725,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,64.27%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 8,23,ViT-B/16,Magnitude HBFP4,4,4,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.446,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,mean PPL,false,30.5,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,PPL standard deviation,false,0.2,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,mean PPL,false,37.4,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,PPL standard deviation,false,0.3,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,mean PPL,false,32.5,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,PPL standard deviation,false,0.2,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,mean PPL,false,40.8,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,PPL standard deviation,false,0.3,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,mean PPL,false,32.2,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,PPL standard deviation,false,0.1,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,mean PPL,false,46.5,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,PPL standard deviation,false,0.4,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,mean PPL,false,34.6,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, 3 seeds, sparse fine-tuning then PTQ, validation",language modeling,WikiText2,PPL standard deviation,false,0.2,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,mean PPL,false,55.5,PPL,,
+2405.20935,v2,Table 9,23,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, 3 seeds, joint fine-tuning, validation",language modeling,WikiText2,PPL standard deviation,false,0.8,PPL,,Standard deviation follows ± in print.
+2405.20935,v2,Table 10,32,OPT-125M,Dense unquantized,,,,,no fine-tuning,language modeling,,PPL,false,27.65,PPL,,Appendix N does not name the dataset separately. No quantization.
+2405.20935,v2,Table 10,32,OPT-125M,Dense GPTQ-4,4,,,,"no fine-tuning, layers 0 1 10 11",language modeling,,PPL,false,28.1,PPL,,Appendix N does not name the dataset separately.
+2405.20935,v2,Table 10,32,OPT-125M,Magnitude unquantized,,,,,"sparsity=50%, no fine-tuning, layers 0 1 10 11",language modeling,,PPL,false,34.62,PPL,,Appendix N does not name the dataset separately. No quantization.
+2405.20935,v2,Table 10,32,OPT-125M,Magnitude GPTQ-4,4,,,,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,,PPL,false,30.93,PPL,,Appendix N does not name the dataset separately.
+2405.20935,v2,Table 10,32,OPT-125M,Magnitude GPTQ-4,4,,,,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,,PPL,false,35.59,PPL,,Appendix N does not name the dataset separately.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,WikiText2,PPL,false,56.27,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,PTB,PPL,false,80.67,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,C4,PPL,false,51.65,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,WikiText2,PPL,false,27.99,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,PTB,PPL,false,42.32,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=S→Q",language modeling,C4,PPL,false,29.42,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,WikiText2,PPL,false,67.96,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,PTB,PPL,false,91.03,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,C4,PPL,false,56.57,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,WikiText2,PPL,false,29.38,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,PTB,PPL,false,45.15,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=2:4, order=Q→S",language modeling,C4,PPL,false,30.15,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,WikiText2,PPL,false,26.82,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,PTB,PPL,false,38.45,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,C4,PPL,false,26.86,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,WikiText2,PPL,false,16.73,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,PTB,PPL,false,24.30,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=S→Q",language modeling,C4,PPL,false,18.62,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,WikiText2,PPL,false,27.38,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,PTB,PPL,false,39.62,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,C4,PPL,false,27.21,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,WikiText2,PPL,false,17.42,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,PTB,PPL,false,24.23,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=3:4, order=Q→S",language modeling,C4,PPL,false,18.72,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,WikiText2,PPL,false,43.06,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,PTB,PPL,false,62.84,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,C4,PPL,false,39.09,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,WikiText2,PPL,false,22.96,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,PTB,PPL,false,33.61,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=S→Q",language modeling,C4,PPL,false,23.86,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,WikiText2,PPL,false,46.49,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,PTB,PPL,false,64.53,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-350M,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,C4,PPL,false,42.05,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,WikiText2,PPL,false,24.75,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,PTB,PPL,false,35.88,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 11,32,OPT-1.3B,SparseGPT GPTQ-4,4,,,,"sparsity=4:8, order=Q→S",language modeling,C4,PPL,false,25.40,PPL,,PPL by context in Appendix N. Table 11 omits the metric label.
+2405.20935,v2,Table 12,33,ResNet-50,Dense FP32,32,32,,,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,76.97%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense FP32,32,32,,,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.040,,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense INT8,8,8,,,"sparsity=0%, per channel",image classification,ImageNet-1k,Accuracy,true,76.83%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense INT8,8,8,,,"sparsity=0%, per channel",image classification,ImageNet-1k,CE loss,false,1.051,,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense MXFP8,8,8,,32,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,69.21%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense MXFP8,8,8,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.462,,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense MXFP6,6,6,,32,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,70.86%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense MXFP6,6,6,,32,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.362,,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense HBFP8,8,8,,64,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,76.88%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense HBFP8,8,8,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.043,,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense HBFP6,6,6,,64,sparsity=0%,image classification,ImageNet-1k,Accuracy,true,74.61%,%,,
+2405.20935,v2,Table 12,33,ResNet-50,Dense HBFP6,6,6,,64,sparsity=0%,image classification,ImageNet-1k,CE loss,false,1.176,,,
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,76.33%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=50%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,1.067,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.06%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.072,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.19%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.078,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,62.07%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.917,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,68.57%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.489,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,69.54%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.420,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,70.22%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.389,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.21%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.072,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.24%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.070,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,73.95%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.186,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,73.97%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.204,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,76.90%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=2:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,1.044,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.49%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.060,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.66%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.055,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,67.03%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.580,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,69.04%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.467,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,70.47%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.351,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,70.69%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.366,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,76.51%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.053,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,76.71%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.047,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,74.51%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.158,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,74.44%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.181,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=75%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,67.30%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=75%, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,1.569,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,67.33%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.565,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,67.16%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=75%, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.580,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,62.14%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.920,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,59.54%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.991,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,58.77%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,2.785,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,61.19%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.891,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,67.13%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.581,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,67.21%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.572,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,64.78%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.733,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,64.94%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=75%, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.706,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=1:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,Accuracy,true,73.91%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude FP32,32,32,,,"sparsity=1:4, order=S→Q, sparse fine-tuning",image classification,ImageNet-1k,CE loss,false,1.218,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,73.89%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.227,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,73.77%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude INT8,8,8,,,"sparsity=1:4, order=S→Q, per channel, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.229,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,58.11%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,2.314,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,66.15%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP8,8,8,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.640,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,63.80%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.907,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,67.80%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude MXFP6,6,6,,32,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.540,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,73.79%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.225,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,73.82%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP8,8,8,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.221,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy,true,71.47%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss,false,1.340,,,Order follows the threshold study (§4.2) and is not labeled separately in this table.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,Accuracy threshold,true,71.55%,%,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 12,33,ResNet-50,Magnitude HBFP6,6,6,,64,"sparsity=1:4, order=S→Q, sparse fine-tuning then PTQ",image classification,ImageNet-1k,CE loss threshold,false,1.355,,,Order follows the threshold study (§4.2) and is not labeled separately in this table. Eq. 12 estimate as printed.
+2405.20935,v2,Table 13,33,OPT-125M,Magnitude FP32,32,32,,,"sparsity=50%, no fine-tuning",language modeling,WikiText2,PPL,false,146.,PPL,,
+2405.20935,v2,Table 13,33,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=50%, no fine-tuning",language modeling,WikiText2,PPL,false,81.,PPL,,
+2405.20935,v2,Table 13,33,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=50%, no fine-tuning",language modeling,WikiText2,PPL,false,27.,PPL,,
+2405.20935,v2,Table 13,33,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=50%, no fine-tuning",language modeling,WikiText2,PPL,false,34.,PPL,,
+2405.20935,v2,Table 13,33,OPT-125M,Magnitude FP32,32,32,,,"sparsity=2:4, no fine-tuning",language modeling,WikiText2,PPL,false,619.,PPL,,
+2405.20935,v2,Table 13,33,OPT-6.7B,Magnitude FP32,32,32,,,"sparsity=2:4, no fine-tuning",language modeling,WikiText2,PPL,false,238.,PPL,,
+2405.20935,v2,Table 13,33,LLaMA-2-7B,Magnitude FP32,32,32,,,"sparsity=2:4, no fine-tuning",language modeling,WikiText2,PPL,false,76.,PPL,,
+2405.20935,v2,Table 13,33,LLaMA-3-8B,Magnitude FP32,32,32,,,"sparsity=2:4, no fine-tuning",language modeling,WikiText2,PPL,false,113.,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.85,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,34.98,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.02,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,34.73,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.41,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,230.,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.92,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.03,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,35.23,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,34.97,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,36.05,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,305.,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,42.97,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.5,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.51,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.19,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,43.43,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,471.,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,43.32,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.61,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.59,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,40.91,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,48.64,PPL,,
+2405.20935,v2,Table 14,34,OPT-125M,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0 1 10 11",language modeling,WikiText2,PPL,false,793.,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.69,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.73,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,10.04,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.72,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.98,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,18.,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.85,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=50%, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.74,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=50%, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,11.44,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,8.68,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,10.43,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP4,4,4,,64,"sparsity=50%, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,26.,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.31,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.39,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,11.21,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.25,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,10.06,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=S→Q, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,31.,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.61,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP8,8,8,,32,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.92,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude MXFP6,6,6,,32,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,11.67,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP8,8,8,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,9.70,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,11.24,PPL,,
+2405.20935,v2,Table 14,34,LLaMA-2-7B,Magnitude HBFP4,4,4,,64,"sparsity=2:4, order=Q→S, no fine-tuning, layers 0–4 27–31",language modeling,WikiText2,PPL,false,44.,PPL,,
+2405.20935,v2,Table 15,37,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,ARC-c,zero-shot score,true,19.62,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,ARC-e,zero-shot score,true,41.79,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,HellaSWAG,zero-shot score,true,28.74,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,WinoGrande,zero-shot score,true,51.46,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",zero-shot,ARC-c,zero-shot score,true,19.03,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",zero-shot,ARC-e,zero-shot score,true,36.28,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",zero-shot,HellaSWAG,zero-shot score,true,28.45,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Dense INT8,8,8,,,"sparsity=0%, per channel",zero-shot,WinoGrande,zero-shot score,true,50.99,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,ARC-c,zero-shot score,true,20.31,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,ARC-e,zero-shot score,true,39.86,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,HellaSWAG,zero-shot score,true,28.01,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,WinoGrande,zero-shot score,true,51.38,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,ARC-c,zero-shot score,true,19.04,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,ARC-e,zero-shot score,true,38.56,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,HellaSWAG,zero-shot score,true,26.41,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,WinoGrande,zero-shot score,true,50.67,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel",zero-shot,ARC-c,zero-shot score,true,20.99,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel",zero-shot,ARC-e,zero-shot score,true,34.18,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel",zero-shot,HellaSWAG,zero-shot score,true,27.49,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=S→Q, per channel",zero-shot,WinoGrande,zero-shot score,true,52.88,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel",zero-shot,ARC-c,zero-shot score,true,20.12,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel",zero-shot,ARC-e,zero-shot score,true,33.70,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel",zero-shot,HellaSWAG,zero-shot score,true,26.98,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=50%, order=Q→S, per channel",zero-shot,WinoGrande,zero-shot score,true,51.14,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,ARC-c,zero-shot score,true,20.31,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,ARC-e,zero-shot score,true,38.26,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,HellaSWAG,zero-shot score,true,27.56,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,WinoGrande,zero-shot score,true,52.17,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,ARC-c,zero-shot score,true,18.92,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,ARC-e,zero-shot score,true,36.68,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,HellaSWAG,zero-shot score,true,27.23,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,WinoGrande,zero-shot score,true,49.96,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel",zero-shot,ARC-c,zero-shot score,true,19.97,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel",zero-shot,ARC-e,zero-shot score,true,34.93,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel",zero-shot,HellaSWAG,zero-shot score,true,27.81,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=S→Q, per channel",zero-shot,WinoGrande,zero-shot score,true,50.67,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel",zero-shot,ARC-c,zero-shot score,true,18.51,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel",zero-shot,ARC-e,zero-shot score,true,30.17,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel",zero-shot,HellaSWAG,zero-shot score,true,27.35,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 15,37,OPT-125M,Magnitude INT8,8,8,,,"sparsity=2:4, order=Q→S, per channel",zero-shot,WinoGrande,zero-shot score,true,48.74,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,ARC-c,zero-shot score,true,48.21,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,ARC-e,zero-shot score,true,76.43,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,HellaSWAG,zero-shot score,true,59.17,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Dense HBFP6,6,6,,64,sparsity=0%,zero-shot,WinoGrande,zero-shot score,true,71.19,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,ARC-c,zero-shot score,true,37.54,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,ARC-e,zero-shot score,true,69.19,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,HellaSWAG,zero-shot score,true,50.64,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q",zero-shot,WinoGrande,zero-shot score,true,64.25,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,ARC-c,zero-shot score,true,37.29,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,ARC-e,zero-shot score,true,67.59,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,HellaSWAG,zero-shot score,true,49.54,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S",zero-shot,WinoGrande,zero-shot score,true,63.38,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,ARC-c,zero-shot score,true,31.91,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,ARC-e,zero-shot score,true,59.6,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,HellaSWAG,zero-shot score,true,45.85,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=S→Q",zero-shot,WinoGrande,zero-shot score,true,60.77,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,ARC-c,zero-shot score,true,29.83,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,ARC-e,zero-shot score,true,59.48,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,HellaSWAG,zero-shot score,true,42.9,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 16,38,LLaMA-3-8B,Magnitude HBFP6,6,6,,64,"sparsity=2:4, order=Q→S",zero-shot,WinoGrande,zero-shot score,true,58.43,,,Appendix R does not specify score normalization or unit.
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 500, one-shot compression",language modeling,WikiText2,PPL,false,86.09,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 700, one-shot compression",language modeling,WikiText2,PPL,false,95.61,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 900, one-shot compression",language modeling,WikiText2,PPL,false,100.35,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 1100, one-shot compression",language modeling,WikiText2,PPL,false,97.22,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 1300, one-shot compression",language modeling,WikiText2,PPL,false,119.66,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 1500, one-shot compression",language modeling,WikiText2,PPL,false,126.04,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=S→Q, dense fine-tuning step 1700, one-shot compression",language modeling,WikiText2,PPL,false,130.31,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 500, one-shot compression",language modeling,WikiText2,PPL,false,89.03,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 700, one-shot compression",language modeling,WikiText2,PPL,false,97.91,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 900, one-shot compression",language modeling,WikiText2,PPL,false,107.28,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 1100, one-shot compression",language modeling,WikiText2,PPL,false,98.58,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 1300, one-shot compression",language modeling,WikiText2,PPL,false,125.10,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 1500, one-shot compression",language modeling,WikiText2,PPL,false,127.35,PPL,,
+2405.20935,v2,Table 17,39,OPT-125M,Magnitude HBFP6,6,6,,64,"sparsity=50%, order=Q→S, dense fine-tuning step 1700, one-shot compression",language modeling,WikiText2,PPL,false,131.01,PPL,,

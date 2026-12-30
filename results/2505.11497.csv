@@ -1,0 +1,816 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,59.15,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,54.49,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,97.43,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,67.78,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,94.79,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,92.82,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,36.24,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Prec.,16,16,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,25.06,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Imaging Quality,true,61.34,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Aesthetic Quality,true,56.53,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Motion Smoothness,true,98.59,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Dynamic Degree,true,65.39,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Background Consistency,true,93.84,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Subject Consistency,true,93.43,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Scene Consistency,true,34.99,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Full Fine-tuning,16,16,,,CFG=6.0 480p 49 frames 8 fps | same data as QVGen,text-to-video,VBench,Overall Consistency,true,25.50,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Imaging Quality,true,54.72,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Aesthetic Quality,true,43.01,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Motion Smoothness,true,92.18,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Dynamic Degree,true,43.22,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Background Consistency,true,90.76,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Subject Consistency,true,81.02,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Scene Consistency,true,26.25,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,ViDiT-Q,4,6,,,"CFG=6.0 480p 49 frames 8 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Overall Consistency,true,20.41,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,58.27,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,47.06,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,95.28,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,40.83,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,92.41,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,87.45,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,27.69,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,6,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,21.34,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Imaging Quality,true,51.60,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Aesthetic Quality,true,49.40,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Motion Smoothness,true,97.69,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Dynamic Degree,true,42.22,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Background Consistency,true,94.03,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Subject Consistency,true,91.78,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Scene Consistency,true,25.67,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,SVDQuant,4,4,,64,CFG=6.0 480p 49 frames 8 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Overall Consistency,true,22.89,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,58.73,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,54.20,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,97.57,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,45.00,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,92.97,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,92.41,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,24.06,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,23.17,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,54.96,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,52.71,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,98.00,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,48.61,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,93.82,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,91.86,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,28.02,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,23.87,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,55.96,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,51.97,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,98.03,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,46.67,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,94.10,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,91.70,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,27.76,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,24.28,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,60.16,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,54.61,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,98.06,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,67.22,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,94.38,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,93.01,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,31.42,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,24.61,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,56.46,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,40.35,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,97.98,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,0.56,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,94.08,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,89.18,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,4.80,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,LSQ,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,13.80,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,50.88,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,40.41,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,98.03,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,5.56,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,93.93,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,87.75,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,7.33,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,Q-DM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,15.98,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,52.86,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,44.58,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,97.13,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,28.61,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,93.15,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,88.26,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,15.42,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,EfficientDM,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,20.42,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Imaging Quality,true,58.36,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Aesthetic Quality,true,50.54,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Motion Smoothness,true,98.37,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Dynamic Degree,true,53.89,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Background Consistency,true,94.55,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Subject Consistency,true,90.50,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Scene Consistency,true,23.85,,,
+2505.11497,v5,Table 1,7,CogVideoX-2B,QVGen,3,3,,,CFG=6.0 480p 49 frames 8 fps,text-to-video,VBench,Overall Consistency,true,22.92,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,64.30,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,58.21,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.37,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,70.28,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,95.94,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,93.84,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,28.05,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.67,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Imaging Quality,true,64.59,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Aesthetic Quality,true,58.85,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Motion Smoothness,true,97.46,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Dynamic Degree,true,83.61,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Background Consistency,true,94.30,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Subject Consistency,true,93.68,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Scene Consistency,true,27.55,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Full Fine-tuning,16,16,,,CFG=5.0 480p 81 frames 16 fps | same data as QVGen,text-to-video,VBench,Overall Consistency,true,24.86,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Imaging Quality,true,56.24,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Aesthetic Quality,true,50.18,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Motion Smoothness,true,94.81,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Dynamic Degree,true,52.43,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Background Consistency,true,89.67,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Subject Consistency,true,82.53,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Scene Consistency,true,13.45,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,ViDiT-Q,4,6,,,"CFG=5.0 480p 81 frames 16 fps | mixed precision 2–8 (§D), nominal W/A",text-to-video,VBench,Overall Consistency,true,19.58,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,58.16,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,51.27,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.05,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,49.44,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,93.74,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,91.71,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,14.18,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.26,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Imaging Quality,true,57.57,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Aesthetic Quality,true,46.30,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Motion Smoothness,true,94.21,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Dynamic Degree,true,72.22,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Background Consistency,true,93.16,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Subject Consistency,true,77.96,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Scene Consistency,true,12.73,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Overall Consistency,true,21.91,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,59.11,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,49.09,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.35,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,71.11,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,92.66,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,91.67,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,10.38,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,18.83,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,60.40,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,52.50,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.22,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,76.67,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,93.37,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,89.26,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,13.28,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,21.63,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,60.70,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,53.57,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,96.18,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,56.39,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,93.74,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,91.70,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,11.77,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,21.19,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.25,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,94.08,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,92.57,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,58.80,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,46.86,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.22,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,23.61,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,91.86,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,89.42,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,0.89,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,LSQ,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,15.51,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,56.19,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,44.95,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,95.13,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,76.94,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,92.09,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,83.82,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,1.79,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,Q-DM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,16.89,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,42.32,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,33.52,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,96.50,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,70.28,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,92.10,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,74.79,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,0.04,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,EfficientDM,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,11.38,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,67.35,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,49.71,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.93,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,84.14,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,93.62,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,92.25,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,5.71,,,
+2505.11497,v5,Table 1,7,Wan 1.3B,QVGen,3,3,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,20.11,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,66.25,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,59.49,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.42,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,59.72,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,96.57,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,95.28,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,39.14,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,26.18,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,66.76,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,59.52,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,98.38,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,64.44,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,95.83,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,94.88,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,28.47,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.45,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,54.44,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,35.85,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.23,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,58.89,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,96.48,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,90.17,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,13.27,,,
+2505.11497,v5,Table 2,8,CogVideoX1.5-5B,QVGen,3,3,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,17.15,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,67.89,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,61.54,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.32,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,70.56,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,96.31,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,94.08,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,33.91,,,
+2505.11497,v5,Table 2,8,Wan 14B,Full Prec.,16,16,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,26.17,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,66.87,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,59.41,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,97.71,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,76.11,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,96.50,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,94.45,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,19.84,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,4,4,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,25.70,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,48.70,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,29.73,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Motion Smoothness,true,99.05,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,93.33,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Background Consistency,true,97.34,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Subject Consistency,true,94.71,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,2.81,,,
+2505.11497,v5,Table 2,8,Wan 14B,QVGen,3,3,,,CFG=5.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,13.97,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Imaging Quality,true,60.40,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Aesthetic Quality,true,52.50,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Dynamic Degree,true,76.67,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Scene Consistency,true,13.28,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Overall Consistency,true,21.63,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Imaging Quality,true,63.41,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Aesthetic Quality,true,54.75,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Dynamic Degree,true,77.89,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Scene Consistency,true,15.51,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Overall Consistency,true,22.98,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table 3,8,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Imaging Quality,true,63.02,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Aesthetic Quality,true,54.23,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Dynamic Degree,true,76.84,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Scene Consistency,true,15.18,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Overall Consistency,true,22.85,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Imaging Quality,true,62.89,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Aesthetic Quality,true,54.62,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Dynamic Degree,true,77.91,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Scene Consistency,true,15.04,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Overall Consistency,true,22.89,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Imaging Quality,true,61.05,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Aesthetic Quality,true,52.48,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Dynamic Degree,true,76.48,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Scene Consistency,true,13.82,,,
+2505.11497,v5,Table 4,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Overall Consistency,true,21.81,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Imaging Quality,true,60.40,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Aesthetic Quality,true,52.50,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Dynamic Degree,true,76.67,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Scene Consistency,true,13.28,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Overall Consistency,true,21.63,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Imaging Quality,true,62.71,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Aesthetic Quality,true,54.47,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Dynamic Degree,true,74.62,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Scene Consistency,true,14.42,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Overall Consistency,true,22.81,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Imaging Quality,true,62.99,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Aesthetic Quality,true,54.62,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Dynamic Degree,true,76.58,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Scene Consistency,true,14.84,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Overall Consistency,true,23.00,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Imaging Quality,true,63.06,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Aesthetic Quality,true,54.30,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Dynamic Degree,true,76.74,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Scene Consistency,true,15.40,,,
+2505.11497,v5,Table 5,8,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Overall Consistency,true,22.92,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Linear,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Linear,text-to-video,VBench,Imaging Quality,true,60.82,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Linear,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Linear,text-to-video,VBench,Aesthetic Quality,true,52.81,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Linear,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Linear,text-to-video,VBench,Dynamic Degree,true,73.19,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Linear,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Linear,text-to-video,VBench,Scene Consistency,true,13.34,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Linear,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Linear,text-to-video,VBench,Overall Consistency,true,21.87,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Imaging Quality,true,61.15,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Aesthetic Quality,true,54.06,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Dynamic Degree,true,74.24,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Scene Consistency,true,13.86,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Overall Consistency,true,22.52,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ Wanda,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ Wanda,text-to-video,VBench,Imaging Quality,true,61.43,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ Wanda,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ Wanda,text-to-video,VBench,Aesthetic Quality,true,54.08,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ Wanda,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ Wanda,text-to-video,VBench,Dynamic Degree,true,74.36,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ Wanda,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ Wanda,text-to-video,VBench,Scene Consistency,true,13.94,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ Wanda,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ Wanda,text-to-video,VBench,Overall Consistency,true,22.48,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ MaskLLM,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ MaskLLM,text-to-video,VBench,Imaging Quality,true,61.36,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ MaskLLM,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ MaskLLM,text-to-video,VBench,Aesthetic Quality,true,54.12,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ MaskLLM,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ MaskLLM,text-to-video,VBench,Dynamic Degree,true,74.82,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ MaskLLM,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ MaskLLM,text-to-video,VBench,Scene Consistency,true,14.15,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Sparse w/ MaskLLM,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse w/ MaskLLM,text-to-video,VBench,Overall Consistency,true,22.57,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Imaging Quality,true,61.72,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Aesthetic Quality,true,54.01,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Dynamic Degree,true,72.41,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Scene Consistency,true,14.17,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Overall Consistency,true,22.31,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table 6,9,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,LSQ,,,,,H100,training cost,,Training time,false,8.64,GPU days,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,Q-DM,,,,,H100,training cost,,Training time,false,9.30,GPU days,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,EfficientDM,,,,,H100,training cost,,Training time,false,8.97,GPU days,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,QVGen,,,,,H100,training cost,,Training time,false,9.44,GPU days,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,LSQ,,,,,H100,training cost,,Training memory,false,62.78,GB/GPU,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,Q-DM,,,,,H100,training cost,,Training memory,false,67.26,GB/GPU,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,EfficientDM,,,,,H100,training cost,,Training memory,false,44.27,GB/GPU,,
+2505.11497,v5,Table 7,9,CogVideoX-2B,QVGen,,,,,H100,training cost,,Training memory,false,67.93,GB/GPU,,
+2505.11497,v5,Table 7,9,Wan 1.3B,LSQ,,,,,H100,training cost,,Training time,false,9.92,GPU days,,
+2505.11497,v5,Table 7,9,Wan 1.3B,Q-DM,,,,,H100,training cost,,Training time,false,10.92,GPU days,,
+2505.11497,v5,Table 7,9,Wan 1.3B,EfficientDM,,,,,H100,training cost,,Training time,false,10.68,GPU days,,
+2505.11497,v5,Table 7,9,Wan 1.3B,QVGen,,,,,H100,training cost,,Training time,false,11.11,GPU days,,
+2505.11497,v5,Table 7,9,Wan 1.3B,LSQ,,,,,H100,training cost,,Training memory,false,63.04,GB/GPU,,
+2505.11497,v5,Table 7,9,Wan 1.3B,Q-DM,,,,,H100,training cost,,Training memory,false,66.15,GB/GPU,,
+2505.11497,v5,Table 7,9,Wan 1.3B,EfficientDM,,,,,H100,training cost,,Training memory,false,42.74,GB/GPU,,
+2505.11497,v5,Table 7,9,Wan 1.3B,QVGen,,,,,H100,training cost,,Training memory,false,66.67,GB/GPU,,
+2505.11497,v5,Table A,23,CogVideoX-2B,QVGen,,,,,H100 r=32,training cost,,Training time,false,9.44,GPU days,,
+2505.11497,v5,Table A,23,CogVideoX-2B,QVGen,,,,,H100 r=32,training cost,,Additional time vs naive KD QAT,false,+0.14,GPU days,,
+2505.11497,v5,Table A,23,Wan 1.3B,QVGen,,,,,H100 r=32,training cost,,Training time,false,11.11,GPU days,,
+2505.11497,v5,Table A,23,Wan 1.3B,QVGen,,,,,H100 r=32,training cost,,Additional time vs naive KD QAT,false,+0.18,GPU days,,
+2505.11497,v5,Table A,23,CogVideoX1.5-5B,QVGen,,,,,H100 r=32,training cost,,Training time,false,∼51,GPU days,,
+2505.11497,v5,Table A,23,Wan 14B,QVGen,,,,,H100 r=32,training cost,,Training time,false,∼182,GPU days,,
+2505.11497,v5,Table B,23,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,64.30,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,58.21,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,70.28,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,28.05,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.67,,,
+2505.11497,v5,Table B,23,Wan 1.3B,SVDQuant,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,62.05,,,
+2505.11497,v5,Table B,23,Wan 1.3B,SVDQuant,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.37,,,
+2505.11497,v5,Table B,23,Wan 1.3B,SVDQuant,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,71.08,,,
+2505.11497,v5,Table B,23,Wan 1.3B,SVDQuant,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,23.25,,,
+2505.11497,v5,Table B,23,Wan 1.3B,SVDQuant,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.56,,,
+2505.11497,v5,Table B,23,Wan 1.3B,LSQ,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.20,,,
+2505.11497,v5,Table B,23,Wan 1.3B,LSQ,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,57.83,,,
+2505.11497,v5,Table B,23,Wan 1.3B,LSQ,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,76.33,,,
+2505.11497,v5,Table B,23,Wan 1.3B,LSQ,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,24.86,,,
+2505.11497,v5,Table B,23,Wan 1.3B,LSQ,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.07,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Q-DM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,62.89,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Q-DM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,56.24,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Q-DM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,74.64,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Q-DM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,25.38,,,
+2505.11497,v5,Table B,23,Wan 1.3B,Q-DM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,25.12,,,
+2505.11497,v5,Table B,23,Wan 1.3B,EfficientDM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.38,,,
+2505.11497,v5,Table B,23,Wan 1.3B,EfficientDM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,56.42,,,
+2505.11497,v5,Table B,23,Wan 1.3B,EfficientDM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,68.68,,,
+2505.11497,v5,Table B,23,Wan 1.3B,EfficientDM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,21.47,,,
+2505.11497,v5,Table B,23,Wan 1.3B,EfficientDM,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.57,,,
+2505.11497,v5,Table B,23,Wan 1.3B,QVGen,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,64.27,,,
+2505.11497,v5,Table B,23,Wan 1.3B,QVGen,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,57.69,,,
+2505.11497,v5,Table B,23,Wan 1.3B,QVGen,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,78.02,,,
+2505.11497,v5,Table B,23,Wan 1.3B,QVGen,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,26.84,,,
+2505.11497,v5,Table B,23,Wan 1.3B,QVGen,6,6,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,25.53,,,
+2505.11497,v5,Table C,24,SD3-medium,Q-DM,4,4,,,16K LAION-5B images 2K steps 8 H100,training diagnostic,,Average gradient norm,,0.2047,,,
+2505.11497,v5,Table C,24,CogVideoX-2B,Q-DM,4,4,,,video QAT,training diagnostic,,Average gradient norm,,0.3283,,,
+2505.11497,v5,Table C,24,SD3-medium,Q-DM,4,4,,,16K LAION-5B images 2K steps 8 H100,training diagnostic,,Parameter count,,2.0,B,,
+2505.11497,v5,Table C,24,CogVideoX-2B,Q-DM,4,4,,,video QAT,training diagnostic,,Parameter count,,2.0,B,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,8K high-motion,training diagnostic,,Average gradient norm,,0.1972,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K high-motion,text-to-video,VBench,Imaging Quality,true,57.47,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K high-motion,text-to-video,VBench,Dynamic Degree,true,68.21,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,8K low-motion,training diagnostic,,Average gradient norm,,0.1768,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K low-motion,text-to-video,VBench,Imaging Quality,true,60.63,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K low-motion,text-to-video,VBench,Dynamic Degree,true,62.54,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,8K half high-motion + half low-motion,training diagnostic,,Average gradient norm,,0.1821,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K half high-motion + half low-motion,text-to-video,VBench,Imaging Quality,true,60.12,,,
+2505.11497,v5,Table D,25,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | 8K half high-motion + half low-motion,text-to-video,VBench,Dynamic Degree,true,67.08,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=1.0,text-to-video,VBench,Imaging Quality,true,60.40,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=1.0,text-to-video,VBench,Aesthetic Quality,true,52.50,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=1.0,text-to-video,VBench,Dynamic Degree,true,76.67,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=1.0,text-to-video,VBench,Scene Consistency,true,13.28,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=1.0,text-to-video,VBench,Overall Consistency,true,21.63,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.5,text-to-video,VBench,Imaging Quality,true,60.58,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.5,text-to-video,VBench,Aesthetic Quality,true,52.95,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.5,text-to-video,VBench,Dynamic Degree,true,76.50,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.5,text-to-video,VBench,Scene Consistency,true,13.28,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.5,text-to-video,VBench,Overall Consistency,true,21.71,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.1,text-to-video,VBench,Imaging Quality,true,56.68,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.1,text-to-video,VBench,Aesthetic Quality,true,51.06,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.1,text-to-video,VBench,Dynamic Degree,true,71.00,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.1,text-to-video,VBench,Scene Consistency,true,12.78,,,
+2505.11497,v5,Table E,25,Wan 1.3B,Q-DM,4,4,,,CFG=5.0 480p 81 frames 16 fps | gradient clipping=0.1,text-to-video,VBench,Overall Consistency,true,21.42,,,
+2505.11497,v5,Table F,25,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,64.30,,,
+2505.11497,v5,Table F,25,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,58.21,,,
+2505.11497,v5,Table F,25,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,70.28,,,
+2505.11497,v5,Table F,25,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,28.05,,,
+2505.11497,v5,Table F,25,Wan 1.3B,Full Prec.,16,16,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,24.67,,,
+2505.11497,v5,Table F,25,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Imaging Quality,true,57.57,,,
+2505.11497,v5,Table F,25,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Aesthetic Quality,true,46.30,,,
+2505.11497,v5,Table F,25,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Dynamic Degree,true,72.22,,,
+2505.11497,v5,Table F,25,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Scene Consistency,true,12.73,,,
+2505.11497,v5,Table F,25,Wan 1.3B,SVDQuant,4,4,,64,CFG=5.0 480p 81 frames 16 fps | ♣ per-group W/A with 16-bit exceptions (§D),text-to-video,VBench,Overall Consistency,true,21.91,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen w/ SVDQuant,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.64,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen w/ SVDQuant,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,56.23,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen w/ SVDQuant,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,77.42,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen w/ SVDQuant,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,17.65,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen w/ SVDQuant,4,4,,,CFG=5.0 480p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.89,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen♡ w/ SVDQuant,4,4,,,"CFG=5.0 480p 81 frames 16 fps | freeze DM weights, train quantization parameters and Φ",text-to-video,VBench,Imaging Quality,true,61.38,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen♡ w/ SVDQuant,4,4,,,"CFG=5.0 480p 81 frames 16 fps | freeze DM weights, train quantization parameters and Φ",text-to-video,VBench,Aesthetic Quality,true,52.76,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen♡ w/ SVDQuant,4,4,,,"CFG=5.0 480p 81 frames 16 fps | freeze DM weights, train quantization parameters and Φ",text-to-video,VBench,Dynamic Degree,true,75.85,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen♡ w/ SVDQuant,4,4,,,"CFG=5.0 480p 81 frames 16 fps | freeze DM weights, train quantization parameters and Φ",text-to-video,VBench,Scene Consistency,true,14.12,,,
+2505.11497,v5,Table F,25,Wan 1.3B,QVGen♡ w/ SVDQuant,4,4,,,"CFG=5.0 480p 81 frames 16 fps | freeze DM weights, train quantization parameters and Φ",text-to-video,VBench,Overall Consistency,true,22.47,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.06,,,No ♣ designation here.
+2505.11497,v5,Table G,26,CogVideoX-2B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.3829,,,No ♣ designation here.
+2505.11497,v5,Table G,26,CogVideoX-2B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6305,,,No ♣ designation here.
+2505.11497,v5,Table G,26,Wan 1.3B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,10.14,,,No ♣ designation here.
+2505.11497,v5,Table G,26,Wan 1.3B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.3595,,,No ♣ designation here.
+2505.11497,v5,Table G,26,Wan 1.3B,SVDQuant,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6907,,,No ♣ designation here.
+2505.11497,v5,Table G,26,CogVideoX-2B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.75,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.4158,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6187,,,
+2505.11497,v5,Table G,26,Wan 1.3B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.65,,,
+2505.11497,v5,Table G,26,Wan 1.3B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.4743,,,
+2505.11497,v5,Table G,26,Wan 1.3B,LSQ,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6235,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,12.07,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.4270,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6240,,,
+2505.11497,v5,Table G,26,Wan 1.3B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.22,,,
+2505.11497,v5,Table G,26,Wan 1.3B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.4657,,,
+2505.11497,v5,Table G,26,Wan 1.3B,Q-DM,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.5942,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.91,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.4387,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6220,,,
+2505.11497,v5,Table G,26,Wan 1.3B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,11.29,,,
+2505.11497,v5,Table G,26,Wan 1.3B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.3926,,,
+2505.11497,v5,Table G,26,Wan 1.3B,EfficientDM,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.6232,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,16.74,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.6085,,,
+2505.11497,v5,Table G,26,CogVideoX-2B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.4127,,,
+2505.11497,v5,Table G,26,Wan 1.3B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,PSNR,true,15.94,,,
+2505.11497,v5,Table G,26,Wan 1.3B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,SSIM,true,0.5782,,,
+2505.11497,v5,Table G,26,Wan 1.3B,QVGen,4,4,,,vs BF16,video similarity,VBench captions,LPIPS,false,0.4887,,,
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,61.15,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.06,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,74.24,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,13.86,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Full Prec.,16,16,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,22.52,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Q-DM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,61.72,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Q-DM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.01,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Q-DM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,72.41,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Q-DM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,14.17,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,Q-DM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,22.31,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,EfficientDM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,61.72,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,EfficientDM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.01,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,EfficientDM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,72.41,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,EfficientDM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,14.17,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,EfficientDM,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,22.31,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Imaging Quality,true,63.08,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Aesthetic Quality,true,54.67,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Dynamic Degree,true,77.78,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Scene Consistency,true,15.32,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table H,26,CogVideoX1.5-5B,QVGen,4,4,,,CFG=6.0 720p 81 frames 16 fps,text-to-video,VBench,Overall Consistency,true,23.01,,,"Caption says CogVideo-X 5B, §K says CogVideoX-1.5 5B. Rows duplicate Wan ablations in Tables 6/N and conflict with Table 2."
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Cosine,text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Imaging Quality,true,63.15,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Aesthetic Quality,true,54.46,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Motion Smoothness,true,98.02,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Dynamic Degree,true,77.52,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Background Consistency,true,93.98,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Subject Consistency,true,92.59,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Scene Consistency,true,14.99,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Logarithmic,text-to-video,VBench,Overall Consistency,true,22.87,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Imaging Quality,true,63.04,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Aesthetic Quality,true,54.48,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Motion Smoothness,true,97.88,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Dynamic Degree,true,77.81,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Background Consistency,true,93.96,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Subject Consistency,true,92.56,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Exponential,text-to-video,VBench,Overall Consistency,true,22.66,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Imaging Quality,true,63.02,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Aesthetic Quality,true,54.59,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Motion Smoothness,true,98.41,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Dynamic Degree,true,77.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Background Consistency,true,94.12,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Scene Consistency,true,15.18,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Square,text-to-video,VBench,Overall Consistency,true,22.94,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Imaging Quality,true,63.10,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Aesthetic Quality,true,54.63,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Motion Smoothness,true,98.31,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Dynamic Degree,true,77.44,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Background Consistency,true,94.06,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Subject Consistency,true,92.58,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Scene Consistency,true,15.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table I,26,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | u=Linear,text-to-video,VBench,Overall Consistency,true,22.91,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=W − Qb(W),text-to-video,VBench,Imaging Quality,true,60.16,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=W − Qb(W),text-to-video,VBench,Aesthetic Quality,true,54.61,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=W − Qb(W),text-to-video,VBench,Dynamic Degree,true,67.22,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=W − Qb(W),text-to-video,VBench,Scene Consistency,true,31.42,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=W − Qb(W),text-to-video,VBench,Overall Consistency,true,24.61,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Imaging Quality,true,59.97,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Aesthetic Quality,true,54.84,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Dynamic Degree,true,66.71,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Scene Consistency,true,31.14,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Overall Consistency,true,25.02,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=0,text-to-video,VBench,Imaging Quality,true,59.86,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=0,text-to-video,VBench,Aesthetic Quality,true,54.47,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=0,text-to-video,VBench,Dynamic Degree,true,65.59,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=0,text-to-video,VBench,Scene Consistency,true,31.32,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=0,text-to-video,VBench,Overall Consistency,true,24.59,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Random,text-to-video,VBench,Imaging Quality,true,49.42,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Random,text-to-video,VBench,Aesthetic Quality,true,37.68,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Random,text-to-video,VBench,Dynamic Degree,true,26.57,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Random,text-to-video,VBench,Scene Consistency,true,6.24,,,
+2505.11497,v5,Table J,27,CogVideoX-2B,QVGen,4,4,,,CFG=6.0 480p 49 frames 8 fps | Φ init=Random,text-to-video,VBench,Overall Consistency,true,11.68,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=W − Qb(W),text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=W − Qb(W),text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=W − Qb(W),text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=W − Qb(W),text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=W − Qb(W),text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Imaging Quality,true,63.23,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Dynamic Degree,true,77.56,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Scene Consistency,true,15.38,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Layer-wise Train. (200 iterations),text-to-video,VBench,Overall Consistency,true,23.00,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=0,text-to-video,VBench,Imaging Quality,true,62.80,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=0,text-to-video,VBench,Aesthetic Quality,true,54.59,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=0,text-to-video,VBench,Dynamic Degree,true,77.69,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=0,text-to-video,VBench,Scene Consistency,true,15.28,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=0,text-to-video,VBench,Overall Consistency,true,22.98,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Random,text-to-video,VBench,Imaging Quality,true,54.41,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Random,text-to-video,VBench,Aesthetic Quality,true,44.14,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Random,text-to-video,VBench,Dynamic Degree,true,34.44,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Random,text-to-video,VBench,Scene Consistency,true,3.13,,,
+2505.11497,v5,Table J,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | Φ init=Random,text-to-video,VBench,Overall Consistency,true,10.17,,,
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Imaging Quality,true,60.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Aesthetic Quality,true,52.50,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Motion Smoothness,true,97.22,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Dynamic Degree,true,76.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Background Consistency,true,93.37,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Subject Consistency,true,89.26,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Scene Consistency,true,13.28,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,Naive,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=Naive,text-to-video,VBench,Overall Consistency,true,21.63,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Imaging Quality,true,63.41,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Aesthetic Quality,true,54.75,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Motion Smoothness,true,98.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Dynamic Degree,true,77.89,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Background Consistency,true,94.36,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Subject Consistency,true,93.29,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Scene Consistency,true,15.51,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Φ,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Φ,text-to-video,VBench,Overall Consistency,true,22.98,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,+Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=+Rank,text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Imaging Quality,true,63.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Aesthetic Quality,true,54.64,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Motion Smoothness,true,98.34,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Dynamic Degree,true,77.79,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Background Consistency,true,94.15,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Subject Consistency,true,92.61,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Scene Consistency,true,15.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table K,27,Wan 1.3B,−Decay,4,4,,,CFG=5.0 480p 81 frames 16 fps | component=−Decay,text-to-video,VBench,Overall Consistency,true,23.03,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Imaging Quality,true,63.02,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Aesthetic Quality,true,54.23,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Motion Smoothness,true,97.89,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Dynamic Degree,true,76.84,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Background Consistency,true,94.02,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Subject Consistency,true,92.13,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Scene Consistency,true,15.18,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/4,text-to-video,VBench,Overall Consistency,true,22.85,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1/2,text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Imaging Quality,true,62.89,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Aesthetic Quality,true,54.62,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Motion Smoothness,true,98.15,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Dynamic Degree,true,77.91,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Background Consistency,true,93.89,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Subject Consistency,true,91.63,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Scene Consistency,true,15.04,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=3/4,text-to-video,VBench,Overall Consistency,true,22.89,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Imaging Quality,true,61.05,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Aesthetic Quality,true,52.48,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Motion Smoothness,true,97.31,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Dynamic Degree,true,76.48,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Background Consistency,true,93.42,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Subject Consistency,true,90.04,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Scene Consistency,true,13.82,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table L,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | λ=1,text-to-video,VBench,Overall Consistency,true,21.81,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Imaging Quality,true,60.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Aesthetic Quality,true,52.50,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Motion Smoothness,true,97.22,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Dynamic Degree,true,76.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Background Consistency,true,93.37,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Subject Consistency,true,89.26,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Scene Consistency,true,13.28,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=0,text-to-video,VBench,Overall Consistency,true,21.63,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Imaging Quality,true,62.71,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Aesthetic Quality,true,54.47,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Motion Smoothness,true,97.95,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Dynamic Degree,true,74.62,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Background Consistency,true,93.76,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Subject Consistency,true,91.05,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Scene Consistency,true,14.42,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=8,text-to-video,VBench,Overall Consistency,true,22.81,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Imaging Quality,true,62.99,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Aesthetic Quality,true,54.62,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Motion Smoothness,true,98.31,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Dynamic Degree,true,76.58,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Background Consistency,true,93.92,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Subject Consistency,true,91.82,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Scene Consistency,true,14.84,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=16,text-to-video,VBench,Overall Consistency,true,23.00,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=32,text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Imaging Quality,true,63.06,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Aesthetic Quality,true,54.30,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Motion Smoothness,true,98.18,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Dynamic Degree,true,76.74,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Background Consistency,true,94.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Subject Consistency,true,91.49,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Scene Consistency,true,15.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table M,27,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | r=64,text-to-video,VBench,Overall Consistency,true,22.92,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Imaging Quality,true,61.15,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Aesthetic Quality,true,54.06,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Motion Smoothness,true,97.45,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Dynamic Degree,true,74.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Background Consistency,true,93.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Subject Consistency,true,90.63,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Scene Consistency,true,13.86,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Sparse,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Sparse,text-to-video,VBench,Overall Consistency,true,22.52,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Imaging Quality,true,61.72,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Aesthetic Quality,true,54.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Motion Smoothness,true,97.62,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Dynamic Degree,true,72.41,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Background Consistency,true,93.46,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Subject Consistency,true,91.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Scene Consistency,true,14.17,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Res. Q.,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Res. Q.,text-to-video,VBench,Overall Consistency,true,22.31,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table N,27,Wan 1.3B,Rank,4,4,,,CFG=5.0 480p 81 frames 16 fps | decay=Rank,text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Imaging Quality,true,63.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Aesthetic Quality,true,54.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Motion Smoothness,true,98.25,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Dynamic Degree,true,77.78,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Background Consistency,true,94.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Subject Consistency,true,92.57,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Scene Consistency,true,15.32,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=ones then u (small first),text-to-video,VBench,Overall Consistency,true,23.01,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Imaging Quality,true,60.96,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Imaging Quality standard deviation,,±0.41,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Aesthetic Quality,true,53.13,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Aesthetic Quality standard deviation,,±0.67,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Motion Smoothness,true,97.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Motion Smoothness standard deviation,,±0.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Dynamic Degree,true,76.45,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Dynamic Degree standard deviation,,±0.08,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Background Consistency,true,93.40,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Background Consistency standard deviation,,±0.03,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Subject Consistency,true,90.76,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Subject Consistency standard deviation,,±0.30,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Scene Consistency,true,13.77,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Scene Consistency standard deviation,,±0.22,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Overall Consistency,true,21.92,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=Random ×3,text-to-video,VBench,Overall Consistency standard deviation,,±0.51,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Imaging Quality,true,60.56,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Aesthetic Quality,true,52.61,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Motion Smoothness,true,97.28,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Dynamic Degree,true,75.36,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Background Consistency,true,93.35,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Subject Consistency,true,89.47,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Scene Consistency,true,13.46,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table O,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | γ=u then ones (large first),text-to-video,VBench,Overall Consistency,true,22.24,,,Ablation context from §4.3 and §L. Model and precision are not repeated in this caption.
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/4,text-to-video,VBench,Imaging Quality,true,63.08,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/4,text-to-video,VBench,Aesthetic Quality,true,54.67,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/4,text-to-video,VBench,Dynamic Degree,true,77.78,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/4,text-to-video,VBench,Scene Consistency,true,15.32,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/4,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=1,text-to-video,VBench,Imaging Quality,true,63.07,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=1,text-to-video,VBench,Aesthetic Quality,true,55.09,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=1,text-to-video,VBench,Dynamic Degree,true,77.54,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=1,text-to-video,VBench,Scene Consistency,true,15.29,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=1,text-to-video,VBench,Overall Consistency,true,23.03,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/2,text-to-video,VBench,Imaging Quality,true,63.11,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/2,text-to-video,VBench,Aesthetic Quality,true,54.58,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/2,text-to-video,VBench,Dynamic Degree,true,78.15,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/2,text-to-video,VBench,Scene Consistency,true,15.36,,,
+2505.11497,v5,Table P,28,Wan 1.3B,QVGen,4,4,,,CFG=5.0 480p 81 frames 16 fps | epochs per phase=3/2,text-to-video,VBench,Overall Consistency,true,23.01,,,
+2505.11497,v5,Table Q,29,SD3-medium,Full Prec.,,,,,,text-to-image,MJHQ-30K,FID,false,11.92,,,
+2505.11497,v5,Table Q,29,SD3-medium,Full Prec.,,,,,,text-to-image,MJHQ-30K,CLIP Score,true,27.83,,,
+2505.11497,v5,Table Q,29,SD3-medium,Full Prec.,,,,,,text-to-image,GenEval,GenEval,true,0.62,,,
+2505.11497,v5,Table Q,29,SD3-medium,LSQ,4,4,,,,text-to-image,MJHQ-30K,FID,false,14.87,,,
+2505.11497,v5,Table Q,29,SD3-medium,LSQ,4,4,,,,text-to-image,MJHQ-30K,CLIP Score,true,27.72,,,
+2505.11497,v5,Table Q,29,SD3-medium,LSQ,4,4,,,,text-to-image,GenEval,GenEval,true,0.56,,,
+2505.11497,v5,Table Q,29,SD3-medium,EfficientDM,4,4,,,,text-to-image,MJHQ-30K,FID,false,15.23,,,
+2505.11497,v5,Table Q,29,SD3-medium,EfficientDM,4,4,,,,text-to-image,MJHQ-30K,CLIP Score,true,27.11,,,
+2505.11497,v5,Table Q,29,SD3-medium,EfficientDM,4,4,,,,text-to-image,GenEval,GenEval,true,0.61,,,
+2505.11497,v5,Table Q,29,SD3-medium,Q-DM,4,4,,,,text-to-image,MJHQ-30K,FID,false,13.82,,,
+2505.11497,v5,Table Q,29,SD3-medium,Q-DM,4,4,,,,text-to-image,MJHQ-30K,CLIP Score,true,27.68,,,
+2505.11497,v5,Table Q,29,SD3-medium,Q-DM,4,4,,,,text-to-image,GenEval,GenEval,true,0.59,,,
+2505.11497,v5,Table Q,29,SD3-medium,QVGen,4,4,,,,text-to-image,MJHQ-30K,FID,false,12.24,,,
+2505.11497,v5,Table Q,29,SD3-medium,QVGen,4,4,,,,text-to-image,MJHQ-30K,CLIP Score,true,27.85,,,
+2505.11497,v5,Table Q,29,SD3-medium,QVGen,4,4,,,,text-to-image,GenEval,GenEval,true,0.61,,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,Quant,false,0.041,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,INT4GEMM,false,0.186,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,DeQuant,false,0.114,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,Total,false,0.341,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,Quant share,,12.0,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,INT4GEMM share,,54.5,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,DeQuant share,,33.5,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | q1/k1/v1/o1/q2/o2 (M, N, K)=(32760, 1536, 1536)",operator profiling,,INT4GEMM throughput,true,831.08,TOPS,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,Quant,false,0.001,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,INT4GEMM,false,0.007,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,DeQuant,false,0.002,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,Total,false,0.010,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,Quant share,,11.2,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,INT4GEMM share,,72.3,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,DeQuant share,,16.5,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | k2/v2 (M, N, K)=(512, 1536, 1536)",operator profiling,,INT4GEMM throughput,true,345.13,TOPS,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,Quant,false,0.041,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,INT4GEMM,false,1.246,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,DeQuant,false,0.661,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,Total,false,1.948,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,Quant share,,2.10,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,INT4GEMM share,,64.0,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,DeQuant share,,33.9,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | up proj (M, N, K)=(32760, 8960, 1536)",operator profiling,,INT4GEMM throughput,true,721.76,TOPS,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,Quant,false,0.232,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,INT4GEMM,false,1.031,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,DeQuant,false,0.117,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,Total,false,1.380,ms,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,Quant share,,16.8,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,INT4GEMM share,,74.7,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,DeQuant share,,8.48,%,,
+2505.11497,v5,Table R,29,Wan 1.3B,INT4,4,4,,,"A800 | down proj (M, N, K)=(32760, 1536, 8960)",operator profiling,,INT4GEMM throughput,true,872.27,TOPS,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Attention,block profiling,,Time,false,32.08,ms,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Attention,block profiling,,Share,,51.8,%,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Linear Projections,block profiling,,Time,false,15.14,ms,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Linear Projections,block profiling,,Share,,24.5,%,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Other,block profiling,,Time,false,14.64,ms,,
+2505.11497,v5,Table S,30,Wan 1.3B,torch DiT block,,,,,A800 | Other,block profiling,,Share,,23.7,%,,
+2505.11497,v5,Table T,30,Wan 1.3B,torch DiT block,,,,,A800 | q1/k1/v1/o1/q2/o2,block profiling,,Time,false,0.977,ms,,
+2505.11497,v5,Table T,30,Wan 1.3B,torch DiT block,,,,,A800 | k2/v2,block profiling,,Time,false,0.038,ms,,
+2505.11497,v5,Table T,30,Wan 1.3B,torch DiT block,,,,,A800 | up proj,block profiling,,Time,false,5.283,ms,,
+2505.11497,v5,Table T,30,Wan 1.3B,torch DiT block,,,,,A800 | down proj,block profiling,,Time,false,3.913,ms,,
+2505.11497,v5,Table U,30,Wan 1.3B,torch DiT block,,,,,A800 | Self-Attention,block profiling,,Time,false,31.48,ms,,
+2505.11497,v5,Table U,30,Wan 1.3B,torch DiT block,,,,,A800 | Cross-Attention,block profiling,,Time,false,0.597,ms,,

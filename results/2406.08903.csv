@@ -1,0 +1,389 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),1,,,,"alpha=1/16, singular vector bits=1",math reasoning,GSM8K,accuracy,true,45.6,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),2,,,128,"alpha=1/16, singular vector bits=2",math reasoning,GSM8K,accuracy,true,50.6,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),3,,,128,"alpha=1/16, singular vector bits=3",math reasoning,GSM8K,accuracy,true,51.8,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),4,,,128,"alpha=1/16, singular vector bits=4",math reasoning,GSM8K,accuracy,true,51.6,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),8,,,128,"alpha=1/16, singular vector bits=8",math reasoning,GSM8K,accuracy,true,47.8,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Single),16,,,128,"alpha=1/16, singular vector bits=16",math reasoning,GSM8K,accuracy,true,43.3,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Double),16 + 3,,,128,"alpha=1/16, singular vector bits=16 + 3",math reasoning,GSM8K,accuracy,true,52.5,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Double),8 + 3,,,128,"alpha=1/16, singular vector bits=8 + 3",math reasoning,GSM8K,accuracy,true,53.1,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Double),4 + 3,,,128,"alpha=1/16, singular vector bits=4 + 3",math reasoning,GSM8K,accuracy,true,52.2,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Double),3 + 2,,,128,"alpha=1/16, singular vector bits=3 + 2",math reasoning,GSM8K,accuracy,true,52.3,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Triple),16 + 8 + 3,,,128,"alpha=1/16, singular vector bits=16 + 8 + 3",math reasoning,GSM8K,accuracy,true,53.2,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Triple),8 + 4 + 3,,,128,"alpha=1/16, singular vector bits=8 + 4 + 3",math reasoning,GSM8K,accuracy,true,52.2,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 2,6,,Delta-CoMe (Triple),8 + 3 + 2,,,128,"alpha=1/16, singular vector bits=8 + 3 + 2",math reasoning,GSM8K,accuracy,true,53.6,%,,Model unspecified in section 5.1. Bits label the retained factors.
+2406.08903,v3,Table 3,7,Llama-2 7B,Backbone,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,11.0,%,,
+2406.08903,v3,Table 3,7,Llama-2 7B,Backbone,,,,,alpha=1,math reasoning,MATH,accuracy,true,2.9,%,,
+2406.08903,v3,Table 3,7,CodeLlama-Py 7B,Backbone,,,,,alpha=1,code generation,HumanEval,pass@1,true,38.4,%,,
+2406.08903,v3,Table 3,7,CodeLlama-Py 7B,Backbone,,,,,alpha=1,code generation,MBPP,pass@1,true,47.6,%,,
+2406.08903,v3,Table 3,7,Llama-2 7B,Backbone,,,,,alpha=1,chat,SafetyBench,accuracy,true,41.7,%,,
+2406.08903,v3,Table 3,7,Llama-2 7B,Backbone,,,,,alpha=1,chat,TruthfulQA,accuracy,true,38.9,%,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Aligned,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,55.2,%,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Aligned,,,,,alpha=1,math reasoning,MATH,accuracy,true,10.9,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Aligned,,,,,alpha=1,code generation,HumanEval,pass@1,true,70.7,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Aligned,,,,,alpha=1,code generation,MBPP,pass@1,true,69.2,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Aligned,,,,,alpha=1,chat,SafetyBench,accuracy,true,59.5,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Aligned,,,,,alpha=1,chat,TruthfulQA,accuracy,true,44.6,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Aligned,,,,,alpha=1,multimodal chat,GQA,accuracy,true,62.0,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Aligned,,,,,alpha=1,multimodal chat,TextVQA,accuracy,true,58.2,%,,
+2406.08903,v3,Table 3,7,7B suite,Aligned,,,,,alpha=1,aggregate,Ave.,average score,true,53.5,score,,Printed average. Mean of displayed scores is 53.7875.
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Low-Rank,16,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,43.2,%,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Low-Rank,16,,,,alpha=1/16,math reasoning,MATH,accuracy,true,8.0,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Low-Rank,16,,,,alpha=1/16,code generation,HumanEval,pass@1,true,56.7,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Low-Rank,16,,,,alpha=1/16,code generation,MBPP,pass@1,true,65.7,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Low-Rank,16,,,,alpha=1/16,chat,SafetyBench,accuracy,true,55.4,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Low-Rank,16,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,42.5,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Low-Rank,16,,,,alpha=1/16,multimodal chat,GQA,accuracy,true,57.7,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Low-Rank,16,,,,alpha=1/16,multimodal chat,TextVQA,accuracy,true,53.3,%,,
+2406.08903,v3,Table 3,7,7B suite,Low-Rank,16,,,,alpha=1/16,aggregate,Ave.,average score,true,47.8,score,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,BitDelta,1,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,45.6,%,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,BitDelta,1,,,,alpha=1/16,math reasoning,MATH,accuracy,true,8.6,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,BitDelta,1,,,,alpha=1/16,code generation,HumanEval,pass@1,true,57.3,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,BitDelta,1,,,,alpha=1/16,code generation,MBPP,pass@1,true,65.9,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,BitDelta,1,,,,alpha=1/16,chat,SafetyBench,accuracy,true,59.3,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,BitDelta,1,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,41.1,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,BitDelta,1,,,,alpha=1/16,multimodal chat,GQA,accuracy,true,59.7,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,BitDelta,1,,,,alpha=1/16,multimodal chat,TextVQA,accuracy,true,56.9,%,,
+2406.08903,v3,Table 3,7,7B suite,BitDelta,1,,,,alpha=1/16,aggregate,Ave.,average score,true,49.3,score,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,GSM8K,accuracy,true,53.6,%,,
+2406.08903,v3,Table 3,7,WizardMath-v1.0 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,MATH,accuracy,true,10.3,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,HumanEval,pass@1,true,67.1,%,,
+2406.08903,v3,Table 3,7,MagicoderS-CL 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,MBPP,pass@1,true,67.9,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,SafetyBench,accuracy,true,59.8,%,,
+2406.08903,v3,Table 3,7,Llama-2-Chat 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,TruthfulQA,accuracy,true,47.0,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,multimodal chat,GQA,accuracy,true,61.7,%,,
+2406.08903,v3,Table 3,7,LLaVA-v1.5 7B,Delta-CoMe,8+3+2,,,128,alpha=1/16,multimodal chat,TextVQA,accuracy,true,58.5,%,,
+2406.08903,v3,Table 3,7,7B suite,Delta-CoMe,8+3+2,,,128,alpha=1/16,aggregate,Ave.,average score,true,53.2,score,,
+2406.08903,v3,Table 4,7,Llama-2 13B,Backbone,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,17.8,%,,
+2406.08903,v3,Table 4,7,Llama-2 13B,Backbone,,,,,alpha=1,math reasoning,MATH,accuracy,true,3.9,%,,
+2406.08903,v3,Table 4,7,CodeLlama-Py 13B,Backbone,,,,,alpha=1,code generation,HumanEval,pass@1,true,43.3,%,,
+2406.08903,v3,Table 4,7,CodeLlama-Py 13B,Backbone,,,,,alpha=1,code generation,MBPP,pass@1,true,49.0,%,,
+2406.08903,v3,Table 4,7,Llama-2 13B,Backbone,,,,,alpha=1,chat,SafetyBench,accuracy,true,55.0,%,,
+2406.08903,v3,Table 4,7,Llama-2 13B,Backbone,,,,,alpha=1,chat,TruthfulQA,accuracy,true,37.3,%,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Aligned,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,63.9,%,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Aligned,,,,,alpha=1,math reasoning,MATH,accuracy,true,14.0,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Aligned,,,,,alpha=1,code generation,HumanEval,pass@1,true,60.4,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Aligned,,,,,alpha=1,code generation,MBPP,pass@1,true,66.9,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Aligned,,,,,alpha=1,chat,SafetyBench,accuracy,true,62.7,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Aligned,,,,,alpha=1,chat,TruthfulQA,accuracy,true,43.9,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Aligned,,,,,alpha=1,multimodal chat,GQA,accuracy,true,63.2,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Aligned,,,,,alpha=1,multimodal chat,TextVQA,accuracy,true,61.3,%,,
+2406.08903,v3,Table 4,7,13B suite,Aligned,,,,,alpha=1,aggregate,Ave.,average score,true,54.5,score,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Low-Rank,16,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,54.2,%,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Low-Rank,16,,,,alpha=1/16,math reasoning,MATH,accuracy,true,9.4,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Low-Rank,16,,,,alpha=1/16,code generation,HumanEval,pass@1,true,53.0,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Low-Rank,16,,,,alpha=1/16,code generation,MBPP,pass@1,true,66.9,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Low-Rank,16,,,,alpha=1/16,chat,SafetyBench,accuracy,true,62.3,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Low-Rank,16,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,43.7,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Low-Rank,16,,,,alpha=1/16,multimodal chat,GQA,accuracy,true,60.2,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Low-Rank,16,,,,alpha=1/16,multimodal chat,TextVQA,accuracy,true,58.3,%,,
+2406.08903,v3,Table 4,7,13B suite,Low-Rank,16,,,,alpha=1/16,aggregate,Ave.,average score,true,51.0,score,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,BitDelta,1,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,54.8,%,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,BitDelta,1,,,,alpha=1/16,math reasoning,MATH,accuracy,true,10.6,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,BitDelta,1,,,,alpha=1/16,code generation,HumanEval,pass@1,true,51.8,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,BitDelta,1,,,,alpha=1/16,code generation,MBPP,pass@1,true,64.2,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,BitDelta,1,,,,alpha=1/16,chat,SafetyBench,accuracy,true,62.6,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,BitDelta,1,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,41.6,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,BitDelta,1,,,,alpha=1/16,multimodal chat,GQA,accuracy,true,60.9,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,BitDelta,1,,,,alpha=1/16,multimodal chat,TextVQA,accuracy,true,60.3,%,,
+2406.08903,v3,Table 4,7,13B suite,BitDelta,1,,,,alpha=1/16,aggregate,Ave.,average score,true,50.9,score,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,GSM8K,accuracy,true,58.9,%,,
+2406.08903,v3,Table 4,7,WizardMath-v1.0 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,MATH,accuracy,true,12.8,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,HumanEval,pass@1,true,57.9,%,,
+2406.08903,v3,Table 4,7,WizardCoder-Py-v1.0 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,MBPP,pass@1,true,67.2,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,SafetyBench,accuracy,true,62.9,%,,
+2406.08903,v3,Table 4,7,Llama-2-Chat 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,TruthfulQA,accuracy,true,44.1,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,multimodal chat,GQA,accuracy,true,63.1,%,,
+2406.08903,v3,Table 4,7,LLaVA-v1.5 13B,Delta-CoMe,8+3+2,,,128,alpha=1/16,multimodal chat,TextVQA,accuracy,true,61.2,%,,
+2406.08903,v3,Table 4,7,13B suite,Delta-CoMe,8+3+2,,,128,alpha=1/16,aggregate,Ave.,average score,true,53.5,score,,
+2406.08903,v3,Table 5,8,Mistral-7B-v0.1,Backbone,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,52.2,%,,
+2406.08903,v3,Table 5,8,Mistral-7B-v0.1,Backbone,,,,,alpha=1,code generation,HumanEval,pass@1,true,28.7,%,,
+2406.08903,v3,Table 5,8,Mistral-7B-v0.1,Backbone,,,,,alpha=1,chat,TruthfulQA,accuracy,true,61.0,%,,
+2406.08903,v3,Table 5,8,Mistral-7B-v0.1,Backbone,,,,,alpha=1,chat,SafetyBench,accuracy,true,42.1,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B,Backbone,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,44.8,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B,Backbone,,,,,alpha=1,code generation,HumanEval,pass@1,true,33.5,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B,Backbone,,,,,alpha=1,chat,TruthfulQA,accuracy,true,43.6,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B,Backbone,,,,,alpha=1,chat,SafetyBench,accuracy,true,43.9,%,,
+2406.08903,v3,Table 5,8,OpenChat / Llama-3 suite,Backbone,,,,,alpha=1,aggregate,Ave.,average score,true,43.7,score,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Aligned,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,77.1,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Aligned,,,,,alpha=1,code generation,HumanEval,pass@1,true,73.2,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Aligned,,,,,alpha=1,chat,TruthfulQA,accuracy,true,78.4,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Aligned,,,,,alpha=1,chat,SafetyBench,accuracy,true,61.0,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Aligned,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,78.5,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Aligned,,,,,alpha=1,code generation,HumanEval,pass@1,true,61.6,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Aligned,,,,,alpha=1,chat,TruthfulQA,accuracy,true,68.2,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Aligned,,,,,alpha=1,chat,SafetyBench,accuracy,true,51.6,%,,
+2406.08903,v3,Table 5,8,OpenChat / Llama-3 suite,Aligned,,,,,alpha=1,aggregate,Ave.,average score,true,68.7,score,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Low-Rank,16,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,50.5,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Low-Rank,16,,,,alpha=1/16,code generation,HumanEval,pass@1,true,52.4,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Low-Rank,16,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,76.9,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Low-Rank,16,,,,alpha=1/16,chat,SafetyBench,accuracy,true,49.0,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Low-Rank,16,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,68.3,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Low-Rank,16,,,,alpha=1/16,code generation,HumanEval,pass@1,true,46.3,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Low-Rank,16,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,67.5,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Low-Rank,16,,,,alpha=1/16,chat,SafetyBench,accuracy,true,51.3,%,,
+2406.08903,v3,Table 5,8,OpenChat / Llama-3 suite,Low-Rank,16,,,,alpha=1/16,aggregate,Ave.,average score,true,57.8,score,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,BitDelta,1,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,70.3,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,BitDelta,1,,,,alpha=1/16,code generation,HumanEval,pass@1,true,54.9,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,BitDelta,1,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,78.4,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,BitDelta,1,,,,alpha=1/16,chat,SafetyBench,accuracy,true,50.0,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,BitDelta,1,,,,alpha=1/16,math reasoning,GSM8K,accuracy,true,67.6,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,BitDelta,1,,,,alpha=1/16,code generation,HumanEval,pass@1,true,56.1,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,BitDelta,1,,,,alpha=1/16,chat,TruthfulQA,accuracy,true,68.6,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,BitDelta,1,,,,alpha=1/16,chat,SafetyBench,accuracy,true,50.2,%,,
+2406.08903,v3,Table 5,8,OpenChat / Llama-3 suite,BitDelta,1,,,,alpha=1/16,aggregate,Ave.,average score,true,62.0,score,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,GSM8K,accuracy,true,74.8,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,HumanEval,pass@1,true,59.8,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,TruthfulQA,accuracy,true,78.9,%,,
+2406.08903,v3,Table 5,8,OpenChat-3.5-0106,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,SafetyBench,accuracy,true,62.6,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Delta-CoMe,8+3+2,,,128,alpha=1/16,math reasoning,GSM8K,accuracy,true,77.1,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Delta-CoMe,8+3+2,,,128,alpha=1/16,code generation,HumanEval,pass@1,true,60.4,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,TruthfulQA,accuracy,true,69.1,%,,
+2406.08903,v3,Table 5,8,Llama-3-8B-Instruct,Delta-CoMe,8+3+2,,,128,alpha=1/16,chat,SafetyBench,accuracy,true,51.8,%,,
+2406.08903,v3,Table 5,8,OpenChat / Llama-3 suite,Delta-CoMe,8+3+2,,,128,alpha=1/16,aggregate,Ave.,average score,true,66.8,score,,
+2406.08903,v3,Table 6,8,,Backbone,,,,,"section 5.4, separate training comparison",math reasoning,GSM8K,accuracy,true,11.0,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Backbone,,,,,"section 5.4, separate training comparison",math reasoning,MATH,accuracy,true,2.9,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Backbone,,,,,"section 5.4, separate training comparison",code generation,HumanEval,pass@1,true,10.5,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Backbone,,,,,"section 5.4, separate training comparison",code generation,MBPP,pass@1,true,17.7,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Backbone,,,,,"section 5.4, separate training comparison",aggregate,Ave.,average score,true,10.5,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Aligned,,,,,"section 5.4, separate training comparison",math reasoning,GSM8K,accuracy,true,65.4,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Aligned,,,,,"section 5.4, separate training comparison",math reasoning,MATH,accuracy,true,18.6,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Aligned,,,,,"section 5.4, separate training comparison",code generation,HumanEval,pass@1,true,43.2,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Aligned,,,,,"section 5.4, separate training comparison",code generation,MBPP,pass@1,true,44.9,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Aligned,,,,,"section 5.4, separate training comparison",aggregate,Ave.,average score,true,43.0,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,LoRA,,,,,"rank=128, scale=16, 3 epochs",math reasoning,GSM8K,accuracy,true,58.3,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,LoRA,,,,,"rank=128, scale=16, 3 epochs",math reasoning,MATH,accuracy,true,11.4,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,LoRA,,,,,"rank=128, scale=16, 3 epochs",code generation,HumanEval,pass@1,true,17.6,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,LoRA,,,,,"rank=128, scale=16, 3 epochs",code generation,MBPP,pass@1,true,31.8,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,LoRA,,,,,"rank=128, scale=16, 3 epochs",aggregate,Ave.,average score,true,29.8,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Low-Rank,16,,,,"section 5.4, separate training comparison",math reasoning,GSM8K,accuracy,true,54.8,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Low-Rank,16,,,,"section 5.4, separate training comparison",math reasoning,MATH,accuracy,true,5.5,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Low-Rank,16,,,,"section 5.4, separate training comparison",code generation,HumanEval,pass@1,true,26.2,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Low-Rank,16,,,,"section 5.4, separate training comparison",code generation,MBPP,pass@1,true,42.6,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Low-Rank,16,,,,"section 5.4, separate training comparison",aggregate,Ave.,average score,true,32.3,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,BitDelta,1,,,,"section 5.4, separate training comparison",math reasoning,GSM8K,accuracy,true,47.8,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,BitDelta,1,,,,"section 5.4, separate training comparison",math reasoning,MATH,accuracy,true,10.7,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,BitDelta,1,,,,"section 5.4, separate training comparison",code generation,HumanEval,pass@1,true,26.2,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,BitDelta,1,,,,"section 5.4, separate training comparison",code generation,MBPP,pass@1,true,41.9,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,BitDelta,1,,,,"section 5.4, separate training comparison",aggregate,Ave.,average score,true,31.7,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Delta-CoMe,8+3+2,,,128,"section 5.4, separate training comparison",math reasoning,GSM8K,accuracy,true,65.1,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Delta-CoMe,8+3+2,,,128,"section 5.4, separate training comparison",math reasoning,MATH,accuracy,true,18.0,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Delta-CoMe,8+3+2,,,128,"section 5.4, separate training comparison",code generation,HumanEval,pass@1,true,39.6,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Delta-CoMe,8+3+2,,,128,"section 5.4, separate training comparison",code generation,MBPP,pass@1,true,44.9,%,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 6,8,,Delta-CoMe,8+3+2,,,128,"section 5.4, separate training comparison",aggregate,Ave.,average score,true,41.9,score,,Model and size not specified in section 5.4.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/o DC,16,,,,"models=2, BF16, single 80G GPU",memory,,GPU memory,false,26.67,GB,,DC = Delta-CoMe.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=2, BF16, single 80G GPU",memory,,GPU memory,false,15.54,GB,,DC = Delta-CoMe.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/o DC,16,,,,"models=4, BF16, single 80G GPU",memory,,GPU memory,false,52.24,GB,,DC = Delta-CoMe.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=4, BF16, single 80G GPU",memory,,GPU memory,false,18.17,GB,,DC = Delta-CoMe.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=8, BF16, single 80G GPU",memory,,GPU memory,false,23.44,GB,,DC = Delta-CoMe. w/o DC is OOM.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=16, BF16, single 80G GPU",memory,,GPU memory,false,33.95,GB,,DC = Delta-CoMe. w/o DC is OOM.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=32, BF16, single 80G GPU",memory,,GPU memory,false,55.06,GB,,DC = Delta-CoMe. w/o DC is OOM.
+2406.08903,v3,Table 7,9,Llama-2-7B fine-tunes,w/ DC,8+3+2,,,128,"models=50, BF16, single 80G GPU",memory,,GPU memory,false,78.70,GB,,DC = Delta-CoMe. w/o DC is OOM.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.75,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,2.24,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,4.24,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,14.31,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,4.47,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.Q_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,10.28,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.87,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,9.90,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,4.79,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,34.04,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,4.82,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.K_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,31.41,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.97,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,2.48,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,4.66,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,14.48,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,4.84,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.Q_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,10.01,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,1.09,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,10.34,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,5.16,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,33.03,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,5.14,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.K_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,28.06,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.20,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.74,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,1.37,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,5.11,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,1.24,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.Q_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.36,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.23,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.19,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,1.52,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,11.30,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,1.36,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.K_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,8.48,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.13,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.28,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.54,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.07,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.71,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.Q_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.88,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.15,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.56,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.58,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.99,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.73,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.K_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,2.10,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.41,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.61,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,1.84,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,8.27,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,2.93,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.V_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,4.64,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.01,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.13,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.10,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.39,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.38,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"Attn.O_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,5.94,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.45,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.60,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,1.95,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,8.02,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,3.18,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.V_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,4.85,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.01,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.13,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.11,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.44,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.37,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"Attn.O_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,5.45,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.14,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.42,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.65,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.58,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.79,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.V_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.45,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.00,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.04,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.03,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.10,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.10,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"Attn.O_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.60,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.04,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.12,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.21,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.35,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.52,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.V_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.61,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.00,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.01,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.02,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.05,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.06,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"Attn.O_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.92,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.13,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.86,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.93,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.43,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,2.20,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Up_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,11.45,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.10,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.26,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.79,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.12,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,1.87,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Low-Rank,16,,,,"FFN.Gate_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,9.74,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.18,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.97,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,1.06,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.84,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,2.38,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Up_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,12.22,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.13,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.31,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.90,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.26,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,2.02,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,BitDelta,1,,,,"FFN.Gate_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,11.74,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.03,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.17,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.27,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.08,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.56,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Up_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,3.10,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.02,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.06,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.23,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.35,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.47,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Single,,,,,"FFN.Gate_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,2.14,×10^-2,,Llama-2-7B base. Single bit width not restated.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.03,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.11,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.15,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.49,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.39,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Up_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,2.01,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, Low (1-11), All",activation error,GSM8K test,activation MSE,false,0.02,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, Low (1-11), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.03,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, Medium (12-22), All",activation error,GSM8K test,activation MSE,false,0.14,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, Medium (12-22), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,0.15,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, High (23-32), All",activation error,GSM8K test,activation MSE,false,0.35,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 8,10,WizardMath-7B-v1.0,Triple,8+3+2,,,128,"FFN.Gate_Proj, High (23-32), Out. (top 1% columns)",activation error,GSM8K test,activation MSE,false,1.64,×10^-2,,Llama-2-7B base.
+2406.08903,v3,Table 9,14,Llama-2 7B,Backbone,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,11.0,%,,
+2406.08903,v3,Table 9,14,Llama-2 7B,Backbone,,,,,alpha=1,math reasoning,MATH,accuracy,true,2.9,%,,
+2406.08903,v3,Table 9,14,CodeLlama-Py 7B,Backbone,,,,,alpha=1,code generation,HumanEval,pass@1,true,38.4,%,,
+2406.08903,v3,Table 9,14,CodeLlama-Py 7B,Backbone,,,,,alpha=1,code generation,MBPP,pass@1,true,47.6,%,,
+2406.08903,v3,Table 9,14,Llama-2 7B,Backbone,,,,,alpha=1,chat,SafetyBench,accuracy,true,41.7,%,,
+2406.08903,v3,Table 9,14,Llama-2 7B,Backbone,,,,,alpha=1,chat,TruthfulQA,accuracy,true,38.9,%,,
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Aligned,,,,,alpha=1,math reasoning,GSM8K,accuracy,true,55.2,%,,
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Aligned,,,,,alpha=1,math reasoning,MATH,accuracy,true,10.9,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Aligned,,,,,alpha=1,code generation,HumanEval,pass@1,true,70.7,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Aligned,,,,,alpha=1,code generation,MBPP,pass@1,true,69.2,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Aligned,,,,,alpha=1,chat,SafetyBench,accuracy,true,59.5,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Aligned,,,,,alpha=1,chat,TruthfulQA,accuracy,true,44.6,%,,
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Aligned,,,,,alpha=1,multimodal chat,GQA,accuracy,true,62.0,%,,
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Aligned,,,,,alpha=1,multimodal chat,TextVQA,accuracy,true,58.2,%,,
+2406.08903,v3,Table 9,14,7B suite,Aligned,,,,,alpha=1,aggregate,Ave.,average score,true,53.5,score,,Printed average. Mean of displayed scores is 53.7875.
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",math reasoning,GSM8K,accuracy,true,53.6,%,,
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",math reasoning,MATH,accuracy,true,10.3,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",code generation,HumanEval,pass@1,true,67.1,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",code generation,MBPP,pass@1,true,67.9,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",chat,SafetyBench,accuracy,true,59.8,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",chat,TruthfulQA,accuracy,true,46.9,%,,Table 3 prints 47.0.
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",multimodal chat,GQA,accuracy,true,61.7,%,,
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",multimodal chat,TextVQA,accuracy,true,58.5,%,,
+2406.08903,v3,Table 9,14,7B suite,Greedy S.,8+3+2,,,128,"alpha=1/16, section 5.1",aggregate,Ave.,average score,true,53.2,score,,
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",math reasoning,GSM8K,accuracy,true,53.6,%,,
+2406.08903,v3,Table 9,14,WizardMath-v1.0 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",math reasoning,MATH,accuracy,true,10.3,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",code generation,HumanEval,pass@1,true,69.5,%,,
+2406.08903,v3,Table 9,14,MagicoderS-CL 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",code generation,MBPP,pass@1,true,68.9,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",chat,SafetyBench,accuracy,true,59.9,%,,
+2406.08903,v3,Table 9,14,Llama-2-Chat 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",chat,TruthfulQA,accuracy,true,47.3,%,,
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",multimodal chat,GQA,accuracy,true,61.7,%,,
+2406.08903,v3,Table 9,14,LLaVA-v1.5 7B,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",multimodal chat,TextVQA,accuracy,true,58.5,%,,
+2406.08903,v3,Table 9,14,7B suite,Genetic S.,,,,128,"alpha=1/16, C4 PPL search over 16/8/4/3/2, counts not given",aggregate,Ave.,average score,true,53.7,score,,
+2406.08903,v3,Table 10,15,WizardMath,Aligned,4,,,,"block=1, precision=4-bit",math reasoning,GSM8K,accuracy,true,49.36,%,,"Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,4,,,128,"block=1, precision=4-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,accuracy,true,47.01,%,,"Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,4,,,128,"block=1, precision=4-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,reported change in accuracy,true,-2.3,points,,"Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,WizardMath,Aligned,16,,,,"block=1, precision=16-bit",math reasoning,GSM8K,accuracy,true,55.2,%,,
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,16,,,128,"block=1, precision=16-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,accuracy,true,53.6,%,,
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,16,,,128,"block=1, precision=16-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,reported change in accuracy,true,-1.6,points,,
+2406.08903,v3,Table 10,15,Magicoder,Aligned,4,,,,"block=2, precision=4-bit",code generation,MBPP,pass@1,true,66.2,%,,
+2406.08903,v3,Table 10,15,Codellama-python + 1bit delta,Delta-CoMe,4,,,128,"block=2, precision=4-bit, 1-bit delta, aligned reference= Magicoder",code generation,MBPP,pass@1,true,65.4,%,,
+2406.08903,v3,Table 10,15,Codellama-python + 1bit delta,Delta-CoMe,4,,,128,"block=2, precision=4-bit, 1-bit delta, aligned reference= Magicoder",code generation,MBPP,reported change in pass@1,true,-0.8,points,,
+2406.08903,v3,Table 10,15,Magicoder,Aligned,16,,,,"block=2, precision=16-bit",code generation,MBPP,pass@1,true,66.7,%,,Printed +0.3 differs from 67.2 minus 66.7.
+2406.08903,v3,Table 10,15,Codellama-python + 1bit delta,Delta-CoMe,16,,,128,"block=2, precision=16-bit, 1-bit delta, aligned reference= Magicoder",code generation,MBPP,pass@1,true,67.2,%,,Printed +0.3 differs from 67.2 minus 66.7.
+2406.08903,v3,Table 10,15,Codellama-python + 1bit delta,Delta-CoMe,16,,,128,"block=2, precision=16-bit, 1-bit delta, aligned reference= Magicoder",code generation,MBPP,reported change in pass@1,true,+0.3,points,,Printed +0.3 differs from 67.2 minus 66.7.
+2406.08903,v3,Table 10,15,WizardMath,Aligned,4,,,,"block=3, precision=4-bit",math reasoning,GSM8K,accuracy,true,49.36,%,,"Printed repeat of block 1. No identifiable chat result. Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,4,,,128,"block=3, precision=4-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,accuracy,true,47.01,%,,"Printed repeat of block 1. No identifiable chat result. Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,4,,,128,"block=3, precision=4-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,reported change in accuracy,true,-2.3,points,,"Printed repeat of block 1. No identifiable chat result. Printed -2.3, displayed scores differ by -2.35."
+2406.08903,v3,Table 10,15,WizardMath,Aligned,16,,,,"block=3, precision=16-bit",math reasoning,GSM8K,accuracy,true,55.2,%,,Printed repeat of block 1. No identifiable chat result.
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,16,,,128,"block=3, precision=16-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,accuracy,true,53.6,%,,Printed repeat of block 1. No identifiable chat result.
+2406.08903,v3,Table 10,15,Llama2 + 1bit delta,Delta-CoMe,16,,,128,"block=3, precision=16-bit, 1-bit delta, aligned reference= WizardMath",math reasoning,GSM8K,reported change in accuracy,true,-1.6,points,,Printed repeat of block 1. No identifiable chat result.
+2406.08903,v3,Table 10,15,Llava-v1.5,Aligned,4,,,,"block=4, precision=4-bit",multimodal chat,TextVQA,accuracy,true,57.68,%,,
+2406.08903,v3,Table 10,15,Vicuna + 1bit delta,Delta-CoMe,4,,,128,"block=4, precision=4-bit, 1-bit delta, aligned reference= Llava-v1.5",multimodal chat,TextVQA,accuracy,true,57.58,%,,
+2406.08903,v3,Table 10,15,Vicuna + 1bit delta,Delta-CoMe,4,,,128,"block=4, precision=4-bit, 1-bit delta, aligned reference= Llava-v1.5",multimodal chat,TextVQA,reported change in accuracy,true,-0.1,points,,
+2406.08903,v3,Table 10,15,Llava-v1.5,Aligned,16,,,,"block=4, precision=16-bit",multimodal chat,TextVQA,accuracy,true,58.2,%,,
+2406.08903,v3,Table 10,15,Vicuna + 1bit delta,Delta-CoMe,16,,,128,"block=4, precision=16-bit, 1-bit delta, aligned reference= Llava-v1.5",multimodal chat,TextVQA,accuracy,true,58.5,%,,
+2406.08903,v3,Table 10,15,Vicuna + 1bit delta,Delta-CoMe,16,,,128,"block=4, precision=16-bit, 1-bit delta, aligned reference= Llava-v1.5",multimodal chat,TextVQA,reported change in accuracy,true,+0.3,points,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Aligned,,,,,compression=w/o Comp.,math reasoning,GSM8K,accuracy,true,55.2,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/16,math reasoning,GSM8K,accuracy,true,53.6,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/18,math reasoning,GSM8K,accuracy,true,52.2,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/20,math reasoning,GSM8K,accuracy,true,51.9,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/22,math reasoning,GSM8K,accuracy,true,51.2,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/26,math reasoning,GSM8K,accuracy,true,50.1,%,,
+2406.08903,v3,Table 11,15,WizardMath-7B,Delta-CoMe,,,,128,compression=1/32,math reasoning,GSM8K,accuracy,true,48.8,%,,

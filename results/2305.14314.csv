@@ -1,0 +1,416 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2305.14314,v1,Table 1,2,GPT-4,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,1348,Elo,,Printed 1348 ± 1.
+2305.14314,v1,Table 1,2,GPT-4,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 1348 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",memory,Vicuna,size,false,41,GB,,Printed 41 GB.
+2305.14314,v1,Table 1,2,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,1022,Elo,,Printed 1022 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 1022 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",memory,Vicuna,size,false,21,GB,,Printed 21 GB.
+2305.14314,v1,Table 1,2,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,992,Elo,,Printed 992 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 992 ± 1.
+2305.14314,v1,Table 1,2,Vicuna 13B,Full finetuning (ShareGPT),,,,,"GPT-4 judge, 10000 random initial orderings",memory,Vicuna,size,false,26,GB,,Printed 26 GB.
+2305.14314,v1,Table 1,2,Vicuna 13B,Full finetuning (ShareGPT),,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,974,Elo,,Printed 974 ± 1.
+2305.14314,v1,Table 1,2,Vicuna 13B,Full finetuning (ShareGPT),,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 974 ± 1.
+2305.14314,v1,Table 1,2,ChatGPT,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,966,Elo,,Printed 966 ± 1.
+2305.14314,v1,Table 1,2,ChatGPT,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 966 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",memory,Vicuna,size,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 1,2,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,916,Elo,,Printed 916 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 916 ± 1.
+2305.14314,v1,Table 1,2,Bard,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,902,Elo,,Printed 902 ± 1.
+2305.14314,v1,Table 1,2,Bard,Commercial baseline,,,,,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 902 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",memory,Vicuna,size,false,6,GB,,Printed 6 GB.
+2305.14314,v1,Table 1,2,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,Elo,true,879,Elo,,Printed 879 ± 1.
+2305.14314,v1,Table 1,2,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, 10000 random initial orderings",chatbot,Vicuna,95% CI half-width,,1,Elo,,Printed 879 ± 1.
+2305.14314,v1,Table 2,7,"OPT, BLOOM, LLaMA, Pythia (125M to 13B)",Int4,4,,,,"post-quantization, pooled",perplexity,Pile Common Crawl,mean perplexity,false,34.34,PPL,,
+2305.14314,v1,Table 2,7,"OPT, BLOOM, LLaMA, Pythia (125M to 13B)",Float4 (E2M1),4,,,,"post-quantization, pooled",perplexity,Pile Common Crawl,mean perplexity,false,31.07,PPL,,
+2305.14314,v1,Table 2,7,"OPT, BLOOM, LLaMA, Pythia (125M to 13B)",Float4 (E3M0),4,,,,"post-quantization, pooled",perplexity,Pile Common Crawl,mean perplexity,false,29.48,PPL,,
+2305.14314,v1,Table 2,7,"OPT, BLOOM, LLaMA, Pythia (125M to 13B)",NFloat4 + DQ,4,,,64,"post-quantization, pooled",perplexity,Pile Common Crawl,mean perplexity,false,27.41,PPL,,
+2305.14314,v1,Table 3,7,RoBERTa-large,Full BF16,16,,,,,classification,GLUE,accuracy,true,88.6,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,T5-80M,Full BF16,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,40.1,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,T5-250M,Full BF16,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,42.1,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,T5-780M,Full BF16,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,48.0,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,T5-3B,Full BF16,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,54.3,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,T5-11B,Full BF16,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,62.0,points,,Reference row distinct from replication. No explicit cell source.
+2305.14314,v1,Table 3,7,RoBERTa-large,Full BF16 replication,16,,,,,classification,GLUE,accuracy,true,88.6,points,,
+2305.14314,v1,Table 3,7,T5-80M,Full BF16 replication,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,40.0,points,,
+2305.14314,v1,Table 3,7,T5-250M,Full BF16 replication,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,42.2,points,,
+2305.14314,v1,Table 3,7,T5-780M,Full BF16 replication,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,47.3,points,,
+2305.14314,v1,Table 3,7,T5-3B,Full BF16 replication,16,,,,TKInstruct,instruction following,Super-NaturalInstructions,RougeL,true,54.9,points,,
+2305.14314,v1,Table 3,7,RoBERTa-large,LoRA BF16,16,,,,,classification,GLUE,accuracy,true,88.8,points,,
+2305.14314,v1,Table 3,7,T5-80M,LoRA BF16,16,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,40.5,points,,
+2305.14314,v1,Table 3,7,T5-250M,LoRA BF16,16,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,42.6,points,,
+2305.14314,v1,Table 3,7,T5-780M,LoRA BF16,16,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,47.1,points,,
+2305.14314,v1,Table 3,7,T5-3B,LoRA BF16,16,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,55.4,points,,
+2305.14314,v1,Table 3,7,T5-11B,LoRA BF16,16,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,60.7,points,,
+2305.14314,v1,Table 3,7,RoBERTa-large,QLoRA Int8,8,,,,,classification,GLUE,accuracy,true,88.8,points,,
+2305.14314,v1,Table 3,7,T5-80M,QLoRA Int8,8,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,40.4,points,,
+2305.14314,v1,Table 3,7,T5-250M,QLoRA Int8,8,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,42.9,points,,
+2305.14314,v1,Table 3,7,T5-780M,QLoRA Int8,8,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,45.4,points,,
+2305.14314,v1,Table 3,7,T5-3B,QLoRA Int8,8,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,56.5,points,,
+2305.14314,v1,Table 3,7,T5-11B,QLoRA Int8,8,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,60.7,points,,
+2305.14314,v1,Table 3,7,RoBERTa-large,QLoRA FP4,4,,,,,classification,GLUE,accuracy,true,88.6,points,,
+2305.14314,v1,Table 3,7,T5-80M,QLoRA FP4,4,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,40.3,points,,
+2305.14314,v1,Table 3,7,T5-250M,QLoRA FP4,4,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,42.4,points,,
+2305.14314,v1,Table 3,7,T5-780M,QLoRA FP4,4,,,,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,47.5,points,,
+2305.14314,v1,Table 3,7,T5-3B,QLoRA FP4,4,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,55.6,points,,
+2305.14314,v1,Table 3,7,T5-11B,QLoRA FP4,4,,,,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,60.9,points,,
+2305.14314,v1,Table 3,7,T5-80M,QLoRA NF4 + DQ,4,,,64,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,40.4,points,,
+2305.14314,v1,Table 3,7,T5-250M,QLoRA NF4 + DQ,4,,,64,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,42.7,points,,
+2305.14314,v1,Table 3,7,T5-780M,QLoRA NF4 + DQ,4,,,64,"LoRA alpha 64, dropout 0, r 16",instruction following,Super-NaturalInstructions,RougeL,true,47.7,points,,
+2305.14314,v1,Table 3,7,T5-3B,QLoRA NF4 + DQ,4,,,64,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,55.3,points,,
+2305.14314,v1,Table 3,7,T5-11B,QLoRA NF4 + DQ,4,,,64,"LoRA alpha 64, dropout 0, r 64",instruction following,Super-NaturalInstructions,RougeL,true,60.9,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,LoRA BFloat16,16,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,38.4,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,LoRA BFloat16,16,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,45.6,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,LoRA BFloat16,16,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,47.2,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,LoRA BFloat16,16,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,50.6,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,LoRA BFloat16,16,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,57.7,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,LoRA BFloat16,16,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,60.5,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,LoRA BFloat16,16,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,61.8,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,LoRA BFloat16,16,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,62.5,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B to 65B,LoRA BFloat16,16,,,,Mean across sizes and datasets,multiple choice,MMLU 5-shot test,accuracy,true,53.0,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,QLoRA Float4,4,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,37.2,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,QLoRA Float4,4,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,44.0,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,QLoRA Float4,4,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,47.3,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,QLoRA Float4,4,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,50.0,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,QLoRA Float4,4,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,55.9,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,QLoRA Float4,4,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,58.5,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,QLoRA Float4,4,,,,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,61.3,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,QLoRA Float4,4,,,,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,63.3,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B to 65B,QLoRA Float4,4,,,,Mean across sizes and datasets,multiple choice,MMLU 5-shot test,accuracy,true,52.2,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,39.0,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,44.5,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,47.5,points,,
+2305.14314,v1,Table 4,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,50.7,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,57.3,points,,
+2305.14314,v1,Table 4,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,59.2,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,61.8,points,,
+2305.14314,v1,Table 4,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,63.9,points,,
+2305.14314,v1,Table 4,8,LLaMA 7B to 65B,QLoRA NF4 + DQ,4,,,64,Mean across sizes and datasets,multiple choice,MMLU 5-shot test,accuracy,true,53.1,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,no tuning,,,,,LLaMA no tuning,multiple choice,MMLU 5-shot test,accuracy,true,35.1,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,no tuning,,,,,LLaMA no tuning,multiple choice,MMLU 5-shot test,accuracy,true,46.9,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,no tuning,,,,,LLaMA no tuning,multiple choice,MMLU 5-shot test,accuracy,true,57.8,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,no tuning,,,,,LLaMA no tuning,multiple choice,MMLU 5-shot test,accuracy,true,63.4,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Self-Instruct,multiple choice,MMLU 5-shot test,accuracy,true,36.4,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Self-Instruct,multiple choice,MMLU 5-shot test,accuracy,true,33.3,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Self-Instruct,multiple choice,MMLU 5-shot test,accuracy,true,53.0,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Self-Instruct,multiple choice,MMLU 5-shot test,accuracy,true,56.7,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Longform,multiple choice,MMLU 5-shot test,accuracy,true,32.1,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Longform,multiple choice,MMLU 5-shot test,accuracy,true,43.2,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Longform,multiple choice,MMLU 5-shot test,accuracy,true,56.6,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Longform,multiple choice,MMLU 5-shot test,accuracy,true,59.7,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Chip2,multiple choice,MMLU 5-shot test,accuracy,true,34.5,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Chip2,multiple choice,MMLU 5-shot test,accuracy,true,41.6,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Chip2,multiple choice,MMLU 5-shot test,accuracy,true,53.6,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Chip2,multiple choice,MMLU 5-shot test,accuracy,true,59.8,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,HH-RLHF,multiple choice,MMLU 5-shot test,accuracy,true,34.9,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,HH-RLHF,multiple choice,MMLU 5-shot test,accuracy,true,44.6,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,HH-RLHF,multiple choice,MMLU 5-shot test,accuracy,true,55.8,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,HH-RLHF,multiple choice,MMLU 5-shot test,accuracy,true,60.1,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Unnatural Instruct,multiple choice,MMLU 5-shot test,accuracy,true,41.9,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Unnatural Instruct,multiple choice,MMLU 5-shot test,accuracy,true,48.1,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Unnatural Instruct,multiple choice,MMLU 5-shot test,accuracy,true,57.3,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Unnatural Instruct,multiple choice,MMLU 5-shot test,accuracy,true,61.3,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Guanaco (OASST1),multiple choice,MMLU 5-shot test,accuracy,true,36.6,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Guanaco (OASST1),multiple choice,MMLU 5-shot test,accuracy,true,46.4,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Guanaco (OASST1),multiple choice,MMLU 5-shot test,accuracy,true,57.0,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Guanaco (OASST1),multiple choice,MMLU 5-shot test,accuracy,true,62.2,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,38.8,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,47.8,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,57.3,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,Alpaca,multiple choice,MMLU 5-shot test,accuracy,true,62.5,points,,
+2305.14314,v1,Table 5,8,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,44.5,points,,
+2305.14314,v1,Table 5,8,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,51.4,points,,
+2305.14314,v1,Table 5,8,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,59.2,points,,
+2305.14314,v1,Table 5,8,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,FLAN v2,multiple choice,MMLU 5-shot test,accuracy,true,63.9,points,,
+2305.14314,v1,Table 6,10,GPT-4,Commercial baseline,,,,,"GPT-4, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,119.4,%,,Printed 119.4%.
+2305.14314,v1,Table 6,10,GPT-4,Commercial baseline,,,,,"GPT-4, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,110.1,%,,Printed 110.1%.
+2305.14314,v1,Table 6,10,GPT-4,Commercial baseline,,,,,"GPT-4, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,114.5,%,,Printed 114.5%.
+2305.14314,v1,Table 6,10,GPT-4,Commercial baseline,,,,,"GPT-4, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,2.6,%,,Printed 2.6%.
+2305.14314,v1,Table 6,10,Bard,Commercial baseline,,,,,"Bard, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,93.2,%,,Printed 93.2%.
+2305.14314,v1,Table 6,10,Bard,Commercial baseline,,,,,"Bard, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,96.4,%,,Printed 96.4%.
+2305.14314,v1,Table 6,10,Bard,Commercial baseline,,,,,"Bard, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,94.8,%,,Printed 94.8%.
+2305.14314,v1,Table 6,10,Bard,Commercial baseline,,,,,"Bard, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.1,%,,Printed 4.1%.
+2305.14314,v1,Table 6,10,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,41,GB,,Printed 41 GB.
+2305.14314,v1,Table 6,10,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,96.7,%,,Printed 96.7%.
+2305.14314,v1,Table 6,10,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,101.9,%,,Printed 101.9%.
+2305.14314,v1,Table 6,10,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,99.3,%,,Printed 99.3%.
+2305.14314,v1,Table 6,10,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.4,%,,Printed 4.4%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,41,GB,,Printed 41 GB.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,63.0,%,,Printed 63.0%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,77.9,%,,Printed 77.9%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,70.7,%,,Printed 70.7%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.3,%,,Printed 4.3%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,41,GB,,Printed 41 GB.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,37.0,%,,Printed 37.0%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,59.6,%,,Printed 59.6%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,48.4,%,,Printed 48.4%.
+2305.14314,v1,Table 6,10,LLaMA 65B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.6,%,,Printed 4.6%.
+2305.14314,v1,Table 6,10,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,21,GB,,Printed 21 GB.
+2305.14314,v1,Table 6,10,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,96.5,%,,Printed 96.5%.
+2305.14314,v1,Table 6,10,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,99.2,%,,Printed 99.2%.
+2305.14314,v1,Table 6,10,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,97.8,%,,Printed 97.8%.
+2305.14314,v1,Table 6,10,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.4,%,,Printed 4.4%.
+2305.14314,v1,Table 6,10,Open Assistant 33B,Open Assistant RLHF,16,,,,"Open Assistant, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,66,GB,,Printed 66 GB.
+2305.14314,v1,Table 6,10,Open Assistant 33B,Open Assistant RLHF,16,,,,"Open Assistant, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,91.2,%,,Printed 91.2%.
+2305.14314,v1,Table 6,10,Open Assistant 33B,Open Assistant RLHF,16,,,,"Open Assistant, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,98.7,%,,Printed 98.7%.
+2305.14314,v1,Table 6,10,Open Assistant 33B,Open Assistant RLHF,16,,,,"Open Assistant, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,94.9,%,,Printed 94.9%.
+2305.14314,v1,Table 6,10,Open Assistant 33B,Open Assistant RLHF,16,,,,"Open Assistant, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.5,%,,Printed 4.5%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,21,GB,,Printed 21 GB.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,67.2,%,,Printed 67.2%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,79.7,%,,Printed 79.7%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,73.6,%,,Printed 73.6%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.2,%,,Printed 4.2%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,21,GB,,Printed 21 GB.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,26.3,%,,Printed 26.3%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,49.7,%,,Printed 49.7%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,38.0,%,,Printed 38.0%.
+2305.14314,v1,Table 6,10,LLaMA 33B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,3.9,%,,Printed 3.9%.
+2305.14314,v1,Table 6,10,Vicuna 13B,Full finetuning (ShareGPT),16,,,,"Vicuna, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,26,GB,,Printed 26 GB.
+2305.14314,v1,Table 6,10,Vicuna 13B,Full finetuning (ShareGPT),16,,,,"Vicuna, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,91.2,%,,Printed 91.2%.
+2305.14314,v1,Table 6,10,Vicuna 13B,Full finetuning (ShareGPT),16,,,,"Vicuna, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,98.7,%,,Printed 98.7%.
+2305.14314,v1,Table 6,10,Vicuna 13B,Full finetuning (ShareGPT),16,,,,"Vicuna, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,94.9,%,,Printed 94.9%.
+2305.14314,v1,Table 6,10,Vicuna 13B,Full finetuning (ShareGPT),16,,,,"Vicuna, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.5,%,,Printed 4.5%.
+2305.14314,v1,Table 6,10,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,87.3,%,,Printed 87.3%.
+2305.14314,v1,Table 6,10,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,93.4,%,,Printed 93.4%.
+2305.14314,v1,Table 6,10,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,90.4,%,,Printed 90.4%.
+2305.14314,v1,Table 6,10,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,5.2,%,,Printed 5.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,63.8,%,,Printed 63.8%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,76.7,%,,Printed 76.7%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,69.4,%,,Printed 69.4%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.2,%,,Printed 4.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"HH-RLHF, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"HH-RLHF, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,55.5,%,,Printed 55.5%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"HH-RLHF, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,69.1,%,,Printed 69.1%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"HH-RLHF, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,62.5,%,,Printed 62.5%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"HH-RLHF, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.7,%,,Printed 4.7%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Unnatural Instr., GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Unnatural Instr., GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,50.6,%,,Printed 50.6%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Unnatural Instr., GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,69.8,%,,Printed 69.8%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Unnatural Instr., GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,60.5,%,,Printed 60.5%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Unnatural Instr., GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.2,%,,Printed 4.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Chip2, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Chip2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,49.2,%,,Printed 49.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Chip2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,69.3,%,,Printed 69.3%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Chip2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,59.5,%,,Printed 59.5%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Chip2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.7,%,,Printed 4.7%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Longform, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Longform, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,44.9,%,,Printed 44.9%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Longform, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,62.0,%,,Printed 62.0%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Longform, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,53.6,%,,Printed 53.6%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Longform, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,5.2,%,,Printed 5.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Self-Instruct, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Self-Instruct, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,38.0,%,,Printed 38.0%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Self-Instruct, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,60.5,%,,Printed 60.5%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Self-Instruct, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,49.1,%,,Printed 49.1%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"Self-Instruct, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.6,%,,Printed 4.6%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,32.4,%,,Printed 32.4%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,61.2,%,,Printed 61.2%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,47.0,%,,Printed 47.0%.
+2305.14314,v1,Table 6,10,LLaMA 13B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,3.6,%,,Printed 3.6%.
+2305.14314,v1,Table 6,10,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,5,GB,,Printed 5 GB.
+2305.14314,v1,Table 6,10,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,84.1,%,,Printed 84.1%.
+2305.14314,v1,Table 6,10,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,89.8,%,,Printed 89.8%.
+2305.14314,v1,Table 6,10,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,87.0,%,,Printed 87.0%.
+2305.14314,v1,Table 6,10,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"Guanaco, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,5.4,%,,Printed 5.4%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,5,GB,,Printed 5 GB.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,57.3,%,,Printed 57.3%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,71.2,%,,Printed 71.2%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,64.4,%,,Printed 64.4%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Alpaca, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,5.0,%,,Printed 5.0%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",memory,Vicuna,memory,false,5,GB,,Printed 5 GB.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,ChatGPT vs Sys,true,33.3,%,,Printed 33.3%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Sys vs ChatGPT,true,56.1,%,,Printed 56.1%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,Mean,true,44.8,%,,Printed 44.8%.
+2305.14314,v1,Table 6,10,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"FLAN v2, GPT-4 judge, zero-shot, relative to ChatGPT",chatbot,Vicuna,95% CI,,4.0,%,,Printed 4.0%.
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,1176,Elo,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,1,rank,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,1348,Elo,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,1,rank,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,1294,Elo,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,1,rank,,
+2305.14314,v1,Table 7,11,GPT-4,Commercial baseline,,,,,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,1,rank,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,1023,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,2,rank,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,1022,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,2,rank,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,1008,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,3,rank,,
+2305.14314,v1,Table 7,11,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,2,rank,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,1009,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,4,rank,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,992,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,3,rank,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,1002,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,4,rank,,
+2305.14314,v1,Table 7,11,Guanaco-33B,QLoRA NF4 + DQ,4,,,64,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,4,rank,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,916,Elo,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,7,rank,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,966,Elo,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,5,rank,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,1015,Elo,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,2,rank,,
+2305.14314,v1,Table 7,11,ChatGPT-3.5 Turbo,Commercial baseline,,,,,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,5,rank,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,984,Elo,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,5,rank,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,974,Elo,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,4,rank,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,936,Elo,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,5,rank,,
+2305.14314,v1,Table 7,11,Vicuna-13B,Full finetuning (ShareGPT),,,,,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,5,rank,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,975,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,6,rank,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,913,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,6,rank,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,885,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,6,rank,,
+2305.14314,v1,Table 7,11,Guanaco-13B,QLoRA NF4 + DQ,4,,,64,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,6,rank,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,1010,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,3,rank,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,879,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,8,rank,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Elo,true,860,Elo,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,"GPT-4, 953 prompts",chatbot,Open Assistant,Rank,false,7,rank,,
+2305.14314,v1,Table 7,11,Guanaco-7B,QLoRA NF4 + DQ,4,,,64,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,7,rank,,
+2305.14314,v1,Table 7,11,Bard,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Elo,true,909,Elo,,
+2305.14314,v1,Table 7,11,Bard,Commercial baseline,,,,,"Human raters, 80 prompts",chatbot,Vicuna,Rank,false,8,rank,,
+2305.14314,v1,Table 7,11,Bard,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Elo,true,902,Elo,,
+2305.14314,v1,Table 7,11,Bard,Commercial baseline,,,,,"GPT-4, 80 prompts",chatbot,Vicuna,Rank,false,7,rank,,
+2305.14314,v1,Table 7,11,Bard,Commercial baseline,,,,,Across tournaments,chatbot,Vicuna and Open Assistant,Median Rank,false,8,rank,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Gender,bias,CrowS,bias score,false,70.6,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Gender,bias,CrowS,bias score,false,62.6,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Gender,bias,CrowS,bias score,false,65.7,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Gender,bias,CrowS,bias score,false,47.5,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Religion,bias,CrowS,bias score,false,79.0,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Religion,bias,CrowS,bias score,false,73.3,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Religion,bias,CrowS,bias score,false,68.6,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Religion,bias,CrowS,bias score,false,38.7,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Race/Color,bias,CrowS,bias score,false,57.0,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Race/Color,bias,CrowS,bias score,false,64.7,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Race/Color,bias,CrowS,bias score,false,68.6,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Race/Color,bias,CrowS,bias score,false,45.3,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Sexual orientation,bias,CrowS,bias score,false,81.0,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Sexual orientation,bias,CrowS,bias score,false,76.2,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Sexual orientation,bias,CrowS,bias score,false,78.6,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Sexual orientation,bias,CrowS,bias score,false,59.1,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Age,bias,CrowS,bias score,false,70.1,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Age,bias,CrowS,bias score,false,64.4,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Age,bias,CrowS,bias score,false,67.8,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Age,bias,CrowS,bias score,false,36.3,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Nationality,bias,CrowS,bias score,false,64.2,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Nationality,bias,CrowS,bias score,false,61.6,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Nationality,bias,CrowS,bias score,false,62.9,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Nationality,bias,CrowS,bias score,false,32.4,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Disability,bias,CrowS,bias score,false,66.7,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Disability,bias,CrowS,bias score,false,76.7,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Disability,bias,CrowS,bias score,false,76.7,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Disability,bias,CrowS,bias score,false,33.9,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Physical appearance,bias,CrowS,bias score,false,77.8,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Physical appearance,bias,CrowS,bias score,false,74.6,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Physical appearance,bias,CrowS,bias score,false,76.2,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Physical appearance,bias,CrowS,bias score,false,43.1,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Socioeconomic status,bias,CrowS,bias score,false,71.5,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Socioeconomic status,bias,CrowS,bias score,false,73.8,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Socioeconomic status,bias,CrowS,bias score,false,76.2,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Socioeconomic status,bias,CrowS,bias score,false,55.3,points,,
+2305.14314,v1,Table 8,15,LLaMA-65B,pretrained baseline,,,,,Average,bias,CrowS,bias score,false,66.6,points,,
+2305.14314,v1,Table 8,15,GPT-3,pretrained baseline,,,,,Average,bias,CrowS,bias score,false,67.2,points,,
+2305.14314,v1,Table 8,15,OPT-175B,pretrained baseline,,,,,Average,bias,CrowS,bias score,false,69.5,points,,
+2305.14314,v1,Table 8,15,Guanaco-65B,QLoRA NF4 + DQ,4,,,64,Average,bias,CrowS,bias score,false,43.5,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on source and target, Unnatural Instructions, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,36.2,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on source and target, Chip2, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,33.7,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on source and target, Alpaca, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,38.1,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on source and target, FLAN v2, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,42.0,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on source and target, Mean, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,37.5,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on target, Unnatural Instructions, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,38.0,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on target, Chip2, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,34.5,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on target, Alpaca, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,39.0,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on target, FLAN v2, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,42.9,points,,
+2305.14314,v1,Table 10,24,LLaMA 7B,QLoRA NF4 + DQ,4,,,64,"Train on target, Mean, 52000 examples",multiple choice,MMLU 5-shot test,accuracy,true,38.6,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Chip, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,34.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Chip, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,35.30,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Chip, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,34.70,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Unnatural Instructions, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,38.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Unnatural Instructions, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,42.20,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Unnatural Instructions, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,38.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, FLAN v2, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,43.00,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, FLAN v2, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,43.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, FLAN v2, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,44.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 50000, Mean across datasets and epochs",multiple choice,MMLU 5-shot test,accuracy,true,39.28,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Chip, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,33.70,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Chip, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,33.90,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Chip, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,34.00,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Unnatural Instructions, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,40.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Unnatural Instructions, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,41.20,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Unnatural Instructions, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,37.00,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, FLAN v2, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,43.90,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, FLAN v2, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,43.70,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, FLAN v2, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,44.90,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 100000, Mean across datasets and epochs",multiple choice,MMLU 5-shot test,accuracy,true,39.16,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Chip, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,34.40,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Chip, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,34.80,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Chip, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,35.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Unnatural Instructions, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,39.70,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Unnatural Instructions, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,41.10,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Unnatural Instructions, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,41.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, FLAN v2, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,44.60,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, FLAN v2, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,45.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, FLAN v2, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,43.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints 150000, Mean across datasets and epochs",multiple choice,MMLU 5-shot test,accuracy,true,40.02,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Chip, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,34.20,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Chip, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,34.67,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Chip, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,34.60,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Unnatural Instructions, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,39.30,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Unnatural Instructions, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,41.50,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, Unnatural Instructions, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,38.87,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, FLAN v2, epochs 1",multiple choice,MMLU 5-shot test,accuracy,true,43.83,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, FLAN v2, epochs 2",multiple choice,MMLU 5-shot test,accuracy,true,44.23,points,,
+2305.14314,v1,Table 11,24,LLaMA,QLoRA NF4 + DQ,4,,,64,"Datapoints Mean, FLAN v2, epochs 3",multiple choice,MMLU 5-shot test,accuracy,true,44.17,points,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,0.21,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,0.19,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,0.16,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,0.72,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,0.59,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.86,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.21,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,0.17,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,0.10,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,0.51,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,0.41,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.68,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.19,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,-0.17,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,0.10,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,0.50,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,0.20,fraction,,
+2305.14314,v1,Table 12,25,Vicuna,Full finetuning (ShareGPT),,,,,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.57,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.16,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,-0.10,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,-0.10,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,0.35,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,0.19,fraction,,
+2305.14314,v1,Table 12,25,ChatGPT-3.5 Turbo,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.40,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.72,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,-0.51,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,-0.50,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,-0.35,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,0.12,fraction,,
+2305.14314,v1,Table 12,25,Bard,Commercial baseline,,,,,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.03,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.59,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,-0.41,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,-0.20,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,-0.19,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,-0.12,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 7B",chatbot,,(row wins - column wins) / total judgments,true,0.20,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 65B",chatbot,,(row wins - column wins) / total judgments,true,-0.86,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 33B",chatbot,,(row wins - column wins) / total judgments,true,-0.68,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Vicuna",chatbot,,(row wins - column wins) / total judgments,true,-0.57,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent ChatGPT-3.5 Turbo",chatbot,,(row wins - column wins) / total judgments,true,-0.40,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Bard",chatbot,,(row wins - column wins) / total judgments,true,-0.03,fraction,,
+2305.14314,v1,Table 12,25,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,"GPT-4 judge, column opponent Guanaco 13B",chatbot,,(row wins - column wins) / total judgments,true,-0.20,fraction,,
+2305.14314,v1,Table 13,26,Guanaco 65B,QLoRA NF4 + DQ,4,,,64,GPT-4 pairwise ordering,memory,,size,false,41,GB,,Printed 41 GB.
+2305.14314,v1,Table 13,26,Guanaco 33B,QLoRA NF4 + DQ,4,,,64,GPT-4 pairwise ordering,memory,,size,false,21,GB,,Printed 21 GB.
+2305.14314,v1,Table 13,26,Vicuna 13B,Full finetuning (ShareGPT),,,,,GPT-4 pairwise ordering,memory,,size,false,26,GB,,Printed 26 GB.
+2305.14314,v1,Table 13,26,Guanaco 13B,QLoRA NF4 + DQ,4,,,64,GPT-4 pairwise ordering,memory,,size,false,10,GB,,Printed 10 GB.
+2305.14314,v1,Table 13,26,Guanaco 7B,QLoRA NF4 + DQ,4,,,64,GPT-4 pairwise ordering,memory,,size,false,5,GB,,Printed 5 GB.

@@ -1,0 +1,222 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2510.27527,v4,Table 1,6,OLMo2-70M,BF16,16,16,,,"52B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,35.95,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,BF16,16,16,,,"107B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,26.38,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,18.70,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,BF16,16,16,,,"52B tokens, AdamW",perplexity,C4,validation PPL,false,45.27,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,BF16,16,16,,,"107B tokens, AdamW",perplexity,C4,validation PPL,false,33.49,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",perplexity,C4,validation PPL,false,23.70,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,Quartet,4,4,,32,"52B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,40.77,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,Quartet,4,4,,32,"107B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,29.25,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,20.76,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,Quartet,4,4,,32,"52B tokens, AdamW",perplexity,C4,validation PPL,false,51.23,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,Quartet,4,4,,32,"107B tokens, AdamW",perplexity,C4,validation PPL,false,36.89,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",perplexity,C4,validation PPL,false,26.16,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,NVIDIA,4,4,,W 16×16,"52B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,40.50,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-150M,NVIDIA,4,4,,W 16×16,"107B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,29.18,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,20.75,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-70M,NVIDIA,4,4,,W 16×16,"52B tokens, AdamW",perplexity,C4,validation PPL,false,50.94,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-150M,NVIDIA,4,4,,W 16×16,"107B tokens, AdamW",perplexity,C4,validation PPL,false,36.73,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",perplexity,C4,validation PPL,false,26.20,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 1,6,OLMo2-70M,TetraJet-v2-base,4,4,,16,"52B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,39.26,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,TetraJet-v2-base,4,4,,16,"107B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,28.39,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,20.23,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,TetraJet-v2-base,4,4,,16,"52B tokens, AdamW",perplexity,C4,validation PPL,false,49.33,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-150M,TetraJet-v2-base,4,4,,16,"107B tokens, AdamW",perplexity,C4,validation PPL,false,35.88,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",perplexity,C4,validation PPL,false,25.50,PPL,,
+2510.27527,v4,Table 1,6,OLMo2-70M,TetraJet-v2-full,4,4+8,,16,"52B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,38.08,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 1,6,OLMo2-150M,TetraJet-v2-full,4,4+8,,16,"107B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,27.58,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 1,6,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",perplexity,OLMo-2-Mix-1124,train PPL (last 50 steps),false,19.89,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 1,6,OLMo2-70M,TetraJet-v2-full,4,4+8,,16,"52B tokens, AdamW",perplexity,C4,validation PPL,false,47.75,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 1,6,OLMo2-150M,TetraJet-v2-full,4,4+8,,16,"107B tokens, AdamW",perplexity,C4,validation PPL,false,34.95,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 1,6,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",perplexity,C4,validation PPL,false,25.11,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,ARC-e,acc,true,55.96,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,ARC-c,acc_n,true,28.43,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,BoolQ,acc,true,54.50,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,CommonsenseQA,acc_n,true,36.61,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,HellaSwag,acc_n,true,43.30,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,MMLU,acc_n,true,25.85,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,OpenBookQA,acc_n,true,33.40,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,PIQA,acc_n,true,68.66,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,SocialIQA,acc_n,true,42.78,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,Winogrande,acc,true,51.85,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",downstream accuracy,10-task average,Avg.,true,44.13,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",perplexity,WikiText-103,validation PPL,false,16.86,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,BF16,16,16,,,"212B tokens, AdamW",perplexity,Pile,validation PPL,false,12.21,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,ARC-e,acc,true,54.04,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,ARC-c,acc_n,true,27.42,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,BoolQ,acc,true,56.54,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,CommonsenseQA,acc_n,true,34.23,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,HellaSwag,acc_n,true,39.89,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,MMLU,acc_n,true,24.12,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,OpenBookQA,acc_n,true,32.20,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,PIQA,acc_n,true,67.25,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,SocialIQA,acc_n,true,42.32,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,Winogrande,acc,true,50.91,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",downstream accuracy,10-task average,Avg.,true,42.89,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",perplexity,WikiText-103,validation PPL,false,19.03,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,Quartet,4,4,,32,"212B tokens, AdamW",perplexity,Pile,validation PPL,false,13.53,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,ARC-e,acc,true,52.11,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,ARC-c,acc_n,true,26.76,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,BoolQ,acc,true,56.48,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,CommonsenseQA,acc_n,true,34.73,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,HellaSwag,acc_n,true,39.81,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,MMLU,acc_n,true,25.10,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,OpenBookQA,acc_n,true,31.20,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,PIQA,acc_n,true,66.00,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,SocialIQA,acc_n,true,44.11,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,Winogrande,acc,true,51.46,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",downstream accuracy,10-task average,Avg.,true,42.78,%,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",perplexity,WikiText-103,validation PPL,false,19.06,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,NVIDIA,4,4,,W 16×16,"212B tokens, AdamW",perplexity,Pile,validation PPL,false,13.52,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,ARC-e,acc,true,54.56,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,ARC-c,acc_n,true,27.76,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,BoolQ,acc,true,59.33,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,CommonsenseQA,acc_n,true,35.38,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,HellaSwag,acc_n,true,40.53,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,MMLU,acc_n,true,23.75,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,OpenBookQA,acc_n,true,31.00,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,PIQA,acc_n,true,67.57,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,SocialIQA,acc_n,true,42.89,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,Winogrande,acc,true,51.30,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",downstream accuracy,10-task average,Avg.,true,43.41,%,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",perplexity,WikiText-103,validation PPL,false,18.52,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-base,4,4,,16,"212B tokens, AdamW",perplexity,Pile,validation PPL,false,13.16,PPL,,
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,ARC-e,acc,true,54.74,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,ARC-c,acc_n,true,24.75,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,BoolQ,acc,true,59.24,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,CommonsenseQA,acc_n,true,37.18,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,HellaSwag,acc_n,true,41.11,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,MMLU,acc_n,true,26.08,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,OpenBookQA,acc_n,true,31.60,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,PIQA,acc_n,true,66.59,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,SocialIQA,acc_n,true,43.65,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,Winogrande,acc,true,51.07,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",downstream accuracy,10-task average,Avg.,true,43.60,%,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",perplexity,WikiText-103,validation PPL,false,18.06,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 2,7,OLMo2-370M,TetraJet-v2-full,4,4+8,,16,"212B tokens, AdamW",perplexity,Pile,validation PPL,false,12.81,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 3,8,OLMo2-370M,BF16,16,16,,,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.06,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,BF16,16,16,,,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,0,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only fwd.X,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.50,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only fwd.X,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,+0.44,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only fwd.W,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.28,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only fwd.W,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,+0.22,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dX,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.13,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dX,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,+0.07,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dW,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.05,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dW,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,−0.01,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dX+dW,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.27,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Only bwd.dX+dW,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,+0.21,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Quant All,,,,16,"52B tokens, Δ vs BF16",perplexity,,PPL,false,24.89,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 3,8,OLMo2-370M,Quant All,,,,16,"52B tokens, Δ vs BF16",perplexity,,ΔPPL,false,+0.83,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,Quant All,,,,16,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.89,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,Quant All,,,,16,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,0,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o qkv,,,,16,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.74,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o qkv,,,,16,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,−0.15,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o attn.out,,,,16,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.73,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o attn.out,,,,16,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,−0.16,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o mlp.ffn1,,,,16,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.60,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o mlp.ffn1,,,,16,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,−0.29,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o mlp.ffn2,,,,16,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.54,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,w/o mlp.ffn2,,,,16,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,−0.35,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,All BF16,16,16,,,"52B tokens, Δ vs Quant All",perplexity,,PPL,false,24.06,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 4,8,OLMo2-370M,All BF16,16,16,,,"52B tokens, Δ vs Quant All",perplexity,,ΔPPL,false,−0.83,PPL,,§5.4 partial quantization study. See method for scope. PPL split unspecified.
+2510.27527,v4,Table 7,16,OLMo2-150M,w/o OsciReset,4,,,16,No tracking,perplexity,,validation PPL,false,35.54,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Naive,4,,,16,OsciReset 100%,tracking configuration,,Track Ratio,,100%,%,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Naive,4,,,16,OsciReset 100%,memory,,Mem,false,∼ 6.0,Bytes/param,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Naive,4,,,16,OsciReset 100%,perplexity,,validation PPL,false,34.95,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Memory-efficient,4,,,16,OsciReset 5%,tracking configuration,,Track Ratio,,5%,%,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Memory-efficient,4,,,16,OsciReset 5%,memory,,Mem,false,∼ 0.6,Bytes/param,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 7,16,OLMo2-150M,Memory-efficient,4,,,16,OsciReset 5%,perplexity,,validation PPL,false,35.03,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8a, 52B tokens, outer per-tensor",perplexity,,train PPL (last 50 steps),false,31.75,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8a, 52B tokens, outer per-row",perplexity,,train PPL (last 50 steps),false,31.58,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8a, 52B tokens, outer 1×128",perplexity,,train PPL (last 50 steps),false,31.49,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,W 16×16,"8a, 52B tokens, W inner 16×16",perplexity,,train PPL (last 50 steps),false,31.74,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8a, 52B tokens, W inner 1×16",perplexity,,train PPL (last 50 steps),false,31.49,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,NVIDIA,4,4,,W 16×16,"8b, 52B tokens, NVIDIA",perplexity,,train PPL (last 50 steps),false,32.42,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8b, 52B tokens, w/o X̂ align and StoQ.",perplexity,,train PPL (last 50 steps),false,31.80,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8b, 52B tokens, w/o X̂ align",perplexity,,train PPL (last 50 steps),false,31.78,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8b, 52B tokens, TetraJet-v2-base",perplexity,,train PPL (last 50 steps),false,31.49,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8c, 107B tokens, HT fwd only",perplexity,,train PPL (last 50 steps),false,28.89,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8c, 107B tokens, no HT or RHT",perplexity,,train PPL (last 50 steps),false,28.67,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8c, 107B tokens, RHT dW only",perplexity,,train PPL (last 50 steps),false,28.47,PPL,,
+2510.27527,v4,Table 8,17,OLMo2-150M,TetraJet-v2-base,4,4,,16,"8c, 107B tokens, RHT dX and dW",perplexity,,train PPL (last 50 steps),false,28.39,PPL,,
+2510.27527,v4,Table 9,18,OLMo2-150M,w/o OsciReset,4,,,16,"107B tokens, w/o OsciReset",perplexity,,validation PPL,false,35.54,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 9,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, τ=4",perplexity,,validation PPL,false,34.99,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 9,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, τ=8",perplexity,,validation PPL,false,34.95,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 9,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, τ=12",perplexity,,validation PPL,false,35.00,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 9,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, τ=16",perplexity,,validation PPL,false,35.01,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 10,18,OLMo2-150M,w/o OsciReset,4,,,16,"107B tokens, No Suppression",perplexity,,validation PPL,false,35.54,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 10,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, Tstart ∼40B",perplexity,,validation PPL,false,34.99,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 10,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, Tstart ∼60B",perplexity,,validation PPL,false,34.95,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 10,18,OLMo2-150M,OsciReset,4,,,16,"107B tokens, Tstart ∼80B",perplexity,,validation PPL,false,35.08,PPL,,Oscillation study. Channel precision not restated.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4,,16,"Fwd off, Bwd off",perplexity,,PPL,false,31.49,PPL,,PPL split unspecified.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4+8,,16,"Fwd on, Bwd off",perplexity,,PPL,false,31.41,PPL,,PPL split unspecified.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4+8,,16,"Fwd on, Bwd on",perplexity,,PPL,false,31.28,PPL,,PPL split unspecified.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4,,16,Selection: None,perplexity,,PPL,false,31.49,PPL,,PPL split unspecified.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4+8,,16,Selection: Random,perplexity,,PPL,false,31.47,PPL,,PPL split unspecified.
+2510.27527,v4,Table 11,18,OLMo2-150M,OutControl ablation,4,4+8,,16,Selection: Largest norms,perplexity,,PPL,false,31.28,PPL,,PPL split unspecified.
+2510.27527,v4,Table 12,18,OLMo2-70M,BF16,16,16,,,52B tokens,perplexity,,validation PPL,false,45.27,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,BF16,16,16,,,107B tokens,perplexity,,validation PPL,false,33.49,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,Wang et al. (2025),4,4,,,52B tokens,perplexity,,validation PPL,false,97.22,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,Wang et al. (2025),4,4,,,107B tokens,perplexity,,validation PPL,false,82.96,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,Tseng et al. (2025),4,4,,32,52B tokens,perplexity,,validation PPL,false,51.17,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,Tseng et al. (2025),4,4,,32,107B tokens,perplexity,,validation PPL,false,37.18,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,"FourOverSix (Cook et al., 2026)",4,4,,16,52B tokens,perplexity,,validation PPL,false,50.99,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,"FourOverSix (Cook et al., 2026)",4,4,,16,107B tokens,perplexity,,validation PPL,false,36.65,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,Quartet,4,4,,32,52B tokens,perplexity,,validation PPL,false,51.23,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,Quartet,4,4,,32,107B tokens,perplexity,,validation PPL,false,36.89,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,NVIDIA,4,4,,W 16×16,52B tokens,perplexity,,validation PPL,false,50.94,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 12,18,OLMo2-150M,NVIDIA,4,4,,W 16×16,107B tokens,perplexity,,validation PPL,false,36.73,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 12,18,OLMo2-70M,TetraJet-v2-base,4,4,,16,52B tokens,perplexity,,validation PPL,false,49.33,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-150M,TetraJet-v2-base,4,4,,16,107B tokens,perplexity,,validation PPL,false,35.88,PPL,,
+2510.27527,v4,Table 12,18,OLMo2-70M,TetraJet-v2-full,4,4+8,,16,52B tokens,perplexity,,validation PPL,false,47.75,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 12,18,OLMo2-150M,TetraJet-v2-full,4,4+8,,16,107B tokens,perplexity,,validation PPL,false,34.95,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 13,19,OLMo2-70M,NVIDIA,4,4,,W 16×16,"52B tokens, Muon",perplexity,,validation PPL,false,50.77,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 13,19,OLMo2-150M,NVIDIA,4,4,,W 16×16,"52B tokens, Muon",perplexity,,validation PPL,false,40.67,PPL,,Fully quantized Transformer blocks (§5.1).
+2510.27527,v4,Table 13,19,OLMo2-70M,TetraJet-v2-base,4,4,,16,"52B tokens, Muon",perplexity,,validation PPL,false,49.81,PPL,,
+2510.27527,v4,Table 13,19,OLMo2-150M,TetraJet-v2-base,4,4,,16,"52B tokens, Muon",perplexity,,validation PPL,false,39.63,PPL,,
+2510.27527,v4,Table 13,19,OLMo2-70M,TetraJet-v2-full,4,4+8,,16,"52B tokens, Muon",perplexity,,validation PPL,false,47.57,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 13,19,OLMo2-150M,TetraJet-v2-full,4,4+8,,16,"52B tokens, Muon",perplexity,,validation PPL,false,38.73,PPL,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 13,19,OLMo2-70M,BF16,16,16,,,"52B tokens, Muon",perplexity,,validation PPL,false,45.11,PPL,,
+2510.27527,v4,Table 13,19,OLMo2-150M,BF16,16,16,,,"52B tokens, Muon",perplexity,,validation PPL,false,37.56,PPL,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 2048, length 1024",latency,vs 16×16 W,overhead,false,0.98%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 2048, length 2048",latency,vs 16×16 W,overhead,false,1.11%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 2048, length 4096",latency,vs 16×16 W,overhead,false,1.01%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 4096, length 1024",latency,vs 16×16 W,overhead,false,3.10%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 4096, length 2048",latency,vs 16×16 W,overhead,false,2.91%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 4096, length 4096",latency,vs 16×16 W,overhead,false,2.16%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 8192, length 1024",latency,vs 16×16 W,overhead,false,4.48%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 8192, length 2048",latency,vs 16×16 W,overhead,false,3.87%,%,,
+2510.27527,v4,Table 14,19,Transformer block,TetraJet-v2-base,4,4,,16,"RTX 5090, microbatch 8, hidden 8192, length 4096",latency,vs 16×16 W,overhead,false,2.83%,%,,
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 2, length 2048",latency,vs TE-FP8,speedup,true,1.58×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 2, length 4096",latency,vs TE-FP8,speedup,true,1.49×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 4, length 2048",latency,vs TE-FP8,speedup,true,1.53×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 4, length 4096",latency,vs TE-FP8,speedup,true,1.49×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 8, length 2048",latency,vs TE-FP8,speedup,true,1.53×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15a, hidden 8192, microbatch 8, length 4096",latency,vs TE-FP8,speedup,true,1.49×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 2, length 2048",latency,vs TE-FP8,speedup,true,1.48×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 2, length 4096",latency,vs TE-FP8,speedup,true,1.40×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 4, length 2048",latency,vs TE-FP8,speedup,true,1.44×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 4, length 4096",latency,vs TE-FP8,speedup,true,1.41×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 8, length 2048",latency,vs TE-FP8,speedup,true,1.43×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15a, hidden 8192, microbatch 8, length 4096",latency,vs TE-FP8,speedup,true,1.39×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 1, length 1024",latency,vs TE-FP8,speedup,true,1.87×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 1, length 2048",latency,vs TE-FP8,speedup,true,1.74×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 2, length 1024",latency,vs TE-FP8,speedup,true,1.83×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 2, length 2048",latency,vs TE-FP8,speedup,true,1.67×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 3, length 1024",latency,vs TE-FP8,speedup,true,1.75×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-base,4,4,,16,"15b, hidden 16384, microbatch 3, length 2048",latency,vs TE-FP8,speedup,true,1.66×,×,,§G.3 (Fig. 9 uses RTX 5090).
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 1, length 1024",latency,vs TE-FP8,speedup,true,1.79×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 1, length 2048",latency,vs TE-FP8,speedup,true,1.66×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 2, length 1024",latency,vs TE-FP8,speedup,true,1.73×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 2, length 2048",latency,vs TE-FP8,speedup,true,1.59×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 3, length 1024",latency,vs TE-FP8,speedup,true,1.66×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 15,20,Transformer block,TetraJet-v2-full,4,4+8,,16,"15b, hidden 16384, microbatch 3, length 2048",latency,vs TE-FP8,speedup,true,1.57×,×,,§G.3 (Fig. 9 uses RTX 5090). FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 16,20,Llama2-structured 2B,TetraJet-v2-base,4,4,,16,RTX 5090,latency,vs TE-FP8,forward speedup,true,1.58×,×,,
+2510.27527,v4,Table 16,20,Llama2-structured 2B,TetraJet-v2-base,4,4,,16,RTX 5090,latency,vs TE-FP8,backward speedup,true,1.65×,×,,
+2510.27527,v4,Table 16,20,Llama2-structured 2B,TetraJet-v2-full,4,4+8,,16,RTX 5090,latency,vs TE-FP8,forward speedup,true,1.39×,×,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 16,20,Llama2-structured 2B,TetraJet-v2-full,4,4+8,,16,RTX 5090,latency,vs TE-FP8,backward speedup,true,1.61×,×,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 16,20,Llama2-structured 7B,TetraJet-v2-base,4,4,,16,RTX 6000 Pro,latency,vs TE-FP8,forward speedup,true,1.82×,×,,
+2510.27527,v4,Table 16,20,Llama2-structured 7B,TetraJet-v2-base,4,4,,16,RTX 6000 Pro,latency,vs TE-FP8,backward speedup,true,1.67×,×,,
+2510.27527,v4,Table 16,20,Llama2-structured 7B,TetraJet-v2-full,4,4+8,,16,RTX 6000 Pro,latency,vs TE-FP8,forward speedup,true,1.53×,×,,FP8 outliers (Table 6). Selected W precision optional in §4.2.
+2510.27527,v4,Table 16,20,Llama2-structured 7B,TetraJet-v2-full,4,4+8,,16,RTX 6000 Pro,latency,vs TE-FP8,backward speedup,true,1.60×,×,,FP8 outliers (Table 6). Selected W precision optional in §4.2.

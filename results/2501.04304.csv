@@ -1,0 +1,290 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2501.04304,v2,Table 1,5,,random drop,,,,,"one zero per layer, 1,000 prompts, original reference",image fidelity to original generation,MS-COCO,PSNR,true,17.81,,,
+2501.04304,v2,Table 1,5,,random drop,,,,,"one zero per layer, 1,000 prompts, original reference",image fidelity to original generation,MS-COCO,LPIPS,false,0.295,,,
+2501.04304,v2,Table 1,5,,outlier drop,,,,,"one zero per layer, 1,000 prompts, original reference",image fidelity to original generation,MS-COCO,PSNR,true,9.34,,,
+2501.04304,v2,Table 1,5,,outlier drop,,,,,"one zero per layer, 1,000 prompts, original reference",image fidelity to original generation,MS-COCO,LPIPS,false,0.773,,,
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,resource estimate,,Model Size,false,"3,438",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,resource estimate,,BOPs,false,823,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,image quality,MS-COCO,IS,true,36.52,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,image quality,MS-COCO,FID,false,14.44,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.298,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Full Precision,32,32,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.293,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,resource estimate,,BOPs,false,51.4,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,image quality,MS-COCO,IS,true,27.65,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,image quality,MS-COCO,FID,false,26.12,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.273,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,8,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.275,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,resource estimate,,BOPs,false,51.4,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,image quality,MS-COCO,IS,true,32.79,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,image quality,MS-COCO,FID,false,18.85,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.286,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,8,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.286,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,resource estimate,,BOPs,false,51.4,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,image quality,MS-COCO,IS,true,35.38,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,image quality,MS-COCO,FID,false,13.26,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,text-image alignment,MS-COCO,CLIP,true,0.297,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,8,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.292,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,resource estimate,,BOPs,false,51.4,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,image quality,MS-COCO,IS,true,35.22,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,image quality,MS-COCO,FID,false,13.15,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,text-image alignment,MS-COCO,CLIP,true,0.297,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,8,,16,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.292,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,resource estimate,,BOPs,false,38.6,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,image quality,MS-COCO,IS,true,4.12,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,image quality,MS-COCO,FID,false,221.76,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.080,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,8,6,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.120,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,resource estimate,,BOPs,false,38.6,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,image quality,MS-COCO,IS,true,6.57,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,image quality,MS-COCO,FID,false,175.16,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.146,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,8,6,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.178,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,resource estimate,,BOPs,false,38.6,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,image quality,MS-COCO,IS,true,22.65,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,image quality,MS-COCO,FID,false,37.76,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,text-image alignment,MS-COCO,CLIP,true,0.268,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,8,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.277,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,resource estimate,,Model Size,false,871,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,resource estimate,,BOPs,false,38.6,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,image quality,MS-COCO,IS,true,24.77,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,image quality,MS-COCO,FID,false,31.36,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,text-image alignment,MS-COCO,CLIP,true,0.273,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,8,6,,16,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.279,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,resource estimate,,BOPs,false,25.7,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,image quality,MS-COCO,IS,true,26.52,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,image quality,MS-COCO,FID,false,28.06,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.269,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,8,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.271,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,resource estimate,,BOPs,false,25.7,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,image quality,MS-COCO,IS,true,30.85,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,image quality,MS-COCO,FID,false,19.98,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.281,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,8,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.281,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,resource estimate,,BOPs,false,25.7,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,image quality,MS-COCO,IS,true,33.91,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,image quality,MS-COCO,FID,false,13.28,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,text-image alignment,MS-COCO,CLIP,true,0.294,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,8,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.289,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,resource estimate,,BOPs,false,25.7,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,image quality,MS-COCO,IS,true,33.56,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,image quality,MS-COCO,FID,false,13.74,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,text-image alignment,MS-COCO,CLIP,true,0.294,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,8,,16,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.288,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,resource estimate,,BOPs,false,19.3,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,image quality,MS-COCO,IS,true,3.37,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,image quality,MS-COCO,FID,false,242.75,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.072,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,Q-Diff,4,6,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.108,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,resource estimate,,BOPs,false,19.3,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,image quality,MS-COCO,IS,true,5.24,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,image quality,MS-COCO,FID,false,229.64,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,text-image alignment,MS-COCO,CLIP,true,0.127,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,TFMQ,4,6,,,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.155,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,resource estimate,,BOPs,false,19.3,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,image quality,MS-COCO,IS,true,20.14,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,image quality,MS-COCO,FID,false,51.94,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,text-image alignment,MS-COCO,CLIP,true,0.257,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,8,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.272,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,resource estimate,,Model Size,false,436,MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,resource estimate,,BOPs,false,19.3,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,image quality,MS-COCO,IS,true,22.17,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,image quality,MS-COCO,FID,false,43.66,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,text-image alignment,MS-COCO,CLIP,true,0.263,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SD v1.4,DGQ,4,6,,16,25 steps,text-image alignment,PartiPrompts,CLIP,true,0.274,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,resource estimate,,Model Size,false,"10,269",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,resource estimate,,BOPs,false,"6,927",T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,image quality,MS-COCO,IS,true,35.97,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,image quality,MS-COCO,FID,false,21.25,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,text-image alignment,MS-COCO,CLIP,true,0.308,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,Full Precision,32,32,,,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.309,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,resource estimate,,Model Size,false,"2,567",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,resource estimate,,BOPs,false,433,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,image quality,MS-COCO,IS,true,12.24,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,image quality,MS-COCO,FID,false,111.69,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,text-image alignment,MS-COCO,CLIP,true,0.067,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,8,,,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.069,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,resource estimate,,Model Size,false,"2,567",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,resource estimate,,BOPs,false,433,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,image quality,MS-COCO,IS,true,34.79,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,image quality,MS-COCO,FID,false,22.46,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,text-image alignment,MS-COCO,CLIP,true,0.299,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,8,,8,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.294,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,resource estimate,,Model Size,false,"2,567",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,resource estimate,,BOPs,false,325,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,image quality,MS-COCO,IS,true,4.27,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,image quality,MS-COCO,FID,false,163.02,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,text-image alignment,MS-COCO,CLIP,true,-0.002,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,8,6,,,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.025,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,resource estimate,,Model Size,false,"2,567",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,resource estimate,,BOPs,false,325,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,image quality,MS-COCO,IS,true,28.56,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,image quality,MS-COCO,FID,false,34.31,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,text-image alignment,MS-COCO,CLIP,true,0.251,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,8,6,,8,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.223,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,resource estimate,,Model Size,false,"1,284",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,resource estimate,,BOPs,false,216,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,image quality,MS-COCO,IS,true,13.00,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,image quality,MS-COCO,FID,false,109.56,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,text-image alignment,MS-COCO,CLIP,true,0.068,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,8,,,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.069,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,resource estimate,,Model Size,false,"1,284",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,resource estimate,,BOPs,false,216,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,image quality,MS-COCO,IS,true,28.33,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,image quality,MS-COCO,FID,false,29.22,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,text-image alignment,MS-COCO,CLIP,true,0.289,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,8,,8,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.291,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,resource estimate,,Model Size,false,"1,284",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,resource estimate,,BOPs,false,162,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,image quality,MS-COCO,IS,true,1.99,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,image quality,MS-COCO,FID,false,270.45,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,text-image alignment,MS-COCO,CLIP,true,0.022,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,TFMQ,4,6,,,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.049,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,resource estimate,,Model Size,false,"1,284",MB,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,resource estimate,,BOPs,false,162,T,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,image quality,MS-COCO,IS,true,22.93,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,image quality,MS-COCO,FID,false,45.00,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,text-image alignment,MS-COCO,CLIP,true,0.245,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 2,8,SDXL Turbo,DGQ,4,6,,8,4 steps,text-image alignment,PartiPrompts,CLIP,true,0.226,,,§4.1 gives 30K for FID and IS. CLIP sample count unspecified.
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=no, 10K",image quality,MS-COCO,IS,true,31.34,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=no, 10K",image quality,MS-COCO,FID,false,18.83,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.286,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=no, 10K",image quality,MS-COCO,IS,true,32.76,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=no, 10K",image quality,MS-COCO,FID,false,17.00,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.296,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=yes, 10K",image quality,MS-COCO,IS,true,31.18,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=yes, 10K",image quality,MS-COCO,FID,false,18.24,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,,"outlier grouping=no, attention-aware=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.287,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=yes, 10K",image quality,MS-COCO,IS,true,33.61,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=yes, 10K",image quality,MS-COCO,FID,false,14.40,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,8,,8,"outlier grouping=yes, attention-aware=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.297,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=no, 10K",image quality,MS-COCO,IS,true,6.45,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=no, 10K",image quality,MS-COCO,FID,false,176.44,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.144,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=no, 10K",image quality,MS-COCO,IS,true,18.20,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=no, 10K",image quality,MS-COCO,FID,false,50.04,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.250,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=yes, 10K",image quality,MS-COCO,IS,true,7.17,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=yes, 10K",image quality,MS-COCO,FID,false,207.46,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,,"outlier grouping=no, attention-aware=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.127,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=yes, 10K",image quality,MS-COCO,IS,true,21.88,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=yes, 10K",image quality,MS-COCO,FID,false,40.15,,,
+2501.04304,v2,Table 3(a),10,SD v1.4,DGQ ablation,8,6,,8,"outlier grouping=yes, attention-aware=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.267,,,
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,1,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,31.34,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,1,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,18.83,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,1,"dimension selection=no, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.286,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.45,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.74,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=no, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.290,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,33.01,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.54,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=no, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.294,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.61,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.79,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=no, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.294,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.07,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=no, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.91,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=no, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.294,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.94,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.24,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,2,"dimension selection=yes, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.292,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,33.03,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.64,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,4,"dimension selection=yes, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.295,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.64,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,16.99,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,8,"dimension selection=yes, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.295,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,IS,true,32.42,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=yes, 8-bit setting (§4.3), 10K",image quality,MS-COCO,FID,false,17.15,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(b),10,SD v1.4,DGQ ablation,,,,16,"dimension selection=yes, 8-bit setting (§4.3), 10K",text-image alignment,MS-COCO,CLIP,true,0.295,,,W/A pair absent in panel.
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=no, 10K",image quality,MS-COCO,IS,true,31.34,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=no, 10K",image quality,MS-COCO,FID,false,18.83,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.286,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=yes, 10K",image quality,MS-COCO,IS,true,31.44,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=yes, 10K",image quality,MS-COCO,FID,false,18.78,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Linear, separate <start>=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.285,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=no, 10K",image quality,MS-COCO,IS,true,30.91,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=no, 10K",image quality,MS-COCO,FID,false,18.37,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.287,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K",image quality,MS-COCO,IS,true,31.18,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K",image quality,MS-COCO,FID,false,18.24,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.287,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=no, 10K",image quality,MS-COCO,IS,true,24.51,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=no, 10K",image quality,MS-COCO,FID,false,31.12,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=no, 10K",text-image alignment,MS-COCO,CLIP,true,0.265,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=yes, 10K",image quality,MS-COCO,IS,true,24.60,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=yes, 10K",image quality,MS-COCO,FID,false,28.79,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,8,,,"Log (w/o dynamic quant.), separate <start>=yes, 10K",text-image alignment,MS-COCO,CLIP,true,0.271,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=no, 10K, pre-grouped",image quality,MS-COCO,IS,true,18.20,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=no, 10K, pre-grouped",image quality,MS-COCO,FID,false,50.04,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=no, 10K, pre-grouped",text-image alignment,MS-COCO,CLIP,true,0.249,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=yes, 10K, pre-grouped",image quality,MS-COCO,IS,true,17.64,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=yes, 10K, pre-grouped",image quality,MS-COCO,FID,false,49.98,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Linear, separate <start>=yes, 10K, pre-grouped",text-image alignment,MS-COCO,CLIP,true,0.249,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=no, 10K, pre-grouped",image quality,MS-COCO,IS,true,21.36,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=no, 10K, pre-grouped",image quality,MS-COCO,FID,false,41.28,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=no, 10K, pre-grouped",text-image alignment,MS-COCO,CLIP,true,0.268,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K, pre-grouped",image quality,MS-COCO,IS,true,21.88,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K, pre-grouped",image quality,MS-COCO,FID,false,40.15,,,
+2501.04304,v2,Table 3(c),10,SD v1.4,DGQ ablation,8,6,,,"Log (w/ dynamic quant.), separate <start>=yes, 10K, pre-grouped",text-image alignment,MS-COCO,CLIP,true,0.267,,,
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,1,dimension selection=no,image quality,,IS,true,6.45,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,1,dimension selection=no,image quality,,FID,false,176.44,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,1,dimension selection=no,text-image alignment,,CLIP,true,0.144,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=no,image quality,,IS,true,8.44,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=no,image quality,,FID,false,136.14,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=no,text-image alignment,,CLIP,true,0.190,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=no,image quality,,IS,true,11.88,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=no,image quality,,FID,false,86.10,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=no,text-image alignment,,CLIP,true,0.223,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=no,image quality,,IS,true,14.06,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=no,image quality,,FID,false,70.35,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=no,text-image alignment,,CLIP,true,0.232,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=no,image quality,,IS,true,15.20,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=no,image quality,,FID,false,64.85,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=no,text-image alignment,,CLIP,true,0.235,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=yes,image quality,,IS,true,9.69,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=yes,image quality,,FID,false,117.11,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,2,dimension selection=yes,text-image alignment,,CLIP,true,0.201,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=yes,image quality,,IS,true,14.91,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=yes,image quality,,FID,false,66.33,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,4,dimension selection=yes,text-image alignment,,CLIP,true,0.236,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=yes,image quality,,IS,true,17.70,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=yes,image quality,,FID,false,52.11,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,8,dimension selection=yes,text-image alignment,,CLIP,true,0.243,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=yes,image quality,,IS,true,18.46,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=yes,image quality,,FID,false,49.05,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.1,15,SD v1.4,DGQ ablation,8,6,,16,dimension selection=yes,text-image alignment,,CLIP,true,0.248,,,Appendix B does not specify sample count.
+2501.04304,v2,Table A.2,15,SD v1.4,Full Precision,32,32,,,30K samples,image quality,MS-COCO,MANIQA,true,0.5525,,,
+2501.04304,v2,Table A.2,15,SD v1.4,Full Precision,32,32,,,30K samples,human preference prediction,MS-COCO,ImageReward,true,0.1120,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,8,8,,,30K samples,image quality,MS-COCO,MANIQA,true,0.5359,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,8,8,,,30K samples,human preference prediction,MS-COCO,ImageReward,true,-0.0375,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,8,8,,8,30K samples,image quality,MS-COCO,MANIQA,true,0.5340,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,8,8,,8,30K samples,human preference prediction,MS-COCO,ImageReward,true,0.0668,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,8,6,,,30K samples,image quality,MS-COCO,MANIQA,true,0.3795,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,8,6,,,30K samples,human preference prediction,MS-COCO,ImageReward,true,-1.8643,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,8,6,,8,30K samples,image quality,MS-COCO,MANIQA,true,0.4187,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,8,6,,8,30K samples,human preference prediction,MS-COCO,ImageReward,true,-0.2724,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,4,8,,,30K samples,image quality,MS-COCO,MANIQA,true,0.5265,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,4,8,,,30K samples,human preference prediction,MS-COCO,ImageReward,true,-0.1222,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,4,8,,8,30K samples,image quality,MS-COCO,MANIQA,true,0.5223,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,4,8,,8,30K samples,human preference prediction,MS-COCO,ImageReward,true,-0.0256,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,4,6,,,30K samples,image quality,MS-COCO,MANIQA,true,0.3834,,,
+2501.04304,v2,Table A.2,15,SD v1.4,TFMQ,4,6,,,30K samples,human preference prediction,MS-COCO,ImageReward,true,-2.0587,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,4,6,,8,30K samples,image quality,MS-COCO,MANIQA,true,0.4282,,,
+2501.04304,v2,Table A.2,15,SD v1.4,DGQ,4,6,,8,30K samples,human preference prediction,MS-COCO,ImageReward,true,-0.4630,,,
+2501.04304,v2,Table A.3,17,,,,,,,layer maxima transformed by log2,attention statistics,PartiPrompts,Std of cross-attention,,0.826,,,Last row averages layerwise cross/self ratios.
+2501.04304,v2,Table A.3,17,,,,,,,layer maxima transformed by log2,attention statistics,PartiPrompts,Std of self-attention,,0.334,,,Last row averages layerwise cross/self ratios.
+2501.04304,v2,Table A.3,17,,,,,,,layer maxima transformed by log2,attention statistics,PartiPrompts,Mean ratio of each layer’s attention std,,3.210,,,Last row averages layerwise cross/self ratios.

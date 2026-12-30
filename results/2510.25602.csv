@@ -1,0 +1,526 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,-1,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Min,,3.55,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,-1,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q1,,4.26,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,-1,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Median,,6.2,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,-1,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q3,,11.97,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,-1,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Max,,60.15,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,32,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Min,,2.28,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,32,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q1,,2.40,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,32,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Median,,2.48,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,32,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q3,,2.96,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,32,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Max,,4.26,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,16,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Min,,2.04,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,16,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q1,,2.13,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,16,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Median,,2.16,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,16,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Q3,,2.39,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Original,,,,16,BF16 forward/backward | 8 x 4096,tensor analysis,WikiText2,Crest factor Max,,3.16,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,-1,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Min,,3.62,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,-1,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q1,,3.9,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,-1,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Median,,4.15,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,-1,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q3,,5.79,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,-1,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Max,,13.02,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,32,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Min,,1.91,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,32,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q1,,2.29,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,32,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Median,,2.35,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,32,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q3,,2.36,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,32,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Max,,2.57,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,16,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Min,,1.77,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,16,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q1,,2.06,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,16,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Median,,2.1,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,16,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Q3,,2.11,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 2,7,Llama-3.1-8B,Random Hadamard rotation,,,,16,BF16 forward/backward | 8 x 4096 | h=32,tensor analysis,WikiText2,Crest factor Max,,2.21,,,-1 denotes per-channel. Block crest factors averaged per tensor.
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT8,8,8,,32,Original | vs MXFP8 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP8,8,8,,32,Original | vs MXINT8 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT8,8,8,,32,RHT h=32 | vs MXFP8 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP8,8,8,,32,RHT h=32 | vs MXINT8 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT6,6,6,,32,Original | vs MXFP6 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP6,6,6,,32,Original | vs MXINT6 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT6,6,6,,32,RHT h=32 | vs MXFP6 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,1,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP6,6,6,,32,RHT h=32 | vs MXINT6 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,11,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT4,4,4,,32,Original | vs MXFP4 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP4,4,4,,32,Original | vs MXINT4 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXINT4,4,4,,32,RHT h=32 | vs MXFP4 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),MXFP4,4,4,,32,RHT h=32 | vs MXINT4 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),NVINT4,4,4,,16,Original | vs NVFP4 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),NVFP4,4,4,,16,Original | vs NVINT4 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),NVINT4,4,4,,16,RHT h=16 | vs NVFP4 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,Lower KL wins,true,12,models,,
+2510.25602,v1,Table 3,9,12 models (Table 8),NVFP4,4,4,,16,RHT h=16 | vs NVINT4 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,Lower KL wins,true,0,models,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens,pretraining,OLMo2-Mix-1124,Training loss,false,2.6727,,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,ARC-Easy,acc_norm,true,37.80,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,ARC-Challenge,acc_norm,true,69.40,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,HellaSwag,acc_norm,true,60.20,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,OpenBookQA,acc_norm,true,38.40,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,PIQA,acc_norm,true,74.43,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,WinoGrande,acc,true,61.09,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,BF16,16,16,,,100B training tokens | lm_eval 5-shot,downstream,Six-task average,Avg. accuracy,true,56.89,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | UE8M0 ceil,pretraining,OLMo2-Mix-1124,Training loss,false,2.6767,,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Easy,acc_norm,true,37.03,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Challenge,acc_norm,true,69.82,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,HellaSwag,acc_norm,true,60.28,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,OpenBookQA,acc_norm,true,38.00,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,PIQA,acc_norm,true,74.37,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,WinoGrande,acc,true,61.64,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXFP8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,Six-task average,Avg. accuracy,true,56.86,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | UE8M0 ceil,pretraining,OLMo2-Mix-1124,Training loss,false,2.6758,,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Easy,acc_norm,true,37.95,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Challenge,acc_norm,true,69.45,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,HellaSwag,acc_norm,true,60.02,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,OpenBookQA,acc_norm,true,38.80,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,PIQA,acc_norm,true,74.54,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,WinoGrande,acc,true,61.38,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 1B,MXINT8,8,8,,32,100B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,Six-task average,Avg. accuracy,true,57.02,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens,pretraining,OLMo2-Mix-1124,Training loss,false,2.4794,,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,ARC-Easy,acc_norm,true,46.50,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,ARC-Challenge,acc_norm,true,75.42,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,HellaSwag,acc_norm,true,72.28,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,OpenBookQA,acc_norm,true,45.00,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,PIQA,acc_norm,true,78.07,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,WinoGrande,acc,true,69.45,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,BF16,16,16,,,200B training tokens | lm_eval 5-shot,downstream,Six-task average,Avg. accuracy,true,64.45,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | UE8M0 ceil,pretraining,OLMo2-Mix-1124,Training loss,false,2.4821,,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Easy,acc_norm,true,46.70,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Challenge,acc_norm,true,74.12,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,HellaSwag,acc_norm,true,72.08,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,OpenBookQA,acc_norm,true,44.60,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,PIQA,acc_norm,true,77.56,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,WinoGrande,acc,true,69.25,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXFP8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,Six-task average,Avg. accuracy,true,64.05,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | UE8M0 ceil,pretraining,OLMo2-Mix-1124,Training loss,false,2.4812,,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Easy,acc_norm,true,46.10,%,,Arc_E as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,ARC-Challenge,acc_norm,true,75.58,%,,Arc_C as printed. Possible header reversal.
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,HellaSwag,acc_norm,true,72.00,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,OpenBookQA,acc_norm,true,44.80,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,PIQA,acc_norm,true,77.78,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,WinoGrande,acc,true,69.55,%,,
+2510.25602,v1,Table 4,10,Llama-3 style 3B,MXINT8,8,8,,32,200B training tokens | lm_eval 5-shot | UE8M0 ceil,downstream,Six-task average,Avg. accuracy,true,64.30,%,,
+2510.25602,v1,Table 5,10,MMU,MXFP8,,,,32,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized energy,false,1x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXINT8,,,,32,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized energy,false,0.63x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,NVFP4,,,,16,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized energy,false,0.55x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,NVINT4,,,,16,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized energy,false,0.34x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXFP8+NVFP4,,,,32/16,Matched throughput | 8:4-bit throughput 1:2 | relative to MXFP8+NVFP4,hardware modeling,Gate model (Appendix C),Normalized energy,false,1x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXINT8+NVINT4,,,,32/16,Matched throughput | 8:4-bit throughput 1:2 | relative to MXFP8+NVFP4,hardware modeling,Gate model (Appendix C),Normalized energy,false,0.75x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXFP8,,,,32,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized area,false,1x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXINT8,,,,32,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized area,false,0.79x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,NVFP4,,,,16,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized area,false,0.54x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,NVINT4,,,,16,Matched throughput | relative to MXFP8,hardware modeling,Gate model (Appendix C),Normalized area,false,0.38x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXFP8+NVFP4,,,,32/16,Matched throughput | 8:4-bit throughput 1:2 | relative to MXFP8+NVFP4,hardware modeling,Gate model (Appendix C),Normalized area,false,1x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 5,10,MMU,MXINT8+NVINT4,,,,32/16,Matched throughput | 8:4-bit throughput 1:2 | relative to MXFP8+NVFP4,hardware modeling,Gate model (Appendix C),Normalized area,false,0.66x,x,,Includes dequantizer and accumulator. Excludes quantizer.
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,per-channel,"20B tokens | BF16 scale | [-128, 127]",pretraining,,Training loss,false,3.2544,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,per-channel,"20B tokens | BF16 scale | [-127, 127]",pretraining,,Training loss,false,3.2560,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,per-channel,"20B tokens | UE8M0 scale | [-128, 127]",pretraining,,Training loss,false,3.3602,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,per-channel,"20B tokens | UE8M0 scale | [-127, 127]",pretraining,,Training loss,false,3.4307,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,256,"20B tokens | BF16 scale | [-128, 127]",pretraining,,Training loss,false,3.1340,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,256,"20B tokens | BF16 scale | [-127, 127]",pretraining,,Training loss,false,3.1307,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,256,"20B tokens | UE8M0 scale | [-128, 127]",pretraining,,Training loss,false,3.1628,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,256,"20B tokens | UE8M0 scale | [-127, 127]",pretraining,,Training loss,false,3.1574,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,128,"20B tokens | BF16 scale | [-128, 127]",pretraining,,Training loss,false,3.1309,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,128,"20B tokens | BF16 scale | [-127, 127]",pretraining,,Training loss,false,3.1289,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,128,"20B tokens | UE8M0 scale | [-128, 127]",pretraining,,Training loss,false,3.1353,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,128,"20B tokens | UE8M0 scale | [-127, 127]",pretraining,,Training loss,false,3.1326,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,64,"20B tokens | BF16 scale | [-128, 127]",pretraining,,Training loss,false,3.1312,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,64,"20B tokens | BF16 scale | [-127, 127]",pretraining,,Training loss,false,3.1269,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,64,"20B tokens | UE8M0 scale | [-128, 127]",pretraining,,Training loss,false,3.1312,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,64,"20B tokens | UE8M0 scale | [-127, 127]",pretraining,,Training loss,false,3.1288,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,32,"20B tokens | BF16 scale | [-128, 127]",pretraining,,Training loss,false,3.1354,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,32,"20B tokens | BF16 scale | [-127, 127]",pretraining,,Training loss,false,3.1251,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,32,"20B tokens | UE8M0 scale | [-128, 127]",pretraining,,Training loss,false,3.1299,,,
+2510.25602,v1,Table 10,21,Llama-3 style 145M,INT8,8,8,,32,"20B tokens | UE8M0 scale | [-127, 127]",pretraining,,Training loss,false,3.1269,,,
+2510.25602,v1,Table 11,21,,BFloat16,,,,,N=4096 | GPU | iid standard normal | S=D/127,numerical stability,Algorithm 1,Ratio rounded to +128,false,16.82%,%,,Prose describes -128. Algorithm counts +128.
+2510.25602,v1,Table 11,21,,Float16,,,,,N=4096 | GPU | iid standard normal | S=D/127,numerical stability,Algorithm 1,Ratio rounded to +128,false,0.02%,%,,Prose describes -128. Algorithm counts +128.
+2510.25602,v1,Table 11,21,,Float32,,,,,N=4096 | GPU | iid standard normal | S=D/127,numerical stability,Algorithm 1,Ratio rounded to +128,false,0,,,Prose describes -128. Algorithm counts +128.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,191,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,209,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,112,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,168,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,96,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,118,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,160,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,276,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,579,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,406,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,346,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,362,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,300,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,457,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,380,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,483,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1944,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,2464,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,928,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1104,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,804,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1012,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,768,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1333,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1030,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,874,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,539,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,592,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,467,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,627,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,606,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1099,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,39936,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,30208,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,17408,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,15552,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,34304,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,27392,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,13248,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,16331,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,17602,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,14614,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8568,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8228,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8119,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,10302,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,6194,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,16238,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,10560,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,8320,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4864,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5120,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5568,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,7968,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3120,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,9702,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,8104,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4995,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3844,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3430,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,2835,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3778,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,2443,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,9238,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,137,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,150,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,80,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,130,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,70,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,88,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,135,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,229,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,921,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1321,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,468,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,577,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,393,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,497,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,391,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,707,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1137,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1274,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,547,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,690,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,481,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,615,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,444,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,809,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1007,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1446,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,497,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,618,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,454,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,558,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,422,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,740,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,26488,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,26578,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,10498,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,12241,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8459,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,9510,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,6080,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,9660,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,17995,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,20443,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,7260,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8562,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,6410,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,6536,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,5087,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,7058,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,7771,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,7236,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3431,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4026,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3070,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3647,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,2222,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3931,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-0.6B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,12031,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-1.7B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,10582,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-4B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5065,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-8B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5912,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-14B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4214,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-32B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4662,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-30B-A3B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3200,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 12,22,Qwen3-235B-A22B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5786,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,111,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,77,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,82,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,191,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,464,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,325,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,359,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP8,8,8,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,514,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1133,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,743,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,776,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1744,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,651,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,457,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,491,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP6,6,6,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1436,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,26153,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,14089,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,12380,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,22538,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,14446,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8251,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,7586,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP4,4,4,,32,Original | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,21372,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,7508,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4312,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4224,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,NVINT4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,10970,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5691,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3684,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3718,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,NVFP4,4,4,,16,Original | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,10544,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,89,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,63,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,65,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,145,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,573,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,388,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,409,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP8,8,8,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1393,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,773,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,531,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,558,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1518,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,643,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,447,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,457,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP6,6,6,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,1476,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,20126,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,11116,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,10272,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXINT4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,137612,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,11967,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,8269,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,7189,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,MXFP4,4,4,,32,RHT h=32 | BF16 top-25 | UE8M0 ceil,direct-cast inference,WikiText2,KL divergence,false,129471,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5854,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3912,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,3609,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,NVINT4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,19975,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-1B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,8129,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.2-3B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,5240,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-8B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,4752,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 13,22,Llama-3.1-70B,NVFP4,4,4,,16,RHT h=16 | BF16 top-25 | E4M3 + FP32 (Table 1),direct-cast inference,WikiText2,KL divergence,false,77363,×10^6,,Reported token average. See record for code reduction.
+2510.25602,v1,Table 14,23,Qwen3-0.6B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,11.5868,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,8.7084,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,7.3368,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,6.5135,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,5.9498,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,7.0168,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,6.8178,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,4.0929,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.6377,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.7424,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3511,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5174,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.955,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0185,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8167,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.0959,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.7494,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.7822,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3813,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5444,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9711,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0357,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8335,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1101,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,12.2297,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2622,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.496,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.6499,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.0483,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.05,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8745,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1743,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.9108,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.8961,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.4135,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5825,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9953,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0285,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8467,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1662,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,48.6713,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,21.8749,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.9487,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,10.0423,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,16.7227,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,15.1619,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.3837,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.918,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,20.4522,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,24.0766,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.1553,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.0135,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.2471,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.2047,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.8203,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9007,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,15.9729,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,10.9128,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.3304,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.415,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.81,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.0161,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.2024,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,4.8916,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,14.6818,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,9.9966,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.0144,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.0285,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.3129,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.3604,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.1874,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,4.8309,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.6179,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.7240,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3407,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5170,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9521,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0187,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8231,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.0973,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.8629,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.9972,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.4068,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5898,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9839,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0448,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8918,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1287,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.9422,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.0122,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.4071,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.6119,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9905,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0627,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8666,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1263,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.9096,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.0089,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.4108,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.5911,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9981,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.0787,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.8711,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.1252,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,28.6510,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,21.3032,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.8238,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2029,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3564,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.2083,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.8292,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.9891,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,20.3684,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,15.9527,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.8148,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.1113,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.9521,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.7401,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.9673,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.7035,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,14.6052,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,10.7822,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.9824,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.1705,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.3702,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.3625,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.1557,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,4.3913,,,
+2510.25602,v1,Table 14,23,Qwen3-0.6B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,16.5762,,,
+2510.25602,v1,Table 14,23,Qwen3-1.7B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,11.7541,,,
+2510.25602,v1,Table 14,23,Qwen3-4B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.2716,,,
+2510.25602,v1,Table 14,23,Qwen3-8B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.5084,,,
+2510.25602,v1,Table 14,23,Qwen3-14B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.5427,,,
+2510.25602,v1,Table 14,23,Qwen3-32B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.4522,,,
+2510.25602,v1,Table 14,23,Qwen3-30B-A3B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,7.3214,,,
+2510.25602,v1,Table 14,23,Qwen3-235B-A22B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,4.5918,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,9.0625,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,7.2857,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,5.8402,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,BF16,16,16,,,Original,perplexity,WikiText2,Perplexity,false,2.637,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.0815,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.2944,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.8487,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.6674,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.1695,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3381,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.895,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP8,8,8,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.6674,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.3557,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.4184,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9643,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.7298,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2209,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3605,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.916,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP6,6,6,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.7298,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,21.9893,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,11.2715,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.7408,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.1894,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,14.0516,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2355,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,6.4845,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP4,4,4,,32,Original | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,4.9492,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,11.3987,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.225,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.5957,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,NVINT4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,3.5502,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,10.7473,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.0343,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.4917,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,NVFP4,4,4,,16,Original | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,3.492,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.0715,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.2912,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.845,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.6428,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.1932,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3465,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9001,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP8,8,8,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.7232,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2622,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3828,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9276,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.7333,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.2204,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.3703,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,5.9075,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP6,6,6,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,2.735,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,17.9797,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,10.3057,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,8.0745,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXINT4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,1146.7256,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,13.3987,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,9.262,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,7.2318,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,MXFP4,4,4,,32,RHT h=32 | UE8M0 ceil,perplexity,WikiText2,Perplexity,false,1118.4431,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,10.8399,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.1119,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.4701,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,NVINT4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,4.9786,,,
+2510.25602,v1,Table 15,23,Llama-3.2-1B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,11.7635,,,
+2510.25602,v1,Table 15,23,Llama-3.2-3B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,8.4693,,,
+2510.25602,v1,Table 15,23,Llama-3.1-8B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,6.7028,,,
+2510.25602,v1,Table 15,23,Llama-3.1-70B,NVFP4,4,4,,16,RHT h=16 | E4M3 + FP32 (Table 1),perplexity,WikiText2,Perplexity,false,79.7586,,,

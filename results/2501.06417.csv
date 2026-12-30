@@ -1,0 +1,461 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2501.06417,v1,Table 1,5,Phi3-mini-128k,Pretrained,,,,,"8192 samples, window 2048",gradient diagnostic,RedPajama-1T-Sample,||E(g)||²,,0.1021,,,
+2501.06417,v1,Table 1,5,Phi3-mini-128k,Pretrained,,,,,"8192 samples, window 2048",gradient diagnostic,RedPajama-1T-Sample,E||g||²,,4.7812,,,
+2501.06417,v1,Table 1,5,Llama3.1-8B,Pretrained,,,,,"8192 samples, window 2048",gradient diagnostic,RedPajama-1T-Sample,||E(g)||²,,1.6328,,,
+2501.06417,v1,Table 1,5,Llama3.1-8B,Pretrained,,,,,"8192 samples, window 2048",gradient diagnostic,RedPajama-1T-Sample,E||g||²,,107,,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,,language modeling,Wikitext,perplexity,false,9.5,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,8-shot CoT,generative math reasoning,GSM8k,accuracy,true,84.4±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,5-shot,multiple choice,MMLU,accuracy,true,70.4±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,ARC Challenge,accuracy,true,56.7±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,PIQA,accuracy,true,80.8±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,HellaSwag,accuracy,true,77.4±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,WinoGrande,accuracy,true,73.5±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,6.3E5,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,1.0±0.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,23.3±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,26.9±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,53.4±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,28.2±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,48.6±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,28.2,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,2.3±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,37.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,34.8±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,64.3±1.1,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,56.5±0.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,52.6±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,17.7,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,26.8±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,45.6±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,44.1±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,73.9±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,63.3±0.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,66.6±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,22.5,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,31.0±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,53.2±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,48.4±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,72.5±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,68.3±0.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,62.6±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,13.8,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,54.3±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,59.0±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,49.6±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,77.3±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,71.1±0.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,66.5±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,12.6,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.2±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,60.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.5±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,78.7±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,72.3±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.5±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,18.8,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,46.3±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,57.0±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,46.2±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,73.8±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,70.0±0.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,63.9±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,12.8,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,54.6±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,61.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,51.6±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,78.9±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,72.3±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,68.3±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,12.0,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,69.5±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,63.0±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,51.1±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,78.9±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,73.0±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,73.9±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,14.6,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,62.2±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,61.2±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.6±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,76.3±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,72.9±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,65.3±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,11.5,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,71.5±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,65.1±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,54.6±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,78.8±1.0,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,74.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,70.9±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,11.2,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,77.3±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,65.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,56.8±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.5±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,74.5±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.0±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,11.2,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.4±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,67.5±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,55.5±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.3±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.1±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,69.1±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.3,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,81.0±1.1,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,68.5±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,56.9±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.7±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.1±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.1±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.2,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,80.7±1.1,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,68.4±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,57.3±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.7±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.3±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,74.2±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.8,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,71.6±1.2,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,67.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,57.5±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.3±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.6±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.2±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.1,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,82.0±1.1,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,68.8±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,55.8±1.5,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.8±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.5±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,71.8±1.3,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.0,PPL,,
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,82.1±1.1,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,68.5±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,56.6±1.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.2±0.9,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.7±0.4,%,,± standard error.
+2501.06417,v1,Table 2,8,Phi-3-mini-4k-instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,74.2±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,,language modeling,Wikitext,perplexity,false,8.7,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,8-shot CoT,generative math reasoning,GSM8k,accuracy,true,77.0±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,5-shot,multiple choice,MMLU,accuracy,true,68.0±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,ARC Challenge,accuracy,true,55.2±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,PIQA,accuracy,true,81.3±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,HellaSwag,accuracy,true,79.3±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,WinoGrande,accuracy,true,73.7±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,4.4E3,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,0.5±0.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,23.2±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,22.3±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,52.4±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,29.1±0.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,50.0±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,23.2,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,3.6±0.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,24.6±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,31.8±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,66.6±1.1,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,45.8±0.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,54.1±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,15.2,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,14.3±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,44.6±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,39.4±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,73.2±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,64.4±0.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,62.8±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,15.2,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,10.8±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,50.5±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,44.3±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,75.2±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,71.4±0.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,67.2±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,10.7,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,56.3±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,60.5±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,46.3±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,76.7±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,74.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,68.7±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,Block scaling,language modeling,Wikitext,perplexity,false,10.5,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,58.3±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,60.2±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,49.1±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.1±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,75.1±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.25,,,64,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.1±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,12.7,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,35.9±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,51.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,48.4±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,76.7±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,73.0±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,69.1±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.4,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,57.0±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,62.1±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,49.9±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,77.3±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,75.1±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,71.1±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,10.3,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,60.7±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,60.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,51.7±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.2±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.3±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,3.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.5±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,12.5,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,50.8±1.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,59.3±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,50.5±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,77.6±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,74.7±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,69.9±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.9,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.2±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,64.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,52.4±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,78.4±1.0,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,75.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,71.7±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.8,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,66.5±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,63.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,51.6±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.2±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,76.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.8±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.4,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,70.6±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,65.7±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,54.2±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.1±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,78.0±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,73.9±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.1,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,74.6±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,66.8±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.4±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.6±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,77.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,73.5±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.1,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,74.9±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,66.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.6±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.9±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,78.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.25,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.6±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.3,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,71.9±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,65.8±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,54.8±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.3±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,78.4±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,RTN,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.4±1.3,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.0,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,73.8±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,66.9±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.6±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,79.6±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,78.1±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,GPTQ,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,73.7±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,Block scaling,language modeling,Wikitext,perplexity,false,9.1,PPL,,
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,74.8±1.2,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 5-shot",multiple choice,MMLU,accuracy,true,66.8±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,ARC Challenge,accuracy,true,54.1±1.5,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,PIQA,accuracy,true,80.6±0.9,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,HellaSwag,accuracy,true,78.7±0.4,%,,± standard error.
+2501.06417,v1,Table 3,9,Meta-Llama-3.1-8B-Instruct,DiscQ,4.5,,,,"Block scaling, 0-shot",multiple choice,WinoGrande,accuracy,true,72.9±1.2,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,,language modeling,Wikitext,perplexity,false,9.5,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,8-shot CoT,generative math reasoning,GSM8k,accuracy,true,84.4±1.0,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,5-shot,multiple choice,MMLU,accuracy,true,70.4±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,ARC Challenge,accuracy,true,56.7±1.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,PIQA,accuracy,true,80.8±0.9,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,HellaSwag,accuracy,true,77.4±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,Full precision,16.0,,,,0-shot,multiple choice,WinoGrande,accuracy,true,73.5±1.2,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,2.6E5,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,0.0±0.0,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,23.4±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,28.5±1.3,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,49.8±1.2,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,26.0±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,50.2±1.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,20.8,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,10.0±0.8,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,43.8±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,39.2±1.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,70.5±1.1,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,60.7±0.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,58.0±1.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,16.7,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,29.9±1.3,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,48.0±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,46.2±1.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,75.1±1.0,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,64.5±0.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,66.6±1.3,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,15.9,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,56.3±1.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,55.0±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.5±1.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,77.4±1.0,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,68.8±0.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,70.6±1.3,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,11.0,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,77.6±1.1,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,65.8±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,53.7±1.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,80.2±0.9,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,74.9±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,72.5±1.3,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,11.0,PPL,,
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,76.7±1.2,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,65.6±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,56.0±1.5,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,79.5±0.9,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,74.9±0.4,%,,± standard error.
+2501.06417,v1,Table 4,14,Phi-3-mini-4k-instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,74.2±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,,language modeling,Wikitext,perplexity,false,8.7,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,8-shot CoT,generative math reasoning,GSM8k,accuracy,true,77.0±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,5-shot,multiple choice,MMLU,accuracy,true,68.0±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,ARC Challenge,accuracy,true,55.2±1.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,PIQA,accuracy,true,81.3±0.9,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,HellaSwag,accuracy,true,79.3±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,Full precision,16.0,,,,0-shot,multiple choice,WinoGrande,accuracy,true,73.7±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,2.4E3,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,2.1±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,25.2±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,24.3±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,54.7±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,29.5±0.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,49.6±1.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,13.9,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,24.4±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,49.7±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,41.7±1.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,73.1±1.0,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,70.4±0.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,66.2±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,13.4,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,25.4±1.2,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,51.5±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,40.4±1.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,73.2±1.0,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,69.6±0.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,3.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,64.2±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,11.2,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,51.6±1.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,59.5±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,50.1±1.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,78.9±1.0,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,74.5±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,RTN,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,71.0±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,9.5,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,70.7±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,64.9±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,52.8±1.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,80.0±0.9,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,77.4±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,GPTQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,72.7±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups",language modeling,Wikitext,perplexity,false,9.6,PPL,,
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,69.4±1.3,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 5-shot",multiple choice,MMLU,accuracy,true,63.7±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,ARC Challenge,accuracy,true,54.1±1.5,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,PIQA,accuracy,true,80.7±0.9,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,HellaSwag,accuracy,true,77.0±0.4,%,,± standard error.
+2501.06417,v1,Table 5,14,Meta-Llama-3.1-8B-Instruct,DiscQ,4.0,,,,"Block scaling + incoherence processing, no subgroups, 0-shot",multiple choice,WinoGrande,accuracy,true,73.2±1.2,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=1.0, intermediate coeff=0.0, type=None",language modeling,Wikitext,perplexity,false,12.8,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=1.0, intermediate coeff=0.0, type=None, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.9±1.3,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.0, intermediate coeff=1.0, type=Layer",language modeling,Wikitext,perplexity,false,14.7,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.0, intermediate coeff=1.0, type=Layer, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,54.1±1.4,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.0, intermediate coeff=1.0, type=Linear",language modeling,Wikitext,perplexity,false,14.3,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.0, intermediate coeff=1.0, type=Linear, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,60.1±1.4,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.1, intermediate coeff=0.9, type=Linear",language modeling,Wikitext,perplexity,false,13.1,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.1, intermediate coeff=0.9, type=Linear, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,61.4±1.3,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.5, intermediate coeff=0.5, type=Linear",language modeling,Wikitext,perplexity,false,12.9,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.5, intermediate coeff=0.5, type=Linear, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.9±1.3,%,,± standard error.
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.9, intermediate coeff=0.1, type=Linear",language modeling,Wikitext,perplexity,false,12.8,PPL,,
+2501.06417,v1,Table 6,18,Phi-3-mini-4k-instruct,DiscQ,3.25,,,,"1024 RedPajama samples, KL coeff=0.9, intermediate coeff=0.1, type=Linear, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.8±1.3,%,,± standard error.
+2501.06417,v1,Table 7,23,,DiscQ,3.25,,,,"LoRA lr=0.0, rank=0, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,62.9±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ,3.25,,,,"LoRA lr=0.0, rank=0",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ,3.25,,,,"LoRA lr=0.0, rank=0, 5-shot",multiple choice,MMLU,accuracy,true,60.5±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ,3.25,,,,"LoRA lr=0.0, rank=0, 0-shot",multiple choice,WinoGrande,accuracy,true,73.0±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.2±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=8",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,60.8±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,72.8±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.3±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=16",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,60.8±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,72.8±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.3±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=32",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,60.8±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-06, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,73.0±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.7±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=8",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,61.0±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,73.1±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.5±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=16",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,60.9±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,73.2±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,63.9±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=32",language modeling,Wikitext,perplexity,false,12.6,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,60.9±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-05, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,73.0±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.4±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=8",language modeling,Wikitext,perplexity,false,12.5,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,61.1±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,73.0±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.1±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=16",language modeling,Wikitext,perplexity,false,12.5,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,61.2±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,72.8±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,64.1±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=32",language modeling,Wikitext,perplexity,false,12.5,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,61.0±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-05, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,72.9±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,66.2±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=8",language modeling,Wikitext,perplexity,false,12.4,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,61.1±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,72.9±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,66.7±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=16",language modeling,Wikitext,perplexity,false,12.4,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,61.4±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,72.6±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,67.0±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=32",language modeling,Wikitext,perplexity,false,12.4,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,61.4±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-04, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,73.0±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,65.3±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=8",language modeling,Wikitext,perplexity,false,12.3,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,61.2±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,73.5±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,66.5±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=16",language modeling,Wikitext,perplexity,false,12.3,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,61.3±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,73.1±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,66.8±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=32",language modeling,Wikitext,perplexity,false,12.3,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,61.4±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=3E-04, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,73.1±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=8, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,0.0±0.0,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=8",language modeling,Wikitext,perplexity,false,21056.1,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=8, 5-shot",multiple choice,MMLU,accuracy,true,22.9±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=8, 0-shot",multiple choice,WinoGrande,accuracy,true,51.3±1.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=16, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,59.2±1.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=16",language modeling,Wikitext,perplexity,false,13.0,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=16, 5-shot",multiple choice,MMLU,accuracy,true,58.1±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=16, 0-shot",multiple choice,WinoGrande,accuracy,true,73.2±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=32, 8-shot CoT",generative math reasoning,GSM8k,accuracy,true,59.4±1.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=32",language modeling,Wikitext,perplexity,false,12.9,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=32, 5-shot",multiple choice,MMLU,accuracy,true,58.5±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,DiscQ + LoRA,3.25,,,,"LoRA lr=1E-03, rank=32, 0-shot",multiple choice,WinoGrande,accuracy,true,72.7±1.3,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,Full precision,,,,,8-shot CoT,generative math reasoning,GSM8k,accuracy,true,84.4±1.0,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,Full precision,,,,,,language modeling,Wikitext,perplexity,false,9.5,PPL,,Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,Full precision,,,,,5-shot,multiple choice,MMLU,accuracy,true,70.4±0.4,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.
+2501.06417,v1,Table 7,23,,Full precision,,,,,0-shot,multiple choice,WinoGrande,accuracy,true,73.5±1.2,%,,± standard error. Table 7 and Appendix E do not name the model. Base scores match Table 2.

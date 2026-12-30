@@ -1,0 +1,931 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,82.44,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,30.47,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,18.50,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,30.73,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,1.52,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,1000+,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,1.94,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,86.80,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,13.59,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,16.19,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,QTIP,2.02,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,18.67,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,11.33,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,11.83,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,2.54,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,17.74,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,2.97,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,13.99,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.45,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.57,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,QTIP,3.02,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,11.17,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,NestQuant (W-only),3.18,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.85,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.27,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.35,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,AWQ (g128),3.25,,,128,eval CTX=2048,language modeling,WikiText-2,perplexity,false,16.74,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,3.45,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,11.65,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.08,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.11,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,NestQuant (W-only),3.50,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.38,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,NestQuant (W-only),3.76,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.18,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.98,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.99,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,NestQuant (W-only),3.99,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.06,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.91,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.92,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,Huffman-GPTQ,4.01,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,10.66,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,QTIP,4.02,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.12,PPL,,
+2603.04956,v2,Table 1,9,Llama-3.2-1B,AWQ (g128),4.25,,,128,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.84,PPL,,
+2603.04956,v2,Table 1 caption,9,Llama-3.2-1B,Unquantized,,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.76,PPL,,Caption reference only
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-GPTQ,2.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,13.97,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-GPTQ,3.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.34,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-GPTQ,4.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.81,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,GPTQ,2.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,57.51,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,GPTQ,3.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,12.77,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,GPTQ,4.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.10,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-RTN,2.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,593.05,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-RTN,3.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.75,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,Huffman-RTN,4.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.90,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,RTN,2.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,2 × 10¹⁰,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,RTN,3.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,16.30,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,RTN,4.125,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,10.30,PPL,Chen et al. (2026),
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC,2.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,11.37,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC,2.625,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.44,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC,3.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.03,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC,3.625,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.87,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC,4.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.79,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC-FT,2.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.18,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC-FT,2.625,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.85,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC-FT,3.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC-FT,3.625,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.70,PPL,,
+2603.04956,v2,Table 2,9,Qwen3-8B,WaterSIC-FT,4.125,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.67,PPL,,
+2603.04956,v2,Table 2 caption,9,Qwen3-8B,Unquantized,,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,Caption reference only
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.7641,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.5064,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9784,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9703,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0132,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9786,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9913,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0132,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0016,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0201,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0098,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9657,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9874,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.1459,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0081,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9956,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0545,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0047,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9987,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0473,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0900,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9951,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9917,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2353,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2905,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.1459,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9894,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9951,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9951,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.1462,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.3824,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9820,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9874,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9542,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2844,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0803,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2937,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9874,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9820,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9870,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.3262,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.0701,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.1653,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9561,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9755,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9166,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9820,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9738,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.3820,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.1834,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2918,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.7639,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9868,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.8204,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.3851,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.4719,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9855,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.7685,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.2535,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.4427,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9525,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9836,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9849,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9392,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9230,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9917,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9950,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9098,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9675,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,1.0000,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.9769,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,2.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.8198,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,3.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.8404,coefficient,,
+2603.04956,v2,Table 3,19,Qwen3-8B,WaterSIC,4.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_qr*,,0.8968,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.5197,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4721,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 0 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.5492,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 18 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 1 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3839,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6180,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 19 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4114,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 2 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 20 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 3 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,1.0000,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4752,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 21 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.2012,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 4 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.2310,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4191,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 22 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4047,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 5 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.2710,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,1.0000,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 23 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3731,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 6 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4346,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.2341,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 24 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4741,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 7 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3951,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3820,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 25 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.7082,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 8 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4769,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3212,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 26 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.4702,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 9 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3293,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3820,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 27 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.7639,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 10 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3607,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.7082,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 28 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,1.0000,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 11 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.5279,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3731,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 29 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6130,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 12 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 30 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 13 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,1.0000,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3839,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 31 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6180,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 14 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.3769,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6161,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 32 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.0914,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 15 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.8448,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6262,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 33 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.5798,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 16 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.2361,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 34 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.6130,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 17 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,2.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.0007,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,3.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.0027,coefficient,,
+2603.04956,v2,Table 4,19,Qwen3-8B,WaterSIC,4.125,,,,layer 35 | calibration CTX=2048 | target rate,calibration,QKV adaptive mixing,epsilon_aw*,,0.0024,coefficient,,
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,278*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,64*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,509,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1280*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1618*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1938*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 0, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2023*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,735,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,762,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,841,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,894,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1002,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1314,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1334,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1476,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1503,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1619,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2037,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,64*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,509,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1228,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 1, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2023,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 2, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1159,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 2, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,1314,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 2, ATTN input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2023*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 2, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 2, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2023*,index,,SD below 1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 3, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 3, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,2023,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 4, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 5,20,Llama-3.2-1B,,,,,,"Layer 5, MLP input | calibration CTX=2048",activation diagnostic,Low-variance features,input index,,146,index,,SD below 0.1% of mean SD per caption
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.963,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.100,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.866,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.037,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.126,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.975,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.397,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.853,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.016,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.107,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.994,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.330,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.923,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.061,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.147,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.979,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.355,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.922,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.049,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.194,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.993,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.869,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.938,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.045,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.163,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.986,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.162,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.892,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.094,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.142,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.994,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.451,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.958,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.066,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 6 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.162,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.968,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.518,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.878,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.037,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wk | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.152,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.991,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.691,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.859,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.005,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wo | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.101,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.984,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,4.400,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.924,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.035,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wq | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.136,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.978,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.362,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.920,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.044,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | attention.wv | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.188,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.987,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.779,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.931,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.038,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w1 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.160,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.992,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.977,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.886,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.138,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w2 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.140,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,matrix entropy,,1.992,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,max column entropy,,3.383,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,mean column entropy,,1.954,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,Zstandard level 22,false,2.064,bits/parameter,,
+2603.04956,v2,Table 6,21,Llama-3.2-1B,WaterSIC,2,,,,layer 7 | feed_forward.w3 | target rate | column-major | calibration CTX=2048,compression,int8 packed codes,LZMA preset 9,false,2.159,bits/parameter,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,82.45,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,643.29,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,32.85,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,160.70,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,30.73,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,140.72,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,19.16,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,59.97,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,16.19,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,37.73,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,13.59,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,27.80,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,11.83,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,18.81,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,11.34,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,17.80,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.57,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,15.26,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.45,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,15.06,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.35,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,14.73,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.27,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,14.61,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.11,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,14.03,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.08,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.99,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.99,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.62,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.98,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.60,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.92,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.35,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.91,PPL,,
+2603.04956,v2,Table 7,25,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.34,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 7 caption,25,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,Caption reference only
+2603.04956,v2,Table 7 caption,25,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,C4,perplexity,false,12.77,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,1.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,25.59,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,1.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,102.52,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,1.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,14.54,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,1.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,43.17,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,1.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,14.45,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,1.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,33.96,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,1.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,11.27,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,1.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,24.33,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,2.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,11.37,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,2.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,18.64,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,2.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.18,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,2.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,16.54,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,2.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.44,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,2.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,15.15,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,2.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.85,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,2.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,14.50,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,3.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.03,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,3.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,14.11,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,3.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,3.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.83,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,3.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.87,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,3.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.77,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,3.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.70,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,3.62,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.63,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,4.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.79,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC,4.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.57,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,4.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.67,PPL,,
+2603.04956,v2,Table 8,26,Qwen3-8B,WaterSIC-FT,4.12,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.49,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 8 caption,26,Qwen3-8B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,Caption reference only
+2603.04956,v2,Table 8 caption,26,Qwen3-8B,BF16,16,,,,eval CTX=2048,language modeling,C4,perplexity,false,13.30,PPL,,Caption says test. Appendix F says validation.
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,18.97,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,47.15,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.90,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,15.89,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,Huffman-GPTQ,1.91,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.01",language modeling,WikiText-2,perplexity,false,22.79,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,8.06,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,8.93,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,GPTVQ,2.12,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.94,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,GPTVQ,2.25,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.59,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,7.04,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,7.25,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,Huffman-GPTQ,2.51,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.01",language modeling,WikiText-2,perplexity,false,11.46,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,Huffman-GPTQ,2.94,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.01",language modeling,WikiText-2,perplexity,false,8.57,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.60,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.65,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,GPTVQ,3.12,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,7.00,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.50,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.53,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,NestQuant (W-only),3.18,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.70,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,Huffman-GPTQ,3.41,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.01",language modeling,WikiText-2,perplexity,false,7.36,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.37,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.38,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,NestQuant (W-only),3.50,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.49,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.30,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.31,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,NestQuant (W-only),3.76,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.38,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.25,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.26,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,NestQuant (W-only),3.99,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.31,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,AWQ (W4A16 g128),4.00,16,,128,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.54,PPL,,
+2603.04956,v2,Table 9,26,Llama-3-8B,Huffman-GPTQ,3.97,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.01",language modeling,WikiText-2,perplexity,false,6.74,PPL,,
+2603.04956,v2,Table 9 caption,26,Llama-3-8B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.14,PPL,,Caption reference only
+2603.04956,v2,Table 10,27,Llama-3-8B,BF16,16,,,,eval CTX=8192,language modeling,WikiText-2,perplexity,false,5.54,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,BF16,16,,,,eval CTX=8192,language modeling,C4,perplexity,false,7.10,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,QuIP,2.01,,,,eval CTX=8192,language modeling,WikiText-2,perplexity,false,76.95,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,QuIP,2.01,,,,eval CTX=8192,language modeling,C4,perplexity,false,98.47,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,DB-LLM,2.01,,,,eval CTX=8192,language modeling,WikiText-2,perplexity,false,12.77,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,DB-LLM,2.01,,,,eval CTX=8192,language modeling,C4,perplexity,false,14.82,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,PV-Tuning,2.01,,,,eval CTX=8192,language modeling,WikiText-2,perplexity,false,6.99,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,PV-Tuning,2.01,,,,eval CTX=8192,language modeling,C4,perplexity,false,8.29,PPL,Malinovskii et al. (2024),
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (no FT),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,8.01,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (no FT),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.48,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT W2),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=8192,language modeling,WikiText-2,perplexity,false,7.20,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT W2),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=8192,language modeling,C4,perplexity,false,11.69,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT C4),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT C4 CTX=8192,language modeling,WikiText-2,perplexity,false,7.39,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT C4),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT C4 CTX=8192,language modeling,C4,perplexity,false,9.61,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT RP),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=8192,language modeling,WikiText-2,perplexity,false,7.35,PPL,,
+2603.04956,v2,Table 10,27,Llama-3-8B,WaterSIC (FT RP),2.00,,,,eval CTX=8192 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=8192,language modeling,C4,perplexity,false,9.60,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,12.03,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,22.43,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,7.64,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,8.97,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,1.53,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,83.23,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,1.95,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,55.84,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,6.29,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.57,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,QuIP#,2.00,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.66,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,GPTVQ,2.12,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,7.18,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,GPTVQ,2.25,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.99,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,5.81,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,5.88,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,2.55,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,6.38,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,5.63,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,5.65,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,QuIP#,3.00,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.79,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,GPTVQ,3.12,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.83,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,2.98,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,5.96,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,5.54,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,5.55,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,3.46,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,5.74,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,5.50,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,5.51,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,NestQuant (W-only),4.00,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.53,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,QuIP#,4.00,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.56,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,AWQ (W4A16 g128),4.00,16,,128,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.60,PPL,,
+2603.04956,v2,Table 11,28,Llama-2-7B,Huffman-GPTQ,4.01,,,-1,"eval CTX=2048 | block 128, actorder off, damping 0.1",language modeling,WikiText-2,perplexity,false,5.62,PPL,,
+2603.04956,v2,Table 11 caption,28,Llama-2-7B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.47,PPL,,Caption reference only
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT None,language modeling,WikiText-2,perplexity,false,6.152,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT None,language modeling,C4,perplexity,false,9.853,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT None,language modeling,WikiText-2,perplexity,false,6.123,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT None,language modeling,C4,perplexity,false,9.813,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT WikiText-2 CTX=4096,language modeling,WikiText-2,perplexity,false,5.864,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT WikiText-2 CTX=4096,language modeling,C4,perplexity,false,9.237,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT WikiText-2 CTX=4096,language modeling,WikiText-2,perplexity,false,5.864,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT WikiText-2 CTX=4096,language modeling,C4,perplexity,false,9.285,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT C4 CTX=4096,language modeling,WikiText-2,perplexity,false,5.994,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT C4 CTX=4096,language modeling,C4,perplexity,false,8.737,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT C4 CTX=4096,language modeling,WikiText-2,perplexity,false,5.977,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT C4 CTX=4096,language modeling,C4,perplexity,false,8.729,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT RedPajama CTX=4096,language modeling,WikiText-2,perplexity,false,5.986,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 1024 | FT RedPajama CTX=4096,language modeling,C4,perplexity,false,8.832,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT RedPajama CTX=4096,language modeling,WikiText-2,perplexity,false,5.976,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12,29,Llama-2-7B,WaterSIC-FT,2,,,,eval CTX=4096 | calibration WikiText-2 2048 | FT RedPajama CTX=4096,language modeling,C4,perplexity,false,8.818,PPL,,FT set follows row label despite caption.
+2603.04956,v2,Table 12 caption,29,Llama-2-7B,BF16,16,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,5.12,PPL,,Caption reference only
+2603.04956,v2,Table 12 caption,29,Llama-2-7B,BF16,16,,,,eval CTX=4096,language modeling,C4,perplexity,false,6.63,PPL,,Caption reference only
+2603.04956,v2,Table 13,29,Llama-2-7B,BF16,16,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,5.12,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,BF16,16,,,,eval CTX=4096,language modeling,C4,perplexity,false,6.63,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,AQLM,2.02,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,6.64,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,AQLM,2.02,,,,eval CTX=4096,language modeling,C4,perplexity,false,8.56,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,QuIP#,2.01,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,6.19,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,QuIP#,2.01,,,,eval CTX=4096,language modeling,C4,perplexity,false,8.16,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,DB-LLM,2.01,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,7.23,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,DB-LLM,2.01,,,,eval CTX=4096,language modeling,C4,perplexity,false,9.62,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,YAQA-B (INT2),2.00,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,7.45,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,YAQA-B (INT2),2.00,,,,eval CTX=4096,language modeling,C4,perplexity,false,9.22,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,PV-Tuning,2.02,,,,eval CTX=4096,language modeling,WikiText-2,perplexity,false,5.84,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,PV-Tuning,2.02,,,,eval CTX=4096,language modeling,C4,perplexity,false,7.62,PPL,Malinovskii et al. (2024) and Tseng et al. (2025) [joint attribution],
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (no FT),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,6.12,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (no FT),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,9.81,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT W2),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=4096,language modeling,WikiText-2,perplexity,false,5.86,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT W2),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=4096,language modeling,C4,perplexity,false,9.29,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT C4),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT C4 CTX=4096,language modeling,WikiText-2,perplexity,false,5.98,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT C4),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT C4 CTX=4096,language modeling,C4,perplexity,false,8.73,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT RP),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=4096,language modeling,WikiText-2,perplexity,false,5.98,PPL,,
+2603.04956,v2,Table 13,29,Llama-2-7B,WaterSIC (FT RP),2.00,,,,eval CTX=4096 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=4096,language modeling,C4,perplexity,false,8.82,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,RTN,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,4.6 × 10⁵,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,RTN,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.60,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,QuIP,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,13.0,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,QuIP,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.40,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,GPTQ,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,11.9,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,GPTQ,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.30,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,AWQ,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,1.7 × 10⁶,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,AWQ,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.30,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,PB-LLM,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,11.6,PPL,Huang et al. (2024),
+2603.04956,v2,Table 14,29,Llama-3-70B,OstQuant,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.19,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,NestQuant,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.14,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,WaterSIC,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,6.96,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,WaterSIC,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.04,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,WaterSIC-FT,2,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,5.68,PPL,,
+2603.04956,v2,Table 14,29,Llama-3-70B,WaterSIC-FT,4,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,3.03,PPL,,
+2603.04956,v2,Table 14 caption,29,Llama-3-70B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,2.86,PPL,,Caption reference only
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT None,language modeling,WikiText-2,perplexity,false,16.19,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT None,language modeling,C4,perplexity,false,37.73,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT None,language modeling,WikiText-2,perplexity,false,27.43,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT None,language modeling,C4,perplexity,false,30.33,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,13.59,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,27.80,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,12.51,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,17.73,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,14.52,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,23.78,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,14.52,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,17.40,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT C4 CTX=2048,language modeling,WikiText-2,perplexity,false,14.56,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration WikiText-2 2048 | FT C4 CTX=2048,language modeling,C4,perplexity,false,23.53,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT C4 CTX=2048,language modeling,WikiText-2,perplexity,false,14.76,PPL,,
+2603.04956,v2,Table 15,30,Llama-3.2-1B,WaterSIC-FT,2,,,,eval CTX=2048 | calibration RedPajama 2048 | FT C4 CTX=2048,language modeling,C4,perplexity,false,17.37,PPL,,
+2603.04956,v2,Table 15 caption,30,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,Caption reference only
+2603.04956,v2,Table 15 caption,30,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,C4,perplexity,false,12.77,PPL,,Caption reference only
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,82.45,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,32.85,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,41.55,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,643.29,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,160.70,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,88.26,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,30.73,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,19.16,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,21.80,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,140.72,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,59.97,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,41.84,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,16.19,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,13.59,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,14.52,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,37.73,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,27.80,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,23.78,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,11.83,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,11.34,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,11.62,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,18.81,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,17.80,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,17.16,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.57,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.45,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,10.54,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,15.26,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,15.06,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,14.91,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.35,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.27,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,10.34,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,14.73,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,14.61,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.18,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,14.49,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,10.11,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,10.08,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,10.12,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,14.03,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.99,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,13.89,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.99,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.98,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,9.99,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.62,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.60,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,3.76,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,13.54,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,WikiText-2,perplexity,false,9.92,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,WikiText-2,perplexity,false,9.91,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,WikiText-2,perplexity,false,9.94,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048,language modeling,C4,perplexity,false,13.35,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT WikiText-2 CTX=2048,language modeling,C4,perplexity,false,13.34,PPL,,
+2603.04956,v2,Table 16,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,eval CTX=2048 | calibration WikiText-2 train CTX=2048 | FT RedPajama CTX=2048,language modeling,C4,perplexity,false,13.31,PPL,,
+2603.04956,v2,Table 16 caption,31,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,WikiText-2,perplexity,false,9.73,PPL,,Caption reference only
+2603.04956,v2,Table 16 caption,31,Llama-3.2-1B,BF16,16,,,,eval CTX=2048,language modeling,C4,perplexity,false,12.77,PPL,,Caption reference only
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.2722,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.2597,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.2619,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.2960,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.5185,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.3306,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,1.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.5067,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.2415,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.3620,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.3127,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.2720,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.5729,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.3501,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,1.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5107,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.2577,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.3653,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.3368,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.2680,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.5778,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.3547,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,1.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5328,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.2218,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.2959,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.3030,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.2520,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.5332,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.3465,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.5075,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.2679,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.4655,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.4052,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.2920,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.6066,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.3685,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5328,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.2910,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.5143,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.4410,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3080,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.6333,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.3823,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5399,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.2534,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.4327,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.4215,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.2880,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.6132,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.3593,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,2.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.5454,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3166,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.5551,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.5205,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3400,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.6774,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.3992,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,2.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5912,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3276,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.5589,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.5456,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3520,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7013,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4007,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,2.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5951,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.3038,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.5215,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.5125,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.2960,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.6708,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.4028,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.5706,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3387,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.5720,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.5872,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3580,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7182,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4248,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5991,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3370,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.5711,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.5999,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3640,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7247,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4191,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.5998,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.3217,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.5606,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.5613,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.3320,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.7133,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.4161,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,3.50,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.5872,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3601,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.6162,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.6166,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3700,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7421,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4217,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,3.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.6140,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3618,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.6124,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.6237,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3680,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7421,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4181,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,3.50,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.6196,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-C,accuracy,true,0.3447,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,ARC-E,accuracy,true,0.6040,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,HellaSwag,accuracy,true,0.6098,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,OBQA,accuracy,true,0.3600,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,PIQA,accuracy,true,0.7291,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,SocialIQA,accuracy,true,0.4212,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,Huffman-GPTQ,4.00,,,-1,"calibration CTX=2048 | block 128, actorder off, damping 0.1",zero-shot,Wino,accuracy,true,0.6054,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3737,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.6170,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.6287,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3800,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7497,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4340,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC,4.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.6069,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,ARC-C,accuracy,true,0.3686,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,ARC-E,accuracy,true,0.6174,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,HellaSwag,accuracy,true,0.6338,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,OBQA,accuracy,true,0.3760,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,0.7492,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,SocialIQA,accuracy,true,0.4345,fraction,,
+2603.04956,v2,Table 17,31,Llama-3.2-1B,WaterSIC-FT,4.00,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,0.6101,fraction,,
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,Wino,accuracy,true,68.11,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,MMLU,accuracy,true,73.02,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,HSwag,accuracy,true,74.90,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,PIQA,accuracy,true,77.80,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,SciQ,accuracy,true,95.70,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,TQA-MC1,accuracy,true,36.35,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,BF16,16.000,,,,,zero-shot,TQA-MC2,accuracy,true,54.50,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,67.17,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,72.28,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.84,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,77.42,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.60,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,35.01,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,53.36,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,68.82,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,71.76,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.22,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,77.58,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.30,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.35,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,54.55,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,67.56,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,72.15,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.72,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,76.99,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,94.20,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.47,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,56.46,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,67.17,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,69.71,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.30,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,75.90,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,94.50,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.84,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,55.77,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,70.09,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,72.77,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.60,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,76.99,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.90,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,35.99,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,53.80,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,68.75,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,72.33,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,74.35,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,77.69,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.40,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,35.62,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,4.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,54.12,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,66.93,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,70.96,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,73.18,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,77.53,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.40,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.11,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,54.73,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,68.35,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,65.80,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,70.80,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,75.46,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,75.46,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.11,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,55.21,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,66.22,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,67.85,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,72.36,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,76.12,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,93.70,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,35.13,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,53.68,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,57.93,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,47.90,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,55.41,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,70.89,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,87.10,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,34.03,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,52.76,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,68.43,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,70.53,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,73.38,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,76.99,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,94.70,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,36.60,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,53.95,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,67.72,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,70.39,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,73.36,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,77.04,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,95.40,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,34.64,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,3.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,53.24,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,59.19,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,52.99,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,63.86,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,72.52,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,86.80,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,31.09,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,Huffman-GPTQ,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,49.01,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,52.25,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,34.25,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,39.32,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,57.83,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,57.83,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,28.40,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,GPTQ,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,46.91,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,51.22,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,33.91,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,49.27,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,65.78,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,76.80,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,30.48,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,HRTN,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,51.78,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,49.08,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,22.95,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,26.04,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,51.63,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,21.20,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,24.11,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,RTN,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,47.33,%,Chen et al. (2026),Appendix G attributes comparison collectively.
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,67.01,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,61.14,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,64.52,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,74.05,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,92.60,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,32.80,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,49.11,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,Wino,accuracy,true,68.90,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,MMLU,accuracy,true,61.69,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,HSwag,accuracy,true,67.02,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,PIQA,accuracy,true,73.99,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,SciQ,accuracy,true,93.70,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC1,accuracy,true,33.41,%,,
+2603.04956,v2,Table 18,32,Qwen3-8B,WaterSIC-FT,2.125,,,,calibration CTX=2048,zero-shot,TQA-MC2,accuracy,true,50.84,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w1 | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,0.63%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w1 | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,4.13%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w1 | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,32/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w2 | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,0.32%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w2 | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,4.24%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w2 | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,32/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w3 | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,0.33%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w3 | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,4.26%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,w3 | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,32/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wq | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,2.96%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wq | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,2.99%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wq | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,23/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wk | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,3.16%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wk | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,2.66%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wk | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,16/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wv | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,0.84%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wv | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,3.93%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wv | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,30/32,layers/total,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wo | 32 decoder layers,weight diagnostic,KS fit,Mean D Gaussian,false,0.93%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wo | 32 decoder layers,weight diagnostic,KS fit,Mean D Laplace,false,3.99%,%,,
+2603.04956,v2,Figure 11 table,24,Llama-2-7B,,,,,,wo | 32 decoder layers,weight diagnostic,KS fit,Gaussian closer,,30/32,layers/total,,
