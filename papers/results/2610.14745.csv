@@ -1,0 +1,359 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,16.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,81.28,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,94.01,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,93.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,84.66,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,82.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,59.94,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,82.67,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,64.82,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,70.96,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,34.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,61.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,32.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,39.74,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,50.54,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,72.11,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,81.73,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,61.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,74.49,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,55.49,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,51.33,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,66.03,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,42.89,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,15.62,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,2.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,24.21,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,4.27,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,29.73,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,19.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,66.93,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,81.35,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,66.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,80.04,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,57.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,39.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,65.25,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,73.47,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,88.70,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,78.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,82.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,59.76,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,53.33,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,72.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,16.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,88.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,96.59,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,96.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,83.92,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,89.63,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,63.31,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,BF16,16.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,86.51,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,85.35,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,93.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,90.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,77.63,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,81.10,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,51.99,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,80.01,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,86.65,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,94.16,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,91.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,80.22,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,84.76,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,56.65,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,82.31,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,77.42,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,83.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,66.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,60.63,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,62.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,36.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,64.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,83.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,93.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,88.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,80.41,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,75.61,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,49.79,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,78.43,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,85.86,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,94.31,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,93.60,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,80.96,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,85.37,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,54.77,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,82.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,16.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,89.19,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,96.89,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,93.20,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,87.62,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,83.54,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,64.19,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,BF16,16.00,,,,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,85.77,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,36.98,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,40.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,15.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,27.17,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,13.41,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,24.13,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QuIP#,2.00,,,,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,26.28,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,68.60,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,76.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,25.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,49.17,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,28.66,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,41.93,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,QTIP,2.00,,,,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,48.49,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,7.53,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,0.68,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,0.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,1.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,0.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,28.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,UniSVQ,2.00,,,,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,6.42,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,68.04,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,70.66,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,32.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,59.89,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,39.02,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,38.60,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SPHQuant,2.25,,,128,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,51.44,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,knowledge,MMLU-Redux,accuracy,true,78.04,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,math reasoning,GSM8K,accuracy,true,88.93,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,math reasoning,MATH-500,accuracy,true,53.60,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,71.53,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,code generation,HumanEval+,pass@1,true,65.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,tool use,BFCL-v3,overall score,true,48.12,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Qwen3.5-4B-Thinking,SAGE,2.25,,,128,thinking; max 16384; seed 42,aggregate,six benchmarks,Average,true,67.68,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,16.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,82.14,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,94.47,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,87.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,62.29,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,76.22,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,51.97,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,75.75,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,67.88,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,73.16,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,40.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,42.51,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,43.29,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,30.19,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,49.57,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,72.05,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,78.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,50.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,47.50,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,56.71,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,29.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,55.73,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,50.68,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,28.05,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,6.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,29.39,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,10.37,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,29.73,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,25.70,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,63.65,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,67.55,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,44.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,48.43,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,50.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,35.01,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,51.57,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,72.05,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,84.23,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,63.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,53.42,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,57.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,48.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-8B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,63.21,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,16.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,84.82,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,95.75,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,90.20,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,64.88,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,81.10,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,56.50,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,BF16,16.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,78.88,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,73.65,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,85.97,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,55.60,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,52.68,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,57.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,39.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QuIP#,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,60.70,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,70.74,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,83.09,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,46.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,50.28,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,30.49,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,29.71,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,QTIP,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,51.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.00,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,63.30,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,64.37,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,27.20,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,46.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,26.83,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,28.91,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,UniSVQ,2.00,,,,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,42.84,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,72.33,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,82.41,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,62.00,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,63.03,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,65.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,47.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SPHQuant,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,65.57,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,storage,weight encoding,BPW,false,2.25,bits/weight,,Reported rate column; excludes shared metadata for spherical methods.
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,knowledge,MMLU-Redux,accuracy,true,78.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,GSM8K,accuracy,true,90.14,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,math reasoning,MATH-500,accuracy,true,77.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,instruction following,IFEval,prompt-level strict accuracy,true,62.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,code generation,HumanEval+,pass@1,true,68.90,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,tool use,BFCL-v3,overall score,true,54.03,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 1,7,Ministral-3-14B-Instruct-2512,SAGE,2.25,,,128,instruct; max 8192; seed 42,aggregate,six benchmarks,Average,true,71.96,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,knowledge,MMLU-Redux,accuracy,true,66.93,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,math reasoning,GSM8K,accuracy,true,81.35,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,math reasoning,MATH-500,accuracy,true,66.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,instruction following,IFEval,prompt-level strict accuracy,true,80.04,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,code generation,HumanEval+,pass@1,true,57.32,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,tool use,BFCL-v3,overall score,true,39.48,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✗,aggregate,six benchmarks,Average,true,65.25,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,knowledge,MMLU-Redux,accuracy,true,69.05,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,math reasoning,GSM8K,accuracy,true,82.18,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,math reasoning,MATH-500,accuracy,true,68.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,instruction following,IFEval,prompt-level strict accuracy,true,80.04,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,code generation,HumanEval+,pass@1,true,54.88,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,tool use,BFCL-v3,overall score,true,45.17,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✗,aggregate,six benchmarks,Average,true,66.62,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,knowledge,MMLU-Redux,accuracy,true,71.33,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,math reasoning,GSM8K,accuracy,true,84.84,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,math reasoning,MATH-500,accuracy,true,74.40,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,instruction following,IFEval,prompt-level strict accuracy,true,79.85,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,code generation,HumanEval+,pass@1,true,58.54,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,tool use,BFCL-v3,overall score,true,44.02,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✗; ABS=✓,aggregate,six benchmarks,Average,true,68.83,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,knowledge,MMLU-Redux,accuracy,true,73.47,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,math reasoning,GSM8K,accuracy,true,88.70,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,math reasoning,MATH-500,accuracy,true,78.80,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,instruction following,IFEval,prompt-level strict accuracy,true,82.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,code generation,HumanEval+,pass@1,true,59.76,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,tool use,BFCL-v3,overall score,true,53.33,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 2,8,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,instruct; max 8192; seed 42; ESG=✓; ABS=✓,aggregate,six benchmarks,Average,true,72.81,points,,Reported score on 0–100 scale
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,FP16,16,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,14.28,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,FP16,16,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,9.869,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,FP16,16,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,1.268,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,FP16,16,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,101.0,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,FP16,16,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,7.665,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,AWQ,4,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,13.18,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,AWQ,4,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,4.115,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,AWQ,4,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.536,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,AWQ,4,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,238.7,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,AWQ,4,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,2.611,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QuIP#,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,51.96,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QuIP#,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,5.719,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QuIP#,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.779,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QuIP#,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,164.4,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QuIP#,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,1.714,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QTIP,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,48.35,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QTIP,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,5.638,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QTIP,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.765,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QTIP,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,167.3,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,QTIP,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,1.898,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,UniSVQ,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,21.53,ms,,A.2 timing checkpoints; UniSVQ uses BF16 internally
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,UniSVQ,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,4.159,ms/token,,A.2 timing checkpoints; UniSVQ uses BF16 internally
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,UniSVQ,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.550,s,,A.2 timing checkpoints; UniSVQ uses BF16 internally
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,UniSVQ,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,232.7,tokens/s,,A.2 timing checkpoints; UniSVQ uses BF16 internally
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,UniSVQ,2.00,16,16,,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,1.714,GiB,,A.2 timing checkpoints; UniSVQ uses BF16 internally
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SPHQ,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,125.13,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SPHQ,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,3.699,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SPHQ,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.595,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SPHQ,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,215.1,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SPHQ,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,1.921,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SAGE,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,GPU TTFT,false,17.14,ms,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SAGE,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,CPU-observed TPOT,false,3.661,ms/token,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SAGE,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,total wall latency,false,0.483,s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SAGE,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,output throughput,true,265.2,tokens/s,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 3,15,Qwen3-4B-Instruct-2507,SAGE,2.25,16,16,128,RTX 4090; B1; P128/D128; non-streaming greedy; no retained copies; 10 runs; FP16 activations and static KV,inference,short generation,peak allocated,false,1.857,GiB,,A.2; packed methods use synthetic timing checkpoints
+2610.14745,v1,Table 4,16,,Dense,,,,,prefill tokens=4; three decode steps; compiled vs eager pretrained,numerical consistency,end-to-end,prefill relative L2,false,0.1192,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,Dense,,,,,prefill tokens=4; three decode steps; compiled vs eager pretrained,numerical consistency,end-to-end,decode maximum relative L2,false,0.2266,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,Dense,,,,,prefill tokens=4; three decode steps; compiled vs eager pretrained,numerical consistency,end-to-end,maximum absolute error,false,0.01660,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SPHQuant,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,0.8494,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SPHQuant,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,1.0412,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SPHQuant,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.16016,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,0.8565,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,1.2647,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.21484,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,1.0206,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,1.3674,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.19336,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,5.7379,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,7.5981,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,1.02002,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,0.6233,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,0.7746,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=4; three decode steps; eager independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.11914,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=32; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,0.8459,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=32; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,0.8986,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=32; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.14453,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,4.4006,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,6.2508,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QuIP#,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.89844,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,3.0801,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,3.5425,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,QTIP,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.50781,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,20.0390,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,20.1103,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,UniSVQ,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,3.22803,,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,prefill relative L2,false,1.0376,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,decode maximum relative L2,false,1.0906,%,,A.3 does not restate model or precision
+2610.14745,v1,Table 4,16,,SAGE,,,,,prefill tokens=128; three decode steps; compiled independent dense QDQ reference,numerical consistency,end-to-end,maximum absolute error,false,0.16406,,,A.3 does not restate model or precision
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,FP16,16,,,,Includes unquantized parameters,storage,packed model,size,false,7.49,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,FP16,16,,,,Includes unquantized parameters,storage,packed model,size,false,56.87,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,1.58,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,QuIP#,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,4.76,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,8.24,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,QuIP#,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,6.90,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,1.58,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,QTIP,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,4.75,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,8.32,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,QTIP,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,6.84,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,1.57,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,UniSVQ,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,4.76,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,Includes unquantized parameters,storage,packed model,size,false,8.24,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,UniSVQ,2.00,,,,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,6.90,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,SPHQ,2.25,,,128,Includes unquantized parameters,storage,packed model,size,false,1.78,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,SPHQ,2.25,,,128,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,4.20,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,SPHQ,2.25,,,128,Includes unquantized parameters,storage,packed model,size,false,9.90,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,SPHQ,2.25,,,128,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,5.74,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,Includes unquantized parameters,storage,packed model,size,false,1.79,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-4B-Instruct-2507,SAGE,2.25,,,128,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,4.19,×,,Printed reduction factor (down arrow)
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,Includes unquantized parameters,storage,packed model,size,false,10.02,GiB,,Printed table within figure
+2610.14745,v1,Figure 5(d),9,Qwen3-30B-A3B-Instruct-2507,SAGE,2.25,,,128,Includes unquantized parameters,storage,packed model,reduction vs FP16,true,5.68,×,,Printed reduction factor (down arrow)

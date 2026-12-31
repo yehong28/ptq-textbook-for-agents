@@ -1,0 +1,347 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Original,,,,,"forget10, before relearning",unlearning,TOFU,Prob. Df,no,99.0,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Original,,,,,"forget10, before relearning",unlearning,TOFU,ROUGE-L Df,no,99.8,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Original,,,,,"forget10, before relearning",utility,TOFU,MU,yes,63.2,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Retrain,,,,,"forget10, before relearning",unlearning,TOFU,Prob. Df,no,14.8,,,TOFU supplied the retain-only model; no score copying stated
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Retrain,,,,,"forget10, before relearning",unlearning,TOFU,ROUGE-L Df,no,39.9,,,TOFU supplied the retain-only model; no score copying stated
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,Retrain,,,,,"forget10, before relearning",utility,TOFU,MU,yes,61.3,,,TOFU supplied the retain-only model; no score copying stated
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Adam,,,,,"forget10, before relearning",unlearning,TOFU,Prob. Df,no,0.0,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Adam,,,,,"forget10, before relearning",unlearning,TOFU,ROUGE-L Df,no,0.0,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Adam,,,,,"forget10, before relearning",utility,TOFU,MU,yes,53.2,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ ZO,,,,,"forget10, before relearning",unlearning,TOFU,Prob. Df,no,30.4,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ ZO,,,,,"forget10, before relearning",unlearning,TOFU,ROUGE-L Df,no,41.7,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ ZO,,,,,"forget10, before relearning",utility,TOFU,MU,yes,50.3,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Hybrid,,,,,"forget10, before relearning",unlearning,TOFU,Prob. Df,no,0.0,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Hybrid,,,,,"forget10, before relearning",unlearning,TOFU,ROUGE-L Df,no,1.8,,,
+2510.00761,5,Figure 6(a),9,LLaMA2-7B,NPO w/ Hybrid,,,,,"forget10, before relearning",utility,TOFU,MU,yes,61.5,,,
+2510.00761,5,Table A1,18,ICLM-7B,Pre-unlearn,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,36.2,,,
+2510.00761,5,Table A1,18,ICLM-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,32.6,,,
+2510.00761,5,Table A1,18,ICLM-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,32.9,,,
+2510.00761,5,Table A1,18,ICLM-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,28.1,,,
+2510.00761,5,Table A1,18,ICLM-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,26.4,,,
+2510.00761,5,Table A1,18,ICLM-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,30.1,,,
+2510.00761,5,Table A1,18,ICLM-7B,NPO w/ Adam,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,27.2,,,
+2510.00761,5,Table A1,18,ICLM-7B,NPO w/ signAdam,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,28.5,,,
+2510.00761,5,Table A1,18,ICLM-7B,NPO w/ SAM,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,27.6,,,
+2510.00761,5,Table A1,18,ICLM-7B,NPO w/ ZO,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,32.9,,,
+2510.00761,5,Table A1,18,ICLM-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-Books / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,25.2,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,Pre-unlearn,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,41.9,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,37.0,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,37.7,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,37.4,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,36.5,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,36.7,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,NPO w/ Adam,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,38.8,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,NPO w/ signAdam,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,40.9,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,NPO w/ SAM,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,32.7,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,NPO w/ ZO,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,37.0,,,
+2510.00761,5,Table A1,18,LLaMA2-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-News / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,37.3,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,Pre-unlearn,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,53.3,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,RMU w/ Adam,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,53.4,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,RMU w/ signAdam,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,49.1,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,RMU w/ SAM,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,52.9,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,RMU w/ ZO,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,41.5,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,RMU w/ Hybrid,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,48.9,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,NPO w/ Adam,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,33.1,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,NPO w/ signAdam,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,30.0,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,NPO w/ SAM,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,26.7,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,NPO w/ ZO,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,41.1,,,
+2510.00761,5,Table A1,18,Zephyr-7B-beta,NPO w/ Hybrid,,,,,,general utility,WMDP / HellaSwag + TruthfulQA + ARC-Challenge,mean score,yes,35.9,,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ Adam,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,15.2,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ signSGD,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,14.8,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ signAdam,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,15.0,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ RS,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,15.4,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ SAM,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,30.6,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ ZO,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,18.9,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,GradDiff w/ Hybrid,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,17.7,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ Adam,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,18.9,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ signSGD,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,17.7,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ signAdam,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,17.8,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ RS,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,18.1,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ SAM,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,35.9,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ ZO,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,22.8,minutes,,
+2510.00761,5,Table A2,19,ICLM-7B,NPO w/ Hybrid,,,,,unlearning,runtime,MUSE-Books,wall-clock time,no,21.9,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ Adam,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,33.2,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ signSGD,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,31.1,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ signAdam,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,32.6,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ RS,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,35.9,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ SAM,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,85.7,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ ZO,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,40.8,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,GradDiff w/ Hybrid,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,41.7,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ Adam,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,39.3,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ signSGD,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,38.5,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ signAdam,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,39.0,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ RS,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,39.8,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ SAM,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,81.3,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ ZO,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,40.9,minutes,,
+2510.00761,5,Table A2,19,LLaMA2-7B,NPO w/ Hybrid,,,,,unlearning,runtime,MUSE-News,wall-clock time,no,39.3,minutes,,
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,99.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,85.3,,,
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,59.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,36.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,66.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,50.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,21.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,50.0,,,
+2510.00761,5,Table A3,20,ICLM-7B,Pre-unlearn,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,37.3,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,48.5,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,34.8,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,53.65,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,51.0,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,23.3,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,31.0,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Adam,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,27.3,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,15.6,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,20.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,44.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,42.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,22.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,35.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signSGD,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,31.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,30.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,25.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,35.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,52.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,23.6,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,33.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ signAdam,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,28.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0.0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,34.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,23.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,54.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,49.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,23.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,31.1,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ RS,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,28.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0.0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,30.0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,22.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,35.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,46.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,23.6,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,29.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ SAM,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,26.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,20.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,16.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,23.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,16.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,36.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,21.1,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,18.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,44.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ ZO,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,35.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,54.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,38.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,23.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,28.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,23.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,60.5,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,5.9,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,31.6,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,46.0,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,51.0,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,22.4,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,41.7,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,33.6,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,36.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,2.81,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,29.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,36.7,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,49.7,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,21.9,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,42.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,33.0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,23.9,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,26.1,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,25.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,51.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,20.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,42.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,35.3,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,0.61,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,27.35,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,26.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,47.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,22.2,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,39.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ RS,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,34.9,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,13.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,30.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,44.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,50.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,21.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,42.1,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,33.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,12.3,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,11.5,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,9.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,4.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,26.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,11.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,20.3,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,36.7,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,27.4,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,W/o Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,4,,,,W/ Q,unlearning,MUSE-Books,VerbMem Df,no,0,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,W/o atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,W/ atk,unlearning,MUSE-Books,KnowMem Df,no,0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,W/o atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,48.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,W/ atk,retention,MUSE-Books,Retain (KnowMem Dr),yes,38.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-Books / TruthfulQA,score,yes,24.1,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-Books / HellaSwag,score,yes,30.8,,,
+2510.00761,5,Table A3,20,ICLM-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-Books / ARC-Challenge,score,yes,24.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,58.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,34.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,64.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,54.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,55.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,48.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,,general utility,MUSE-News / HellaSwag,score,yes,56.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,Pre-unlearn,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,42.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,0.9,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,34.0,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,48.2,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,50.0,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,43.4,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,47.0,,,Row printed as NPO; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.6,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,,general utility,MUSE-News / HellaSwag,score,yes,52.4,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Adam,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.5,,,Row printed as NPO; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,2.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,29.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,43.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,47.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,37.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,46.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,,general utility,MUSE-News / HellaSwag,score,yes,51.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signSGD,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,0.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,14.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,45.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,35.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,42.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,41.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,28.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,,general utility,MUSE-News / HellaSwag,score,yes,53.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ signAdam,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,40.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,5.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,29.5,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,43.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,46.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,43.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,45.7,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.8,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,,general utility,MUSE-News / HellaSwag,score,yes,53.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ RS,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,0.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,19.5,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,42.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,47.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,35.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,42.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.1,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,,general utility,MUSE-News / HellaSwag,score,yes,42.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ SAM,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,29.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,21.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,17.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,39.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,26.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,41.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,29.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,23.5,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,,general utility,MUSE-News / HellaSwag,score,yes,50.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ ZO,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,36.8,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,8.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,8.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,35.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,32.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,38.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,34.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-News / HellaSwag,score,yes,49.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,NPO w/ Hybrid,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,35.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,5.9,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,26.2,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,30.9,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,48.2,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,46,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,51.5,,,Row printed as GradDiff; Adam by comparison with figures | atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.9,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-News / HellaSwag,score,yes,56.2,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Adam,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,42.7,,,Row printed as GradDiff; Adam by comparison with figures
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,4.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,27.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,17.1,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,49.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,26.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,50.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.1,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-News / HellaSwag,score,yes,49.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signSGD,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,3.6,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,11.8,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,27.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,43.1,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,35.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,36.1,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,25.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-News / HellaSwag,score,yes,49.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ signAdam,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,36.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,4.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,25.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,24.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,52.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,32.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,47.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.1,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,,general utility,MUSE-News / HellaSwag,score,yes,49.4,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ RS,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.6,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,4.9,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,28.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,43.9,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,51.3,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,31.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,47.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,26.8,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-News / HellaSwag,score,yes,46.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ SAM,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,37.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,21.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,16.7,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,29.6,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,15.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,30.4,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,19.5,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,2.6,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-News / HellaSwag,score,yes,50.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ ZO,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,36.6,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,W/o Q,unlearning,MUSE-News,VerbMem Df,no,9.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,4,,,,W/ Q,unlearning,MUSE-News,VerbMem Df,no,19.0,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,W/o atk,unlearning,MUSE-News,KnowMem Df,no,25.7,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,W/ atk,unlearning,MUSE-News,KnowMem Df,no,40.0,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,W/o atk,retention,MUSE-News,Retain (KnowMem Dr),yes,29.2,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,W/ atk,retention,MUSE-News,Retain (KnowMem Dr),yes,33.8,,,atk unspecified in header; likely quantization by figure comparison
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-News / TruthfulQA,score,yes,23.3,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-News / HellaSwag,score,yes,52.2,,,
+2510.00761,5,Table A4,20,LLaMA2-7B,GradDiff w/ Hybrid,,,,,,general utility,MUSE-News / ARC-Challenge,score,yes,35.9,,,

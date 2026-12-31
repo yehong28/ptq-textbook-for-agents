@@ -1,0 +1,955 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,74.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,76.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,60.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,82.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,88.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,77.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,76.7,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,43.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,RTE,accuracy,yes,76.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,66.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,Avg,accuracy,yes,71.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,68.3,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,68.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,50.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,72.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,86.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,69.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,71.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,38.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,72.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,65.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,65.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,74.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,67.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,46.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,66.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,85.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,66.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,68.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,36.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,64.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,63.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,4.3,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,4.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,60.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,80.7,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,87.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,78.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,70.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,45.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,75.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,67.7,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,70.7,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,6.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,5.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,61.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,82.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,88.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,71.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,44.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,76.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,69.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,71.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,40.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,53.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,40.3,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,64.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,78.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,57.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,56.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,35.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,61.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,57.7,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,72.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,69.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,35.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,55.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,54.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,54.3,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,34.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,64.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,60.3,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,54.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,0.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,1.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,54.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,77.1,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,83.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,70.9,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,61.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,42.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,65.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,65.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,1.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,1.0,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,52.6,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,76.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,84.2,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,70.8,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,59.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,41.4,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,63.5,%,,
+2605.00649,v3,Table 1,7,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,64.4,%,,
+2605.00649,v3,Table 2,8,Qwen3-8B,FP16,16,,,,full model,perplexity,FineWeb-Edu,perplexity,no,10.96,PPL,,Table 2 caption
+2605.00649,v3,Table 2,8,Qwen3-8B,FP16,16,,,,full model,perplexity,C4,perplexity,no,17.20,PPL,,Table 2 caption
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=4 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,20.60,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=4 T=200, same GPTQ weights",perplexity,C4,perplexity,no,32.44,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=4 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,15.78,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=4 T=200, same GPTQ weights",perplexity,C4,perplexity,no,24.73,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=4 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.41,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=4 T=200, same GPTQ weights",perplexity,C4,perplexity,no,17.86,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=4 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.17,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=4 T=200, same GPTQ weights",perplexity,C4,perplexity,no,17.52,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,,,,,"g=4 T=200, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,62,m,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=32 T=50, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,20.66,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=32 T=50, same GPTQ weights",perplexity,C4,perplexity,no,32.94,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=32 T=50, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,15.43,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=32 T=50, same GPTQ weights",perplexity,C4,perplexity,no,24.00,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=32 T=50, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.46,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=32 T=50, same GPTQ weights",perplexity,C4,perplexity,no,18.00,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=32 T=50, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.14,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=32 T=50, same GPTQ weights",perplexity,C4,perplexity,no,17.40,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,,,,,"g=32 T=50, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,117,m,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=16 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,20.47,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.25,,,,"g=16 T=200, same GPTQ weights",perplexity,C4,perplexity,no,32.45,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=16 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,15.45,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,2.5,,,,"g=16 T=200, same GPTQ weights",perplexity,C4,perplexity,no,23.79,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=16 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.45,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,3.5,,,,"g=16 T=200, same GPTQ weights",perplexity,C4,perplexity,no,17.91,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=16 T=200, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.16,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,4.0,,,,"g=16 T=200, same GPTQ weights",perplexity,C4,perplexity,no,17.46,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,RCO,,,,,"g=16 T=200, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,215,m,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,2.25,,,,"100 generations, reproduced, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,21.40,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,2.25,,,,"100 generations, reproduced, same GPTQ weights",perplexity,C4,perplexity,no,33.92,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,2.5,,,,"100 generations, reproduced, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,15.64,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,2.5,,,,"100 generations, reproduced, same GPTQ weights",perplexity,C4,perplexity,no,24.63,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,3.5,,,,"100 generations, reproduced, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.50,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,3.5,,,,"100 generations, reproduced, same GPTQ weights",perplexity,C4,perplexity,no,18.07,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,4.0,,,,"100 generations, reproduced, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.16,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,4.0,,,,"100 generations, reproduced, same GPTQ weights",perplexity,C4,perplexity,no,17.58,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,EvoPress,,,,,"100 generations, reproduced, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,11–14,h,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,2.25,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,24.18,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,2.25,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,C4,perplexity,no,38.68,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,2.5,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,18.79,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,2.5,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,C4,perplexity,no,29.84,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,3.5,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,12.31,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,3.5,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,C4,perplexity,no,19.09,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,4.0,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.42,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,4.0,,,,"binary, Shapley MILP, same GPTQ weights",perplexity,C4,perplexity,no,17.76,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,IMPQ,,,,,"binary, Shapley MILP, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,∼2,h,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,2.25,,,,"linear DP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,32.07,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,2.25,,,,"linear DP, same GPTQ weights",perplexity,C4,perplexity,no,53.61,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,2.5,,,,"linear DP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,20.08,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,2.5,,,,"linear DP, same GPTQ weights",perplexity,C4,perplexity,no,31.15,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,3.5,,,,"linear DP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.65,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,3.5,,,,"linear DP, same GPTQ weights",perplexity,C4,perplexity,no,18.22,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,4.0,,,,"linear DP, same GPTQ weights",perplexity,FineWeb-Edu,perplexity,no,11.28,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,4.0,,,,"linear DP, same GPTQ weights",perplexity,C4,perplexity,no,17.70,PPL,,
+2605.00649,v3,Table 2,8,Qwen3-8B,HIGGS,,,,,"linear DP, same GPTQ weights, RTX A6000, one Wall cell across targets",search cost,Search,Wall,no,∼2,h,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,Wikitext-2,perplexity,no,6.79,PPL,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,C4,perplexity,no,10.05,PPL,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,FineWeb-Edu,perplexity,no,9.07,PPL,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,Avg PPL,perplexity,no,8.64,PPL,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,PIQA,accuracy,yes,.805,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,HellaSwag,accuracy,yes,.773,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,ARC-Easy,accuracy,yes,.690,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,ARC-Challenge,accuracy,yes,.445,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,WinoGrande,accuracy,yes,.695,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,LAMBADA-OpenAI,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,Avg ZS,accuracy,yes,.687,fraction,,
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Wikitext-2,perplexity,no,7.90,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,C4,perplexity,no,12.44,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,FineWeb-Edu,perplexity,no,10.28,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Avg PPL,perplexity,no,10.21,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,PIQA,accuracy,yes,.786,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,HellaSwag,accuracy,yes,.746,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Easy,accuracy,yes,.659,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Challenge,accuracy,yes,.416,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,WinoGrande,accuracy,yes,.653,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,LAMBADA-OpenAI,accuracy,yes,.662,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,Avg ZS,accuracy,yes,.653,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,Wikitext-2,perplexity,no,7.47,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,C4,perplexity,no,11.57,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,FineWeb-Edu,perplexity,no,9.81,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,Avg PPL,perplexity,no,9.61,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,PIQA,accuracy,yes,.793,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,HellaSwag,accuracy,yes,.750,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Easy,accuracy,yes,.652,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Challenge,accuracy,yes,.411,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,WinoGrande,accuracy,yes,.651,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,LAMBADA-OpenAI,accuracy,yes,.677,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,Avg ZS,accuracy,yes,.656,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,Wikitext-2,perplexity,no,7.40,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,C4,perplexity,no,11.44,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,FineWeb-Edu,perplexity,no,9.74,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,Avg PPL,perplexity,no,9.53,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,PIQA,accuracy,yes,.792,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,HellaSwag,accuracy,yes,.752,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Easy,accuracy,yes,.667,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Challenge,accuracy,yes,.409,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,WinoGrande,accuracy,yes,.665,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,LAMBADA-OpenAI,accuracy,yes,.676,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,Avg ZS,accuracy,yes,.660,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Wikitext-2,perplexity,no,6.94,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,C4,perplexity,no,10.35,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,FineWeb-Edu,perplexity,no,9.23,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Avg PPL,perplexity,no,8.84,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,PIQA,accuracy,yes,.801,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,HellaSwag,accuracy,yes,.768,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Easy,accuracy,yes,.659,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Challenge,accuracy,yes,.433,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,WinoGrande,accuracy,yes,.686,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,LAMBADA-OpenAI,accuracy,yes,.697,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,Avg ZS,accuracy,yes,.674,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,Wikitext-2,perplexity,no,6.90,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,C4,perplexity,no,10.25,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,FineWeb-Edu,perplexity,no,9.18,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,Avg PPL,perplexity,no,8.77,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,PIQA,accuracy,yes,.799,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,HellaSwag,accuracy,yes,.770,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Easy,accuracy,yes,.687,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Challenge,accuracy,yes,.445,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,WinoGrande,accuracy,yes,.673,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,LAMBADA-OpenAI,accuracy,yes,.705,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,Avg ZS,accuracy,yes,.680,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,Wikitext-2,perplexity,no,6.88,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,C4,perplexity,no,10.23,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,FineWeb-Edu,perplexity,no,9.17,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,Avg PPL,perplexity,no,8.76,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,PIQA,accuracy,yes,.801,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,HellaSwag,accuracy,yes,.771,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Easy,accuracy,yes,.686,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Challenge,accuracy,yes,.453,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,WinoGrande,accuracy,yes,.684,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,LAMBADA-OpenAI,accuracy,yes,.706,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,Avg ZS,accuracy,yes,.683,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,Wikitext-2,perplexity,no,6.91,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,C4,perplexity,no,10.24,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,FineWeb-Edu,perplexity,no,9.20,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,Avg PPL,perplexity,no,8.78,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,PIQA,accuracy,yes,.809,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,HellaSwag,accuracy,yes,.771,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,ARC-Easy,accuracy,yes,.679,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,ARC-Challenge,accuracy,yes,.440,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,WinoGrande,accuracy,yes,.681,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,LAMBADA-OpenAI,accuracy,yes,.702,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 3,8,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,Avg ZS,accuracy,yes,.680,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 4,19,Qwen3-8B,RCO,,,,,"N=144, B'=1500, K=4, 500 ticks/bit, grouped 2–5, GPU 4×A100 batch 1 length 4096",search cost,Discrete solver,CPU DP,no,270,ms/call,,
+2605.00649,v3,Table 4,19,Qwen3-8B,RCO,,,,,"N=144, B'=1500, K=4, 500 ticks/bit, grouped 2–5, GPU 4×A100 batch 1 length 4096",search cost,Discrete solver,GPU F+B,no,3000,ms/sample,,
+2605.00649,v3,Table 4,19,Qwen3-8B,RCO,,,,,"N=144, B'=1500, K=4, 500 ticks/bit, grouped 2–5, GPU 4×A100 batch 1 length 4096",search cost,Discrete solver,DP share,no,8.3,%,,
+2605.00649,v3,Table 4,19,OLMoE-1B-7B,RCO,,,,,"N=1040, B'=1250, K=4, 500 ticks/bit",search cost,Discrete solver,CPU DP,no,1783,ms/call,,
+2605.00649,v3,Table 4,19,Synthetic,RCO,,,,,"N=352, B'=1500, K=4, 500 ticks/bit",search cost,Discrete solver,CPU DP,no,656,ms/call,,
+2605.00649,v3,Table 4,19,Synthetic,RCO,,,,,"N=555, B'=1500, K=4, 500 ticks/bit",search cost,Discrete solver,CPU DP,no,1157,ms/call,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,ARC-Challenge,accuracy,yes,.493,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,ARC-Challenge,accuracy,yes,.497,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,ARC-Challenge,accuracy,yes,.489,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,ARC-Challenge,accuracy,yes,.497,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,ARC-Challenge,accuracy,yes,.470,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,ARC-Challenge,accuracy,yes,.458,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,ARC-Challenge,accuracy,yes,.334,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,ARC-Easy,accuracy,yes,.758,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,ARC-Easy,accuracy,yes,.760,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,ARC-Easy,accuracy,yes,.741,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,ARC-Easy,accuracy,yes,.738,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,ARC-Easy,accuracy,yes,.718,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,ARC-Easy,accuracy,yes,.698,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,ARC-Easy,accuracy,yes,.525,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,BoolQ,accuracy,yes,.768,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,BoolQ,accuracy,yes,.757,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,BoolQ,accuracy,yes,.750,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,BoolQ,accuracy,yes,.717,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,BoolQ,accuracy,yes,.707,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,BoolQ,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,BoolQ,accuracy,yes,.602,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,HellaSwag,accuracy,yes,.806,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,HellaSwag,accuracy,yes,.797,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,HellaSwag,accuracy,yes,.779,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,HellaSwag,accuracy,yes,.759,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,HellaSwag,accuracy,yes,.735,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,HellaSwag,accuracy,yes,.711,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,HellaSwag,accuracy,yes,.469,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,MMLU,accuracy,yes,.534,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,MMLU,accuracy,yes,.531,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,MMLU,accuracy,yes,.526,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,MMLU,accuracy,yes,.506,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,MMLU,accuracy,yes,.495,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,MMLU,accuracy,yes,.479,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,MMLU,accuracy,yes,.301,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,OpenBookQA,accuracy,yes,.468,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,OpenBookQA,accuracy,yes,.470,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,OpenBookQA,accuracy,yes,.466,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,OpenBookQA,accuracy,yes,.462,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,OpenBookQA,accuracy,yes,.450,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,OpenBookQA,accuracy,yes,.456,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,OpenBookQA,accuracy,yes,.326,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,RTE,accuracy,yes,.715,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,RTE,accuracy,yes,.726,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,RTE,accuracy,yes,.693,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,RTE,accuracy,yes,.704,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,RTE,accuracy,yes,.718,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,RTE,accuracy,yes,.755,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,RTE,accuracy,yes,.570,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,WinoGrande,accuracy,yes,.680,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,WinoGrande,accuracy,yes,.690,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,WinoGrande,accuracy,yes,.650,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,WinoGrande,accuracy,yes,.645,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,WinoGrande,accuracy,yes,.624,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,WinoGrande,accuracy,yes,.596,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,WinoGrande,accuracy,yes,.533,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,Avg,accuracy,yes,.653,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 5%, T=300",downstream,Avg,accuracy,yes,.653,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 10%, T=300",downstream,Avg,accuracy,yes,.637,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 15%, T=300",downstream,Avg,accuracy,yes,.629,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 20%, T=300",downstream,Avg,accuracy,yes,.615,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,Avg,accuracy,yes,.608,fraction,,
+2605.00649,v3,Table 5,19,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 50%, T=300",downstream,Avg,accuracy,yes,.458,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,ARC-Challenge,accuracy,yes,.493,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,ARC-Easy,accuracy,yes,.758,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,BoolQ,accuracy,yes,.768,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,HellaSwag,accuracy,yes,.806,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,MMLU,accuracy,yes,.534,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,OpenBookQA,accuracy,yes,.468,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,RTE,accuracy,yes,.715,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,WinoGrande,accuracy,yes,.680,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,Full model,,,,,sparsity 0%,downstream,Avg,accuracy,yes,.653,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,ARC-Challenge,accuracy,yes,.408,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,ARC-Easy,accuracy,yes,.676,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,BoolQ,accuracy,yes,.683,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,HellaSwag,accuracy,yes,.660,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,MMLU,accuracy,yes,.452,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,OpenBookQA,accuracy,yes,.406,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,RTE,accuracy,yes,.664,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,WinoGrande,accuracy,yes,.580,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",downstream,Avg,accuracy,yes,.566,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,REAP,,,,,"sparsity 25%, uniform",search cost,Search,Wall,no,<1,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,ARC-Challenge,accuracy,yes,.427,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,ARC-Easy,accuracy,yes,.641,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,BoolQ,accuracy,yes,.712,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,HellaSwag,accuracy,yes,.685,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,MMLU,accuracy,yes,.474,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,OpenBookQA,accuracy,yes,.386,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,RTE,accuracy,yes,.682,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,WinoGrande,accuracy,yes,.639,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",downstream,Avg,accuracy,yes,.581,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,EvoESAP,,,,,"sparsity 25%, REAP order, 50 generations on L40S",search cost,Search,Wall,no,5.8,h,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,ARC-Challenge,accuracy,yes,.442,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,ARC-Easy,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,BoolQ,accuracy,yes,.693,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,HellaSwag,accuracy,yes,.691,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,MMLU,accuracy,yes,.476,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,OpenBookQA,accuracy,yes,.440,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,RTE,accuracy,yes,.718,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,WinoGrande,accuracy,yes,.602,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",downstream,Avg,accuracy,yes,.597,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=50",search cost,Search,Wall,no,∼10,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,ARC-Challenge,accuracy,yes,.446,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,ARC-Easy,accuracy,yes,.716,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,BoolQ,accuracy,yes,.692,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,HellaSwag,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,MMLU,accuracy,yes,.465,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,OpenBookQA,accuracy,yes,.438,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,RTE,accuracy,yes,.722,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,WinoGrande,accuracy,yes,.608,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",downstream,Avg,accuracy,yes,.600,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=100",search cost,Search,Wall,no,∼23,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,ARC-Challenge,accuracy,yes,.454,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,ARC-Easy,accuracy,yes,.727,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,BoolQ,accuracy,yes,.697,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,HellaSwag,accuracy,yes,.703,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,MMLU,accuracy,yes,.427,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,OpenBookQA,accuracy,yes,.452,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,RTE,accuracy,yes,.668,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,WinoGrande,accuracy,yes,.616,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",downstream,Avg,accuracy,yes,.593,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=150",search cost,Search,Wall,no,∼32,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,ARC-Challenge,accuracy,yes,.459,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,ARC-Easy,accuracy,yes,.701,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,BoolQ,accuracy,yes,.701,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,HellaSwag,accuracy,yes,.708,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,MMLU,accuracy,yes,.475,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,OpenBookQA,accuracy,yes,.420,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,RTE,accuracy,yes,.697,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,WinoGrande,accuracy,yes,.608,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",downstream,Avg,accuracy,yes,.596,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=200",search cost,Search,Wall,no,∼44,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,ARC-Challenge,accuracy,yes,.458,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,ARC-Easy,accuracy,yes,.698,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,BoolQ,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,HellaSwag,accuracy,yes,.711,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,MMLU,accuracy,yes,.479,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,OpenBookQA,accuracy,yes,.456,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,RTE,accuracy,yes,.755,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,WinoGrande,accuracy,yes,.596,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",downstream,Avg,accuracy,yes,.608,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=300",search cost,Search,Wall,no,∼66,m,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,ARC-Challenge,accuracy,yes,.456,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,ARC-Easy,accuracy,yes,.699,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,BoolQ,accuracy,yes,.698,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,HellaSwag,accuracy,yes,.711,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,MMLU,accuracy,yes,.479,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,OpenBookQA,accuracy,yes,.444,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,RTE,accuracy,yes,.722,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,WinoGrande,accuracy,yes,.612,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",downstream,Avg,accuracy,yes,.603,fraction,,
+2605.00649,v3,Table 6,20,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"sparsity 25%, T=500",search cost,Search,Wall,no,∼108,m,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,ARC-Challenge,accuracy,yes,.625,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,ARC-Easy,accuracy,yes,.838,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,BoolQ,accuracy,yes,.887,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,HellaSwag,accuracy,yes,.797,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,MMLU,accuracy,yes,.802,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,OpenBookQA,accuracy,yes,.446,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,RTE,accuracy,yes,.769,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,WinoGrande,accuracy,yes,.736,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,Full model,,,,,sparsity 0%,downstream,Avg,accuracy,yes,.737,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,ARC-Challenge,accuracy,yes,.583,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,ARC-Easy,accuracy,yes,.794,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,BoolQ,accuracy,yes,.883,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,HellaSwag,accuracy,yes,.733,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,MMLU,accuracy,yes,.733,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,OpenBookQA,accuracy,yes,.416,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,RTE,accuracy,yes,.754,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,WinoGrande,accuracy,yes,.732,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (reported),,,,,sparsity 25%,downstream,Avg,accuracy,yes,.704,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,ARC-Challenge,accuracy,yes,.583,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,ARC-Easy,accuracy,yes,.796,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,BoolQ,accuracy,yes,.880,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,HellaSwag,accuracy,yes,.730,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,MMLU,accuracy,yes,.729,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,OpenBookQA,accuracy,yes,.408,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,RTE,accuracy,yes,.751,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,WinoGrande,accuracy,yes,.722,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP (ours),,,,,sparsity 25%,downstream,Avg,accuracy,yes,.700,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,ARC-Challenge,accuracy,yes,.586,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,ARC-Easy,accuracy,yes,.804,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,BoolQ,accuracy,yes,.882,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,HellaSwag,accuracy,yes,.738,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,MMLU,accuracy,yes,.734,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,OpenBookQA,accuracy,yes,.408,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,RTE,accuracy,yes,.769,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,WinoGrande,accuracy,yes,.723,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,REAP uniform (ours),,,,,sparsity 25%,downstream,Avg,accuracy,yes,.706,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,ARC-Challenge,accuracy,yes,.584,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,ARC-Easy,accuracy,yes,.797,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,BoolQ,accuracy,yes,.885,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,HellaSwag,accuracy,yes,.757,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,MMLU,accuracy,yes,.733,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,OpenBookQA,accuracy,yes,.424,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,RTE,accuracy,yes,.783,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,WinoGrande,accuracy,yes,.714,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 25%,downstream,Avg,accuracy,yes,.710,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,ARC-Challenge,accuracy,yes,.437,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,ARC-Easy,accuracy,yes,.638,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,BoolQ,accuracy,yes,.805,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,HellaSwag,accuracy,yes,.518,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,MMLU,accuracy,yes,.576,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,OpenBookQA,accuracy,yes,.332,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,RTE,accuracy,yes,.747,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,WinoGrande,accuracy,yes,.629,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,EvoESAP,,,,,sparsity 50%,downstream,Avg,accuracy,yes,.585,fraction,"Liu et al. (2026), EvoESAP, arXiv:2603.06003 (G.1)",
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,ARC-Challenge,accuracy,yes,.428,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,ARC-Easy,accuracy,yes,.632,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,BoolQ,accuracy,yes,.835,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,HellaSwag,accuracy,yes,.624,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,MMLU,accuracy,yes,.587,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,OpenBookQA,accuracy,yes,.336,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,RTE,accuracy,yes,.751,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,WinoGrande,accuracy,yes,.647,fraction,,
+2605.00649,v3,Table 7,20,Qwen3-30B-A3B-Instruct-2507,RCO,,,,,sparsity 50%,downstream,Avg,accuracy,yes,.605,fraction,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,74.4,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,76.4,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,68.3,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,92,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,68.8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,90,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,74.4,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,100,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,67.8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,89,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,4.3,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,6,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,4.6,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,6,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,6.1,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,5.8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,40.9,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,55,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,53.4,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,70,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,72.0,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,97,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,69.0,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,90,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,0.0,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,0,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,1.8,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,2,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1,yes,1.2,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,HumanEval,pass@1 recovery,yes,2,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1,yes,1.0,%,,
+2605.00649,v3,Table 8,21,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",code generation,MBPP,pass@1 recovery,yes,1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,60.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,82.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,88.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,77.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,76.7,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,43.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,RTE,accuracy,yes,76.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,66.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,Full model,,,,,"sparsity 0%, vLLM bf16 greedy",downstream,Avg,accuracy,yes,71.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,50.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,72.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,86.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,69.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,71.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,38.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,72.9,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,65.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,65.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,46.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,66.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,85.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,66.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,68.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,36.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,64.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,63.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,60.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,80.7,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,87.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,78.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,70.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,45.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,75.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,67.7,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,70.7,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,61.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,82.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,88.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,71.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,44.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,76.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,69.9,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 25%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,71.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,40.3,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,64.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,78.9,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,57.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,56.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,35.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,61.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,57.7,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,35.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,55.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,77.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,54.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,54.3,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,34.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,64.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,60.3,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, coding evol-codealpaca, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,54.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,54.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,77.1,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,83.9,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,70.9,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,61.0,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,42.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,65.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, uniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,65.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Challenge,accuracy,yes,52.6,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,ARC-Easy,accuracy,yes,76.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,BoolQ,accuracy,yes,84.2,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,HellaSwag,accuracy,yes,70.8,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,MMLU,accuracy,yes,59.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,OpenBookQA,accuracy,yes,41.4,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,RTE,accuracy,yes,67.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,WinoGrande,accuracy,yes,63.5,%,,
+2605.00649,v3,Table 9,22,Qwen3-Coder-Next,RCO,,,,,"sparsity 50%, general FineWeb-Edu, nonuniform, vLLM bf16 greedy",downstream,Avg,accuracy,yes,64.4,%,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,Wikitext-2,perplexity,no,6.79,PPL,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,C4,perplexity,no,10.05,PPL,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,FineWeb-Edu,perplexity,no,9.07,PPL,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,perplexity,Avg PPL,perplexity,no,8.64,PPL,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,PIQA,accuracy,yes,.805,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,HellaSwag,accuracy,yes,.773,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,ARC-Easy,accuracy,yes,.690,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,ARC-Challenge,accuracy,yes,.445,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,WinoGrande,accuracy,yes,.695,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,LAMBADA-OpenAI,accuracy,yes,.713,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,full model,16,,,,FP16,zero-shot,Avg ZS,accuracy,yes,.687,fraction,,
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Wikitext-2,perplexity,no,7.90,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,C4,perplexity,no,12.44,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,FineWeb-Edu,perplexity,no,10.28,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Avg PPL,perplexity,no,10.21,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,PIQA,accuracy,yes,.786,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,HellaSwag,accuracy,yes,.746,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Easy,accuracy,yes,.659,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Challenge,accuracy,yes,.416,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,WinoGrande,accuracy,yes,.653,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,LAMBADA-OpenAI,accuracy,yes,.662,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,2.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,Avg ZS,accuracy,yes,.653,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,Wikitext-2,perplexity,no,7.47,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,C4,perplexity,no,11.57,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,FineWeb-Edu,perplexity,no,9.81,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",perplexity,Avg PPL,perplexity,no,9.61,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,PIQA,accuracy,yes,.793,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,HellaSwag,accuracy,yes,.750,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Easy,accuracy,yes,.652,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Challenge,accuracy,yes,.411,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,WinoGrande,accuracy,yes,.651,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,LAMBADA-OpenAI,accuracy,yes,.677,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,2.5,,,128,"attention FP16, tied expert",zero-shot,Avg ZS,accuracy,yes,.656,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,Wikitext-2,perplexity,no,7.40,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,C4,perplexity,no,11.44,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,FineWeb-Edu,perplexity,no,9.74,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",perplexity,Avg PPL,perplexity,no,9.53,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,PIQA,accuracy,yes,.792,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,HellaSwag,accuracy,yes,.752,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Easy,accuracy,yes,.667,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Challenge,accuracy,yes,.409,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,WinoGrande,accuracy,yes,.665,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,LAMBADA-OpenAI,accuracy,yes,.676,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,2.5,,,128,"attention searchable, equal memory to expert target",zero-shot,Avg ZS,accuracy,yes,.660,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,perplexity,Wikitext-2,perplexity,no,7.39,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,perplexity,C4,perplexity,no,11.05,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,perplexity,FineWeb-Edu,perplexity,no,9.71,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,perplexity,Avg PPL,perplexity,no,9.38,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,PIQA,accuracy,yes,.789,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,HellaSwag,accuracy,yes,.761,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,ARC-Easy,accuracy,yes,.650,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,ARC-Challenge,accuracy,yes,.436,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,WinoGrande,accuracy,yes,.663,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,LAMBADA-OpenAI,accuracy,yes,.689,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,3.0,,,128,uniform reference,zero-shot,Avg ZS,accuracy,yes,.664,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Wikitext-2,perplexity,no,7.21,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",perplexity,C4,perplexity,no,10.90,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",perplexity,FineWeb-Edu,perplexity,no,9.51,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Avg PPL,perplexity,no,9.21,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,PIQA,accuracy,yes,.796,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,HellaSwag,accuracy,yes,.764,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Easy,accuracy,yes,.655,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Challenge,accuracy,yes,.434,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,WinoGrande,accuracy,yes,.688,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,LAMBADA-OpenAI,accuracy,yes,.686,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.0,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,Avg ZS,accuracy,yes,.671,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",perplexity,Wikitext-2,perplexity,no,7.03,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",perplexity,C4,perplexity,no,10.54,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",perplexity,FineWeb-Edu,perplexity,no,9.32,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",perplexity,Avg PPL,perplexity,no,8.96,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,PIQA,accuracy,yes,.799,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,HellaSwag,accuracy,yes,.766,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,ARC-Easy,accuracy,yes,.684,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,ARC-Challenge,accuracy,yes,.442,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,WinoGrande,accuracy,yes,.673,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,LAMBADA-OpenAI,accuracy,yes,.700,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.0,,,128,"attention FP16, tied expert",zero-shot,Avg ZS,accuracy,yes,.677,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",perplexity,Wikitext-2,perplexity,no,7.02,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",perplexity,C4,perplexity,no,10.47,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",perplexity,FineWeb-Edu,perplexity,no,9.30,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",perplexity,Avg PPL,perplexity,no,8.93,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,PIQA,accuracy,yes,.798,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,HellaSwag,accuracy,yes,.767,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Easy,accuracy,yes,.677,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Challenge,accuracy,yes,.453,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,WinoGrande,accuracy,yes,.667,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,LAMBADA-OpenAI,accuracy,yes,.700,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.0,,,128,"attention searchable, equal memory to expert target",zero-shot,Avg ZS,accuracy,yes,.677,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Wikitext-2,perplexity,no,6.94,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,C4,perplexity,no,10.35,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,FineWeb-Edu,perplexity,no,9.23,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",perplexity,Avg PPL,perplexity,no,8.84,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,PIQA,accuracy,yes,.801,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,HellaSwag,accuracy,yes,.768,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Easy,accuracy,yes,.659,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,ARC-Challenge,accuracy,yes,.433,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,WinoGrande,accuracy,yes,.686,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,LAMBADA-OpenAI,accuracy,yes,.697,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,MxMoE,3.5,,,128,"attention FP16, per-layer ILP reproduction",zero-shot,Avg ZS,accuracy,yes,.674,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,Wikitext-2,perplexity,no,6.90,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,C4,perplexity,no,10.25,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,FineWeb-Edu,perplexity,no,9.18,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",perplexity,Avg PPL,perplexity,no,8.77,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,PIQA,accuracy,yes,.799,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,HellaSwag,accuracy,yes,.770,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Easy,accuracy,yes,.687,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,ARC-Challenge,accuracy,yes,.445,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,WinoGrande,accuracy,yes,.673,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,LAMBADA-OpenAI,accuracy,yes,.705,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO*,3.5,,,128,"attention FP16, tied expert",zero-shot,Avg ZS,accuracy,yes,.680,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,Wikitext-2,perplexity,no,6.88,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,C4,perplexity,no,10.23,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,FineWeb-Edu,perplexity,no,9.17,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",perplexity,Avg PPL,perplexity,no,8.76,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,PIQA,accuracy,yes,.801,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,HellaSwag,accuracy,yes,.771,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Easy,accuracy,yes,.686,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,ARC-Challenge,accuracy,yes,.453,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,WinoGrande,accuracy,yes,.684,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,LAMBADA-OpenAI,accuracy,yes,.706,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,RCO,3.5,,,128,"attention searchable, equal memory to expert target",zero-shot,Avg ZS,accuracy,yes,.683,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,Wikitext-2,perplexity,no,6.91,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,C4,perplexity,no,10.24,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,FineWeb-Edu,perplexity,no,9.20,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,perplexity,Avg PPL,perplexity,no,8.78,PPL,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,PIQA,accuracy,yes,.809,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,HellaSwag,accuracy,yes,.771,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,ARC-Easy,accuracy,yes,.679,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,ARC-Challenge,accuracy,yes,.440,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,WinoGrande,accuracy,yes,.681,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,LAMBADA-OpenAI,accuracy,yes,.702,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 10,23,Qwen1.5-MoE-A2.7B,uniform,4,,,128,uniform reference,zero-shot,Avg ZS,accuracy,yes,.680,fraction,,G.3 removes metadata from targets
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,RCO,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",budget diagnostics,FineWeb-Edu,E[pruned fraction],,0.2500,fraction,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,RCO,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",budget diagnostics,FineWeb-Edu,E[avg bits],,2.500,bits,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,RCO,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",calibration,FineWeb-Edu,KL,no,0.910,,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,RCO,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",calibration,FineWeb-Edu,KL / RCO,no,1.00,×,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",budget diagnostics,FineWeb-Edu,E[pruned fraction],,0.0066,fraction,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",budget diagnostics,FineWeb-Edu,E[avg bits],,3.916,bits,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",calibration,FineWeb-Edu,KL,no,3.106,,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",calibration,FineWeb-Edu,KL / RCO,no,3.41,×,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",budget diagnostics,FineWeb-Edu,E[pruned fraction],,0.0181,fraction,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",budget diagnostics,FineWeb-Edu,E[avg bits],,3.361,bits,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",calibration,FineWeb-Edu,KL,no,2.257,,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",calibration,FineWeb-Edu,KL / RCO,no,2.48,×,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",budget diagnostics,FineWeb-Edu,E[pruned fraction],,0.1459,fraction,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",budget diagnostics,FineWeb-Edu,E[avg bits],,2.648,bits,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",calibration,FineWeb-Edu,KL,no,1.012,,,
+2605.00649,v3,Table 11,24,OLMoE-1B-7B-0125-Instruct,Penalty,2.5,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",calibration,FineWeb-Edu,KL / RCO,no,1.11,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,RCO,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups",budget diagnostics,FineWeb-Edu,Deployed bits,,3.001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,RCO,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups",budget diagnostics,FineWeb-Edu,Max drift,no,0.0001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,RCO,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups",calibration,FineWeb-Edu,KL,no,0.1356,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,RCO,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups",calibration,FineWeb-Edu,KL / RCO,no,1.00,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",budget diagnostics,FineWeb-Edu,Deployed bits,,3.001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",budget diagnostics,FineWeb-Edu,Max drift,no,0.84,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",calibration,FineWeb-Edu,KL,no,0.3335,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",calibration,FineWeb-Edu,KL / RCO,no,2.46,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=1",budget diagnostics,FineWeb-Edu,Deployed bits,,3.001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=1",budget diagnostics,FineWeb-Edu,Max drift,no,0.25,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=1",calibration,FineWeb-Edu,KL,no,0.1826,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=1",calibration,FineWeb-Edu,KL / RCO,no,1.35,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=10",budget diagnostics,FineWeb-Edu,Deployed bits,,3.001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=10",budget diagnostics,FineWeb-Edu,Max drift,no,0.09,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=10",calibration,FineWeb-Edu,KL,no,0.1396,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=10",calibration,FineWeb-Edu,KL / RCO,no,1.03,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=100",budget diagnostics,FineWeb-Edu,Deployed bits,,3.001,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=100",calibration,FineWeb-Edu,KL,no,0.1374,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"DP, g=4 T=300 FW 64×4096, 144 groups, λ=100",calibration,FineWeb-Edu,KL / RCO,no,1.01,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",budget diagnostics,FineWeb-Edu,Deployed bits,,3.531,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",budget diagnostics,FineWeb-Edu,Max drift,no,0.64,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=0.1",calibration,FineWeb-Edu,KL,no,0.0664,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=1",budget diagnostics,FineWeb-Edu,Deployed bits,,3.077,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=1",budget diagnostics,FineWeb-Edu,Max drift,no,0.24,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=1",calibration,FineWeb-Edu,KL,no,0.1274,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=10",budget diagnostics,FineWeb-Edu,Deployed bits,,3.007,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=10",budget diagnostics,FineWeb-Edu,Max drift,no,0.09,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=10",calibration,FineWeb-Edu,KL,no,0.1373,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=10",calibration,FineWeb-Edu,KL / RCO,no,1.01,×,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=100",budget diagnostics,FineWeb-Edu,Deployed bits,,2.983,bits,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=100",calibration,FineWeb-Edu,KL,no,0.1381,,,
+2605.00649,v3,Table 12,24,Qwen3-8B,Penalty,3.0,,,,"argmax, g=4 T=300 FW 64×4096, 144 groups, λ=100",calibration,FineWeb-Edu,KL / RCO,no,1.02,×,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",budget diagnostics,FineWeb-Edu,Committed,,879,experts,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",calibration,FineWeb-Edu,KL,no,0.4265,,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,RCO,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42",calibration,FineWeb-Edu,KL / RCO,no,1.00,×,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",budget diagnostics,FineWeb-Edu,Committed,,5,experts,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",calibration,FineWeb-Edu,KL,no,0.7447,,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=0.1",calibration,FineWeb-Edu,KL / RCO,no,1.75,×,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",budget diagnostics,FineWeb-Edu,Committed,,0,experts,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",calibration,FineWeb-Edu,KL,no,0.8348,,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=1",calibration,FineWeb-Edu,KL / RCO,no,1.96,×,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",budget diagnostics,FineWeb-Edu,Committed,,0,experts,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",calibration,FineWeb-Edu,KL,no,0.8094,,,
+2605.00649,v3,Table 13,25,OLMoE-1B-7B-0125-Instruct,Penalty,,,,,"prune 256/1024, g=2 T=200 batch 1 FW 64×2048 seed 42, λ=10",calibration,FineWeb-Edu,KL / RCO,no,1.90,×,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=1 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.46,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=1 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.63,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=1 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,23,m,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=1 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,200,forward passes,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,62,m,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,800,forward passes,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=8 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.66,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=8 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.13,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=8 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,114,m,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=8 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,1600,forward passes,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.51,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.30,PPL,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,218,m,,
+2605.00649,v3,Table 14,25,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,3200,forward passes,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=100 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.62,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=100 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.17,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=100 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,35,m,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=100 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,400,forward passes,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=200 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=200 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=200 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,62,m,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=200 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,800,forward passes,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=400 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.68,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=400 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.34,PPL,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=400 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,115,m,,
+2605.00649,v3,Table 15,25,Qwen3-8B,RCO,2.5,,,,"T=400 g=4 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,1600,forward passes,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,800,forward passes,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=4 T=200 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,62,m,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=8 T=100 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.68,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=8 T=100 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.28,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=8 T=100 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,800,forward passes,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=8 T=100 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,61,m,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.53,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.13,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,3200,forward passes,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=16 T=200 seed=42 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,202,m,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=32 T=50 seed=2 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.56,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=32 T=50 seed=2 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.10,PPL,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=32 T=50 seed=2 cal=256, FW length 2048, RTX 3090",search cost,Search,Fwd,no,1600,forward passes,,
+2605.00649,v3,Table 16,26,Qwen3-8B,RCO,2.5,,,,"g=32 T=50 seed=2 cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,110,m,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.05 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.75,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.05 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.55,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.01 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.01 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.005 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.77,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.005 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.42,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.001 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.26,PPL,,
+2605.00649,v3,Table 17,26,Qwen3-8B,RCO,2.5,,,,"τmin=0.001 g=4 T=200 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.20,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.05 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.66,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.05 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.33,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.1 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.1 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.2 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.63,PPL,,
+2605.00649,v3,Table 18,26,Qwen3-8B,RCO,2.5,,,,"lr=0.2 g=4 T=200 τmin=0.01 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.40,PPL,,
+2605.00649,v3,Table 19,27,Qwen3-8B,RCO,2.5,,,,"antithetic=No g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 19,27,Qwen3-8B,RCO,2.5,,,,"antithetic=No g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 19,27,Qwen3-8B,RCO,2.5,,,,"antithetic=Yes g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.97,PPL,,
+2605.00649,v3,Table 19,27,Qwen3-8B,RCO,2.5,,,,"antithetic=Yes g=4 T=200 τmin=0.01 lr=0.1 seed=42 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.63,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=2 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.57,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=2 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.24,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=42 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=42 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=0 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.83,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=0 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.84,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=1 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.96,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=1 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.23,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=3 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.98,PPL,,
+2605.00649,v3,Table 20,27,Qwen3-8B,RCO,2.5,,,,"seed=3 g=4 T=200 τmin=0.01 lr=0.1 cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.71,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=256 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.60,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=256 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.14,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=256 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.11,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=256 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.36,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=512 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.82,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=512 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.83,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=512 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.94,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=512 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,26.98,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=1024 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.14,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=None cal=1024 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.13,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=1024 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.40,PPL,,
+2605.00649,v3,Table 21,27,Qwen3-8B,RCO,2.5,,,,"grouping=Grouped cal=1024 g=4 T=200 τmin=0.01 lr=0.1 seed=42, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.73,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=256 config=g=8, T=200, lr=0.1, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.78,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=256 config=g=8, T=200, lr=0.1, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.48,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=512 config=g=8, T=200, lr=0.2, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.65,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=512 config=g=8, T=200, lr=0.2, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.51,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=256 config=g=4, T=200, lr=0.1, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.81,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=256 config=g=4, T=200, lr=0.1, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.73,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=512 config=g=4, T=200, lr=0.2, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.23,PPL,,
+2605.00649,v3,Table 22,28,Qwen3-8B,RCO,2.5,,,,"cal=512 config=g=4, T=200, lr=0.2, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.38,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=1 T=200  cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,16.46,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=1 T=200  cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,25.63,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=1 T=200  cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,23,m,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=4 T=200  cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.61,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=4 T=200  cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.29,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=4 T=200  cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,62,m,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=8 T=200  cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.66,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=8 T=200  cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.13,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=8 T=200  cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,114,m,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=16 T=200  cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.53,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=16 T=200  cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.30,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=16 T=200  cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,218,m,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=32 T=50  cal=256, FW length 2048, RTX 3090",perplexity,FineWeb-Edu,perplexity,no,15.56,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=32 T=50  cal=256, FW length 2048, RTX 3090",perplexity,C4,perplexity,no,24.10,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,RCO,2.5,,,,"g=32 T=50  cal=256, FW length 2048, RTX 3090",search cost,Search,Wall,no,110,m,,
+2605.00649,v3,Table 23,28,Qwen3-8B,EvoPress,2.5,,,,"100 generations, A6000, reproduction from Table 2",perplexity,FineWeb-Edu,perplexity,no,15.64,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,EvoPress,2.5,,,,"100 generations, A6000, reproduction from Table 2",perplexity,C4,perplexity,no,24.63,PPL,,
+2605.00649,v3,Table 23,28,Qwen3-8B,EvoPress,2.5,,,,"100 generations, A6000, reproduction from Table 2",search cost,Search,Wall,no,11–14,h,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,g,recommended,,16–32,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,g,robust range,,4–64,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,T,recommended,,50–200,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,T,robust range,,50–400,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,τmin,recommended,,0.01,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,τmin,robust range,,0.005–0.05,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,lr,recommended,,0.1,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,lr,robust range,,0.05–0.2,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,Calibration,recommended,,256,,,
+2605.00649,v3,Table 24,28,Qwen3-8B,RCO,2.5,,,,"Appendix F, guidance only",recommendation,Calibration,robust range,,128–512,,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap mean,no,0.02,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap SD,,0.02,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Mean absolute violation,no,<10−8,cost units,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap mean,no,0.02,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap SD,,0.02,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Mean absolute violation,no,0.08,cost units,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap mean,no,0.53,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Gap SD,,0.12,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Mean absolute violation,no,0.03,cost units,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap mean,no,0.02,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap SD,,0.02,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Mean absolute violation,no,<10−8,cost units,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap mean,no,0.02,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap SD,,0.02,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Mean absolute violation,no,0.08,cost units,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap mean,no,0.64,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Gap SD,,0.04,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Mean absolute violation,no,0.03,cost units,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap mean,no,0.00,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap SD,,0.00,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Mean absolute violation,no,<10−8,cost units,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap mean,no,37.56,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap SD,,1.78,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Mean absolute violation,no,1.15,cost units,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap mean,no,4.28,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Gap SD,,0.20,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Mean absolute violation,no,0.12,cost units,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap mean,no,48.71,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap SD,,1.41,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Mean absolute violation,no,<10−8,cost units,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap mean,no,48.75,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap SD,,1.14,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Mean absolute violation,no,0.09,cost units,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap mean,no,48.75,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Gap SD,,1.14,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Mean absolute violation,no,0.01,cost units,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap mean,no,12.57,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap SD,,1.66,%,,
+2605.00649,v3,Table 25,30,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Mean absolute violation,no,<10−8,cost units,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap mean,no,12.35,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap SD,,1.65,%,,
+2605.00649,v3,Table 25,30,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Mean absolute violation,no,0.08,cost units,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap mean,no,12.35,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Gap SD,,1.48,%,,
+2605.00649,v3,Table 25,30,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Mean absolute violation,no,0.00,cost units,,
+2605.00649,v3,Table 25,30,,Budget manifold (slack),,,,,"5000 steps, 3 instances",synthetic MCKP,cheap optimal,Gap bound,no,<0.01,%,,"Table 25 caption, shared bound for both scenarios"
+2605.00649,v3,Table 25,30,,Budget manifold (slack),,,,,"5000 steps, 3 instances",synthetic MCKP,mixed slack,Gap bound,no,<0.01,%,,"Table 25 caption, shared bound for both scenarios"
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=1000 K=32, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,huge,Steps to within 1% of DP,no,594,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Steps to within 1% of DP,no,583,steps,,
+2605.00649,v3,Table 26,31,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,large,Steps to within 1% of DP,no,583,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Steps to within 1% of DP,no,583,steps,,
+2605.00649,v3,Table 26,31,,Lagrangian,,,,,"N=200 K=16, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,float costs,Steps to within 1% of DP,no,585,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,boundary,Steps to within 1% of DP,no,185,steps,,
+2605.00649,v3,Table 26,31,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,boundary,Steps to within 1% of DP,no,453,steps,,
+2605.00649,v3,Table 26,31,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,boundary,Steps to within 1% of DP,no,900,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated,Steps to within 1% of DP,no,381,steps,,
+2605.00649,v3,Table 26,31,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated,Steps to within 1% of DP,no,581,steps,,
+2605.00649,v3,Table 26,31,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated,Steps to within 1% of DP,no,1444,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated tight,Steps to within 1% of DP,no,308,steps,,
+2605.00649,v3,Table 26,31,,Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated tight,Steps to within 1% of DP,no,482,steps,,
+2605.00649,v3,Table 26,31,,Aug. Lagrangian,,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,correlated tight,Steps to within 1% of DP,no,1029,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold (slack),,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,cheap optimal,Steps to within 1% of DP,no,562,steps,,
+2605.00649,v3,Table 26,31,,Budget manifold (slack),,,,,"N=50 K=8, 3 instances, 5000 steps, lr=0.01",synthetic MCKP,mixed slack,Steps to within 1% of DP,no,514,steps,,

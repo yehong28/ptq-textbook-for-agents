@@ -1,0 +1,246 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = Fstep in 10^12 FLOPs, checkpoint excluded",fine-tuning energy fit,"Fstep in 10^12 FLOPs, checkpoint excluded",intercept,,2176.3,J/step,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = Fstep in 10^12 FLOPs, checkpoint excluded",fine-tuning energy fit,"Fstep in 10^12 FLOPs, checkpoint excluded",x,,4.5241,J/step per x unit,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = Fstep in 10^12 FLOPs, checkpoint excluded",fine-tuning energy fit,"Fstep in 10^12 FLOPs, checkpoint excluded",R²,yes,0.992,,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = microbatch",fine-tuning energy fit,microbatch,intercept,,0.7555,J/token,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = microbatch",fine-tuning energy fit,microbatch,1/x,,1.2552,J/token times x unit,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = microbatch",fine-tuning energy fit,microbatch,R²,yes,0.997,,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = padded sequence length",fine-tuning energy fit,padded sequence length,intercept,,0.0770,J/token,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = padded sequence length",fine-tuning energy fit,padded sequence length,x,,1.51×10−4,J/token per x unit,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = padded sequence length",fine-tuning energy fit,padded sequence length,1/x,,57.20,J/token times x unit,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = padded sequence length",fine-tuning energy fit,padded sequence length,R²,yes,1.000,,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = total model size in billions",fine-tuning energy fit,total model size in billions,intercept,,0.1147,J/token,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = total model size in billions",fine-tuning energy fit,total model size in billions,x,,0.0216,J/token per x unit,,
+2610.38315,v1,Table 8,18,,QLoRA,4,,,,"H200, NF4 double, x = total model size in billions",fine-tuning energy fit,total model size in billions,R²,yes,0.940,,,
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Power law,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma\ell_n}",serving power model selection,"saturation, A100 H100 H200",k,,5,parameters,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Power law,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma\ell_n}",serving power model selection,"saturation, A100 H100 H200",T1 leave model out,no,0.222,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Power law,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma\ell_n}",serving power model selection,"saturation, A100 H100 H200",T2 1–64 to 128–256 requests,no,0.256,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Power law,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma\ell_n}",serving power model selection,"saturation, A100 H100 H200",Primary,no,0.239,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Power law, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2}",serving power model selection,"saturation, A100 H100 H200",k,,6,parameters,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Power law, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2}",serving power model selection,"saturation, A100 H100 H200",T1 leave model out,no,0.216,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Power law, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2}",serving power model selection,"saturation, A100 H100 H200",T2 1–64 to 128–256 requests,no,0.301,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Power law, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, e^{\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2}",serving power model selection,"saturation, A100 H100 H200",Primary,no,0.259,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Saturating,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma\ell_n)",serving power model selection,"saturation, A100 H100 H200",k,,8,parameters,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Saturating,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma\ell_n)",serving power model selection,"saturation, A100 H100 H200",T1 leave model out,no,0.164,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Saturating,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma\ell_n)",serving power model selection,"saturation, A100 H100 H200",T2 1–64 to 128–256 requests,no,0.228,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Saturating,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma\ell_n)",serving power model selection,"saturation, A100 H100 H200",Primary,no,0.196,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Saturating, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2)",serving power model selection,"saturation, A100 H100 H200",k,,9,parameters,,Selected
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Saturating, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2)",serving power model selection,"saturation, A100 H100 H200",T1 leave model out,no,0.107,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Saturating, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2)",serving power model selection,"saturation, A100 H100 H200",T2 1–64 to 128–256 requests,no,0.114,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,"Saturating, quadratic load",,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H \sigma(\theta_H+\delta\ell_N+\gamma_1\ell_n+\gamma_2\ell_n^2)",serving power model selection,"saturation, A100 H100 H200",Primary,no,0.110,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Floor plus rise,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H [F+(1-F) R], two logistics",serving power model selection,"saturation, A100 H100 H200",k,,12,parameters,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Floor plus rise,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H [F+(1-F) R], two logistics",serving power model selection,"saturation, A100 H100 H200",T1 leave model out,no,0.110,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Floor plus rise,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H [F+(1-F) R], two logistics",serving power model selection,"saturation, A100 H100 H200",T2 1–64 to 128–256 requests,no,0.120,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,Qwen3 dense 0.6B–32B,Floor plus rise,,,,,"Step 1, saturation, A100 H100 H200, 162 runs, S_H [F+(1-F) R], two logistics",serving power model selection,"saturation, A100 H100 H200",Primary,no,0.115,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,α = −δ,,,,,"Step 2, TP, 25 runs, -\delta\log G in z",serving power model selection,TP,k,,3,parameters,,Selected. Primary uses T3 only
+2610.38315,v1,Table 11,22,,α = −δ,,,,,"Step 2, TP, 25 runs, -\delta\log G in z",serving power model selection,TP,T1 TP 1–2 to 4,no,0.155,RMS log excess power,,Selected. Primary uses T3 only
+2610.38315,v1,Table 11,22,,α = −δ,,,,,"Step 2, TP, 25 runs, -\delta\log G in z",serving power model selection,TP,T2 TP 2–4 to 1,no,0.107,RMS log excess power,,Selected. Primary uses T3 only
+2610.38315,v1,Table 11,22,,α = −δ,,,,,"Step 2, TP, 25 runs, -\delta\log G in z",serving power model selection,TP,T3 leave model out,no,0.170,RMS log excess power,,Selected. Primary uses T3 only
+2610.38315,v1,Table 11,22,,α = −δ,,,,,"Step 2, TP, 25 runs, -\delta\log G in z",serving power model selection,TP,Primary,no,0.170,RMS log excess power,,Selected. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z",serving power model selection,TP,k,,4,parameters,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z",serving power model selection,TP,T1 TP 1–2 to 4,no,0.329,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z",serving power model selection,TP,T2 TP 2–4 to 1,no,0.069,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z",serving power model selection,TP,T3 leave model out,no,0.178,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z",serving power model selection,TP,Primary,no,0.178,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α per GPU,,,,,"Step 2, TP, 25 runs, +\alpha_H\log G in z",serving power model selection,TP,k,,6,parameters,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α per GPU,,,,,"Step 2, TP, 25 runs, +\alpha_H\log G in z",serving power model selection,TP,T2 TP 2–4 to 1,no,0.154,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α per GPU,,,,,"Step 2, TP, 25 runs, +\alpha_H\log G in z",serving power model selection,TP,T3 leave model out,no,0.177,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,Free α per GPU,,,,,"Step 2, TP, 25 runs, +\alpha_H\log G in z",serving power model selection,TP,Primary,no,0.177,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,"α = −δ, TP>1 step",,,,,"Step 2, TP, 25 runs, -\delta\log G+j \mathbf 1[G>1] in z",serving power model selection,TP,k,,4,parameters,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,"α = −δ, TP>1 step",,,,,"Step 2, TP, 25 runs, -\delta\log G+j \mathbf 1[G>1] in z",serving power model selection,TP,T1 TP 1–2 to 4,no,0.166,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,"α = −δ, TP>1 step",,,,,"Step 2, TP, 25 runs, -\delta\log G+j \mathbf 1[G>1] in z",serving power model selection,TP,T3 leave model out,no,0.171,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,"α = −δ, TP>1 step",,,,,"Step 2, TP, 25 runs, -\delta\log G+j \mathbf 1[G>1] in z",serving power model selection,TP,Primary,no,0.171,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,One scale per node,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z, node scale S_H",serving power model selection,TP,k,,4,parameters,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,One scale per node,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z, node scale S_H",serving power model selection,TP,T1 TP 1–2 to 4,no,0.853,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,One scale per node,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z, node scale S_H",serving power model selection,TP,T2 TP 2–4 to 1,no,0.176,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,One scale per node,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z, node scale S_H",serving power model selection,TP,T3 leave model out,no,0.543,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,One scale per node,,,,,"Step 2, TP, 25 runs, +\alpha\log G in z, node scale S_H",serving power model selection,TP,Primary,no,0.543,RMS log excess power,,Alternative. Primary uses T3 only
+2610.38315,v1,Table 11,22,,"In z, linear",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f in z",serving power model selection,locked H100 clock,k,,2,parameters,,Alternative
+2610.38315,v1,Table 11,22,,"In z, linear",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f in z",serving power model selection,locked H100 clock,T1 leave clock out,no,0.409,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, linear",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f in z",serving power model selection,locked H100 clock,T2 leave model out,no,0.296,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, linear",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f in z",serving power model selection,locked H100 clock,T3 600–1200 to 1605 MHz,no,0.289,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, linear",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f in z",serving power model selection,locked H100 clock,Primary,no,0.332,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f+\beta_2\ell_f^2 in z",serving power model selection,locked H100 clock,k,,3,parameters,,Alternative
+2610.38315,v1,Table 11,22,,"In z, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f+\beta_2\ell_f^2 in z",serving power model selection,locked H100 clock,T1 leave clock out,no,0.344,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f+\beta_2\ell_f^2 in z",serving power model selection,locked H100 clock,T2 leave model out,no,0.251,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f+\beta_2\ell_f^2 in z",serving power model selection,locked H100 clock,T3 600–1200 to 1605 MHz,no,0.072,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"In z, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, +\beta\ell_f+\beta_2\ell_f^2 in z",serving power model selection,locked H100 clock,Primary,no,0.222,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, linear",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f}",serving power model selection,locked H100 clock,k,,2,parameters,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, linear",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f}",serving power model selection,locked H100 clock,T1 leave clock out,no,0.265,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, linear",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f}",serving power model selection,locked H100 clock,T2 leave model out,no,0.150,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, linear",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f}",serving power model selection,locked H100 clock,T3 600–1200 to 1605 MHz,no,0.136,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, linear",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f}",serving power model selection,locked H100 clock,Primary,no,0.184,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,"On SH, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f+\beta_2\ell_f^2}",serving power model selection,locked H100 clock,k,,3,parameters,,Selected
+2610.38315,v1,Table 11,22,,"On SH, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f+\beta_2\ell_f^2}",serving power model selection,locked H100 clock,T1 leave clock out,no,0.051,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,"On SH, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f+\beta_2\ell_f^2}",serving power model selection,locked H100 clock,T2 leave model out,no,0.047,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,"On SH, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f+\beta_2\ell_f^2}",serving power model selection,locked H100 clock,T3 600–1200 to 1605 MHz,no,0.072,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,"On SH, quadratic",,,,,"Step 3, locked H100 clock, 15 runs, S_H e^{\beta\ell_f+\beta_2\ell_f^2}",serving power model selection,locked H100 clock,Primary,no,0.057,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,k,,3,parameters,,Alternative
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,T1 leave length pair out,no,0.074,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,T2 ISL ≤512 to 2048,no,0.109,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,T3 OSL ≤512 to 2048,no,0.043,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,T4 leave model out,no,0.117,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,No length term,,,,,"Step 4, forced lengths H200, 15 runs, --",serving power model selection,forced lengths H200,Primary,no,0.086,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,k,,5,parameters,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,T1 leave length pair out,no,0.086,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,T2 ISL ≤512 to 2048,no,0.123,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,T3 OSL ≤512 to 2048,no,0.086,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,T4 leave model out,no,0.035,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,ISL and OSL,,,,,"Step 4, forced lengths H200, 15 runs, b_I\log(\mathrm{ISL}/256)+b_O\log(\mathrm{OSL}/512)",serving power model selection,forced lengths H200,Primary,no,0.083,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,k,,4,parameters,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,T1 leave length pair out,no,0.080,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,T2 ISL ≤512 to 2048,no,0.072,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,T3 OSL ≤512 to 2048,no,0.035,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,T4 leave model out,no,0.046,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Total length,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL})/768)",serving power model selection,forced lengths H200,Primary,no,0.0583,RMS log excess power,,Alternative
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,k,,4,parameters,,Selected
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,T1 leave length pair out,no,0.100,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,T2 ISL ≤512 to 2048,no,0.063,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,T3 OSL ≤512 to 2048,no,0.026,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,T4 leave model out,no,0.042,RMS log excess power,,Selected
+2610.38315,v1,Table 11,22,,Decode context,,,,,"Step 4, forced lengths H200, 15 runs, b\log((\mathrm{ISL}+\mathrm{OSL}/2)/512)",serving power model selection,forced lengths H200,Primary,no,0.0577,RMS log excess power,,Selected
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Pairs,,10,pairs,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,No term,no,0.037,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Inside z,no,0.022,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,On SH,no,0.017,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,paired t-test p,,0.021,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"KV cache FP8, all GPUs",16,,8,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,mKV,,0.967,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Pairs,,4,pairs,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,No term,no,0.197,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Inside z,no,0.032,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,On SH,no,0.082,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,paired t-test p,,0.012,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, H200",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,bw,,−0.81,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Pairs,,4,pairs,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,No term,no,0.232,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Inside z,no,0.025,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,On SH,no,0.089,RMS log excess power,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,paired t-test p,,0.015,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"INT4 weights, H200",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,bw,,−0.92,,,Bits describe quantized arm. Kept
+2610.38315,v1,Table 12,22,,"FP8 weights, A100",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Pairs,,4,pairs,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"FP8 weights, A100",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,No term,no,0.070,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"FP8 weights, A100",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Inside z,no,0.089,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"FP8 weights, A100",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,On SH,no,0.056,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"FP8 weights, A100",8,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,paired t-test p,,0.96,,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"INT4 weights, A100",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Pairs,,4,pairs,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"INT4 weights, A100",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,No term,no,0.097,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"INT4 weights, A100",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,Inside z,no,0.074,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"INT4 weights, A100",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,On SH,no,0.068,RMS log excess power,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 12,22,,"INT4 weights, A100",4,,16,,"BF16 vs quantized on same host, leave one pair out",serving precision model selection,Precision terms,paired t-test p,,0.60,,,Bits describe quantized arm. No term kept
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,"P0,H",,72.9,W/GPU,,"Loaded idle, measured"
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,SH,,329,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,SH lower 95% bootstrap,,318,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,SH upper 95% bootstrap,,346,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,θH,,1.99,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,θH lower 95% bootstrap,,1.55,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,A100,serving power calibration,253-run joint calibration,θH upper 95% bootstrap,,2.21,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,"P0,H",,126.3,W/GPU,,"Loaded idle, measured"
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,SH,,537,W/GPU,,Shared with locked host
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,SH lower 95% bootstrap,,509,W/GPU,,Shared with locked host
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,SH upper 95% bootstrap,,593,W/GPU,,Shared with locked host
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,θH,,1.32,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,θH lower 95% bootstrap,,0.88,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100,serving power calibration,253-run joint calibration,θH upper 95% bootstrap,,1.50,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,"P0,H",,120.9,W/GPU,,"Loaded idle, measured"
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,SH,,604,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,SH lower 95% bootstrap,,583,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,SH upper 95% bootstrap,,639,W/GPU,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,θH,,1.47,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,θH lower 95% bootstrap,,1.20,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H200,serving power calibration,253-run joint calibration,θH upper 95% bootstrap,,1.68,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100 locked,serving power calibration,253-run joint calibration,"P0,H",,77.8,W/GPU,,"Loaded idle, measured"
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100 locked,serving power calibration,253-run joint calibration,θH,,5.53,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100 locked,serving power calibration,253-run joint calibration,θH lower 95% bootstrap,,2.96,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,H100 locked,serving power calibration,253-run joint calibration,θH upper 95% bootstrap,,238,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,δ,,0.598,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,δ lower 95% bootstrap,,0.465,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,δ upper 95% bootstrap,,0.666,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ1,,0.749,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ1 lower 95% bootstrap,,0.649,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ1 upper 95% bootstrap,,0.823,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ2,,0.137,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ2 lower 95% bootstrap,,0.117,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,γ2 upper 95% bootstrap,,0.157,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,blen,,0.440,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,blen lower 95% bootstrap,,0.016,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,blen upper 95% bootstrap,,0.551,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β,,1.665,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β lower 95% bootstrap,,1.550,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β upper 95% bootstrap,,1.836,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β2,,0.430,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β2 lower 95% bootstrap,,0.380,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,,,,,Shared,serving power calibration,253-run joint calibration,β2 upper 95% bootstrap,,0.507,,,Joint fit
+2610.38315,v1,Table 13,23,,Eq. 2,8,,,,Hopper FP8,serving power calibration,253-run joint calibration,bw,,−0.814,,,Fixed from pairs
+2610.38315,v1,Table 13,23,,Eq. 2,4,,,,Hopper GPTQ-INT4,serving power calibration,253-run joint calibration,bw,,−0.918,,,Fixed from pairs
+2610.38315,v1,Table 13,23,,Eq. 2,,,8,,FP8 KV,serving power calibration,253-run joint calibration,mKV,,0.967,,,Fixed from pairs
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Mean power, fitted runs",serving power prediction,"Mean power, fitted runs",n,,253,runs,,Fitted
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Mean power, fitted runs",serving power prediction,"Mean power, fitted runs",Median |err|,no,2.7,%,,Fitted
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Mean power, fitted runs",serving power prediction,"Mean power, fitted runs",Within 5%,yes,68%,%,,Fitted
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Mean power, fitted runs",serving power prediction,"Mean power, fitted runs",Bias,,+0.1,%,,Fitted
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,A100 FP8/INT4 weights (no term),serving power prediction,A100 FP8/INT4 weights (no term),n,,8,runs,,Informed Step 5
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,A100 FP8/INT4 weights (no term),serving power prediction,A100 FP8/INT4 weights (no term),Median |err|,no,4.3,%,,Informed Step 5
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,A100 FP8/INT4 weights (no term),serving power prediction,A100 FP8/INT4 weights (no term),Within 5%,yes,62%,%,,Informed Step 5
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,A100 FP8/INT4 weights (no term),serving power prediction,A100 FP8/INT4 weights (no term),Bias,,−2.9,%,,Informed Step 5
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Free-length generation,serving power prediction,Free-length generation,n,,9,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Free-length generation,serving power prediction,Free-length generation,Median |err|,no,4.6,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Free-length generation,serving power prediction,Free-length generation,Within 5%,yes,78%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Free-length generation,serving power prediction,Free-length generation,Bias,,−3.5,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Throttled clock (about 1830 MHz),serving power prediction,Throttled clock (about 1830 MHz),n,,3,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Throttled clock (about 1830 MHz),serving power prediction,Throttled clock (about 1830 MHz),Median |err|,no,1.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Throttled clock (about 1830 MHz),serving power prediction,Throttled clock (about 1830 MHz),Within 5%,yes,67%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,Throttled clock (about 1830 MHz),serving power prediction,Throttled clock (about 1830 MHz),Bias,,+1.6,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"Llama-3.1-70B, closed loop",serving power prediction,"Llama-3.1-70B, closed loop",n,,7,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"Llama-3.1-70B, closed loop",serving power prediction,"Llama-3.1-70B, closed loop",Median |err|,no,6.0,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"Llama-3.1-70B, closed loop",serving power prediction,"Llama-3.1-70B, closed loop",Within 5%,yes,43%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"Llama-3.1-70B, closed loop",serving power prediction,"Llama-3.1-70B, closed loop",Bias,,+10.4,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, per-request log",serving power prediction,"Poisson, 2-min segments, per-request log",n,,120,segments,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, per-request log",serving power prediction,"Poisson, 2-min segments, per-request log",Median |err|,no,2.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, per-request log",serving power prediction,"Poisson, 2-min segments, per-request log",Within 5%,yes,100%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, 10-s count",serving power prediction,"Poisson, 2-min segments, 10-s count",n,,180,segments,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, 10-s count",serving power prediction,"Poisson, 2-min segments, 10-s count",Median |err|,no,3.2,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"Poisson, 2-min segments, 10-s count",serving power prediction,"Poisson, 2-min segments, 10-s count",Within 5%,yes,62%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H200, mean power",serving power prediction,"BurstGPT, H200, mean power",n,,25,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H200, mean power",serving power prediction,"BurstGPT, H200, mean power",Median |err|,no,2.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H200, mean power",serving power prediction,"BurstGPT, H200, mean power",Within 5%,yes,68%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H200, mean power",serving power prediction,"BurstGPT, H200, mean power",Bias,,+2.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H100 locked clock, mean power",serving power prediction,"BurstGPT, H100 locked clock, mean power",n,,23,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H100 locked clock, mean power",serving power prediction,"BurstGPT, H100 locked clock, mean power",Median |err|,no,6.1,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H100 locked clock, mean power",serving power prediction,"BurstGPT, H100 locked clock, mean power",Within 5%,yes,39%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, H100 locked clock, mean power",serving power prediction,"BurstGPT, H100 locked clock, mean power",Bias,,−2.2,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"BurstGPT, Llama-3.1-70B (H200), mean power",serving power prediction,"BurstGPT, Llama-3.1-70B (H200), mean power",n,,10,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"BurstGPT, Llama-3.1-70B (H200), mean power",serving power prediction,"BurstGPT, Llama-3.1-70B (H200), mean power",Median |err|,no,2.4,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"BurstGPT, Llama-3.1-70B (H200), mean power",serving power prediction,"BurstGPT, Llama-3.1-70B (H200), mean power",Within 5%,yes,100%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,Llama-3.1-70B,Frozen Eq. 2,,,,,"BurstGPT, Llama-3.1-70B (H200), mean power",serving power prediction,"BurstGPT, Llama-3.1-70B (H200), mean power",Bias,,+2.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, per second (per-request log)",serving power prediction,"BurstGPT, per second (per-request log)",n,,27,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, per second (per-request log)",serving power prediction,"BurstGPT, per second (per-request log)",Median |err|,no,2.8,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, P95 power (per-request log)",serving power prediction,"BurstGPT, P95 power (per-request log)",n,,27,runs,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, P95 power (per-request log)",serving power prediction,"BurstGPT, P95 power (per-request log)",Median |err|,no,2.3,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 14,23,,Frozen Eq. 2,,,,,"BurstGPT, P95 power (per-request log)",serving power prediction,"BurstGPT, P95 power (per-request log)",Within 5%,yes,78%,%,,Held out. Positive bias means overprediction.
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Fixed length,Serving capacity MAPE,no,1.25,%,,
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Fixed length,Total GPU power MAPE,no,2.28,%,,
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Mooncake,Serving capacity MAPE,no,3.15,%,,
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Mooncake,Total GPU power MAPE,no,2.35,%,,
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Azure,Serving capacity MAPE,no,1.68,%,,
+2610.38315,v1,Table 15,24,Qwen3-32B,"Yan et al. model, shared calibration",,,,,"24 deployments, SGLang, one H200 per instance",disaggregated serving,Azure,Total GPU power MAPE,no,2.23,%,,
+2610.38315,v1,Table 18,38,Qwen3-8B,vLLM BF16,16,,16,,"A100, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,7.4,s,,
+2610.38315,v1,Table 18,38,Qwen3-8B,vLLM BF16,16,,16,,"A100, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,5.3,s,,† 1155 MHz application clock (max 1410); excluded from fit and pooling
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"A100, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,12.9,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"A100, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,8.2,s,,† 1155 MHz application clock (max 1410); excluded from fit and pooling
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"A100, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,5.3,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"A100, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,26.4,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"A100, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,16.2,s,,† 1155 MHz application clock (max 1410); excluded from fit and pooling
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"A100, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,9.7,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H100, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,6.9,s,,‡ 575 W power limit; excluded from fit and pooling
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H100, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,4.2,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H100, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,2.8,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H100, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,14.3,s,,‡ 575 W power limit; excluded from fit and pooling
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H100, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,8.3,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H100, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,5.0,s,,
+2610.38315,v1,Table 18,38,Qwen3-8B,vLLM BF16,16,,16,,"H200, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,3.3,s,,
+2610.38315,v1,Table 18,38,Qwen3-8B,vLLM BF16,16,,16,,"H200, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,2.6,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H200, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,5.2,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H200, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,3.4,s,,
+2610.38315,v1,Table 18,38,Qwen3-14B,vLLM BF16,16,,16,,"H200, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,2.5,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H200, TP 1, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,11.1,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H200, TP 2, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,6.5,s,,
+2610.38315,v1,Table 18,38,Qwen3-32B,vLLM BF16,16,,16,,"H200, TP 4, 32 in flight, closed loop, 512 output tokens",closed-loop inference,TP sweep,Batch-turnover period,no,4.2,s,,

@@ -1,0 +1,705 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,downstream,HellaSwag,accuracy,yes,0.7055,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,downstream,WinoGrande,accuracy,yes,0.6606,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,downstream,OpenAI LAMBADA,accuracy,yes,0.6146,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,downstream,ARC-Challenge,accuracy,yes,0.5341,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,downstream,MMLU,accuracy,yes,0.6886,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,perplexity,WikiText-2,PPL,no,11.18,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A4,perplexity,LAMBADA,PPL,no,6.22,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,downstream,HellaSwag,accuracy,yes,0.7055,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,downstream,WinoGrande,accuracy,yes,0.6606,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,downstream,OpenAI LAMBADA,accuracy,yes,0.6146,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,downstream,ARC-Challenge,accuracy,yes,0.5341,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,downstream,MMLU,accuracy,yes,0.6886,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,perplexity,WikiText-2,PPL,no,11.18,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,BF16,16,16,,,W4A8,perplexity,LAMBADA,PPL,no,6.22,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2777,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4941,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0033,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2389,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2282,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.5022,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5866,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3220,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.3745,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.3569,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,43.89,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,RTN,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,46.72,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2575,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5170,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2457,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2499,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6010,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5722,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2851,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4104,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2910,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,33.27,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,60.21,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2908,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4972,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0293,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2270,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2366,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,451.44,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6817,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6195,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.5523,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4983,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.5577,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,15.27,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,8.95,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2914,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4925,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0078,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2210,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2352,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,653.78,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.4838,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5630,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3647,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.3745,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.3240,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,27.88,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,27.61,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2698,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4483,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2278,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2358,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6948,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6511,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.5962,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4983,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.6336,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,13.53,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,6.92,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2719,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4665,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0006,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2329,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2409,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6769,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6125,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.4956,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.5068,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.4464,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,13.94,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,12.67,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.6689,fraction,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.6125,fraction,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.5812,fraction,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4898,fraction,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.6022,fraction,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,13.22,PPL,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,4,16,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,8.20,PPL,,KV16 identified in C.3 p.20
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6954,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6456,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.6255,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.5145,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.6206,fraction,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,13.29,PPL,,
+2605.16343,v2,Table 1,7,Ouro 1.4B,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,6.09,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,downstream,HellaSwag,accuracy,yes,0.7636,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,downstream,WinoGrande,accuracy,yes,0.6867,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,downstream,OpenAI LAMBADA,accuracy,yes,0.7013,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,downstream,ARC-Challenge,accuracy,yes,0.5802,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,downstream,MMLU,accuracy,yes,0.7380,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,perplexity,WikiText-2,PPL,no,10.51,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A4,perplexity,LAMBADA,PPL,no,4.22,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,downstream,HellaSwag,accuracy,yes,0.7636,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,downstream,WinoGrande,accuracy,yes,0.6867,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,downstream,OpenAI LAMBADA,accuracy,yes,0.7013,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,downstream,ARC-Challenge,accuracy,yes,0.5802,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,downstream,MMLU,accuracy,yes,0.7380,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,perplexity,WikiText-2,PPL,no,10.51,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,BF16,16,16,,,W4A8,perplexity,LAMBADA,PPL,no,4.22,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2811,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5043,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0361,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2244,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2311,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,962.74,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.5517,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5777,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.4093,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.3729,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.3386,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,17.21,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,RTN,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,22.07,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2589,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5012,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2662,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2455,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3219,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5099,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0693,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2363,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2297,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,198.38,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2967,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4964,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0782,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2329,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2307,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,301.26,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.5389,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5659,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.4157,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.3874,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.4419,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,15.78,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,21.53,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2805,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4862,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0200,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2193,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2316,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,621.14,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.5651,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5754,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.4611,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4044,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.4432,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,15.81,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,17.26,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2560,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4917,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2560,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2455,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.6393,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6085,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3895,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.4309,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.4519,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,25.51,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,26.07,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2900,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4862,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0068,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2406,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2347,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,853.32,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.7447,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6740,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.6272,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.5503,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.7145,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,13.92,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,6.27,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.6860,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.6227,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.5680,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.5034,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.5265,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,15.89,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,8.17,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.7555,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.6780,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.6837,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.5819,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.7007,fraction,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,11.38,PPL,,
+2605.16343,v2,Table 1,7,Ouro 2.6B,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,4.47,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,downstream,HellaSwag,accuracy,yes,0.3218,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,downstream,WinoGrande,accuracy,yes,0.5107,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,downstream,OpenAI LAMBADA,accuracy,yes,0.3776,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,downstream,ARC-Challenge,accuracy,yes,0.2457,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,downstream,MMLU,accuracy,yes,0.2306,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,perplexity,WikiText-2,PPL,no,35.62,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A4,perplexity,LAMBADA,PPL,no,26.26,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,downstream,HellaSwag,accuracy,yes,0.3218,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,downstream,WinoGrande,accuracy,yes,0.5107,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,downstream,OpenAI LAMBADA,accuracy,yes,0.3776,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,downstream,ARC-Challenge,accuracy,yes,0.2457,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,downstream,MMLU,accuracy,yes,0.2306,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,perplexity,WikiText-2,PPL,no,35.62,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,BF16,16,16,,,W4A8,perplexity,LAMBADA,PPL,no,26.26,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2731,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4988,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0016,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2457,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2391,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3156,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5099,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3621,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2389,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2311,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,39.00,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,RTN,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,29.51,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2653,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4972,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0004,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2440,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2418,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3019,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5178,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.1296,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2363,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2301,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,113.70,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,396.20,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3087,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5264,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0869,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2389,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2295,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,56.05,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,290.49,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3207,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5209,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3705,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2363,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2303,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,37.47,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,29.87,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2959,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5051,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2331,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2176,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2301,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,98.20,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,88.91,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3049,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5146,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2451,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2244,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2291,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,42.83,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,92.20,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2782,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5170,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0276,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2184,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2318,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,462.39,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3186,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5193,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3768,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2338,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2300,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,38.25,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,26.85,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3092,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5406,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2822,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2261,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2304,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,39.73,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,54.82,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3188,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5280,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3578,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2346,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2302,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,41.87,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,30.79,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3176,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5043,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3466,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2372,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2301,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,37.36,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,34.46,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3174,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5217,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3788,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2381,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2301,fraction,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,37.44,PPL,,
+2605.16343,v2,Table 1,7,LoopFormer 3×8,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,27.62,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,downstream,HellaSwag,accuracy,yes,0.4409,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,downstream,WinoGrande,accuracy,yes,0.5446,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,downstream,OpenAI LAMBADA,accuracy,yes,0.3565,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,downstream,ARC-Challenge,accuracy,yes,0.2910,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,downstream,MMLU,accuracy,yes,0.2558,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,perplexity,WikiText-2,PPL,no,26.98,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A4,perplexity,LAMBADA,PPL,no,32.55,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,downstream,HellaSwag,accuracy,yes,0.4409,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,downstream,WinoGrande,accuracy,yes,0.5446,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,downstream,OpenAI LAMBADA,accuracy,yes,0.3565,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,downstream,ARC-Challenge,accuracy,yes,0.2910,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,downstream,MMLU,accuracy,yes,0.2558,fraction,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,perplexity,WikiText-2,PPL,no,26.98,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,BF16,16,16,,,W4A8,perplexity,LAMBADA,PPL,no,32.55,PPL,,BF16 reference repeated in each panel
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.2992,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5091,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0097,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2227,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2455,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,797.53,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3983,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5130,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.1013,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2688,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2447,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,82.00,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,RTN,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,645.47,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3252,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4980,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0833,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2270,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2379,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,489.94,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,914.59,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3511,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5162,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.1310,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2312,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2355,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,162.19,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SmoothQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,250.89,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3534,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5146,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.1289,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2321,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2349,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,273.18,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,454.18,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.4214,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5272,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3266,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2756,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2334,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,34.41,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,QuaRot,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,45.35,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3057,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5185,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0305,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2201,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2354,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,837.26,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.3765,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5051,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.1807,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2568,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2481,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,207.42,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,SpinQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,276.29,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3191,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.4972,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0695,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2278,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2310,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,219.36,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.4319,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5422,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3278,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2867,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2366,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,28.80,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,FlatQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,40.05,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.3261,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5162,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.0534,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2526,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2312,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,186.12,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.4085,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5178,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2309,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2747,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2297,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,53.01,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,MixQuant,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,101.24,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,0.4088,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,0.5185,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.2987,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2782,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,0.2480,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,32.85,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,63.71,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",downstream,HellaSwag,accuracy,yes,0.4340,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",downstream,WinoGrande,accuracy,yes,0.5288,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,0.3466,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",downstream,ARC-Challenge,accuracy,yes,0.2892,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",downstream,MMLU,accuracy,yes,0.2608,fraction,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,WikiText-2,PPL,no,27.68,PPL,,
+2605.16343,v2,Table 1,7,Parcae 370M,LoopQ,4,8,,32,"W4A8, static W/A",perplexity,LAMBADA,PPL,no,37.07,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,HellaSwag,accuracy,yes,70.55,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,WinoGrande,accuracy,yes,66.06,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,OpenAI LAMBADA,accuracy,yes,61.46,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,ARC-Challenge,accuracy,yes,53.41,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,MMLU,accuracy,yes,68.86,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,downstream,HS WG LB AC MM,mean accuracy,yes,64.07,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,perplexity,WikiText-2,PPL,no,11.18,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,BF16,16,16,,,BF16,perplexity,LAMBADA,PPL,no,6.22,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,68.61,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,65.04,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,59.98,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,51.96,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,61.57,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,61.43,%,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,13.13,PPL,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Unrolled FlatQuant,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,6.72,PPL,,four independent loops
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,29.08,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,49.72,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,2.93,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,22.70,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,23.66,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,25.62,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,451.44,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,QuaRot (KV16),4,4,16,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,52.13,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,55.09,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,18.86,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,38.91,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,27.73,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,38.54,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,37.89,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,LAS Only,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,143.87,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,66.14,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,59.91,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,55.21,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,48.63,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,57.41,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,57.46,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,14.03,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o CTA,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,9.59,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,66.43,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,61.40,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,57.48,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,47.70,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,59.03,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,58.41,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,13.51,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,w/o Boundary Loss,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,8.84,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,66.46,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,60.77,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,53.43,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,46.50,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,56.94,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,56.82,%,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,14.02,PPL,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Random SLT,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,10.48,PPL,,six random groups
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,HellaSwag,accuracy,yes,66.89,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,WinoGrande,accuracy,yes,62.04,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,OpenAI LAMBADA,accuracy,yes,56.61,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,ARC-Challenge,accuracy,yes,49.74,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,MMLU,accuracy,yes,59.51,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,58.96,%,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",perplexity,WikiText-2,PPL,no,13.41,PPL,,
+2605.16343,v2,Table 2,8,Ouro 1.4B-Thinking,Full LoopQ,4,4,4,32,"W4A4, static W/A",perplexity,LAMBADA,PPL,no,8.98,PPL,,
+2605.16343,v2,Table 3,8,Ouro 1.4B,BF16,16,16,,,BF16,memory,deployment,model state,no,2.67,GiB,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Ouro 1.4B,BF16,16,16,,,BF16,downstream,HS WG LB AC MM,mean accuracy,yes,64.07,%,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Qwen3-1.7B,BF16,16,16,,,BF16,memory,deployment,model state,no,2.99,GiB,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-1.7B,BF16,16,16,,,BF16,downstream,HS WG LB AC MM,mean accuracy,yes,54.10,%,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-4B,BF16,16,16,,,BF16,memory,deployment,model state,no,6.98,GiB,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-4B,BF16,16,16,,,BF16,downstream,HS WG LB AC MM,mean accuracy,yes,63.18,%,,Memory measured after loading
+2605.16343,v2,Table 3,8,Ouro 1.4B,Unrolled FlatQuant,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,2.83,GiB,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Ouro 1.4B,Unrolled FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,61.43,%,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Qwen3-1.7B,NVFP4,4,4,,,W4A4,memory,deployment,model state,no,1.92,GiB,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-1.7B,NVFP4,4,4,,,W4A4,downstream,HS WG LB AC MM,mean accuracy,yes,49.14,%,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-4B,NVFP4,4,4,,,W4A4,memory,deployment,model state,no,3.38,GiB,,Memory measured after loading
+2605.16343,v2,Table 3,8,Qwen3-4B,NVFP4,4,4,,,W4A4,downstream,HS WG LB AC MM,mean accuracy,yes,60.00,%,,Memory measured after loading
+2605.16343,v2,Table 3,8,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,1.03,GiB,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Ouro 1.4B,FlatQuant,4,4,,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,23.63,%,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,1.13,GiB,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 3,8,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",downstream,HS WG LB AC MM,mean accuracy,yes,58.96,%,,"Estimated memory, cache precision unspecified in Table 3"
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2555,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2538,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.3722,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2775,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5461,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5842,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,62.89,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,225.54,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,18.84,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,16.63,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5762,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5962,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5870,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6053,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6116,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6005,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,HS WG LB AC MM,mean accuracy,yes,0.6143,fraction,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,16.35,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,14.97,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.50,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.38,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.16,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.21,PPL,,
+2605.16343,v2,Table 4,9,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",perplexity,WikiText-2,word PPL,no,14.89,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.2627,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.2650,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.4580,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.3215,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6427,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6612,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.5004,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.4893,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.4996,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.4886,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6125,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6219,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.0000,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.2272,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.0749,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.4820,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5544,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.2526,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.2543,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.3541,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.2577,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.4735,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.4974,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.2619,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.2602,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.3222,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.2449,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.5197,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.5862,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2555,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2538,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.3722,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.2775,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5461,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5842,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,> 10³,PPL,,Lower bound only (>1000).
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,62.89,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,225.54,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,18.84,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"INT4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,16.63,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6656,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6714,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6809,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6874,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6842,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HellaSwag,accuracy,yes,0.6703,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,HellaSwag,accuracy,yes,0.6880,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6014,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6243,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6196,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6281,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6361,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,WinoGrande,accuracy,yes,0.6267,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,WinoGrande,accuracy,yes,0.6350,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5317,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5721,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5519,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5732,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5844,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,OpenAI LAMBADA,accuracy,yes,0.5614,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,OpenAI LAMBADA,accuracy,yes,0.5851,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.4915,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.5000,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.4787,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.5139,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.5316,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,ARC-Challenge,accuracy,yes,0.5111,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,ARC-Challenge,accuracy,yes,0.5251,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.5907,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.6133,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.6037,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.6238,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.6215,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,MMLU,accuracy,yes,0.6331,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,MMLU,accuracy,yes,0.6384,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5762,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5962,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.5870,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6053,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6116,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",downstream,HS WG LB AC MM,mean accuracy,yes,0.6005,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",downstream,HS WG LB AC MM,mean accuracy,yes,0.6143,fraction,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,RTN,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,16.3457,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MR-GPTQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,14.9685,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,SmoothQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.4972,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,QuaRot,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.3845,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,MixQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.1600,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,FlatQuant,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128",perplexity,WikiText-2,word PPL,no,15.2118,PPL,,
+2605.16343,v2,Table 7,20,Ouro 1.4B-Thinking,LoopQ,4,4,,128,"NVFP4, dynamic PTG, W per output channel, A group 128, per-loop global scale",perplexity,WikiText-2,word PPL,no,14.8861,PPL,,
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Total values,,1.48B,B,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Total values,,0.29B,B,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Total values,,0.40B,B,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared metadata,,41.13M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared metadata,,3.86M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared metadata,,5.92M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared ratio,,2.77%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared ratio,,1.36%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Shared ratio,,1.49%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent metadata,,8.93M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent metadata,,3.25M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent metadata,,2.83M,M,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent ratio,,0.60%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent ratio,,1.14%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,reconstructible values,Loop-dependent ratio,,0.71%,%,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,BF16,16,16,,,BF16,memory,deployment,model state,no,2.67 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,BF16,16,16,,,BF16,memory,deployment,model state,no,0.52 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,BF16,16,16,,,BF16,memory,deployment,model state,no,0.72 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,1.13 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,0.34 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,model state,no,0.34 GiB,GiB,,Table 8 model-state accounting p.21
+2605.16343,v2,Table 8,21,Ouro 1.4B,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,Relative reduction,,−57.68%,%,,Signed change versus BF16
+2605.16343,v2,Table 8,21,LoopFormer 3×8,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,Relative reduction,,−36.01%,%,,Signed change versus BF16
+2605.16343,v2,Table 8,21,Parcae 370M,LoopQ,4,4,,32,"W4A4, static W/A",memory,deployment,Relative reduction,,−52.99%,%,,Signed change versus BF16
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,"1,040.1",tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,BF16,16,16,,,"BF16, (a) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,836.1,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",throughput,decode,speedup vs BF16,yes,1.24×,×,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,844.5,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,BF16,16,16,,,"BF16, (a) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,611.2,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",throughput,decode,speedup vs BF16,yes,1.38×,×,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,567.4,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,BF16,16,16,,,"BF16, (a) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,387.3,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",throughput,decode,speedup vs BF16,yes,1.47×,×,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,337.9,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,BF16,16,16,,,"BF16, (a) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,205.6,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",throughput,decode,speedup vs BF16,yes,1.64×,×,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,180.1,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,BF16,16,16,,,"BF16, (a) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",throughput,decode,throughput,yes,84.7,tokens/s,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (a) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",throughput,decode,speedup vs BF16,yes,2.13×,×,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,Transforms GPU time share,,11.57%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,CTA GPU time share,,0.46%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",runtime,decode,Transforms GPU time share,,13.46%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 512 input tokens, 1024 generated, separately selected concurrency",runtime,decode,CTA GPU time share,,0.53%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,Transforms GPU time share,,11.45%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,CTA GPU time share,,0.45%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",runtime,decode,Transforms GPU time share,,12.87%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 1,024 input tokens, 1024 generated, separately selected concurrency",runtime,decode,CTA GPU time share,,0.53%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,Transforms GPU time share,,11.05%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,CTA GPU time share,,0.43%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",runtime,decode,Transforms GPU time share,,12.42%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 2,048 input tokens, 1024 generated, separately selected concurrency",runtime,decode,CTA GPU time share,,0.54%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,Transforms GPU time share,,10.73%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,CTA GPU time share,,0.42%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",runtime,decode,Transforms GPU time share,,11.85%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 4,096 input tokens, 1024 generated, separately selected concurrency",runtime,decode,CTA GPU time share,,0.71%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,Transforms GPU time share,,9.65%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",runtime,prefill,CTA GPU time share,,0.40%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",runtime,decode,Transforms GPU time share,,11.74%,%,,
+2605.16343,v2,Table 9,22,Ouro 1.4B-Thinking,LoopQ,4,4,4,32,"packed W4A4KV4, static W/A, (b) RTX 5090, 8,192 input tokens, 1024 generated, separately selected concurrency",runtime,decode,CTA GPU time share,,0.70%,%,,

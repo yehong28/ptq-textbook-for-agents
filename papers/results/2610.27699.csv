@@ -1,0 +1,256 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,ARC-Challenge,normalized accuracy,yes,55.20,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,HellaSwag,normalized accuracy,yes,83.49,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,PIQA,normalized accuracy,yes,82.75,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,WinoGrande,accuracy,yes,74.27,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,Avg4,mean score,yes,73.93,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,code generation,LiveCodeBench,pass@1,yes,81.42,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,function calling,BFCL,v3 overall accuracy,yes,75.99,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,BF16,16,,,,Reference,instruction following,IFEval,prompt-level strict accuracy,yes,85.40,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,49.23,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.44,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,79.87,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,69.85,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,lm-eval,Avg4,mean score,yes,69.60,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,code generation,LiveCodeBench,pass@1,yes,20.38,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,function calling,BFCL,v3 overall accuracy,yes,53.91,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,RTN,2,,,,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,77.82,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,52.78,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.17,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.20,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,69.76,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,lm-eval,Avg4,mean score,yes,70.48,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,code generation,LiveCodeBench,pass@1,yes,20.38,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,function calling,BFCL,v3 overall accuracy,yes,55.87,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,GPTQ,2,,,,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,78.18,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.83,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,78.31,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.58,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,71.59,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,lm-eval,Avg4,mean score,yes,71.83,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,code generation,LiveCodeBench,pass@1,yes,31.28,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,function calling,BFCL,v3 overall accuracy,yes,72.32,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,UniSVQ,2,,,,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,80.41,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.66,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,77.25,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.20,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,72.77,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,lm-eval,Avg4,mean score,yes,71.72,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,code generation,LiveCodeBench,pass@1,yes,47.77,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,function calling,BFCL,v3 overall accuracy,yes,67.31,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QuIP#,2,,,,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,81.70,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,51.71,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.36,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,81.12,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,72.69,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,lm-eval,Avg4,mean score,yes,71.22,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,code generation,LiveCodeBench,pass@1,yes,26.45,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,function calling,BFCL,v3 overall accuracy,yes,61.77,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,QTIP,2,,,,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,80.78,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",lm-eval,ARC-Challenge,normalized accuracy,yes,54.95,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",lm-eval,HellaSwag,normalized accuracy,yes,79.59,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",lm-eval,PIQA,normalized accuracy,yes,81.50,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",lm-eval,WinoGrande,accuracy,yes,73.32,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",lm-eval,Avg4,mean score,yes,72.34,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",code generation,LiveCodeBench,pass@1,yes,52.32,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",function calling,BFCL,v3 overall accuracy,yes,75.14,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,AQLM,2,,,,"PTQ, layer-shared",instruction following,IFEval,prompt-level strict accuracy,yes,81.52,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.74,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.38,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.47,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,lm-eval,WinoGrande,accuracy,yes,72.61,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,lm-eval,Avg4,mean score,yes,72.30,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,code generation,LiveCodeBench,pass@1,yes,55.73,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,function calling,BFCL,v3 overall accuracy,yes,76.14,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-PTQ,2,,,8,PTQ,instruction following,IFEval,prompt-level strict accuracy,yes,81.89,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",lm-eval,ARC-Challenge,normalized accuracy,yes,56.57,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",lm-eval,HellaSwag,normalized accuracy,yes,80.89,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",lm-eval,PIQA,normalized accuracy,yes,82.15,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",lm-eval,WinoGrande,accuracy,yes,73.48,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",lm-eval,Avg4,mean score,yes,73.27,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",code generation,LiveCodeBench,pass@1,yes,75.73,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",function calling,BFCL,v3 overall accuracy,yes,74.83,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,PV-Tuning,2,,,,"QAT from layer-shared AQLM, released recipe",instruction following,IFEval,prompt-level strict accuracy,yes,81.89,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,ARC-Challenge,normalized accuracy,yes,56.57,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,HellaSwag,normalized accuracy,yes,81.28,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,PIQA,normalized accuracy,yes,80.74,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,WinoGrande,accuracy,yes,73.88,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,Avg4,mean score,yes,73.12,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",code generation,LiveCodeBench,pass@1,yes,78.58,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",function calling,BFCL,v3 overall accuracy,yes,75.22,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,LC-QAT,2,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",instruction following,IFEval,prompt-level strict accuracy,yes,80.96,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,ARC-Challenge,normalized accuracy,yes,57.85,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,HellaSwag,normalized accuracy,yes,82.29,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,PIQA,normalized accuracy,yes,81.56,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,WinoGrande,accuracy,yes,74.03,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,Avg4,mean score,yes,73.93,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",code generation,LiveCodeBench,pass@1,yes,80.09,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",function calling,BFCL,v3 overall accuracy,yes,74.16,%,,
+2610.27699,1,Table 1,7,Qwen3.6-35B-A3B,E8-QAT,2,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",instruction following,IFEval,prompt-level strict accuracy,yes,82.99,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,ARC-Challenge,normalized accuracy,yes,55.55,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,HellaSwag,normalized accuracy,yes,79.55,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,PIQA,normalized accuracy,yes,81.28,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,WinoGrande,accuracy,yes,73.80,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,Avg4,mean score,yes,72.54,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,RTN,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,25.34,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,RTN,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,26.54,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,RTN,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,51.90,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,RTN,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,51.70,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,RTN,2,,,,PTQ,lm-eval,Avg4,mean score,yes,38.87,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,GPTQ,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,24.40,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,GPTQ,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,26.38,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,GPTQ,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,50.98,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,GPTQ,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,50.04,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,GPTQ,2,,,,PTQ,lm-eval,Avg4,mean score,yes,37.95,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,39.51,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,63.55,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,72.63,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,66.46,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,Avg4,mean score,yes,60.54,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,43.94,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,66.16,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,PIQA,normalized accuracy,yes,74.76,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,WinoGrande,accuracy,yes,68.90,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,Avg4,mean score,yes,63.44,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,ARC-Challenge,normalized accuracy,yes,40.10,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,HellaSwag,normalized accuracy,yes,67.71,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,PIQA,normalized accuracy,yes,73.29,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,WinoGrande,accuracy,yes,67.40,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,Avg4,mean score,yes,62.12,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,ARC-Challenge,normalized accuracy,yes,44.62,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,HellaSwag,normalized accuracy,yes,70.03,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,PIQA,normalized accuracy,yes,76.17,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,WinoGrande,accuracy,yes,69.61,%,,
+2610.27699,1,Table 2,7,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,Avg4,mean score,yes,65.11,%,,
+2610.27699,1,Table 3,13,,E8-QAT,2,,,8,All core codewords,encoding verification,Core decoding agreement,coverage,,"65,536",codewords,,"Identical lattice coordinates across the tested decoding paths. Likely Qwen by group count, pp. 13–14."
+2610.27699,1,Table 3,13,,E8-QAT,2,,,8,375 steps,encoding verification,Single-root membership,coverage,,"26,435",groups,,"Every residual belongs to the root set. Likely Qwen by group count, pp. 13–14."
+2610.27699,1,Table 4,14,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,Expert FFN quantization,model storage,Parameter accounting,Total parameters,,"35,107,181,936",parameters,,"35,107,181,936"
+2610.27699,1,Table 4,14,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,Expert FFN quantization,model storage,Parameter accounting,Quantized parameters,,"32,338,083,840",parameters,,"32,338,083,840 expert FFN weights (92.1%)"
+2610.27699,1,Table 4,14,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,Expert FFN quantization,model storage,Parameter accounting,Quantized share,,92.1,%,,
+2610.27699,1,Table 4,14,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,Expert FFN quantization,model storage,Parameter accounting,Unquantized weights,,"2,769,098,096",parameters,,"2,769,098,096 in BF16: attention projections, router, embeddings, norms"
+2610.27699,1,Table 4,14,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,Expert FFN quantization,model storage,Parameter accounting,"Rate, quantized weights",no,2.03,bits/quantized weight,,"2.03 bits, including scales and codebooks"
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Mean distortion,no,0.0605,ratio,,Rates from Table 6.
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Best layers,yes,0/40,layers/total,,Rates from Table 6.
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Mean distortion,no,0.0598,ratio,,Rates from Table 6.
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Best layers,yes,1/40,layers/total,,Rates from Table 6.
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Mean distortion,no,0.0482,ratio,,Rates from Table 6.
+2610.27699,1,Table 5,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,"Stage 1, same Hessians, 40 decoder layers",reconstruction,Layer output,Best layers,yes,39/40,layers/total,,Rates from Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,ARC-Challenge,normalized accuracy,yes,55.20,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,ARC-Easy,normalized accuracy,yes,72.22,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,HellaSwag,normalized accuracy,yes,83.49,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,PIQA,normalized accuracy,yes,82.75,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,WinoGrande,accuracy,yes,74.27,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,BoolQ,accuracy,yes,85.02,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,BF16,16,,,,Reference,lm-eval,Avg6,mean score,yes,75.49,%,,
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.83,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,75.84,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,78.31,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.58,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,71.59,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,BoolQ,accuracy,yes,89.33,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,UniSVQ,2.03,,,,PTQ,lm-eval,Avg6,mean score,yes,75.41,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,54.95,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,73.06,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.59,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,81.50,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,73.32,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,BoolQ,accuracy,yes,88.38,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, layer-shared",2.03,,,,PTQ,lm-eval,Avg6,mean score,yes,75.13,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.74,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,78.41,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,79.38,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,PIQA,normalized accuracy,yes,80.47,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,WinoGrande,accuracy,yes,72.61,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,BoolQ,accuracy,yes,88.78,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-PTQ,2.03,,,8,PTQ,lm-eval,Avg6,mean score,yes,76.06,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,ARC-Challenge,normalized accuracy,yes,56.57,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,ARC-Easy,normalized accuracy,yes,75.72,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,HellaSwag,normalized accuracy,yes,81.28,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,PIQA,normalized accuracy,yes,80.74,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,WinoGrande,accuracy,yes,73.88,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,BoolQ,accuracy,yes,87.61,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,LC-QAT,2.03,,,,"QAT from UniSVQ, 750 steps, peak LR 10−4",lm-eval,Avg6,mean score,yes,75.97,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,ARC-Challenge,normalized accuracy,yes,57.85,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,ARC-Easy,normalized accuracy,yes,79.34,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,HellaSwag,normalized accuracy,yes,82.29,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,PIQA,normalized accuracy,yes,81.56,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,WinoGrande,accuracy,yes,74.03,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,BoolQ,accuracy,yes,86.64,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,E8-QAT,2.03,,,8,"QAT from E8-PTQ, 750 steps, peak LR 10−4",lm-eval,Avg6,mean score,yes,76.95,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,56.91,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,74.87,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,82.18,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,81.77,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,75.14,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,BoolQ,accuracy,yes,87.61,%,,Bits as printed in Table 6.
+2610.27699,1,Table 6,15,Qwen3.6-35B-A3B,"AQLM, per-matrix",7.36,,,,PTQ,lm-eval,Avg6,mean score,yes,76.42,%,,Bits as printed in Table 6.
+2610.27699,1,Table 7,15,,BF16,16,,,,,math reasoning,AIME25,pass@3,yes,90.00,%,,Model and AQLM variant unspecified in Table 7.
+2610.27699,1,Table 7,15,,AQLM,,,,,,math reasoning,AIME25,pass@3,yes,83.33,%,,Model and AQLM variant unspecified in Table 7.
+2610.27699,1,Table 7,15,,LC-QAT,,,,,,math reasoning,AIME25,pass@3,yes,90.00,%,,Model and AQLM variant unspecified in Table 7.
+2610.27699,1,Table 7,15,,E8-QAT,,,,8,,math reasoning,AIME25,pass@3,yes,90.00,%,,Model and AQLM variant unspecified in Table 7.
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,ARC-Challenge,normalized accuracy,yes,55.55,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,ARC-Easy,normalized accuracy,yes,79.80,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,HellaSwag,normalized accuracy,yes,79.55,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,PIQA,normalized accuracy,yes,81.28,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,WinoGrande,accuracy,yes,73.80,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,BoolQ,accuracy,yes,85.47,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,lm-eval,Avg6,mean score,yes,75.91,%,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,BF16,16,,,,Reference,language modeling,WikiText,perplexity,no,9.01,perplexity,,
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,39.51,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,65.36,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,63.55,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,PIQA,normalized accuracy,yes,72.63,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,WinoGrande,accuracy,yes,66.46,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,BoolQ,accuracy,yes,79.27,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,lm-eval,Avg6,mean score,yes,64.46,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,UniSVQ,2,,,,PTQ,language modeling,WikiText,perplexity,no,22.38,perplexity,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,ARC-Challenge,normalized accuracy,yes,43.94,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,ARC-Easy,normalized accuracy,yes,70.50,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,HellaSwag,normalized accuracy,yes,66.16,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,PIQA,normalized accuracy,yes,74.76,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,WinoGrande,accuracy,yes,68.90,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,BoolQ,accuracy,yes,81.47,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,lm-eval,Avg6,mean score,yes,67.62,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-PTQ,2,,,8,PTQ,language modeling,WikiText,perplexity,no,20.79,perplexity,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,ARC-Challenge,normalized accuracy,yes,40.10,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,ARC-Easy,normalized accuracy,yes,64.14,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,HellaSwag,normalized accuracy,yes,67.71,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,PIQA,normalized accuracy,yes,73.29,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,WinoGrande,accuracy,yes,67.40,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,BoolQ,accuracy,yes,82.57,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",lm-eval,Avg6,mean score,yes,65.87,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,LC-QAT,2,,,,"QAT from UniSVQ, 375 steps",language modeling,WikiText,perplexity,no,16.73,perplexity,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,ARC-Challenge,normalized accuracy,yes,44.62,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,ARC-Easy,normalized accuracy,yes,69.49,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,HellaSwag,normalized accuracy,yes,70.03,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,PIQA,normalized accuracy,yes,76.17,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,WinoGrande,accuracy,yes,69.61,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,BoolQ,accuracy,yes,77.43,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",lm-eval,Avg6,mean score,yes,67.89,%,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 3.73 × 10−5",language modeling,WikiText,perplexity,no,13.77,perplexity,,Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,ARC-Challenge,normalized accuracy,yes,35.84,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,ARC-Easy,normalized accuracy,yes,52.36,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,HellaSwag,normalized accuracy,yes,58.39,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,PIQA,normalized accuracy,yes,69.48,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,WinoGrande,accuracy,yes,59.04,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,BoolQ,accuracy,yes,72.29,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",lm-eval,Avg6,mean score,yes,57.90,%,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 8,16,Llama-3.1-8B,E8-QAT,2,,,8,"QAT from E8-PTQ, 375 steps, peak LR 10−4",language modeling,WikiText,perplexity,no,19.46,perplexity,,Excluded from bold comparison. Nominal bits only. Payload 2.12 (p. 15). Nominal 2-bit setting from Table 2 and §C.4.
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"375 steps, checkpoint 100",storage,Core membership,Escape fraction ρ,no,0,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"375 steps, checkpoint 200",storage,Core membership,Escape fraction ρ,no,1.196 × 10−6,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"375 steps, checkpoint 300",storage,Core membership,Escape fraction ρ,no,5.672 × 10−6,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"375 steps, checkpoint 375",storage,Core membership,Escape fraction ρ,no,6.540 × 10−6,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"750 steps, checkpoint 400",storage,Core membership,Escape fraction ρ,no,1.618 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"750 steps, checkpoint 500",storage,Core membership,Escape fraction ρ,no,3.618 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"750 steps, checkpoint 600",storage,Core membership,Escape fraction ρ,no,7.077 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"750 steps, checkpoint 700",storage,Core membership,Escape fraction ρ,no,8.535 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 9,16,,E8-QAT,2,,,8,"750 steps, checkpoint 750",storage,Core membership,Escape fraction ρ,no,8.556 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Zero is exact."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 10−4, 20-byte records",storage,Endpoint,Escape fraction ρ,no,6.540 × 10−6,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 10−4, 20-byte records",storage,Endpoint,Δb,no,1.308 × 10−4,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 10−4, 20-byte records",storage,Endpoint,b_payload,no,2.000131,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 5 × 10−5, 20-byte records",storage,Endpoint,Escape fraction ρ,no,1.608 × 10−7,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 5 × 10−5, 20-byte records",storage,Endpoint,Δb,no,3.216 × 10−6,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"375 steps, peak LR 5 × 10−5, 20-byte records",storage,Endpoint,b_payload,no,2.000003,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"750 steps, 20-byte records",storage,Endpoint,Escape fraction ρ,no,8.556 × 10−5,fraction,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"750 steps, 20-byte records",storage,Endpoint,Δb,no,1.711 × 10−3,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."
+2610.27699,1,Table 10,16,,E8-QAT,2,,,8,"750 steps, 20-byte records",storage,Endpoint,b_payload,no,2.001711,bits/quantized weight,,"Likely Qwen by §§C.1, C.5 and Appendix B. Excludes scales and codebooks."

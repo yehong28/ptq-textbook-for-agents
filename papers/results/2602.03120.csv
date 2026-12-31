@@ -1,0 +1,120 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5,classification,SNLI,accuracy,yes,72.9,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5,classification,MNLI,accuracy,yes,61.1,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5,classification,RTE,accuracy,yes,49.0,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5,classification,SST-5,accuracy,yes,46.2,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5,classification,Avg,accuracy,yes,57.3,%,,Printed average retained
+2602.03120,v2,Table 1,7,RoBERTa-large,MeZO,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | N=2 pairs sigma=1e-3 lr=1e-6,classification,SNLI,accuracy,yes,34.0,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,MeZO,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | N=2 pairs sigma=1e-3 lr=1e-6,classification,MNLI,accuracy,yes,34.0,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,MeZO,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | N=2 pairs sigma=1e-3 lr=1e-6,classification,RTE,accuracy,yes,56.2,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,MeZO,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | N=2 pairs sigma=1e-3 lr=1e-6,classification,SST-5,accuracy,yes,21.7,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,MeZO,32,,,,FP32 | 16/class seeds 42/13/21 batch=8 | N=2 pairs sigma=1e-3 lr=1e-6,classification,Avg,accuracy,yes,36.5,%,,Printed average retained
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order + STE,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5 post-step snap,classification,SNLI,accuracy,yes,50.0,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order + STE,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5 post-step snap,classification,MNLI,accuracy,yes,44.4,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order + STE,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5 post-step snap,classification,RTE,accuracy,yes,49.0,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order + STE,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5 post-step snap,classification,SST-5,accuracy,yes,20.4,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,First-Order + STE,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | AdamW lr=1e-5 post-step snap,classification,Avg,accuracy,yes,41.0,%,,Printed average retained
+2602.03120,v2,Table 1,7,RoBERTa-large,QuZO,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 lr missing,classification,SNLI,accuracy,yes,32.3,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QuZO,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 lr missing,classification,MNLI,accuracy,yes,40.3,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QuZO,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 lr missing,classification,RTE,accuracy,yes,44.8,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QuZO,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 lr missing,classification,SST-5,accuracy,yes,19.6,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QuZO,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 lr missing,classification,Avg,accuracy,yes,34.2,%,,Printed average retained
+2602.03120,v2,Table 1,7,RoBERTa-large,QES,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 pairs gamma=0.9 sigma=1e-3 K=16 alpha=3e-7 steps=1500,classification,SNLI,accuracy,yes,55.6,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QES,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 pairs gamma=0.9 sigma=1e-3 K=16 alpha=5e-7 steps=1500,classification,MNLI,accuracy,yes,42.4,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QES,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 pairs gamma=0.9 sigma=1e-3 K=16 alpha=1e-6 steps=1000,classification,RTE,accuracy,yes,55.2,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QES,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 pairs gamma=0.9 sigma=1e-3 K=16 alpha=5e-7 steps=1500,classification,SST-5,accuracy,yes,24.4,%,,
+2602.03120,v2,Table 1,7,RoBERTa-large,QES,8,,,,W8 | 16/class seeds 42/13/21 batch=8 | N=8 pairs gamma=0.9 sigma=1e-3 K=16 task-specific alpha and steps (T3),classification,Avg,accuracy,yes,44.4,%,,Printed average retained
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,4,,,,INT4 | untuned,reasoning,Countdown,accuracy,yes,3.50,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,4,,,,INT4 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,5.25,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,4,,,,INT4 | sigma=1e-2 alpha=5e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,16.00,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,4,,,,INT4 | untuned,reasoning,GSM8K,accuracy,yes,0.00,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,4,,,,INT4 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,0.00,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,4,,,,INT4 | sigma=1e-2 alpha=5e-4 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,9.86,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,8,,,,INT8 | untuned,reasoning,Countdown,accuracy,yes,4.20,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,8,,,,INT8 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,4.50,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,26.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,8,,,,INT8 | untuned,reasoning,GSM8K,accuracy,yes,1.59,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,8,,,,INT8 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,1.44,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,12.21,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,8,8,,,W8A8 | untuned,reasoning,Countdown,accuracy,yes,4.20,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,8,8,,,W8A8 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,4.20,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,15.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,Base,8,8,,,W8A8 | untuned,reasoning,GSM8K,accuracy,yes,3.56,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QuZO,8,8,,,W8A8 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,4.17,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-1.5B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,12.28,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,4,,,,INT4 | untuned,reasoning,Countdown,accuracy,yes,2.80,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,4,,,,INT4 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,14.25,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,4,,,,INT4 | sigma=5e-3 alpha=3e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,31.85,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,4,,,,INT4 | untuned,reasoning,GSM8K,accuracy,yes,48.45,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,4,,,,INT4 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,48.60,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,4,,,,INT4 | sigma=5e-3 alpha=3e-4 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,77.56,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,8,,,,INT8 | untuned,reasoning,Countdown,accuracy,yes,4.50,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,8,,,,INT8 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,15.85,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,37.40,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,8,,,,INT8 | untuned,reasoning,GSM8K,accuracy,yes,11.90,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,8,,,,INT8 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,54.28,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,78.77,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,8,8,,,W8A8 | untuned,reasoning,Countdown,accuracy,yes,8.20,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,8,8,,,W8A8 | 300 generations (A.3),reasoning,Countdown,accuracy,yes,10.75,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,21.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,Base,8,8,,,W8A8 | untuned,reasoning,GSM8K,accuracy,yes,24.49,%,,
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QuZO,8,8,,,W8A8 | 300 generations (A.3),reasoning,GSM8K,accuracy,yes,4.40,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 2,7,Qwen2.5-3B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,80.82,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 5,13,Llama-3.1-8B,Base,4,,,,INT4 | untuned,reasoning,GSM8K,accuracy,yes,64.14,%,,
+2602.03120,v2,Table 5,13,Llama-3.1-8B,QES,4,,,,INT4 | Qwen2.5-3B INT4 configuration reused | sigma=5e-3 alpha=3e-4 gamma=0.9 K=50 300 generations,reasoning,GSM8K,accuracy,yes,82.64,%,,
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,QES,4,,,,INT4 | sigma=1e-2 alpha=5e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,16.00,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,Full Residual,4,,,,INT4 | sigma=1e-2 alpha=5e-4 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,18.05,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,26.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,Full Residual,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,22.10,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,15.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-1.5B,Full Residual,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,15.25,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,QES,4,,,,INT4 | sigma=5e-3 alpha=3e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,31.85,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,Full Residual,4,,,,INT4 | sigma=5e-3 alpha=3e-4 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,33.50,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,QES,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,37.40,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,Full Residual,8,,,,INT8 | sigma=1e-3 alpha=1e-4 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,33.30,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,QES,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 K=50 300 generations,reasoning,Countdown,accuracy,yes,21.35,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 6,15,Qwen2.5-3B,Full Residual,8,8,,,W8A8 | sigma=1e-2 alpha=1e-3 gamma=0.9 FP16 residual 300 generations,reasoning,Countdown,accuracy,yes,31.70,%,,A.3 specifies 50 pairs. Table 4 caption gives N=8 for QES.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Scaled decay K=50 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,16.00,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Scaled decay K=40 gamma=0.87 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,14.00,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Scaled decay K=30 gamma=0.83 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,14.15,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Scaled decay K=20 gamma=0.78 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,10.80,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Scaled decay K=10 gamma=0.58 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,4.55,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Fixed decay K=50 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,16.00,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Fixed decay K=40 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,14.80,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Fixed decay K=30 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,16.15,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Fixed decay K=20 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,14.75,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Fixed decay K=10 gamma=0.90 | sigma=1e-2 alpha=5e-4,reasoning,Countdown,accuracy,yes,13.05,%,,
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Bottom panel,optimization diagnostics,Countdown,Update ratio,,≈ 10−2,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,4,,,,INT4 | Bottom panel,optimization diagnostics,Countdown,Hit ratio (ρ),,< 1 × 10−5,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,8,,,,INT8 | Bottom panel,optimization diagnostics,Countdown,Update ratio,,≈ 10−2,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,8,,,,INT8 | Bottom panel,optimization diagnostics,Countdown,Hit ratio (ρ),,≈ 1.4 × 10−4,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,8,8,,,W8A8 | Bottom panel,optimization diagnostics,Countdown,Update ratio,,≈ 10−2,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 7,15,Qwen2.5-1.5B,QES,8,8,,,W8A8 | Bottom panel,optimization diagnostics,Countdown,Hit ratio (ρ),,≈ 6 × 10−6,fraction,,Caption names 1.5B INT4. Format from row. See section 6 for hit definition.
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,,4,,,,INT4,memory,,model weights,no,1.071,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QuZO,4,,,,INT4,memory,,total peak VRAM,no,1.071,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,Full Residual,4,,,,INT4,memory,,total peak VRAM,no,3.511,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QES,4,,,,INT4,memory,,total peak VRAM,no,1.071,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,,8,,,,INT8,memory,,model weights,no,1.686,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QuZO,8,,,,INT8,memory,,total peak VRAM,no,1.686,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,Full Residual,8,,,,INT8,memory,,total peak VRAM,no,4.126,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QES,8,,,,INT8,memory,,total peak VRAM,no,1.686,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,,8,8,,,W8A8,memory,,model weights,no,2.091,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QuZO,8,8,,,W8A8,memory,,total peak VRAM,no,2.091,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,Full Residual,8,8,,,W8A8,memory,,total peak VRAM,no,4.532,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-1.5B,QES,8,8,,,W8A8,memory,,total peak VRAM,no,2.091,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,,4,,,,INT4,memory,,model weights,no,1.926,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QuZO,4,,,,INT4,memory,,total peak VRAM,no,1.926,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,Full Residual,4,,,,INT4,memory,,total peak VRAM,no,7.094,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QES,4,,,,INT4,memory,,total peak VRAM,no,1.926,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,,8,,,,INT8,memory,,model weights,no,3.228,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QuZO,8,,,,INT8,memory,,total peak VRAM,no,3.228,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,Full Residual,8,,,,INT8,memory,,total peak VRAM,no,8.396,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QES,8,,,,INT8,memory,,total peak VRAM,no,3.228,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,,8,8,,,W8A8,memory,,model weights,no,3.746,GB,,Weights column shared across methods
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QuZO,8,8,,,W8A8,memory,,total peak VRAM,no,3.746,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,Full Residual,8,8,,,W8A8,memory,,total peak VRAM,no,8.914,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 8,15,Qwen2.5-3B,QES,8,8,,,W8A8,memory,,total peak VRAM,no,3.746,GB,,Weights and optimizer state (E.1)
+2602.03120,v2,Table 9,16,Qwen2.5-1.5B,QES,4,,,,INT4 | K=50 | 4 A100 GPU(s),time,,rollout wall-clock time per iteration,no,419,s,,
+2602.03120,v2,Table 9,16,Qwen2.5-1.5B,QES,4,,,,INT4 | K=50 | 1 A100 GPU(s),time,,replay wall-clock time per iteration,no,280,s,,
+2602.03120,v2,Table 9,16,Qwen2.5-3B,QES,4,,,,INT4 | K=50 | 4 A100 GPU(s),time,,rollout wall-clock time per iteration,no,1017,s,,
+2602.03120,v2,Table 9,16,Qwen2.5-3B,QES,4,,,,INT4 | K=50 | 1 A100 GPU(s),time,,replay wall-clock time per iteration,no,522,s,,

@@ -1,0 +1,398 @@
+paper_id,version,table_or_figure,page,model,method,weight_bits,activation_bits,kv_bits,group_size,other_settings,task_kind,benchmark,metric,higher_is_better,value,unit,copied_from,notes
+2605.01330,v1,Table 1,6,ViT-B,Baseline + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.444,%,,
+2605.01330,v1,Table 1,6,ViT-B,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,78.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,250.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,76.474,%,,
+2605.01330,v1,Table 1,6,ViT-B,Baseline + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,78.544,%,,
+2605.01330,v1,Table 1,6,ViT-B,TWEO + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.234,%,,
+2605.01330,v1,Table 1,6,ViT-B,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,25.17,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,18.56,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,TWEO + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,73.860,%,,
+2605.01330,v1,Table 1,6,ViT-B,TWEO + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,76.414,%,,
+2605.01330,v1,Table 1,6,ViT-B,CD + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.628,%,,
+2605.01330,v1,Table 1,6,ViT-B,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,45.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,162.44,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-B,CD + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,77.784,%,,
+2605.01330,v1,Table 1,6,ViT-B,CD + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,78.576,%,,
+2605.01330,v1,Table 1,6,ViT-S,Baseline + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,79.880,%,,
+2605.01330,v1,Table 1,6,ViT-S,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,51.00,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,155.50,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,Baseline + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,69.268,%,,
+2605.01330,v1,Table 1,6,ViT-S,Baseline + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,73.998,%,,
+2605.01330,v1,Table 1,6,ViT-S,TWEO + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,80.176,%,,
+2605.01330,v1,Table 1,6,ViT-S,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,29.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,59.21,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,TWEO + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,68.552,%,,
+2605.01330,v1,Table 1,6,ViT-S,TWEO + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,74.472,%,,
+2605.01330,v1,Table 1,6,ViT-S,CD + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,80.218,%,,
+2605.01330,v1,Table 1,6,ViT-S,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,30.89,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,100.09,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-S,CD + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,70.326,%,,
+2605.01330,v1,Table 1,6,ViT-S,CD + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,74.774,%,,
+2605.01330,v1,Table 1,6,ViT-T,Baseline + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,72.720,%,,
+2605.01330,v1,Table 1,6,ViT-T,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,22.29,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-T,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,32.71,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-T,Baseline + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,53.910,%,,
+2605.01330,v1,Table 1,6,ViT-T,Baseline + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,62.606,%,,
+2605.01330,v1,Table 1,6,ViT-T,CD + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,73.052,%,,
+2605.01330,v1,Table 1,6,ViT-T,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,17.89,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-T,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,26.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,ViT-T,CD + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,55.740,%,,
+2605.01330,v1,Table 1,6,ViT-T,CD + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,63.066,%,,
+2605.01330,v1,Table 1,6,Swin-T,Baseline + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.092,%,,
+2605.01330,v1,Table 1,6,Swin-T,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,277.95,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,Baseline,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,498.34,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,Baseline + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,71.286,%,,
+2605.01330,v1,Table 1,6,Swin-T,Baseline + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,79.430,%,,
+2605.01330,v1,Table 1,6,Swin-T,TWEO + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.152,%,,
+2605.01330,v1,Table 1,6,Swin-T,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,43.68,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,TWEO,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,47.52,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,TWEO + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,76.258,%,,
+2605.01330,v1,Table 1,6,Swin-T,TWEO + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,79.066,%,,
+2605.01330,v1,Table 1,6,Swin-T,CD + FP,,,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,81.252,%,,
+2605.01330,v1,Table 1,6,Swin-T,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (module),,122.08,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,CD,,,,,pre-training,image classification,ImageNet-1K,Max activation (block output),,139.93,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 1,6,Swin-T,CD + RepQ-ViT,4,4,,,pre-training,image classification,ImageNet-1K,Top-1 accuracy,yes,76.484,%,,
+2605.01330,v1,Table 1,6,Swin-T,CD + APHQ,4,4,,,pre-training | block reconstruction only (MLP off),image classification,ImageNet-1K,Top-1 accuracy,yes,79.682,%,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline,,,,,1x,detection and instance segmentation,COCO,Max activation (backbone),,191.93,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline,,,,,1x,detection and instance segmentation,COCO,Max activation (head),,97.52,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.426,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.393,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.311,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.302,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise,,,,,1x,detection and instance segmentation,COCO,Max activation (backbone),,224.66,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise,,,,,1x,detection and instance segmentation,COCO,Max activation (head),,96.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.425,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.392,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.328,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,Noise + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.318,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO,,,,,1x,detection and instance segmentation,COCO,Max activation (backbone),,15.27,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO,,,,,1x,detection and instance segmentation,COCO,Max activation (head),,99.19,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.410,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.379,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.341,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,TWEO + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.326,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD,,,,,1x,detection and instance segmentation,COCO,Max activation (backbone),,149.17,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD,,,,,1x,detection and instance segmentation,COCO,Max activation (head),,92.93,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.429,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.396,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.344,mAP,,
+2605.01330,v1,Table 2(a),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.330,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.426,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.393,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + FP,,,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.429,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + FP,,,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.396,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.459,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + FP,,,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.415,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + FP,,,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.460,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + FP,,,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.416,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + FP,,,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.483,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + FP,,,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.432,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + FP,,,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.484,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + FP,,,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.432,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + Percentile,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.259,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + Percentile,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.256,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + Percentile,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.304,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + Percentile,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.296,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.326,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.319,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.336,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.324,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.397,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.376,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.407,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + Percentile,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.381,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.311,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.302,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.344,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.330,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.366,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.356,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.375,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.361,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.414,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.389,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.424,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.396,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.379,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.359,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.381,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.362,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.390,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.380,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.402,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.385,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.406,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.392,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.425,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.404,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.395,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.368,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.399,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.373,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.417,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,Baseline + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.390,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.421,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-T,CD + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.391,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.445,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,Baseline + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.407,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.449,mAP,,
+2605.01330,v1,Table 2(b),8,Mask R-CNN + Swin-S,CD + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.409,mAP,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,98.73,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,97.84,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,acc-drop,yes,-0.88,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,98.82,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,98.43,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,acc-drop,yes,-0.39,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,98.72,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,accuracy,yes,98.33,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Flowers102,acc-drop,yes,-0.39,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Pets,accuracy,yes,95.52,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,accuracy,yes,94.16,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,acc-drop,yes,-1.36,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Pets,accuracy,yes,95.11,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,accuracy,yes,94.02,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,acc-drop,yes,-1.09,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Pets,accuracy,yes,95.11,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,accuracy,yes,93.89,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Pets,acc-drop,yes,-1.22,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,72.73,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,68.35,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,acc-drop,yes,-4.38,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,73.87,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,70.54,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,acc-drop,yes,-3.33,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,72.58,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,accuracy,yes,69.73,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Aircraft,acc-drop,yes,-2.85,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Cars,accuracy,yes,90.89,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,accuracy,yes,88.20,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,acc-drop,yes,-2.69,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Cars,accuracy,yes,91.07,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,accuracy,yes,88.81,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,acc-drop,yes,-2.26,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Cars,accuracy,yes,89.30,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,accuracy,yes,88.56,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Cars,acc-drop,yes,-0.73,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Food101,accuracy,yes,86.69,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,accuracy,yes,83.76,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,acc-drop,yes,-2.93,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Food101,accuracy,yes,86.35,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,accuracy,yes,84.83,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,acc-drop,yes,-1.52,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Food101,accuracy,yes,85.91,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,accuracy,yes,83.83,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Food101,acc-drop,yes,-2.08,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,SUN397,accuracy,yes,68.65,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,accuracy,yes,63.57,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,acc-drop,yes,-5.08,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,SUN397,accuracy,yes,68.67,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,accuracy,yes,66.41,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,acc-drop,yes,-2.26,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,SUN397,accuracy,yes,67.09,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,accuracy,yes,64.08,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SUN397,acc-drop,yes,-3.01,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,97.56,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,96.92,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,acc-drop,yes,-0.63,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,97.56,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,97.17,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,acc-drop,yes,-0.39,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,97.30,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,accuracy,yes,96.93,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning | spatial split,downstream classification,EuroSAT,acc-drop,yes,-0.37,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,68.01,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,55.84,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,acc-drop,yes,-12.18,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,69.33,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,57.93,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,acc-drop,yes,-11.40,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,70.53,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,accuracy,yes,58.43,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,SmallNORB,acc-drop,yes,-12.10,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,82.90,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,78.54,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,acc-drop,yes,-4.36,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,82.70,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,79.24,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,acc-drop,yes,-3.46,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,82.57,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,accuracy,yes,78.91,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,ImageNet-1K,acc-drop,yes,-3.65,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + FP,,,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,84.63,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,80.80,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,acc-drop,yes,-3.83,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + FP,,,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,84.83,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,81.93,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,acc-drop,yes,-2.90,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + FP,,,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,84.35,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,accuracy,yes,81.41,%,,
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO + RepQ-ViT,4,4,,,fine-tuning,downstream classification,Average over nine datasets,acc-drop,yes,-2.93,percentage points,,Signed drop as printed
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (module),,824.12,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),Baseline,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (block output),,1680.77,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (module),,145.75,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),CD,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (block output),,551.55,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (module),,56.92,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 3,8,ViT-B (timm orig_in21k),TWEO,,,,,fine-tuning,downstream classification,ImageNet-1K,Max activation (block output),,71.36,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,Baseline,,,,,pre-training | lambda_CD=0,image classification,ImageNet-1K,Max activation (module),,78.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,Baseline,,,,,pre-training | lambda_CD=0,image classification,ImageNet-1K,Max activation (block output),,250.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,Baseline + FP,,,,,pre-training | lambda_CD=0,image classification,ImageNet-1K,Top-1 accuracy,yes,81.444,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | lambda_CD=0,image classification,ImageNet-1K,Top-1 accuracy,yes,76.474,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.0025,image classification,ImageNet-1K,Max activation (module),,59.90,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.0025,image classification,ImageNet-1K,Max activation (block output),,203.81,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD + FP,,,,,pre-training | lambda_CD=0.0025,image classification,ImageNet-1K,Top-1 accuracy,yes,81.744,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | lambda_CD=0.0025,image classification,ImageNet-1K,Top-1 accuracy,yes,76.928,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.005,image classification,ImageNet-1K,Max activation (module),,45.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.005,image classification,ImageNet-1K,Max activation (block output),,162.44,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD + FP,,,,,pre-training | lambda_CD=0.005,image classification,ImageNet-1K,Top-1 accuracy,yes,81.628,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | lambda_CD=0.005,image classification,ImageNet-1K,Top-1 accuracy,yes,77.784,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.01,image classification,ImageNet-1K,Max activation (module),,51.81,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD,,,,,pre-training | lambda_CD=0.01,image classification,ImageNet-1K,Max activation (block output),,171.89,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(a),9,ViT-B,CD + FP,,,,,pre-training | lambda_CD=0.01,image classification,ImageNet-1K,Top-1 accuracy,yes,81.554,%,,
+2605.01330,v1,Table 4(a),9,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | lambda_CD=0.01,image classification,ImageNet-1K,Top-1 accuracy,yes,77.646,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,Baseline,,,,,pre-training | Baseline,image classification,ImageNet-1K,Max activation (module),,78.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,Baseline,,,,,pre-training | Baseline,image classification,ImageNet-1K,Max activation (block output),,250.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,Baseline + FP,,,,,pre-training | Baseline,image classification,ImageNet-1K,Top-1 accuracy,yes,81.444,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | Baseline,image classification,ImageNet-1K,Top-1 accuracy,yes,76.474,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD,,,,,"pre-training | Decay, 0.005",image classification,ImageNet-1K,Max activation (module),,45.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD,,,,,"pre-training | Decay, 0.005",image classification,ImageNet-1K,Max activation (block output),,162.44,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD + FP,,,,,"pre-training | Decay, 0.005",image classification,ImageNet-1K,Top-1 accuracy,yes,81.628,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD + RepQ-ViT,4,4,,,"pre-training | Decay, 0.005",image classification,ImageNet-1K,Top-1 accuracy,yes,77.784,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss,,,,,"pre-training | Loss, 0.01",image classification,ImageNet-1K,Max activation (module),,65.13,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss,,,,,"pre-training | Loss, 0.01",image classification,ImageNet-1K,Max activation (block output),,196.94,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss + FP,,,,,"pre-training | Loss, 0.01",image classification,ImageNet-1K,Top-1 accuracy,yes,81.356,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss + RepQ-ViT,4,4,,,"pre-training | Loss, 0.01",image classification,ImageNet-1K,Top-1 accuracy,yes,43.418,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss,,,,,"pre-training | Loss, 0.005",image classification,ImageNet-1K,Max activation (module),,86.75,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss,,,,,"pre-training | Loss, 0.005",image classification,ImageNet-1K,Max activation (block output),,218.63,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss + FP,,,,,"pre-training | Loss, 0.005",image classification,ImageNet-1K,Top-1 accuracy,yes,81.398,%,,
+2605.01330,v1,Table 4(b),9,ViT-B,CD loss + RepQ-ViT,4,4,,,"pre-training | Loss, 0.005",image classification,ImageNet-1K,Top-1 accuracy,yes,75.348,%,,
+2605.01330,v1,Table 5,9,ViT-B,Baseline,,,,,pre-training | regular,image classification,ImageNet-1K,Max activation (module),,78.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,Baseline,,,,,pre-training | regular,image classification,ImageNet-1K,Max activation (block output),,250.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD A,,,,,pre-training | composable second,image classification,ImageNet-1K,Max activation (module),,89.08,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD A,,,,,pre-training | composable second,image classification,ImageNet-1K,Max activation (block output),,236.28,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD B,,,,,pre-training | functional second,image classification,ImageNet-1K,Max activation (module),,47.80,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD B,,,,,pre-training | functional second,image classification,ImageNet-1K,Max activation (block output),,167.07,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD C,,,,,pre-training | functional both,image classification,ImageNet-1K,Max activation (module),,64.98,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD C,,,,,pre-training | functional both,image classification,ImageNet-1K,Max activation (block output),,191.97,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD A + B,,,,,pre-training | composable and functional second,image classification,ImageNet-1K,Max activation (module),,45.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,CD A + B,,,,,pre-training | composable and functional second,image classification,ImageNet-1K,Max activation (block output),,162.44,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 5,9,ViT-B,Baseline + FP,,,,,pre-training | regular,image classification,ImageNet-1K,Top-1 accuracy,yes,81.444,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD A + FP,,,,,pre-training | composable second,image classification,ImageNet-1K,Top-1 accuracy,yes,81.892,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD B + FP,,,,,pre-training | functional second,image classification,ImageNet-1K,Top-1 accuracy,yes,81.460,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD C + FP,,,,,pre-training | functional both,image classification,ImageNet-1K,Top-1 accuracy,yes,81.428,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD A + B + FP,,,,,pre-training | composable and functional second,image classification,ImageNet-1K,Top-1 accuracy,yes,81.628,%,,
+2605.01330,v1,Table 5,9,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | regular,image classification,ImageNet-1K,Top-1 accuracy,yes,76.474,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD A + RepQ-ViT,4,4,,,pre-training | composable second,image classification,ImageNet-1K,Top-1 accuracy,yes,76.830,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD B + RepQ-ViT,4,4,,,pre-training | functional second,image classification,ImageNet-1K,Top-1 accuracy,yes,76.804,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD C + RepQ-ViT,4,4,,,pre-training | functional both,image classification,ImageNet-1K,Top-1 accuracy,yes,76.062,%,,
+2605.01330,v1,Table 5,9,ViT-B,CD A + B + RepQ-ViT,4,4,,,pre-training | composable and functional second,image classification,ImageNet-1K,Top-1 accuracy,yes,77.784,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + FP,,,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,81.444,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | standard,image classification,ImageNet-1K,Max activation (module),,78.10,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | standard,image classification,ImageNet-1K,Max activation (block output),,250.60,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline + Percentile,4,4,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,59.862,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,76.474,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + FP,,,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,81.628,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | standard,image classification,ImageNet-1K,Max activation (module),,45.58,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | standard,image classification,ImageNet-1K,Max activation (block output),,162.44,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD + Percentile,4,4,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,63.474,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | standard,image classification,ImageNet-1K,Top-1 accuracy,yes,77.784,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + FP,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,81.710,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Max activation (module),,88.32,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Max activation (block output),,139.85,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline + Percentile,4,4,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,26.886,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,75.132,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + FP,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,81.846,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Max activation (module),,81.65,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | kv-bias,image classification,ImageNet-1K,Max activation (block output),,109.65,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD + Percentile,4,4,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,27.010,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | kv-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,77.662,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + FP,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,81.776,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Max activation (module),,138.50,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Max activation (block output),,207.71,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline + Percentile,4,4,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,60.916,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,76.034,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + FP,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,81.668,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Max activation (module),,92.56,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | attn-bias,image classification,ImageNet-1K,Max activation (block output),,125.20,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD + Percentile,4,4,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,72.520,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | attn-bias,image classification,ImageNet-1K,Top-1 accuracy,yes,77.924,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + FP,,,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,82.000,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | softmax1,image classification,ImageNet-1K,Max activation (module),,129.35,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline,,,,,pre-training | softmax1,image classification,ImageNet-1K,Max activation (block output),,205.09,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,Baseline + Percentile,4,4,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,71.182,%,,
+2605.01330,v1,Table 6,13,ViT-B,Baseline + RepQ-ViT,4,4,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,70.568,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + FP,,,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,81.740,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | softmax1,image classification,ImageNet-1K,Max activation (module),,110.11,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD,,,,,pre-training | softmax1,image classification,ImageNet-1K,Max activation (block output),,151.21,,,"Validation diagnostic, no standalone optimum"
+2605.01330,v1,Table 6,13,ViT-B,CD + Percentile,4,4,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,74.618,%,,
+2605.01330,v1,Table 6,13,ViT-B,CD + RepQ-ViT,4,4,,,pre-training | softmax1,image classification,ImageNet-1K,Top-1 accuracy,yes,78.550,%,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.135,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.137,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.379,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.368,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.311,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.302,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.379,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + APHQ,4,4,,,1x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.359,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP box,yes,0.395,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,mAP mask,yes,0.368,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.176,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + RepQ-ViT,4,4,,,1x,detection and instance segmentation,COCO,Delta mAP mask,yes,+0.165,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.016,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + GPLQ,4,4,,,1x,detection and instance segmentation,COCO,Delta mAP mask,yes,+0.000,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.361,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.360,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + APHQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.389,mAP,APHQ [10],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + APHQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.381,mAP,APHQ [10],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.401,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Official + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.389,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.366,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.356,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.390,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.380,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.417,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Reproduced + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.390,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.005,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,-0.004,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + APHQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.001,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + APHQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,-0.001,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.016,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-T,Delta + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,+0.001,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.426,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.400,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + APHQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.441,mAP,APHQ [10],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + APHQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.410,mAP,APHQ [10],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.434,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Official + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.413,mAP,GPLQ [16],
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.414,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.389,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP box,yes,0.406,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + APHQ,4,4,,,3x | block reconstruction only (MLP off),detection and instance segmentation,COCO,mAP mask,yes,0.392,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP box,yes,0.445,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Reproduced + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,mAP mask,yes,0.407,mAP,,
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,-0.012,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + RepQ-ViT,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,-0.011,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + APHQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,-0.035,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + APHQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,-0.018,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP box,yes,+0.011,mAP,,Reproduced minus official
+2605.01330,v1,Table 7,13,Mask R-CNN + Swin-S,Delta + GPLQ,4,4,,,3x,detection and instance segmentation,COCO,Delta mAP mask,yes,-0.006,mAP,,Reproduced minus official
+2605.01330,v1,Table 8,14,GPT-2 Small,Baseline + bf16,16,16,,,124M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,17.52,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,CD + bf16,16,16,,,"124M | context 1024 | WD 0.095, CD 0.005",language modeling,OpenWebText,validation perplexity,no,17.51,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,Baseline + bf16,16,16,,,350M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,13.72,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,CD + bf16,16,16,,,"350M | context 1024 | WD 0.09, CD 0.01",language modeling,OpenWebText,validation perplexity,no,13.70,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,Baseline + RTN-W4A16,4,16,,,124M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,45.46,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,CD + RTN-W4A16,4,16,,,"124M | context 1024 | WD 0.095, CD 0.005",language modeling,OpenWebText,validation perplexity,no,41.90,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,Baseline + RTN-W4A16,4,16,,,350M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,30.76,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,CD + RTN-W4A16,4,16,,,"350M | context 1024 | WD 0.09, CD 0.01",language modeling,OpenWebText,validation perplexity,no,25.16,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,Baseline + GPTQ-W4A16,4,16,,,124M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,25.00,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,CD + GPTQ-W4A16,4,16,,,"124M | context 1024 | WD 0.095, CD 0.005",language modeling,OpenWebText,validation perplexity,no,26.99,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,Baseline + GPTQ-W4A16,4,16,,,350M | context 1024 | WD 0.1,language modeling,OpenWebText,validation perplexity,no,16.86,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,CD + GPTQ-W4A16,4,16,,,"350M | context 1024 | WD 0.09, CD 0.01",language modeling,OpenWebText,validation perplexity,no,15.93,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,Baseline + SmoothQuant-W8A8,8,8,,,124M | context 1024 | WD 0.1 | per-token activations,language modeling,OpenWebText,validation perplexity,no,17.78,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,CD + SmoothQuant-W8A8,8,8,,,"124M | context 1024 | WD 0.095, CD 0.005 | per-token activations",language modeling,OpenWebText,validation perplexity,no,17.74,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,Baseline + SmoothQuant-W8A8,8,8,,,350M | context 1024 | WD 0.1 | per-token activations,language modeling,OpenWebText,validation perplexity,no,13.76,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,CD + SmoothQuant-W8A8,8,8,,,"350M | context 1024 | WD 0.09, CD 0.01 | per-token activations",language modeling,OpenWebText,validation perplexity,no,13.70,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,Baseline + SmoothQuant-W8A8-strict,8,8,,,124M | context 1024 | WD 0.1 | per-tensor activations and attention BMMs,language modeling,OpenWebText,validation perplexity,no,30.05,,,
+2605.01330,v1,Table 8,14,GPT-2 Small,CD + SmoothQuant-W8A8-strict,8,8,,,"124M | context 1024 | WD 0.095, CD 0.005 | per-tensor activations and attention BMMs",language modeling,OpenWebText,validation perplexity,no,23.70,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,Baseline + SmoothQuant-W8A8-strict,8,8,,,350M | context 1024 | WD 0.1 | per-tensor activations and attention BMMs,language modeling,OpenWebText,validation perplexity,no,22.27,,,
+2605.01330,v1,Table 8,14,GPT-2 Medium,CD + SmoothQuant-W8A8-strict,8,8,,,"350M | context 1024 | WD 0.09, CD 0.01 | per-tensor activations and attention BMMs",language modeling,OpenWebText,validation perplexity,no,21.10,,,
