@@ -1,1 +1,57 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantization research database</title><style>body{font:17px/1.6 system-ui;background:#f8faf9;color:#213a35;margin:auto;max-width:780px;padding:36px 20px}h1{font:600 clamp(2rem,6vw,3.5rem)/1.1 Georgia,serif}a{color:#006452}article{padding:24px 0;border-top:1px solid #c7d2ce}h2{margin:0}p{margin:.7em 0}</style></head><body><h1>Quantization research database</h1><p>Paper-level metadata, implementation walkthroughs and reported experimental results.</p><article><h2><a href="paper-index.html">Paper catalog &amp; implementation walkthroughs</a></h2><p>2,849 catalog records; filter model, method, precision, venue, year and evidence. Browse 1884 author abstracts from public OpenReview metadata, contribution synopses, searchable walkthroughs and pinned primary-source links. Abstracts from other sources and figures are not copied.</p></article><article><h2><a href="benchmarks.html">Paper-reported benchmark explorer</a></h2><p>Browse reported scores by exact model, benchmark, precision and paper.</p></article><article><h2><a href="external-benchmarks.html">External benchmark explorer</a></h2><p>25,400 numeric cells from separately conducted evaluations and checkpoint publishers, including 13,696 non-uncertainty measurements, plus 92 separately reported failures. Protocols and source attribution are kept separate from paper-reported results.</p></article><p>Research index only; textbook editions, labs and raw research files are not hosted here.</p></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantization research database</title>
+<meta name="description" content="Explanations, results tables and detailed records for papers on quantizing language models, with benchmark explorers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#14211f,#e7eeec);--mut:light-dark(#53625e,#a0b1ac);--line:light-dark(#dce5e2,#273532);--band:light-dark(#125954,#0c3f3b);--acc:light-dark(#0d5f59,#83d3c8);--fill:light-dark(#1b8a80,#4fb5a9)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(16px,calc((100vw - 900px)/2))}
+header{background:var(--band);color:#fff;padding-block:clamp(28px,6vw,56px) clamp(24px,4vw,40px)}
+h1{margin:0 0 10px;font-size:clamp(32px,6vw,50px);line-height:1.05;font-weight:700;font-stretch:88%}
+header p{margin:0 0 20px;max-width:56ch}
+form{display:flex;gap:8px;max-width:640px}
+input,button{font:inherit;min-height:50px;border:0;border-radius:8px;padding:8px 16px}
+input{flex:1;background:#fff;color:#14211f}button{background:#fff0a3;color:#14211f;font-weight:650;cursor:pointer}
+:focus-visible{outline:3px solid var(--fill);outline-offset:2px}header :focus-visible{outline-color:#fff}
+.go{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:12px}.go a{color:#fff;font-weight:600;min-height:44px;display:flex;align-items:center;text-underline-offset:4px}
+h2{margin:36px 0 4px;font-size:22px;line-height:1.2}
+a{color:var(--acc)}
+main>p{margin:6px 0;max-width:68ch}
+ul{list-style:none;margin:8px 0 0;padding:0}li{border-top:1px solid var(--line);padding:14px 0}li a{font-size:18px;font-weight:650;text-underline-offset:3px}li p{margin:4px 0 0;max-width:68ch;color:var(--mut)}
+.k{display:flex;flex-wrap:wrap;gap:0 20px}.k a{min-height:44px;display:flex;align-items:center;font-weight:600}
+main{padding-bottom:56px}
+</style>
+</head>
+<body>
+<header>
+<h1>Quantization research database</h1>
+<p>Papers on quantizing language models, with explanations written for people, results tables, reviewer scores and links.</p>
+<form id="f" role="search"><input id="q" type="search" placeholder="A method, title, author or arXiv ID" aria-label="Search the papers" autocomplete="off"><button>Search</button></form>
+<nav class="go" aria-label="Paper lists"><a href="papers/index.html#q=&amp;s=h">Papers with an explanation<span id="x"></span></a><a href="papers/index.html">All papers</a><a href="papers/index.html#q=&amp;s=l&amp;t=core">Core methods</a></nav>
+</header>
+<main>
+<h2>Start with a method people compare against</h2>
+<div class="k"><a href="papers/index.html#2210.17323--read">GPTQ</a><a href="papers/index.html#2211.10438--read">SmoothQuant</a><a href="papers/index.html#2402.04396--read">QuIP#</a><a href="papers/index.html#2402.02750--read">KIVI</a><a href="papers/index.html#2305.14314--read">QLoRA</a></div>
+<h2>Also here</h2>
+<ul>
+<li><a href="papers/index.html#q=&amp;s=more">More quantization papers</a><p>Papers that have no table or record yet, with links, scores, abstracts and a short note where there is one.</p></li>
+<li><a href="papers/index.html#q=&amp;s=l&amp;w=1">Code walkthroughs</a><p>Papers whose public code has been read step by step.</p></li>
+<li><a href="benchmarks.html">Scores reported in papers</a><p>Browse by exact model, benchmark and precision. These are the papers' own numbers, and different test setups aren't comparable.</p></li>
+<li><a href="external-benchmarks.html">Scores from other testers</a><p>25,400 numbers from separate evaluations and checkpoint publishers, kept apart from what papers report.</p></li>
+</ul>
+<h2>For AI agents</h2>
+<p>Start with <a href="papers/AGENTS.md">AGENTS.md</a>. It says where the detailed records, results files and paper lists are.</p>
+<p>The <a href="paper-index-old.html">old catalog page</a> is still here too, but it's a slow 21 MB.</p>
+</main>
+<script>
+document.getElementById('f').onsubmit=e=>{e.preventDefault();location.href='papers/index.html#'+new URLSearchParams({q:document.getElementById('q').value.trim(),s:'l'})};
+fetch('papers/list/explained.json').then(r=>r.json()).then(x=>{document.getElementById('x').textContent='\u00a0('+x.length+')'}).catch(()=>{});
+</script>
+</body>
+</html>

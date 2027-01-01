@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quantization paper catalog</title>
+<style>:root{--bg:#f8faf9;--fg:#213a35;--line:#c7d2ce;--link:#006452;--soft:#5c706b;color-scheme:light dark}@media(prefers-color-scheme:dark){:root{--bg:#14201d;--fg:#dfe9e6;--line:#34473f;--link:#7fd1bd;--soft:#9db0aa}}
+body{font:16px/1.55 system-ui;background:var(--bg);color:var(--fg);margin:auto;max-width:960px;padding:32px 20px}h1{font:600 clamp(1.8rem,5vw,2.8rem)/1.15 Georgia,serif;margin:0 0 .4em}a{color:var(--link)}
+.f{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px;position:sticky;top:0;background:var(--bg);padding:10px 0}.f input{flex:1 1 260px}.f input,.f select{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);min-width:0;max-width:100%}
+article{border-top:1px solid var(--line);padding:14px 0}h2{font-size:1.08rem;margin:0}article p{margin:.3em 0}.m{color:var(--soft);font-size:.9rem}.go a{margin-right:16px}.go .main{font-weight:600}#n{color:var(--soft)}button{font:inherit;padding:8px 16px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--link);cursor:pointer}</style></head><body>
+<h1>Quantization paper catalog</h1>
+<p>Titles, venues, licenses and links for 2,849 papers. The ones with explanations and results are on <a href="index.html">the paper site</a>.</p>
+<div class="f"><input id="q" type="search" placeholder="Search title, method, author, arXiv ID or purpose" aria-label="Search"><select id="s" aria-label="Show" hidden><option value="c">Full catalog</option></select><select id="t" aria-label="Topic"><option value="">All topics</option></select></div>
+<p id="n" aria-live="polite">Loading…</p><main id="o"></main><button id="more" hidden>Show more</button>
+<script>
+const $=i=>document.getElementById(i);let L=[],C=null,lim=60;
+const el=(t,x,c)=>{const e=document.createElement(t);if(x!=null)e.textContent=x;if(c)e.className=c;return e},a=(x,h,c)=>{const e=el("a",x,c);if(/^https?:|^[a-z]+[/.]/.test(h))e.href=h;return e};
+function hit(h,q){return q.every(w=>h.includes(w))}
+async function draw(){const mode=$("s").value,q=$("q").value.toLowerCase().split(/\s+/).filter(Boolean),t=$("t").value;$("t").hidden=mode==="c";let r;
+ if(mode==="c"){if(!C){$("n").textContent="Loading catalog…";C=(await (await fetch("data/catalog.json")).json()).map(x=>({x,h:x.join(" ").toLowerCase()}));if($("s").value!=="c")return draw()}r=C.filter(c=>hit(c.h,q))}
+ else{r=L.filter(p=>(mode==="l"||p.human)&&(!t||(t==="core"?p.core:p.topics.includes(t)))&&hit(p.h,q));if(q.length)r=r.map(p=>[p,q.every(w=>p.k.includes(w))?0:1]).sort((x,y)=>x[1]-y[1]).map(x=>x[0])}
+ $("n").textContent=r.length+(r.length===1?" paper":" papers");const o=$("o");o.replaceChildren();
+ for(const p of r.slice(0,lim)){const e=el("article"),h=el("h2"),g=el("p",null,"go");
+  if(mode==="c"){const [ti,v,out,lic,u,gh,id]=p.x;h.append(a(ti,u));e.append(h,el("p",[v,out,lic||"license not established"].filter(Boolean).join(" · "),"m"));if(id)g.append(a("On the paper site","index.html#"+id));if(gh)gh.split(/[;,\s|]+/).filter(Boolean).slice(0,2).forEach(z=>g.append(a("Code",z.startsWith("http")?z:"https://github.com/"+z)))}
+  else{h.append(a(p.title,"read.html#"+p.id+(p.human?"":"/record")));e.append(h,el("p",[p.authors.length>3?p.authors[0]+" et al.":p.authors.join(", "),p.venue||p.year,p.topics.join(", "),p.license].filter(Boolean).join(" · "),"m"));
+   if(p.human)g.append(a("Explanation","read.html#"+p.id,"main"));g.append(a("Agent record","read.html#"+p.id+"/record"));if(p.result_rows)g.append(a(p.result_rows.toLocaleString("en")+" results (CSV)","results/"+p.id+".csv"));g.append(a("arXiv",p.url))}
+  e.append(g);o.append(e)}$("more").hidden=r.length<=lim}
+const go=()=>{lim=60;history.replaceState(null,"","#"+new URLSearchParams({q:$("q").value,s:$("s").value,t:$("t").value}));draw()};
+$("q").oninput=go;$("s").onchange=go;$("t").onchange=go;$("more").onclick=()=>{lim+=100;draw()};
+fetch("data/papers.json").then(r=>r.json()).then(d=>{L=d.map(p=>{p.k=[p.id,p.name,p.title].join(" ").toLowerCase();p.h=[p.k,p.authors.join(" "),p.venue,p.topics.join(" "),p.purpose].join(" ").toLowerCase();return p});
+ $("t").append(new Option("Core papers","core"));[...new Set(L.flatMap(p=>p.topics))].sort().forEach(t=>$("t").append(new Option(t,t)));const u=new URLSearchParams(location.hash.slice(1));for(const k of["q","t"])if(u.get(k))$(k).value=u.get(k);draw()}).catch(()=>$("n").textContent="The paper list could not be loaded.");
+</script></body></html>
