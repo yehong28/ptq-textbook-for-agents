@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quantization textbook: first round</title>
+<meta name="description" content="Short background for each part of post-training quantization, with links to explanations of the papers to know.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1716);--ink:light-dark(#14211f,#e7eeec);--mut:light-dark(#53625e,#a0b1ac);--line:light-dark(#dce5e2,#273532);--band:light-dark(#125954,#0c3f3b);--acc:light-dark(#0d5f59,#83d3c8);--fill:light-dark(#1b8a80,#4fb5a9)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
+header,main{padding-inline:max(16px,calc((100vw - 760px)/2))}
+header{background:var(--band);color:#fff;padding-block:clamp(24px,5vw,44px) clamp(20px,3vw,32px)}
+header a{color:#fff;text-underline-offset:4px}
+h1{margin:10px 0 6px;font-size:clamp(30px,5vw,44px);line-height:1.08;font-weight:700;font-stretch:88%}
+header p{margin:0;opacity:.9}
+:focus-visible{outline:3px solid var(--fill);outline-offset:2px}header :focus-visible{outline-color:#fff}
+a{color:var(--acc);text-underline-offset:3px}
+nav ol{list-style:none;margin:20px 0 0;padding:0}nav a{display:flex;align-items:center;min-height:44px;font-weight:600}
+h2{margin:52px 0 0;padding-top:20px;border-top:2px solid var(--fill);font-size:28px;line-height:1.2}
+h3{margin:28px 0 0;font-size:21px;line-height:1.3}
+h4{margin:22px 0 0;font-size:17px}
+p{margin:10px 0}ul{margin:10px 0;padding-left:22px}li{margin:4px 0}
+.papers{list-style:none;padding:0}.papers li{margin:0;border-top:1px solid var(--line);padding:0}.papers a,.papers .none{display:flex;align-items:center;min-height:48px}.papers a{font-weight:650}.papers .none{color:var(--mut)}
+.eq{overflow-x:auto;padding:6px 0;margin:8px 0}.eq math{font-size:1.08em}
+main{padding-bottom:72px}
+</style>
+</head>
+<body>
+<header>
+<a href="../index.html">Quantization research database</a>
+<h1>Quantization textbook: first round</h1>
+<p>Jan 1, 2027</p>
+</header>
+<main>
+<nav aria-label="Chapters"><ol><li><a href="#ch1">1. GPTQ and its variants</a></li><li><a href="#ch2">2. AdaRound and block reconstruction</a></li><li><a href="#ch5">5. Outliers and rotations</a></li><li><a href="#ch6">6. Vector codes</a></li><li><a href="#ch9">9. Mixed precision</a></li><li><a href="#ch14">14. KV cache quantization</a></li></ol></nav>
+<p>Each chapter opens with the background that its papers share. It replaces the Background section of the linked explanations, so that section can be skipped.</p>
+<h2 id="ch1">1. GPTQ and its variants</h2>
+<h3>Background</h3>
+<h4>The grid</h4>
+<p>A weight w is stored as an integer code q of b bits and read back as ŵ:</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>q</mi><mo>=</mo><mi mathvariant="normal">clip</mi><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">(</mo><mi mathvariant="normal">round</mi><mo stretchy="false">(</mo><mi>w</mi><mi mathvariant="normal">/</mi><mi>s</mi><mo stretchy="false">)</mo><mo>+</mo><mi>z</mi><mo separator="true">,</mo><mspace width="0.28em"/><mn>0</mn><mo separator="true">,</mo><mspace width="0.28em"/><msup><mn>2</mn><mi>b</mi></msup><mo>−</mo><mn>1</mn><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">)</mo><mo separator="true">,</mo><mspace width="2em"/><mover accent="true"><mi>w</mi><mo>^</mo></mover><mo>=</mo><mi>s</mi><mspace width="0.17em"/><mo stretchy="false">(</mo><mi>q</mi><mo>−</mo><mi>z</mi><mo stretchy="false">)</mo></mrow></math></div>
+<p>The scale s and zero point z are shared by a row of W or by a group of 32 to 128 neighboring weights in a row. They are fitted to the smallest and largest of those weights, or to a narrower range that clips the extremes.</p>
+<h4>The layer objective</h4>
+<p>A linear layer computes WX. Each row of W produces one output, and each column of X is one calibration token. Most of these methods choose the quantized weights Ŵ so that this product changes as little as possible:</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><munder><mrow><mi>min</mi></mrow><mover accent="true"><mi>W</mi><mo>^</mo></mover></munder><mspace width="0.28em"/><mo stretchy="false">∥</mo><mi>W</mi><mi>X</mi><mo>−</mo><mover accent="true"><mi>W</mi><mo>^</mo></mover><mi>X</mi><msubsup><mo stretchy="false">∥</mo><mi>F</mi><mn>2</mn></msubsup><mo>=</mo><mi mathvariant="normal">tr</mi><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">[</mo><mo stretchy="false">(</mo><mi>W</mi><mo>−</mo><mover accent="true"><mi>W</mi><mo>^</mo></mover><mo stretchy="false">)</mo><mspace width="0.17em"/><mi>H</mi><mspace width="0.17em"/><mo stretchy="false">(</mo><mi>W</mi><mo>−</mo><mover accent="true"><mi>W</mi><mo>^</mo></mover><msup><mo stretchy="false">)</mo><mi mathvariant="normal">⊤</mi></msup><mo fence="false" stretchy="true" minsize="1.2em" maxsize="1.2em">]</mo><mo separator="true">,</mo><mspace width="2em"/><mi>H</mi><mo>=</mo><mi>X</mi><msup><mi>X</mi><mi mathvariant="normal">⊤</mi></msup></mrow></math></div>
+<p>All rows share H and can be rounded separately. Rounding column j alone costs H<sub>jj</sub> times that column’s squared error. The off-diagonal entries of H show how errors in different columns interact: when two inputs tend to be active on the same tokens, an error in one weight can be offset by moving the other. Before H is inverted, a small multiple of the identity is added to it, which is called damping.</p>
+<h4>Error feedback</h4>
+<p>Weights can be rounded in sequence, with the remaining ones adjusted after each step to cancel as much of the layer’s output error as possible. OBQ does this for each row separately, and always rounds the weight that adds the least error next. GPTQ keeps the adjustment but rounds whole columns in one fixed order, so that all rows share the same inverse of H.</p>
+<p>LDLQ gets the same adjustment from the factorization H = LDLᵀ, where L is lower triangular with ones on its diagonal and D is diagonal. It works from the last column to the first. With E = W − Ŵ, the value that it rounds for column j is:</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>W</mi><mrow><mo>:</mo><mo separator="true">,</mo><mi>j</mi></mrow></msub><mo>+</mo><munder><mo>∑</mo><mrow><mi>k</mi><mo>&gt;</mo><mi>j</mi></mrow></munder><msub><mi>E</mi><mrow><mo>:</mo><mo separator="true">,</mo><mi>k</mi></mrow></msub><mspace width="0.17em"/><msub><mi>L</mi><mrow><mi>k</mi><mi>j</mi></mrow></msub></mrow></math></div>
+<p>GPTQ and LDLQ give the same result for the same column order. Neither changes a column again once it is rounded, and neither uses errors from other rows. Coordinate descent starts from a full set of codes instead and changes one at a time with all the others held fixed, so it can return to a weight. The greedy version always makes the change that lowers the objective most.</p>
+<h4>The target</h4>
+<p>Transformer blocks are usually quantized in order, on a small set of text such as 128 sequences of 2,048 tokens. X holds the inputs that a layer gets once the blocks before it are quantized, and X&#771; holds its inputs in the original model. GPTQ aims for the layer’s own output WX, and GPTAQ aims for the original model’s output WX&#771;.</p>
+<p>Model-Preserving Adaptive Rounding looks at the whole model instead. Its loss is the KL divergence between the next-token distributions p of the original model and q of the quantized one, averaged over the calibration text:</p>
+<div class="eq"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>D</mi><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">L</mi></mrow></msub><mo stretchy="false">(</mo><mi>p</mi><mspace width="0.17em"/><mi mathvariant="normal">∥</mi><mspace width="0.17em"/><mi>q</mi><mo stretchy="false">)</mo><mo>=</mo><munder><mo>∑</mo><mi>v</mi></munder><msub><mi>p</mi><mi>v</mi></msub><mspace width="0.17em"/><mi>log</mi><mspace width="0.17em"/><mfrac><msub><mi>p</mi><mi>v</mi></msub><msub><mi>q</mi><mi>v</mi></msub></mfrac></mrow></math></div>
+<p>This loss and its gradient are zero at the original weights. A small change Δ in the weights therefore raises it by about ½ΔᵀHΔ, where H is now the Hessian of this loss, the matrix of its second derivatives. This H also links weights in different rows.</p>
+<h4>Symbols</h4>
+<ul><li><strong>GPTQ:</strong> Q is the quantized matrix. W has r rows and c columns.</li><li><strong>Model-Preserving Adaptive Rounding:</strong> W* is the original matrix, W the quantized one and Δ = W* − W. The layer has n inputs and m outputs. H₁ is XXᵀ averaged over tokens.</li></ul>
+<h3>Papers</h3>
+<ul class="papers"><li><a href="../papers/index.html#2210.17323--read">GPTQ (2022)</a></li><li class="none">GPTAQ (2025): no explanation yet</li><li><a href="../papers/index.html#2505.22988--read">Model-Preserving Adaptive Rounding (2025)</a></li><li><a href="../papers/index.html#2406.17542--read">CDQuant (2024)</a></li></ul>
+<h2 id="ch2">2. AdaRound and block reconstruction</h2>
+<h3>Background</h3>
+<h4>Rounding up or down</h4>
+<p>A weight is stored as an integer code q and read back as s(q − z), where the scale s and zero point z are shared by a row or group of weights. With s fixed, each weight can go to the grid value just below it or just above it.</p>
+<p>What a choice costs can be estimated from the loss of the task. After training, the gradient of that loss is close to zero, so a small change Δ in the weights (rounded minus original) raises it by about ½ΔᵀHΔ. H is the Hessian of the loss, the matrix of its second derivatives. Its diagonal gives the cost of changing one weight alone. Its off-diagonal entries multiply the changes of two weights, so two errors can add up or cancel. Rounding each weight to the nearest value ignores these products. Choosing up or down for all weights together is a binary optimization problem.</p>
+<p>With fewer bits the grid is coarser, Δ is larger and the estimate gets worse. SignRound avoids it by running the block with the rounded weights.</p>
+<h4>Reconstruction</h4>
+<p>Computing H for a whole network is too expensive, so these methods use a local loss. A layer or a block has to reproduce the output that it has in the original model, on a small calibration set without labels. The loss is usually the squared error. BRECQ weights each output by the squared gradient of the task loss, which estimates how much the task depends on it.</p>
+<p>Layers or blocks are fitted in order. X holds the inputs that come out of the part already quantized, and X&#771; holds the inputs in the original model. Fitting on X takes the earlier errors into account.</p>
+<h4>Training through rounding</h4>
+<p>Rounding has zero gradient almost everywhere. AdaRound and BRECQ replace it with a smooth function that is pushed to 0 or 1 by the end. SignRound and OmniQuant round in the forward pass and treat rounding as the identity in the backward pass, which is called the straight-through estimator.</p>
+<h4>Ranges and channel scales</h4>
+<p>The scale s follows from the range of the weights that share it. A narrower range clips the largest weights but gives all the others a finer grid, so SignRound and OmniQuant train the range too. OmniQuant also trains a factor per input channel. Dividing the channel by it and multiplying the matching column of W by it leaves the layer’s output unchanged.</p>
+<h3>Papers</h3>
+<ul class="papers"><li><a href="../papers/index.html#2004.10568--read">AdaRound (2020)</a></li><li class="none">BRECQ (2021): no explanation yet</li><li><a href="../papers/index.html#2309.05516--read">SignRound (2023)</a></li><li class="none">OmniQuant (2023): no explanation yet</li></ul>
+<h2 id="ch5">5. Outliers and rotations</h2>
+<h3>Background</h3>
+<h4>Activation scales</h4>
+<p>Here the activations are quantized too. A value is stored as an integer code q and read back as s(q − z), with a scale s and a zero point z. Symmetric quantizers need no zero point. The scale of an activation is either fixed during calibration (static) or computed for each input at run time (dynamic).</p>
+<p>An INT8 kernel adds up the integer products over all input channels and rescales the sum once. The scale therefore can’t differ between input channels. Activations can have one scale per tensor or per token, and weights can have one per tensor or per output. Using one scale per token and one per output is called vector-wise quantization. At 4 bits, activations can also be split into groups of neighboring channels with a scale and zero point each, and the sum of each group is then rescaled separately.</p>
+<p>In large language models, a few channels are much larger than the others on most tokens. They set the scale even when each token has its own, and the small channels lose most of their precision. Computing the large channels in 16 bits avoids this, but the SmoothQuant authors say that it is hard to run efficiently on accelerators.</p>
+<h4>Changing the basis</h4>
+<p>For any invertible T, WX = (WT⁻¹)(TX), so W and X can be replaced by a pair that rounds with less error. A diagonal T rescales the channels. An orthogonal T rotates them, which spreads large values over all channels.</p>
+<p>T costs nothing at run time if it can be folded into the weights before and after it. A rotation of the residual stream can be, because RMSNorm commutes with rotations once its per-channel gains are moved into the next weights. A rotation can’t be folded through a nonlinearity or the rotary embedding (RoPE), so there it runs online. The usual choice is a Hadamard matrix with random signs, which takes n log n additions to apply. After the rotation, GPTQ from chapter 1 usually quantizes the weights.</p>
+<h4>Symbols</h4>
+<ul><li><strong>LLM.int8() and SmoothQuant:</strong> The layer is written Y = XW, so a row of X is a token and a column of W is an output.</li><li><strong>SmoothQuant:</strong> There are T tokens, C<sub>i</sub> input channels and C<sub>o</sub> outputs.</li></ul>
+<h3>Papers</h3>
+<ul class="papers"><li><a href="../papers/index.html#2208.07339--read">LLM.int8() (2022)</a></li><li><a href="../papers/index.html#2211.10438--read">SmoothQuant (2022)</a></li><li class="none">QuaRot (2024): no explanation yet</li><li class="none">SpinQuant (2024): no explanation yet</li><li class="none">PrismQuant (ICLR 2027): no explanation yet</li></ul>
+<h2 id="ch6">6. Vector codes</h2>
+<h3>Background</h3>
+<h4>Codebooks</h4>
+<p>At 2 bits, rounding one weight at a time leaves four values for each. A vector code stores d neighboring weights of a row together, as the index of one entry in a codebook. At b bits per weight the codebook has 2<sup>bd</sup> entries, and they can lie anywhere in d dimensions. The table grows exponentially with d, so larger groups need a structure that avoids storing or searching all of it. AQLM adds up entries from several codebooks, and QuIP# uses a symmetric lattice.</p>
+<p>QTIP and CurveTQ use a trellis code, which covers a much longer sequence. The decoder keeps the last L bits as its state. Each step shifts in a few new bits, and the state determines the next weights. The Viterbi algorithm finds the bits with the smallest total error.</p>
+<h4>Measuring the error</h4>
+<p>What counts is the error in the layer’s output, as in chapter 1. For an error e in one row of W it is eHeᵀ, where H is the average of xxᵀ over the calibration inputs x. The diagonal of H gives the energy of each input. The off-diagonal entries tell when errors in two columns add up or cancel.</p>
+<p>LDLQ uses H to round in sequence. It goes from the last column to the first, and before it rounds a column it adds the errors already made, weighted by a triangular factor of H. With vector codes it does this for several columns at a time. AQLM doesn’t round in sequence and searches over the codes of a whole row under the same error.</p>
+<h4>Rotating the weights</h4>
+<p>QuIP, the method before QuIP#, multiplies W by random orthogonal matrices on both sides before LDLQ, and changes H to match. This spreads large weights and sensitive input directions over all coordinates and is called incoherence processing. It also makes the weights of different layers look alike, so QuIP# can use one codebook for all of them.</p>
+<p>QuIP# and QTIP use Hadamard matrices with random signs, which take n log n additions to apply. The rotation has to be undone at inference, and CurveTQ does without it.</p>
+<h4>Symbols</h4>
+<ul><li><strong>QuIP#:</strong> e = w − ŵ is the error in one row, and H is called the proxy Hessian. A vector has d weights at k bits each, and d is 8. Groups of eight have no scale of their own.</li></ul>
+<h3>Papers</h3>
+<ul class="papers"><li class="none">AQLM (2024): no explanation yet</li><li><a href="../papers/index.html#2402.04396--read">QuIP# (2024)</a></li><li class="none">QTIP (2024): no explanation yet</li><li class="none">CurveTQ (ICLR 2027): no explanation yet</li></ul>
+<h2 id="ch9">9. Mixed precision</h2>
+<h3>Background</h3>
+<p>Each layer or column gets its own bit width while the total size stays fixed. To decide where the bits go, each method needs an estimate of the damage that rounding does.</p>
+<h4>Damage to the task loss</h4>
+<p>HAWQ-V2 starts from the loss of the task. After training, the gradient of that loss is close to zero, so a small change Δ in the weights raises it by about ½ΔᵀHΔ. H is the Hessian of the loss, the matrix of its second derivatives. HAWQ-V2 reduces it to one number per layer, its average trace, which measures how sharply the loss curves there.</p>
+<h4>Damage to the layer’s output</h4>
+<p>OWQ uses the error in the layer’s output, ‖WX − ŴX‖², where each column of X is one calibration token. The Hessian of this error is H = 2XXᵀ for every row of W. An error in column j alone costs in proportion to H<sub>jj</sub> times its squared size.</p>
+<p>The off-diagonal entries of H show which inputs tend to be active together, so that an error in one weight can be offset by another. GPTQ uses this. It rounds the columns in one order for all rows, and after each one it adjusts the columns that are still to come. OWQ and EvoPress both quantize with GPTQ, which chapter 1 covers in full.</p>
+<h4>Damage to the whole model</h4>
+<p>EvoPress compares the next-token distributions p of the original model and q of the quantized one, by their KL divergence Σ p log(p/q). It is zero only when the two agree.</p>
+<h3>Papers</h3>
+<ul class="papers"><li class="none">HAWQ-V2 (2019): no explanation yet</li><li><a href="../papers/index.html#2306.02272--read">OWQ (2023)</a></li><li class="none">EvoPress (2024): no explanation yet</li></ul>
+<h2 id="ch14">14. KV cache quantization</h2>
+<h3>Background</h3>
+<h4>What the cache holds</h4>
+<p>Every attention layer keeps the key and value of each past token. A new token’s query is multiplied with every key, and the resulting attention weights average the values. The cache grows by one token at a time, so it has to be quantized while the model is generating.</p>
+<h4>Which values share a scale</h4>
+<p>Per-token quantization shares a scale between G neighboring channels of one token, so the scale is known when the token arrives. Per-channel quantization shares it between G consecutive tokens in one channel, so it has to wait for those tokens or use a range fixed offline. KIVI and KVQuant quantize keys per channel and values per token. KIVI calls this difference asymmetric.</p>
+<p>For a group with minimum m and maximum M, KIVI stores m and the step s = (M − m)/3. A 2-bit code c then stands for m + cs.</p>
+<p>RoPE rotates pairs of key channels by an angle that depends on the token’s position. Before RoPE, the large values of a key stay in the same few channels. Afterwards they are mixed with other channels.</p>
+<h4>Uneven levels</h4>
+<p>The levels don’t have to be evenly spaced. KVQuant and TurboQuant place them by k-means in one dimension, so that they follow the distribution of the values. KVQuant runs k-means on calibration data. TurboQuant first multiplies each vector by a random rotation, which makes that distribution known in advance, so it needs no data.</p>
+<h4>Symbols</h4>
+<ul><li><strong>KIVI:</strong> Keys and values are matrices with a row per token and a column per channel.</li></ul>
+<h3>Papers</h3>
+<ul class="papers"><li><a href="../papers/index.html#2402.02750--read">KIVI (2024)</a></li><li class="none">KVQuant (2024): no explanation yet</li><li class="none">TurboQuant (2025): no explanation yet</li></ul>
+</main>
+</body>
+</html>
